@@ -1,0 +1,18 @@
+{
+  "filename": "Orders_Only_Summary_UI Health_2021-01-27_4ed68b0d927b1be945c0f38eb43b7658.txt",
+  "visitDate": "01-27-2021",
+  "problems": [
+    {
+      "problemName": "Need for vaccination",
+      "severity": "Green",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient record identifies a need for vaccination (ICD-10 Z23) as of the 01/27/2021 encounter.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2021-01-27",
+        "sourceSnippet": "Need for vaccination [Z23 ICD-10]"
+      }
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 04/02/2003
+Encounter Type: Hospital Encounter
+Organization: NorthShore University HealthSystem
+Location: GASTROENTEROLOGY LAB GLENBROOK
+Location Type: Gastroenterology
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-847-272-1242
+Address: 1310 ST. WILLIAM DR., LIBERTYVILLE, IL 60048
+
+=== CHIEF COMPLAINT / REASON FOR VISIT ===
+Screening
+
+=== HISTORY OF PRESENT ILLNESS ===
+Frank Naeymi-Rad was stable pre-procedure with normal sinus rhythm and sinus bradycardia, rate=54. He was initially sedated by Dr. Tsang. Pain score was 0 post-medication. No respiratory distress noted. The procedure involved a colonoscopy and polypectomy due to a pre-procedure diagnosis of hemorrhage of rectum and anus. Post-procedure diagnosis remained the same. The patient was discharged home after the colonoscopy, accompanied by his son. He was stable, with vital signs stable, and abdomen soft. The patient denied abdominal bloating or discomfort.
+
+=== PHYSICAL EXAMINATION ===
+Pre-Procedure Physical:
+- BP: 111/66
+- Pulse: 57
+- Temp: 96.6
+- Height: 179.1 cm
+- Weight: 74.844 kg
+- Pulse Ox O2: 100%
+- Airway: normal
+- Heart: normal S1 and S2
+- Lungs: clear
+- Abdomen: soft, nontender, normal bowel sounds
+- Mental Status: awake and alert; oriented to person, place, and time
+
+=== VITAL SIGNS ===
+Height: 179.1 cm at 04/02/2003
+Weight: 74.844 kg at 04/02/2003
+BMI: 23.34 kg/m2 at 04/02/2003
+
+=== SOCIAL HISTORY ===
+Sex assigned at birth at 08/28/1950; Alcoholic beverage intake at 04/02/2003; Current drinker of alcohol; Related person: Theresa Kepic (Wife, Personal Relationship) | phone: +1-847-362-0079; Tobacco smoking status NHIS: Never smoked tobacco
+
+=== ASSESSMENT AND PLAN ===
+Impression:
+- Benign appearing colon polyps, removed as above.
+- Small internal hemorrhoids.
+- Small external hemorrhoids.
+
+Recommendations:
+- Await pathology.
+- If adenoma is present, repeat colonoscopy in 3 years.
+
+=== ACTIVE MEDICATIONS ===
+MIDAZOLAM HCL 1 MG/ML IJ SOLN: 04/02/2003
+MEPERIDINE HCL 50 MG/ML IJ SOLN: 04/02/2003
+
+=== LABORATORY RESULTS ===
+Surgical Procedure: SPECIMEN A Ascending colon polyp SPECIMEN B Sigmoid colon polyp PRE-OP DIAGNOSIS Rule out adenomatous polyp CLINICAL HISTORY History of rectal bleeding FINAL DIAGNOSIS A) Large intestine, ascending colon, endoscopic biopsy - Hyperplastic polyp. B) Large intestine, sigmoid colon, endoscopic biopsy - Tubular adenoma. Date: 04/05/2003
+
+=== PROCEDURES ===
+SURGICAL PATHOLOGY RESULT(final) at 04/03/2003
+
+=== PROVIDERS ===
+Cheryl Zzcollins RN, Date: 04/02/2003
+Elise Zzteichman RN, Date: 04/02/2003
+Tat-Kin Zztsang MD, Specialty: Gastroenterology, Address: 1824 Wilmette Ave. Wilmette IL 60091-2400, Phone: +1-847-256-3355, Date: 04/02/2003
+
+=== DOCUMENT TEXT (FULL) ===
+pt discharged home s/p colonscopy accompanied by son
+VSS abdomen soft pt not passing flatus Dr. Tsang aware
+pt denies abdominal bloating or discomfort
+discharge instructions given to pt and son
+Cheryl Collins
+3:36 PM
+
+2:15 PM
+Frank Naeymi-Rad stable pre-procedure normal sinus rhythm and sinus bradycardia, rate=54 initially sedated by Dr.Tsang. Pain score 0 post medication. No respiratory distress noted. Elise Teichman RN, BSN, CGRN
+2:18 PM
+To Cecum, identified by the ileocecal valve and appendiceal orifice, Prep good minimal abdominal pressure assistance requested. Abdomen slightly distended, soft to touch no c/o of abdominal pain at this time. Findings:ascending colon polyp. BP 111/66 | Pulse 57 | Temp 96.6 | stable oxygen100%.
+Elise Teichman RN, BSN, CGRN
+2:31 PM awake and alert VSS talking, abdomen soft to recovery good condition Elise Teichman RN, BSN, CGRN
+
+Procedure(s): COLONOSCOPY & POLYPECTOMY
+
+Pre-Procedure Diagnose(s): Hemorrhage of rectum and anus
+
+Post-Procedure Diagnose(s): Hemorrhage of rectum and anus
+
+Procedure: Colonoscopy --diagnostic
+
+Referring Physician: Dr. Kim Meyers
+
+GI Pre-procedure Diagnosis: Rectal bleeding
+
+Allergies: Review of patient's allergies indicates no known allergies.
+
+No current outpatient prescriptions on file.
+No medication comments documented
+
+Pre-Procedure Physical:
+BP 111/66 | Pulse 57 | Temp 96.6 | Ht 5' 10.5" (1.791m) | Wt 165 lbs (74.844 kg); Pulse Ox O2: 100 %; CO2 Monitoring: (not recorded)
+
+Airway: normal
+Heart: normal S1 and S2
+Lungs: clear
+Abdomen: soft, nontender, normal bowel sounds
+Mental Status: awake and alert; oriented to person, place, and time
+
+ASA Class: I
+Aldrete Score: Ability to move 4 extremities voluntarily or by command=2
+
+Details of the Procedure:
+Informed consent was obtained for the procedure, including sedation. Risks of perforation, hemorrhage, adverse drug reaction and aspiration were discussed. The patient was placed in the left lateral decubitus position. Based on the pre-procedure assessment, including review of the patient's medical history, medications, allergies, and review of systems, he had been deemed to be an appropriate candidate for conscious sedation; he was therefore sedated with the medications listed below. The patient was monitored continuously with EKG tracing, pulse oximetry, blood pressure monitoring, and direct observations.
+
+A rectal examination was performed. The Olympus colonoscope was inserted into the rectum and advanced under direct vision to the cecum, which was identified by the ileocecal valve and appendiceal orifice. The quality of the colonic preparation was excellent. A careful inspection was made as the colonoscope was withdrawn, including a retroflexed view of the rectum; findings and interventions are described below. Appropriate photodocumentation was obtained. The patient tolerated the procedure well, and there were no complications. He was taken to the recovery area in stable condition.
+
+Sedation:
+Demerol 50 mg IV
+Versed 3 mg IV
+
+Findings and Interventions:
+-hemorrhoids (internal and external), small in size
+-polyp(s)
+- #1, 8 mm in size, located in the ascending colon, removed by hot biopsy and sent for pathology
+- #2, 5 mm in size, located in the sigmoid, removed by hot biopsy and sent for pathology
+
+Impression:
+-Benign appearing colon polyps, removed as above.
+-Small internal hemorrhoids.
+-Small external hemorrhoids.
+
+Recommendations:
+-Await pathology.
+-If adenoma is present, repeat colonoscopy in 3 years.
+
+Tat-Kin Tsang, MD
+4/2/2003
+
+GI LAB NURSING ADMISSION ASSESSMENT
+
+Care plan implemented yes
+Responsible Driver: son Reason for procedure: screening
+
+PRE-PROCEDURE ASSESSEMENT
+
+Procedure: Colon
+Consent yes
+Pre-Op teaching: yes
+Patient status: Outpatient
+Patient belongings: with patient
+Method of transportation: ambulatory
+
+No results found for this basename: WBC, RBC, HGB, HCT, PLT
+
+NUTRITION SCREEN
+
+Weight loss/Gain > 10 pounds in 3 months? no
+Recent nausea/Vomiting? no
+
+FUNCTIONAL SCREEN
+
+Any difficulty ambulating or ADL's? no
+Any difficulty expressing self or understanding? no
+
+ABUSE SCREEN
+
+Have you ever been physically or verbally hurt by someone? no
+
+MEDICAL HISTORY
+
+Previous Medical History:
+None on file
+
+SURGICAL HISTORY
+
+Review of patient's past surgical history indicates:
+HEMORRHOIDECTOMY, EXTERNAL
+
+=== END OF VISIT NOTE ===

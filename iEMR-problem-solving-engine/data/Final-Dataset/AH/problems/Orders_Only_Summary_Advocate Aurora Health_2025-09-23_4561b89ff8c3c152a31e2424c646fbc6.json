@@ -1,0 +1,18 @@
+{
+  "filename": "Orders_Only_Summary_Advocate Aurora Health_2025-09-23_4561b89ff8c3c152a31e2424c646fbc6.txt",
+  "visitDate": "09-23-2025",
+  "problems": [
+    {
+      "problemName": "Lumbar radiculopathy",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Listed in medical history as a current condition. Patient referral is active, indicating ongoing management.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2025-09-23",
+        "sourceSnippet": "Lumbar radiculopathy [M54.16 ICD-10]"
+      }
+    }
+  ]
+}

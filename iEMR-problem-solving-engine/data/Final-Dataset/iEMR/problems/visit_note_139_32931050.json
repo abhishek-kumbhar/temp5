@@ -1,0 +1,78 @@
+{
+  "filename": "visit_note_139_32931050.txt",
+  "visitDate": "02-17-2025",
+  "problems": [
+    {
+      "problemName": "Abnormal PSMA PET scan",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Impression: PSMA PET/CT (Vertex to thighs) showed a few punctate foci of radiotracer uptake in the prostate gland, with one focus in the left seminal vesicle. No evidence of pelvic lymphadenopathy, extra-pelvic lymphadenopathy, osseous metastases, or soft tissue metastases.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931050",
+        "sourceDate": "2025-02-17",
+        "sourceSnippet": "PSMA PET/CT (Vertex to thighs) showed a few punctate foci of radiotracer uptake in the prostate gland, with one focus in the left seminal vesicle. No evidence of pelvic lymphadenopathy, extra-pelvic lymphadenopathy, osseous metastases, or soft tissue metastases."
+      }
+    },
+    {
+      "problemName": "Left Flank Pain",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "CT was normal, ruling out renal pathology and lymphoma. Still has an itchy feeling in the area, possibly larger. Aggravated by eating and lying on it in bed. MRI of T Spine suggested for possible neuroma or disc issue.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931050",
+        "sourceDate": "2025-02-17",
+        "sourceSnippet": "CT was normal, ruling out renal pathology and lymphoma. No evidence of stomach pathology. Still has an itchy feeling in the area, possibly larger. Aggravated by eating and lying on it in bed. Sounds more neuralgic, possibly post-herpes without rash or other neuralgia."
+      }
+    },
+    {
+      "problemName": "Erectile Pain",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Previously treated with Ciprofloxacin. Current status stable as per assessment.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931050",
+        "sourceDate": "2025-02-17",
+        "sourceSnippet": "ERECTILE PAIN (Working Diagnosis), Stable. Historical Context: Onset on 07/31/2020. Previously treated with Ciprofloxacin."
+      }
+    },
+    {
+      "problemName": "Hypothyroidism",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Status changed to resolved as per assessment.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931050",
+        "sourceDate": "2025-02-17",
+        "sourceSnippet": "HYPOTHYROIDISM (Established Diagnosis) (Status changed to Resolved), Resolved."
+      }
+    },
+    {
+      "problemName": "Bradycardia",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Status changed to resolved, doing well as per assessment.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931050",
+        "sourceDate": "2025-02-17",
+        "sourceSnippet": "BRADYCARDIA (Established Diagnosis) (Status changed to Resolved), Doing Well."
+      }
+    },
+    {
+      "problemName": "Sinus Pain",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Status changed to resolved, no recurrence as per assessment.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931050",
+        "sourceDate": "2025-02-17",
+        "sourceSnippet": "SINUS PAIN (Established Diagnosis) (Status changed to Resolved), No Recurrence."
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+=== VISIT INFORMATION ===
+Visit Date: 08/03/2020 10:37
+Visit Code: 32925485
+Visit Type: Visit Addendum
+
+=== CHIEF COMPLAINT ===
+Elevated PSA
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 69-year-old male. 
+
+Current Visit History for ELEVATED PSA #2:
+- Onset on 07/31/2020.
+- His PSA jumped quite a bit with his recent physical. Had been stable after 2012 by Chrenoff.
+- Had MRI and new biopsy. No cancer. However, repeat PSA after biopsy even higher.
+- He does have a symptom of penile pain circa head of penis with erection, which brings up the likelihood of prostatitis.
+- Will give 15-day Cipro and he will email symptoms in 2 and 4 weeks.
+- Will get a PSA in 4-5 weeks and he will send that along with MRI of the prostate and biopsy of prostate results.
+
+Current Visit History for HYPOTHYROIDISM:
+- Totally asymptomatic. He says urologist started him on thyroid. That would be quite odd. If he was started on that, it would be more likely his internist starting this for a TSH elevation. Will ask him to send lab tests from recent physical.
+- In addition, he is off thyroxine replacement at the moment. Approximately 4 weeks from now would be a good time to recheck this. He can do this with his PSA follow-up blood test.
+
+Current Visit History for CAD:
+- Onset on 12/11/2012.
+- Low plaque burden of 8.
+- Will ask him to verify the Crestor = Rosuvastatin dosage. It is likely higher than what I have on record, as he says it was doubled.
+- Goal is LDL of 70-80.
+- He had muscle aches with Pravastatin = Pravachol. Has not had the same with Rosuvastatin/Crestor.
+
+=== ASSESSMENT AND PLAN ===
+
+ERECTILE PAIN (Working Diagnosis)
+- Onset Date: 07/31/2020 11:54
+- Current Status: Starting Treatment
+- Assessment: He will be getting Brand name Cipro today and take for 2 weeks. Will note whether this helps and recheck PSA 2-4 weeks after finishing. See elevated PSA #2.
+- Clinical Notes: Urologist that did Bx put him on muscle relaxant and meloxicam for this. Did not help so he stopped them in a week.
+- Historical Context: Onset on 07/31/2020. First seen by me for ERECTILE PAIN on 07/31/2020 11:46 AM. Last seen by me for ERECTILE PAIN on 07/31/2020 11:46 AM. Assessment at that time was ERECTILE PAIN (Working Diagnosis). Plans at that time: Rx: CIPROFLOXACIN 500 MG 1 TAB ORAL BID for 15 days.
+
+ELEVATED PSA #2 (Working Diagnosis)
+- Onset Date: 07/31/2020 11:53
+- Current Status: Under Evaluation
+- Assessment: His PSA jumped quite a bit with his recent physical. Had been stable after 2012 by Chrenoff. Had MRI and new biopsy. No cancer. However, repeat PSA after biopsy even higher. He does have a symptom of penile pain circa head of penis with erection. This certainly brings up the likelihood of prostatitis. Will give 15-day Cipro and he will email symptoms in 2 and 4 weeks. Will get a PSA in 4-5 weeks and he will send me that along with MRI of the prostate and biopsy of prostate results. No medication allergies. Treat with Cipro. Got Brand CIPRO today.
+- Historical Context: Onset on 07/31/2020. First seen by me for ELEVATED PSA #2 on 07/31/2020 11:46 AM. Last seen by me for ELEVATED PSA #2 on 07/31/2020 11:46 AM. Assessment at that time was ELEVATED PSA #2 (Working Diagnosis), Under Evaluation. Plans at that time: Rx: CIPROFLOXACIN 500 MG 1 TAB ORAL BID for 15 days. Plans: PSA.
+
+HYPOTHYROIDISM (Working Diagnosis)
+- Onset Date: 08/03/2020 10:41
+- Current Status: Under Evaluation
+- Assessment: Totally asymptomatic. He says urologist started him on thyroid. That would be quite odd. If he was started on that, it would be more likely his internist starting this for a TSH elevation. Will ask him to send lab tests from recent physical. In addition, he is off thyroxine replacement at the moment. Approximately 4 weeks from now would be a good time to recheck this. He can do this with his PSA follow-up blood test.
+
+CAD (Working Diagnosis)
+- Onset Date: 12/11/2012 14:46
+- Current Status: Under Evaluation
+- Assessment: Will ask him to verify the Crestor = Rosuvastatin dosage. It is likely higher than what I have on record, as he says it was doubled. Goal is LDL of 70-80. He had muscle aches with Pravastatin = Pravachol. Has not had the same with Rosuvastatin/Crestor.
+- Historical Context: Onset on 12/11/2012. First seen by me for CAD on 12/11/2012 02:45 PM. Problem details: Low plaque burden of 8. Tests: COMPREHENSIVE METABOLIC PANEL 04/02/2015 NORMAL, COMPREHENSIVE METABOLIC PANEL 03/27/2013 NORMAL, FAST CORONARY CT 11/24/2012 NORMAL. Diagnosis: Minimal plaque burden Low CVD risk. Last seen by me for CAD on 07/31/2020 11:46 AM. Assessment at that time was CAD (Working Diagnosis), Under Evaluation. Note: Due to persistent higher than desired cholesterol, he has recently increased his Crestor/Rosuvastatin to 10mg. Will get follow-up numbers. If he does not respond to this, will need further increase. His overall plaque burden is not high, however, we will want to get his LDL 70-80 for his CAD. If still not at goal, will consider follow-up coronary CT and Repatha if Rosuvastatin does not lower cholesterol enough.
+
+=== DISCONTINUED MEDICATIONS ===
+- ZETIA
+  Prescription: ZETIA 10 MG 1 TABLET PO QD (Discontinue). May substitute. This drug is also known as EZETIMIBE. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. This medication was started on 10/30/2012.
+  Start Date: 10/30/2012 15:37
+
+=== ORDERS AND PLANS ===
+- Statin Warnings (plan)
+  Status: Pending
+  Order Date: 03/27/2013 17:09
+  Description: Statin Warnings
+  Instructions: Statin Warnings Statin Warnings - Crestor Pending
+
+- Statin Warnings (plan)
+  Status: Pending
+  Order Date: 08/06/2014 17:09
+  Description: Statin Warnings
+  Instructions: Statin Warnings Statin Warnings - Crestor Pending
+
+=== ADDITIONAL CLINICAL NOTES ===
+Patient's Name: NAEYMI-RAD, FRANK
+MRN: NAEFR1101
+DOB: 08/28/1950
+Gender: Male
+
+Allergies:
+PRAVACHOL - Developed myalgias.
+
+Active Medications:
+CIPROFLOXACIN 500 MG 1 TAB ORAL BID for 15 days
+CRESTOR 5 MG 1 TAB ORAL QD
+VITAMIN D3 1000 int. units 3 TABLET PO QD
+
+Test History: REVIEWED
+
+=== END OF VISIT NOTE ===

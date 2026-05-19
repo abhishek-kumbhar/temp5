@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_144_32931609.txt",
+  "visitDate": "03-19-2025",
+  "problems": [
+    {
+      "problemName": "Coronary Artery Disease (CAD)",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "CAD is close to goal with Repatha treatment. Lipids improved to 136/42/74 after one dose. Continue Repatha and recheck in 3 months.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931609",
+        "sourceDate": "2025-03-19",
+        "sourceSnippet": "Assessment: CAD, Close to Goal. Finally took Repatha and even after 1 dose his Lipids were markedly better and close to goal at 136/42/74."
+      }
+    },
+    {
+      "problemName": "High Cholesterol",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Cholesterol levels were high at 289/36/198 LDL, indicating elevated cardiovascular and metabolic risks.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931609",
+        "sourceDate": "2025-03-19",
+        "sourceSnippet": "Results/Findings: Cholesterol 289/36/198 LDL. Elevated cardiovascular and metabolic risks."
+      }
+    }
+  ]
+}

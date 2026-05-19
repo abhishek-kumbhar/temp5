@@ -1,0 +1,31 @@
+================================================================================
+COMMON DATES ACROSS DATASETS
+================================================================================
+
+Dates in ALL 3 datasets: 0
+Dates in exactly 2 datasets: 3
+Total dates in at least 2 datasets: 3
+
+================================================================================
+
+=== Dates in exactly 2 datasets ===
+
+03/08/2022 - appears in: test, dataset2
+  test: 1 entry/entries
+    - Visit 99: PREVENTIVE CARE, SHOULDER PAIN
+  dataset2: 8 entry/entries
+    - Visit 110: ABNORMAL FULL BODY MRI
+    - Visit 108: CORONARY ARTERY DISEASE
+    - Visit 107: CORONARY ARTERY DISEASE
+
+04/25/2003 - appears in: test, dataset3
+  test: 1 entry/entries
+    - Visit 9: BACK PAIN, PRE-OPERATIVE EXAMINATION, CAUTERIZATION OF HEMORRHOIDS, HYPERCHOLESTEROLEMIA
+  dataset3: 1 entry/entries
+    - Visit 4: COUGH
+
+11/27/2012 - appears in: test, dataset3
+  test: 1 entry/entries
+    - Visit 59: HYPERCHOLESTEROLEMIA, PERINEAL PAIN
+  dataset3: 1 entry/entries
+    - Visit 10: HYPERCHOLESTEROLEMIA

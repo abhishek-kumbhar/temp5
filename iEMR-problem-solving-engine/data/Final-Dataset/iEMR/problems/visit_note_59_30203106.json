@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_59_30203106.txt",
+  "visitDate": "11-27-2012",
+  "problems": [
+    {
+      "problemName": "Hypercholesterolemia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Recent lipid panel on 10/27/2012 showed high cholesterol levels. Zetia prescribed as patient could not tolerate statins.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30203106",
+        "sourceDate": "2012-11-27",
+        "sourceSnippet": "Assessment: Coronary Calcium score is very low, so will prescribe Zetia if he can tolerate that."
+      }
+    },
+    {
+      "problemName": "Perineal Pain",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Patient doing well with OTC medication and uses Motrin occasionally. Last seen on 11/22/2011.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30203106",
+        "sourceDate": "2012-11-27",
+        "sourceSnippet": "Assessment: Doing Well"
+      }
+    }
+  ]
+}

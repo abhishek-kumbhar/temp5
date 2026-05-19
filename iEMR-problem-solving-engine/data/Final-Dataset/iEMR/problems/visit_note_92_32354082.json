@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_92_32354082.txt",
+  "visitDate": "10-07-2015",
+  "problems": [
+    {
+      "problemName": "Back Pain",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Recent flare-up over the last weekend, muscular pain in both SI areas, worsens in certain positions, improves with stretching. Prescribed Motrin and PRN Flexeril.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32354082",
+        "sourceDate": "2015-10-07",
+        "sourceSnippet": "Recently had another flare-up over the last weekend, & went to the Condell Hosp ER. They thought that it was constipation, since Frank told them that it gets much better after a BM. However, he clearly describes muscular pain in both SI areas, which is worse in certain positions & gets better with stretching & sometimes by walking."
+      }
+    },
+    {
+      "problemName": "Allergy to Pravachol",
+      "severity": "Yellow",
+      "status": "Resolved",
+      "reasoning": "Developed myalgias from Pravachol, noted in allergies.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32354082",
+        "sourceDate": "2015-10-07",
+        "sourceSnippet": "Allergies: PRAVACHOL - Developed myalgias."
+      }
+    }
+  ]
+}

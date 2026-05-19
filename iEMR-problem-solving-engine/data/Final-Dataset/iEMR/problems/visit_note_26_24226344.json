@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_26_24226344.txt",
+  "visitDate": "04-28-2005",
+  "problems": [
+    {
+      "problemName": "Hemorrhoids",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "The patient has a palpable lump that worsens with exercise and is associated with constipation. Anusol provides some relief. Follow-up is advised if symptoms persist.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "24226344",
+        "sourceDate": "2005-04-28",
+        "sourceSnippet": "The patient has a hemorrhoid for the last few weeks. It is a palpable lump. Anusol helps but worsens with exercise, and the patient is a bit constipated. Golytely will be used once for purging. Sitz baths and daily Anusol are recommended. Follow-up if symptoms persist."
+      }
+    },
+    {
+      "problemName": "Back Pain",
+      "severity": "Green",
+      "status": "Improving",
+      "reasoning": "The condition is much improved, and a musculoskeletal component is suspected. The pain is located off to the right side near the iliac crest and is improving.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "24226344",
+        "sourceDate": "2005-04-28",
+        "sourceSnippet": "The pain is located off to the right side near the iliac crest and is improving. It bothers him after a full meal and can wake him up at night. The condition is much improved, and a musculoskeletal component is suspected."
+      }
+    }
+  ]
+}

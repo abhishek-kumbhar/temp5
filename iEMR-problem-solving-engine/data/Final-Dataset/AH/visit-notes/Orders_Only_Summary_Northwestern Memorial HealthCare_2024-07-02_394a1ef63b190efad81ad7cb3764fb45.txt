@@ -1,0 +1,42 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 07/10/2024
+Encounter Type: Orders Only
+Organization: QUEST DIAGNOSTICS - WOOD DALE
+Location: NM Laboratory
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-847-344-0849
+Email: frankrad@yahoo.com
+Address: 1310 Saint William Dr, Libertyville, IL 60048-1274
+
+=== MEDICAL HISTORY ===
+Elevated prostate specific antigen (PSA) [R97.20 ICD-10]
+
+=== SOCIAL HISTORY ===
+Alcoholic beverage intake: Current drinker of alcohol (finding) at 04/12/2017; Related person: Theresa Kepic (Spouse, emergency contact) | phone: +1-847-899-4809, phone: +1-847-362-0079; Tobacco smoking status NHIS: Never smoked tobacco; Sex assigned at birth at 08/28/1950
+
+=== LABORATORY RESULTS ===
+Name: Test Results, Value: See Note, Date: 07/10/2024
+Name: Sent to, Value: Quest - Wooddale, Date: 07/03/2024
+
+=== PROCEDURES ===
+Name: MISCELLANEOUS LAB TEST, REFERRED(final), Date: 07/02/2024
+Name: Miscellaneous Lab Test, Referred(final), Date: 07/02/2024
+
+=== PROVIDERS ===
+Name: Devonn Overstreet, Date: 07/10/2024
+Name: Kevin Garcia, Date: 07/10/2024
+Name: Kim Meyers MD, Specialty: Internal Medicine, Address: 1713 CENTRAL ST EVANSTON IL 60201, Phone: +1-847-869-5050, Date: 07/10/2024
+
+=== DOCUMENT TEXT (FULL) ===
+Performing Organization Information:
+Site ID: ACJR
+Name: Cleveland Diagnostics, Inc
+Address: 3615 Superior Ave, Suite 4407C Building 44 Cleveland, OH 44114-4139
+Director: Brooks E Bolyard MD
+
+=== END OF VISIT NOTE ===

@@ -1,0 +1,32 @@
+=== VISIT INFORMATION ===
+Visit Date: 11/05/2024 19:13  
+Visit Code: 32930941  
+Visit Type: Office Visit  
+
+=== CHIEF COMPLAINT ===
+Current Visit History for CAD
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 74-year-old male with a history of CAD. The onset of CAD was on 08/16/2024. The patient was first seen for CAD on 08/16/2024 at 05:03 PM and last seen on 11/04/2024 at 09:49 PM. The assessment at that time was CAD (Working Diagnosis).
+
+=== ASSESSMENT AND PLAN ===
+
+CAD (Working Diagnosis)
+- Onset Date: 08/16/2024 17:06
+- Current Status: Doing Well on Medication.
+- Assessment: CAD (Working Diagnosis), Doing Well on Medication.
+- Clinical Notes: On repatha. Had CT Angiography and his Calcium score is a bit lower and he has no critical Stenoses.
+- Historical Context: Onset on 08/16/2024. First seen by me for CAD on 08/16/2024 05:03 PM. Last seen by me for CAD on 11/04/2024 09:49 PM. ASSESSMENT at that time was: CAD (Working Diagnosis).
+
+=== ACTIVE MEDICATIONS ===
+- VITAMIN D3 1000 int. units
+  Prescription: 3 TABLET PO QD
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies:  
+CRESTOR - Developed myalgias.  
+PRAVACHOL - Developed myalgias.  
+
+Test History: REVIEWED  
+
+=== END OF VISIT NOTE ===

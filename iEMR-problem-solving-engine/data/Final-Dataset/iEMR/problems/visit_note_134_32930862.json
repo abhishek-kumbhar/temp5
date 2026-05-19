@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_134_32930862.txt",
+  "visitDate": "11-04-2024",
+  "problems": [
+    {
+      "problemName": "Allergy to Crestor",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient developed myalgias with Crestor, indicating an allergy.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930862",
+        "sourceDate": "2024-11-04",
+        "sourceSnippet": "Allergies: CRESTOR - Developed myalgias."
+      }
+    },
+    {
+      "problemName": "Allergy to Pravachol",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient developed myalgias with Pravachol, indicating an allergy.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930862",
+        "sourceDate": "2024-11-04",
+        "sourceSnippet": "Allergies: PRAVACHOL - Developed myalgias."
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "filename": "visit_note_103_32927950.txt",
+  "visitDate": "06-29-2022",
+  "problems": [
+    {
+      "problemName": "High PSA levels",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "PSA levels have been consistently high, with the most recent high value of 4.6 on 06/01/2021. This requires ongoing monitoring.",
+      "reasoningSource": {
+        "sourceType": "testHistory",
+        "sourceId": "",
+        "sourceDate": "2021-06-01",
+        "sourceSnippet": "PSA - 06/01/2021 12:00 AM - HIGH 4.6."
+      }
+    },
+    {
+      "problemName": "Hyperlipidemia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "The patient is on CRESTOR for hyperlipidemia, with historical high cholesterol levels, last recorded as high on 04/02/2015.",
+      "reasoningSource": {
+        "sourceType": "testHistory",
+        "sourceId": "",
+        "sourceDate": "2015-04-02",
+        "sourceSnippet": "LIPID PANEL - 04/02/2015 06:10 AM - HIGH Cholesterol, Total: 230 mg/dL, HDL - 34, LDL Cholesterol - 156 mg/dL."
+      }
+    },
+    {
+      "problemName": "Vitamin D deficiency",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "The patient is taking Vitamin D3 supplements, and the last recorded vitamin D level was normal.",
+      "reasoningSource": {
+        "sourceType": "activeMedications",
+        "sourceId": "",
+        "sourceDate": "",
+        "sourceSnippet": "VITAMIN D3 1000 int. units 3 TABLET PO QD"
+      }
+    },
+    {
+      "problemName": "Allergy to Pravachol",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "The patient developed myalgias from Pravachol, which is no longer listed as an active medication.",
+      "reasoningSource": {
+        "sourceType": "pastMedicalHistory",
+        "sourceId": "",
+        "sourceDate": "",
+        "sourceSnippet": "Allergies: - PRAVACHOL - Developed myalgias."
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+=== VISIT INFORMATION ===
+Visit Date: 03/22/2001 16:05  
+Visit Code: 10918148  
+Visit Type: Visit Addendum  
+
+=== CHIEF COMPLAINT ===
+[Not specified in the provided data]
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 50-year-old male.
+
+=== ASSESSMENT AND PLAN ===
+
+=== ORDERS AND PLANS ===
+- CT ABDOMEN (Laboratory)  
+  Status: Pending  
+  Order Date: 03/22/2001 16:05  
+  Adjudication Notes: Impression; Punctate calcification in right upper renal pole, which may be cortical in location. No other urinary tract calculi are identified. No hydronephrosis. Added to Test History. Adjudicated on 03/22/2001 by Kim Meyers (code: 37).
+
+=== ADDITIONAL CLINICAL NOTES ===
+Patient's Name: NAEYMI-RAD, MD, FRANK  
+MRN: NAEFR1101  
+DOB: 08/28/1950  
+
+=== END OF VISIT NOTE ===

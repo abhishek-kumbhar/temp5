@@ -1,0 +1,30 @@
+{
+  "filename": "Ancillary_Orders_Summary_Northwestern Memorial HealthCare_2025-01-09_82a2b7c02f0bb74161b1e722c4d9f0b2.txt",
+  "visitDate": "01-09-2025",
+  "problems": [
+    {
+      "problemName": "Mild mesenteric panniculitis",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Impression: Mild mesenteric panniculitis, otherwise no acute intra-abdominal pathology. Mild misty mesentery with subcentimeter mesenteric lymph nodes suggests mesenteric panniculitis.",
+      "reasoningSource": {
+        "sourceType": "imagingReport",
+        "sourceId": "",
+        "sourceDate": "2025-01-20",
+        "sourceSnippet": "Impression: Mild mesenteric panniculitis, otherwise no acute intra-abdominal pathology."
+      }
+    },
+    {
+      "problemName": "Subcentimeter left renal lesion",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Impression: A subcentimeter left renal lesion is probably benign Bosniak II lesion. A subcentimeter hypodense left renal lesion is too small to characterize, but may represent a Bosniak II lesion with probable thin internal septation.",
+      "reasoningSource": {
+        "sourceType": "imagingReport",
+        "sourceId": "",
+        "sourceDate": "2025-01-20",
+        "sourceSnippet": "Impression: A subcentimeter left renal lesion is probably benign Bosniak II lesion."
+      }
+    }
+  ]
+}

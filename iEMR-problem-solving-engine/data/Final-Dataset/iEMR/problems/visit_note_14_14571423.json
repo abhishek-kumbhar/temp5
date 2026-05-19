@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_14_14571423.txt",
+  "visitDate": "05-12-2003",
+  "problems": [
+    {
+      "problemName": "Hyperlipidemia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Lipid panel shows elevated cholesterol and triglycerides (Chol. 249 Trigly. 511 HDL 31).",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "14571423",
+        "sourceDate": "2003-03-17",
+        "sourceSnippet": "LIPID PANEL (Pending) - 03/17/2003 - Chol. 249 Trigly. 511 HDL 31. Added to Test History. Adjudicated on 03/20/2003 by Kim Meyers (code: 37)."
+      }
+    },
+    {
+      "problemName": "Punctate calcification in right upper renal pole",
+      "severity": "Red",
+      "status": "Under Evaluation",
+      "reasoning": "CT abdomen shows punctate calcification in right upper renal pole, which may be cortical in location.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "14571423",
+        "sourceDate": "2001-03-03",
+        "sourceSnippet": "CT ABDOMEN (Pending) - 03/03/2001 - Impression; Punctate calcification in rt. upper renal pole, which may be cortical in location."
+      }
+    }
+  ]
+}

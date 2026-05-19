@@ -1,0 +1,18 @@
+{
+  "filename": "visit_note_32_26323505.txt",
+  "visitDate": "09-26-2007",
+  "problems": [
+    {
+      "problemName": "Hypercholesterolemia",
+      "severity": "Yellow",
+      "status": "Worsening",
+      "reasoning": "Cholesterol levels are high with Total: 229 mg/dL, Triglycerides: 327 mg/dL, HDL: 31 mg/dL, LDL: 133 mg/dL. Advised to watch diet and recheck in 3 months.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "26323505",
+        "sourceDate": "2007-09-26",
+        "sourceSnippet": "HYPERCHOLESTEROLEMIA (Working Diagnosis), Worse. Clinical Notes: advised to watch diet and reck in 3 mos."
+      }
+    }
+  ]
+}

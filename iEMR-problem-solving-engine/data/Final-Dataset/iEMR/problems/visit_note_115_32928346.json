@@ -1,0 +1,66 @@
+{
+  "filename": "visit_note_115_32928346.txt",
+  "visitDate": "07-27-2020",
+  "problems": [
+    {
+      "problemName": "Elevated PSA",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Follow-up for PSNBPH, hypothyroidism, hypercholesterolemia. The patient is frustrated with urologists and notes a decline in libido and erectile function post-prostate biopsy.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928346",
+        "sourceDate": "2020-07-27",
+        "sourceSnippet": "Assessment: Follow-up for PSNBPH, hypothyroidism, hypercholesterolemia. The patient is frustrated with urologists and notes a decline in libido and erectile function post-prostate biopsy."
+      }
+    },
+    {
+      "problemName": "BPH",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Follow-up for PSNBPH, hypothyroidism, hypercholesterolemia. The patient is frustrated with urologists and notes a decline in libido and erectile function post-prostate biopsy.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928346",
+        "sourceDate": "2020-07-27",
+        "sourceSnippet": "Assessment: Follow-up for PSNBPH, hypothyroidism, hypercholesterolemia. The patient is frustrated with urologists and notes a decline in libido and erectile function post-prostate biopsy."
+      }
+    },
+    {
+      "problemName": "Decline in libido and erectile function",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "The patient is frustrated with urologists and notes a decline in libido and erectile function post-prostate biopsy.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928346",
+        "sourceDate": "2020-07-27",
+        "sourceSnippet": "The patient is frustrated with urologists and notes a decline in libido and erectile function post-prostate biopsy."
+      }
+    },
+    {
+      "problemName": "Hypothyroidism",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Follow-up for PSNBPH, hypothyroidism, hypercholesterolemia. The patient is frustrated with urologists and notes a decline in libido and erectile function post-prostate biopsy.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928346",
+        "sourceDate": "2020-07-27",
+        "sourceSnippet": "Assessment: Follow-up for PSNBPH, hypothyroidism, hypercholesterolemia. The patient is frustrated with urologists and notes a decline in libido and erectile function post-prostate biopsy."
+      }
+    },
+    {
+      "problemName": "Hypercholesterolemia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Follow-up for PSNBPH, hypothyroidism, hypercholesterolemia. The patient is frustrated with urologists and notes a decline in libido and erectile function post-prostate biopsy.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928346",
+        "sourceDate": "2020-07-27",
+        "sourceSnippet": "Assessment: Follow-up for PSNBPH, hypothyroidism, hypercholesterolemia. The patient is frustrated with urologists and notes a decline in libido and erectile function post-prostate biopsy."
+      }
+    }
+  ]
+}

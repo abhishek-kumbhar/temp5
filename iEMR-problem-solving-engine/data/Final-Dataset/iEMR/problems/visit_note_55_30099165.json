@@ -1,0 +1,18 @@
+{
+  "filename": "visit_note_55_30099165.txt",
+  "visitDate": "10-18-2012",
+  "problems": [
+    {
+      "problemName": "Hyperlipidemia",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Patient is on Pravastatin 20 mg, indicating management of hyperlipidemia. No changes in medication suggest stability.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30099165",
+        "sourceDate": "2012-10-18",
+        "sourceSnippet": "- PRAVASTATIN 20 MG  Prescription: 1 TAB ORAL QHS"
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 11/27/2012
+Encounter Type: Hospital Encounter
+Organization: NORTHSHORE UNIVERSITY HEALTHSYSTEM
+Location: CLOSED CT NORTHBROOK
+Location Type: CT
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-847-272-1242
+Address: 1310 ST. WILLIAM DR., LIBERTYVILLE, IL 60048
+
+=== SOCIAL HISTORY ===
+Alcoholic beverage intake at 04/02/2003; Sex assigned at birth at 08/28/1950; Alcoholic beverage intake : Current drinker of alcohol (finding) at 04/02/2003; Tobacco smoking status NHIS : Never smoked tobacco; Related person: Theresa Kepic (Wife, Personal Relationship) | phone: +1-847-362-0079
+
+=== MEDICAL HISTORY ===
+Hypercholesteremia [E78.00 ICD-10]
+
+=== LABORATORY RESULTS ===
+Name: Coronary Artery Scan Report
+Value: Important information about your scan   The following information is based on the analysis of the coronary arteries only. Your calcium score represents the size and amounts of calcium deposits present in your coronary arteries. Although calcium deposits do not correspond directly to the percentage of narrowing of the arteries, they do correlate directly to the amount of coronary plaque, and to the risk of future coronary disease. These calcium deposits usually begin years before any symptoms develop. Early detection and modification of risk factors, such as smoking and cholesterol intake, can slow the progress of coronary artery disease.   After your scan, a physician will measure and score the amount of calcification in your coronary arteries, using specialized computer software. The scoring is done using the AJ130 system. A low score suggests a low likelihood of disease, but does not completely exclude the possibility of significant coronary artery narrowing. The results should be discussed with your physician, taking into account other risk factors such as age, gender, family history, diabetes, smoking, or high cholesterol levels.   Coronary Artery Calcium Score  Left Main 0  Left Anterior Descending 1  Left Circumflex 1  Right Coronary 0  Posterior Descending Artery 0     YOUR CORONARY ARTERY CALCIUM SCORE IS 2   Plaque Burden Minimal   Comparison to patient's of same age and gender Low less than 25th percentile   Extracardiac Findings   Visualized lung fields clear. ______________________________________________________________________________ ________     FINAL REPORT  Thank you for referring your patient to NorthShore University HealthSystem  Dictated on 11/27/2012 1419 Dictating Resident/Fellow/Radiologist SILVERS, ROBERT MD Transcribed by PT 11/27/2012 1419 Electronically Verified and Signed by SILVERS, ROBERT MD 11/27/2012 1438
+Date: 11/27/2012
+
+Name: Radiology Study observation (narrative)
+Date: 11/27/2012
+
+=== PROCEDURES ===
+Name: CT CARDIAC SCORING (00418418)(final)
+Date: 11/24/2012
+
+=== PROVIDERS ===
+Name: Kim Zzmeyers MD
+Specialty: Internal Medicine
+Date: 11/27/2012
+
+Name: Mary Sacketos
+Date: 11/27/2012
+
+=== END OF VISIT NOTE ===

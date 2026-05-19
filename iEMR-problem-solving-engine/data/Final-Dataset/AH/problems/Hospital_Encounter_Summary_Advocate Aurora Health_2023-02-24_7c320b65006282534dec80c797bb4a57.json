@@ -1,0 +1,42 @@
+{
+  "filename": "Hospital_Encounter_Summary_Advocate Aurora Health_2023-02-24_7c320b65006282534dec80c797bb4a57.txt",
+  "visitDate": "02-24-2023",
+  "problems": [
+    {
+      "problemName": "Chest pain",
+      "severity": "Red",
+      "status": "Under Evaluation",
+      "reasoning": "Patient presented with chest pain. Stress ECG and myocardial perfusion SPECT were performed to evaluate the cause.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2023-02-24",
+        "sourceSnippet": "72-year-old male, with chest pain"
+      }
+    },
+    {
+      "problemName": "Hypercholesteremia",
+      "severity": "Yellow",
+      "status": "Active",
+      "reasoning": "Listed in medical history, indicating ongoing management.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "",
+        "sourceSnippet": "Hypercholesteremia [E78.00 ICD-10]"
+      }
+    },
+    {
+      "problemName": "Hypertriglyceridemia",
+      "severity": "Yellow",
+      "status": "Active",
+      "reasoning": "Listed in medical history, indicating ongoing management.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "",
+        "sourceSnippet": "Hypertriglyceridemia [E78.1 ICD-10]"
+      }
+    }
+  ]
+}

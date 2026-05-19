@@ -1,0 +1,42 @@
+{
+  "filename": "visit_note_46_28878998.txt",
+  "visitDate": "01-21-2011",
+  "problems": [
+    {
+      "problemName": "Low Vitamin D Level",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Vitamin D level is low at 11.2 ng/mL. Treatment is starting with Vitamin D3 supplementation.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "28878998",
+        "sourceDate": "2011-01-21",
+        "sourceSnippet": "The Vitamin D level is low. Will start treatment. Patient advised to repeat Vitamin D level in approximately 4 months."
+      }
+    },
+    {
+      "problemName": "Hypercholesterolemia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Cholesterol, Total: 273 mg/dL, Triglycerides: 243 mg/dL, LDL Cholesterol -183 mg/dL. Starting Crestor.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "28878998",
+        "sourceDate": "2011-01-21",
+        "sourceSnippet": "HYPERCHOLESTEROLEMIA (Working Diagnosis), Under Evaluation. Start Crestor."
+      }
+    },
+    {
+      "problemName": "Abnormal LFTs",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Patient has been doing well with abnormal liver function tests.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "28878998",
+        "sourceDate": "2011-01-21",
+        "sourceSnippet": "The patient has been doing well with abnormal liver function tests."
+      }
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+=== VISIT INFORMATION ===
+Visit Date: 03/25/2013 15:42  
+Visit Code: 30449621  
+Visit Type: Phone Encounter  
+
+=== CHIEF COMPLAINT ===
+Sinus infection symptoms  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 62-year-old male. He has had sinus infection symptoms for the last 2 weeks, including yellow discharge with flying and Dayquil. He responded nicely to Zpack. Currently, he has a runny nose with cold temperatures, so he sleeps at 71 degrees. An x-ray with the dentist showed fluid in the sinus, but he feels well. Perhaps needs a steroid spray.
+
+=== ASSESSMENT AND PLAN ===
+
+URI #2 (Established Diagnosis)
+- Onset Date: 01/17/2013 10:08
+- End Date: 03/25/2013 15:43
+- Current Status: Resolved
+- Assessment: URI #2 (Established Diagnosis) (Status changed to Resolved).
+- Historical Context: Onset on 01/17/2013. First seen by me for URI #2 on 01/17/2013 10:07 AM. The patient had a respiratory infection for five days, feeling run down with a sore throat, no fever or chills, and no nausea or vomiting. Empirical treatment was initiated for bacterial infection with Atrovent Nasal Spray and Zithromax.
+
+SINUS INFECTION (Working Diagnosis)
+- Onset Date: 03/13/2013 15:44
+- Current Status: Under Evaluation
+- Assessment: SINUS INFECTION (Working Diagnosis), Under Evaluation.
+- Clinical Notes: Has had symptoms last 2 weeks. Had yellow discharge with flying and Dayquil. Responded nicely to Zpack. Now he has a runny nose with cold temp so sleeps at 71 degrees, he got x-ray with dentist who saw fluid in sinus, but he feels well. Perhaps needs steroid spray.
+
+CAD (Working Diagnosis)
+- Onset Date: 12/11/2012 14:46
+- Current Status: Not at Goal
+- Assessment: CAD (Working Diagnosis), Not at Goal.
+- Clinical Notes: Check Labs.
+- Historical Context: Onset on 12/11/2012. First seen by me for CAD on 12/11/2012 02:45 PM. Fast coronary CT on 11/24/2012 showed minimal plaque burden with low CVD risk.
+
+LOW VITAMIN D LEVEL (Working Diagnosis)
+- Onset Date: 01/21/2011 14:27
+- Current Status: Under Evaluation
+- Assessment: LOW VITAMIN D LEVEL (Working Diagnosis), Under Evaluation.
+- Clinical Notes: Check Vitamin D Level.
+- Historical Context: Onset on 01/21/2011. First seen by me for LOW VITAMIN D LEVEL on 01/21/2011 02:27 PM. Previous tests showed low Vitamin D levels. Vitamin D3 dosage was increased to 3000 units daily.
+
+HEMATURIA (Working Diagnosis)
+- Onset Date: 08/14/2011 15:04
+- Current Status: Under Evaluation
+- Assessment: HEMATURIA (Working Diagnosis).
+- Clinical Notes: Will check the patient's labs.
+- Historical Context: Onset on 08/14/2011. First seen by me for HEMATURIA on 08/14/2011 03:03 PM. Previous tests including urinalysis and urine cytology were normal.
+
+PREVENTIVE CARE (Working Diagnosis)
+- Onset Date: 03/17/2003 00:00
+- Current Status: Under Evaluation
+- Assessment: PREVENTIVE CARE (Working Diagnosis).
+- Clinical Notes: I advised he wear seat belts. Reviewed all preventive tests and vaccinations.
+- Historical Context: Onset on 03/17/2003. First seen by me for PREVENTIVE CARE on 03/17/2003 12:41 PM. Needs a colonoscopy.
+
+=== ACTIVE MEDICATIONS ===
+- ZETIA  
+  Prescription: ZETIA 10 MG 1 TABLET PO QD. May substitute. This drug is also known as EZETIMIBE. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. Reason: HYPERCHOLESTEROLEMIA. This medication was started on 10/30/2012.
+
+=== DISCONTINUED MEDICATIONS ===
+- ZITHROMAX  
+  Prescription: ZITHROMAX 250 mg 2 now, then one a day for 4 days Tab PO QD (Discontinue). May substitute. This drug is also known as AZITHROMYCIN. Quantity: #6 Ref. Quantity: #6 None. This medication was started on 01/17/2013.
+
+=== ORDERS AND PLANS ===
+- LIPID PANEL (Tests)  
+  Status: Pending  
+  Order Date: 03/25/2013 15:49  
+  Description: LIPID PANEL  
+  Instructions: LIPID PANEL Pending
+
+- COMPREHENSIVE METABOLIC PANEL (Tests)  
+  Status: Pending  
+  Order Date: 03/25/2013 15:49  
+  Description: COMPREHENSIVE METABOLIC PANEL  
+  Instructions: COMPREHENSIVE METABOLIC PANEL Pending
+
+- Vitamin D, 25-Hydroxy (plan)  
+  Status: Pending  
+  Order Date: 03/25/2013 15:49  
+  Description: Vitamin D, 25-Hydroxy  
+  Instructions: Vitamin D, 25-Hydroxy Pending
+
+- URINALYSIS (Tests)  
+  Status: Pending  
+  Order Date: 03/25/2013 15:49  
+  Description: URINALYSIS  
+  Instructions: URINALYSIS Pending
+
+- T4 (plan)  
+  Status: Pending  
+  Order Date: 03/25/2013 15:49  
+  Description: T4  
+  Instructions: T4 Pending
+
+- PSA (plan)  
+  Status: Pending  
+  Order Date: 03/25/2013 15:49  
+  Description: PSA  
+  Instructions: PSA Pending
+
+- CBC (plan)  
+  Status: Pending  
+  Order Date: 03/25/2013 15:49  
+  Description: CBC  
+  Instructions: CBC Pending
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies: PRAVACHOL - Developed myalgias.  
+
+Electronically signed by Dr. Kim Meyers
+
+=== END OF VISIT NOTE ===

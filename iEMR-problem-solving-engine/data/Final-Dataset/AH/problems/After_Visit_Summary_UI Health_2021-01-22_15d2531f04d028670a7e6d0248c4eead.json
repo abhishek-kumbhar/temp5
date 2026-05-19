@@ -1,0 +1,42 @@
+{
+  "filename": "After_Visit_Summary_UI Health_2021-01-22_15d2531f04d028670a7e6d0248c4eead.txt",
+  "visitDate": "01-22-2021",
+  "problems":[
+      {
+         "problemName":"COVID-19 testing",
+         "severity":"Red",
+         "status":"Active/Under Evaluation",
+         "reasoning":"Patient presented for SARS-COV-2 RT PCR testing on 01/22/2021 with results pending as of the visit date.",
+         "reasoningSource":{
+            "sourceType":"visitNote",
+            "sourceId":"",
+            "sourceDate":"2021-01-22",
+            "sourceSnippet":"The following issue was addressed: Encounter for laboratory testing for COVID-19 virus. Done Today: SARS-COV-2 RT PCR for Encounter for laboratory testing for COVID-19 virus."
+         }
+      },
+      {
+         "problemName":"Hyperlipidemia",
+         "severity":"Yellow",
+         "status":"Stable",
+         "reasoning":"Patient is on active maintenance therapy with Simvastatin 10 mg daily for cholesterol management as of 01/22/2021.",
+         "reasoningSource":{
+            "sourceType":"visitNote",
+            "sourceId":"",
+            "sourceDate":"2021-01-22",
+            "sourceSnippet":"Simvastatin 10 MG tablet (Commonly known as: ZOCOR) - Take 10 mg by mouth every night."
+         }
+      },
+      {
+         "problemName":"GERD",
+         "severity":"Yellow",
+         "status":"Stable",
+         "reasoning":"Patient is on active treatment with Esomeprazole 40 mg daily for acid suppression as of 01/22/2021.",
+         "reasoningSource":{
+            "sourceType":"visitNote",
+            "sourceId":"",
+            "sourceDate":"2021-01-22",
+            "sourceSnippet":"Esomeprazole 40 MG DR capsule (Commonly known as: NexIUM)"
+         }
+      }
+   ]
+}

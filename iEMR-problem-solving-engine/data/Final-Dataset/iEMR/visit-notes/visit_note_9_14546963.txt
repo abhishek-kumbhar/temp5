@@ -1,0 +1,130 @@
+=== VISIT INFORMATION ===
+Visit Date: 04/25/2003 11:46  
+Visit Code: 14546963  
+Visit Type: Complete H&P  
+
+=== CHIEF COMPLAINT ===
+Back pain and pre-operative examination  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 52-year-old male presenting for a pre-operative examination and follow-up on back pain.  
+
+- **Back Pain:**  
+  Onset on 03/02/2001. Last office visit on 03/17/2003. Assessment: Back pain (working diagnosis), much improved.  
+
+- **Pre-Operative Examination:**  
+  The patient is scheduled for laparoscopic hernia repair on the left side on May 7 by Dr. Winchester.  
+
+=== REVIEW OF SYSTEMS ===
+- **General:** No significant weight loss or weight gain, no fever or night sweats.  
+- **HEENT:** No headache, diplopia, earache, trouble swallowing.  
+- **Chest:** No cough.  
+- **Cardiovascular:** No chest pain, pleurisy, DOE, PND, SOB.  
+- **Abdomen:** No pain, change in bowel habits, blood in stool, constipation, diarrhea.  
+- **Genitourinary:** No hematuria, nocturia, difficulty with stream, difficulty emptying.  
+- **Skin:** No rash, easy bruising, new moles.  
+- **Extremities:** No swelling, claudication.  
+- **Musculoskeletal:** No arthritis, joint swelling, back pain, gout.  
+
+=== PHYSICAL EXAMINATION ===
+- **General:** Appears well, NAD.  
+- **Skin:** No rash, no suspicious moles, does not appear pale.  
+- **HEENT:** Fundi normal, TM's clear, throat normal.  
+- **Neck:** No thyromegaly, no bruits.  
+- **Chest:** Clear to A & P.  
+- **Heart:** S1, S2 normal. Rhythm regular. No murmurs.  
+- **Abdomen:** Nontender, no masses, no palpable aneurysm, no hepatosplenomegaly.  
+- **GU:** Deferred, negative on the last exam save for hernia.  
+- **Extremities:** Pulses 2 plus, no edema.  
+
+=== PAST MEDICAL HISTORY ===
+- Cauterization of hemorrhoids on 01/01/1962, hospitalized.  
+
+=== SOCIAL HISTORY ===
+- Married with children: Daughter (Ivana) is 21, son (Andre) is 18.  
+- Employment: CEO of Intelligent Medical Objects since 1994.  
+- Alcohol: Wine 2-3 glasses per week for 4 years.  
+- Tobacco: Used to smoke occasionally in the 1970s.  
+- Exercise: Jogs 2 miles/day five days per week since 2000.  
+
+=== FAMILY HISTORY ===
+- Mother (Telat): Alive, healthy, memory problems likely related to head trauma.  
+- Brother (Frydown): Alive, healthy, peptic ulcer disease.  
+- Brother (Shon): Alive, healthy.  
+- Brother (Brad): Alive, healthy.  
+- Sister (Faridh): Alive, healthy.  
+- Father (Mahmood): Deceased, cause of death CVA, had ulcer in intestines, HTN with low pulse, colonic fistulas.  
+
+=== ASSESSMENT AND PLAN ===
+
+**BACK PAIN (Working Diagnosis)**
+- Onset Date: 03/02/2001 13:20
+- Current Status: Much improved
+- Assessment: Back pain (working diagnosis), much improved.
+- Historical Context: Onset on 03/02/2001. Last office visit on 03/17/2003.
+
+**PRE-OPERATIVE EXAMINATION (Working Diagnosis)**
+- Onset Date: 04/25/2003 00:00
+- Assessment: Pre-operative examination (working diagnosis).
+
+**HYPERCHOLESTEROLEMIA (Working Diagnosis)**
+- Onset Date: 04/25/2003 12:17
+- Assessment: Hypercholesterolemia (working diagnosis).
+- Clinical Notes: Will reck today.
+
+=== ORDERS AND PLANS ===
+- ..EKG (Laboratory)  
+  Status: Pending  
+  Order Date: 03/17/2003 14:41  
+  Results/Findings: Result: NORMAL.  
+
+- ....LIPID PANEL (Laboratory)  
+  Status: Pending  
+  Order Date: 03/20/2003 13:22  
+  Results/Findings: Chol. 249 Trigly. 511 HDL 31.  
+
+- ....URINALYSIS (Laboratory)  
+  Status: Pending  
+  Order Date: 03/20/2003 13:21  
+  Results/Findings: Result: NORMAL.  
+
+- ....COMPREHENSIVE METABOLIC PANEL (Laboratory)  
+  Status: Pending  
+  Order Date: 03/20/2003 13:20  
+  Results/Findings: Result: NORMAL EXCEPT. Sgpt 45.  
+
+- ....COMPLETE BLOOD COUNT (Laboratory)  
+  Status: Pending  
+  Order Date: 03/20/2003 13:20  
+  Results/Findings: Result: NORMAL.  
+
+- PSA (Laboratory)  
+  Status: Pending  
+  Order Date: 03/20/2003 13:25  
+  Results/Findings: 1.4.  
+
+- ....LIPID PANEL (Laboratory)  
+  Status: Pending  
+  Order Date: 03/20/2003 13:25  
+  Results/Findings: 6.6.  
+
+- CT ABDOMEN (Laboratory)  
+  Status: Pending  
+  Order Date: 03/22/2001 16:05  
+  Description: CT ABDOMEN  
+  Results/Findings: Impression: Punctate calcification in right upper renal pole, which may be cortical in location. No other urinary tract calculi are identified. No hydronephrosis.  
+
+- PSA (Laboratory)  
+  Status: Pending  
+  Order Date: 03/06/2001 14:12  
+  Results/Findings: 1.2.  
+
+- ..EKG (Laboratory)  
+  Status: Pending  
+  Order Date: 04/25/2003 12:18  
+  Results/Findings: Result: NORMAL.  
+
+=== ADDITIONAL CLINICAL NOTES ===
+The patient denies all of the following: abnormal bleeding, taking Aggrenox, aspercreme use, aspirin use, taking coumadin, taking diabetic medication, taking Dipyridamole (persantine), a family history of bleeding problems, family or personal history of Malignant Hyperthermia, herbal medications (such as Gingko and Ephedra), medication allergies, taking non-steroidal anti-inflammatories, taking Plavix, prior DVT or pulmonary embolism, prior myocardial infarction, prior reactions to anesthesia, taking Ticlid, and taking tricyclic antidepressants.
+
+=== END OF VISIT NOTE ===

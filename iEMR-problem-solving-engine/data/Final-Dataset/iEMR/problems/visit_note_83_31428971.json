@@ -1,0 +1,18 @@
+{
+  "filename": "visit_note_83_31428971.txt",
+  "visitDate": "07-03-2014",
+  "problems": [
+    {
+      "problemName": "Elevated PSA",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "PSA level has normalized to 2.9 on 06/12/2014. Previous high was 5.8 ng/mL on 11/23/2013. Current status: Doing Well.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "31428971",
+        "sourceDate": "2014-07-03",
+        "sourceSnippet": "PSA 6/12/2014 Normal at 2.9"
+      }
+    }
+  ]
+}

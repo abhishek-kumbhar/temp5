@@ -1,0 +1,110 @@
+=== VISIT INFORMATION ===
+Visit Date: 09/26/2007 19:50  
+Visit Code: 26323505  
+Visit Type: Lab Review  
+
+=== CHIEF COMPLAINT ===
+Lab Review  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 57-year-old male.  
+
+=== ASSESSMENT AND PLAN ===
+
+PREVENTIVE CARE (Working Diagnosis)
+- Onset Date: 03/17/2003 00:00
+- Current Status: PREVENTIVE CARE (Working Diagnosis).
+- Historical Context: Onset on 03/17/2003. First seen by me for PREVENTIVE CARE on 03/17/2003 12:41 PM. Last seen by me for PREVENTIVE CARE on 03/17/2003 12:41 PM. Encounter Laboratory Order by Kathy Meyers RN on 09/25/2007 09:57 am.
+- Plan: 
+  - CBC with diff (Pending)
+  - LIPID PANEL (Pending)
+  - PSA (Pending)
+  - COMPREHENSIVE METABOLIC PANEL (Pending)
+  - URINALYSIS (Pending)
+  - TSH (Pending)
+  - T4 (Pending)
+
+HYPERCHOLESTEROLEMIA (Working Diagnosis)
+- Onset Date: 04/25/2003 12:17
+- Current Status: HYPERCHOLESTEROLEMIA (Working Diagnosis), Worse.
+- Assessment: HYPERCHOLESTEROLEMIA (Working Diagnosis), Worse.
+- Clinical Notes: advised to watch diet and reck in 3 mos.
+- Historical Context: Onset on 04/25/2003. First seen by me for HYPERCHOLESTEROLEMIA on 04/25/2003 11:46 AM. Last seen by me for HYPERCHOLESTEROLEMIA on 09/25/2007 12:10 PM.
+
+=== ORDERS AND PLANS ===
+- CBC with diff (Tests)
+  Status: Pending
+  Order Date: 09/25/2007 09:58
+  Description: Please scheduled a CBC with diff. The reason for this test is PRE-OPERATIVE EXAMINATION.
+  Instructions: CBC with diff Pending
+  Adjudication Notes: NORMAL 
+
+- LIPID PANEL (Tests)
+  Status: Pending
+  Order Date: 09/25/2007 09:58
+  Description: Please scheduled a LIPID PANEL. The reason for this test is PREVENTIVE CARE.
+  Instructions: LIPID PANEL Pending
+  Results/Findings: Cholesterol, Total: 229 mg/dL, Triglycerides: 327 mg/dL, HDL Cholesterol: 31 mg/dL, LDL Cholesterol Calc: 133 mg/dL
+  Adjudication Notes: HIGH Cholesterol, Total: 229 mg/dL, Triglycerides: 327 mg/dL, HDL Cholesterol: 31 mg/dL, LDL Cholesterol Calc: 133 mg/dL. Adjudicated on 09/26/2007 by Kim Meyers.
+
+- PSA
+  Status: Pending
+  Order Date: 09/25/2007 09:58
+  Description: PSA
+  Instructions: PSA Pending
+  Results/Findings: 1.7
+  Adjudication Notes: NORMAL 1.7.
+
+- SEDIMENTATION RATE, ERYTHROCYTE (Tests)
+  Status: Pending
+  Order Date: 09/25/2007 09:58
+  Description: SEDIMENTATION RATE, ERYTHROCYTE
+  Instructions: SEDIMENTATION RATE, ERYTHROCYTE Pending
+  Results/Findings: For
+  Adjudication Notes: NORMAL For.
+
+- COMPREHENSIVE METABOLIC PANEL (Tests)
+  Status: Pending
+  Order Date: 09/25/2007 09:58
+  Description: COMPREHENSIVE METABOLIC PANEL
+  Instructions: COMPREHENSIVE METABOLIC PANEL Pending
+  Adjudication Notes: NORMAL 
+
+- URINALYSIS (Tests)
+  Status: Pending
+  Order Date: 09/25/2007 09:58
+  Description: Please scheduled a URINALYSIS. The reason for this test is PNEUMONIA.
+  Instructions: URINALYSIS Pending
+  Adjudication Notes: NORMAL 
+
+- TSH
+  Status: Pending
+  Order Date: 09/25/2007 09:58
+  Description: Instructions for TSH. The reason for this instruction is PREVENTITIVE HEALTH CARE.
+  Instructions: TSH Pending
+  Results/Findings: 2.33
+  Adjudication Notes: NORMAL 2.33.
+
+- T4
+  Status: Pending
+  Order Date: 09/25/2007 09:58
+  Description: Instructions for T4. The reason for this instruction is PREVENTIVE CARE.
+  Instructions: T4 Pending
+  Results/Findings: 6.4
+  Adjudication Notes: NORMAL 6.4.
+
+- MRI BRAIN
+  Status: Complete
+  Order Date: 09/26/2007 19:50
+  Description: MRI BRAIN
+  Results/Findings: Unremarkable MRI of the brain without and with contrast.
+  Adjudication Notes: NORMAL Unremarkable MRI of the brain without and with contrast.
+
+- MRA NECK
+  Status: Complete
+  Order Date: 09/26/2007 19:50
+  Description: MRA NECK
+  Results/Findings: Unremarkable MRA of the extracranial circulation (carotod and vertebral arteries)
+  Adjudication Notes: NORMAL Unremarkable MRA of the extracranial circulation (carotod and vertebral arteries).
+
+=== END OF VISIT NOTE ===

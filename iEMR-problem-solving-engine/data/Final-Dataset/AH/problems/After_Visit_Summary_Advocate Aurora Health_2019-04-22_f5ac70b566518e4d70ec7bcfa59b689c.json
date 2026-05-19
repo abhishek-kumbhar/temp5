@@ -1,0 +1,18 @@
+{
+  "filename": "After_Visit_Summary_Advocate Aurora Health_2019-04-22_f5ac70b566518e4d70ec7bcfa59b689c.txt",
+  "visitDate": "04-22-2019",
+  "problems": [
+    {
+      "problemName": "Tinea corporis",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient was seen for a rash diagnosed as Tinea corporis. Miconazole cream prescribed for treatment.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2019-04-22",
+        "sourceSnippet": "The following issues were addressed: Tinea corporis Instructions: Return if symptoms worsen or fail to improve."
+      }
+    }
+  ]
+}

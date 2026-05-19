@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_51_29281614.txt",
+  "visitDate": "08-23-2011",
+  "problems": [
+    {
+      "problemName": "Hematuria",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Hematuria onset on 08/14/2011, CT abdomen & pelvis ordered. CT shows tiny low-density focus in left kidney, uncertain etiology.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "29281614",
+        "sourceDate": "2011-08-23",
+        "sourceSnippet": "Assessment: HEMATURIA (Working Diagnosis), Under Evaluation. Clinical Notes: CT neg Will check the patient's labs."
+      }
+    },
+    {
+      "problemName": "Abnormal CT abdomen & pelvis",
+      "severity": "Red",
+      "status": "Under Evaluation",
+      "reasoning": "Impression: There is a tiny low-density focus left kidney posteriorly image 32 series 4 and this is too small for accurate CT density determination or characterization.",
+      "reasoningSource": {
+        "sourceType": "imagingReport",
+        "sourceId": "",
+        "sourceDate": "2011-08-23",
+        "sourceSnippet": "There is a tiny low-density focus left kidney posteriorly image 32 series 4 and this is too small for accurate CT density determination or characterization."
+      }
+    }
+  ]
+}

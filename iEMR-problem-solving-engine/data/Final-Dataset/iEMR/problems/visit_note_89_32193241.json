@@ -1,0 +1,66 @@
+{
+  "filename": "visit_note_89_32193241.txt",
+  "visitDate": "06-30-2015",
+  "problems": [
+    {
+      "problemName": "Coronary Artery Disease (CAD)",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "CAD with low plaque burden and low grade calcium score. Lipid panel shows high cholesterol requiring management.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32193241",
+        "sourceDate": "2015-06-30",
+        "sourceSnippet": "Assessment: CAD (Working Diagnosis), Low Grade Calcium Score."
+      }
+    },
+    {
+      "problemName": "Elevated PSA",
+      "severity": "Red",
+      "status": "Worsening",
+      "reasoning": "PSA level is high at 4.5 ng/mL, worsening from previous levels.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32193241",
+        "sourceDate": "2015-06-30",
+        "sourceSnippet": "Assessment: ELEVATED PSA (Working Diagnosis), Worse."
+      }
+    },
+    {
+      "problemName": "Abnormal Liver Function Tests (LFTs)",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Abnormal LFTs noted historically, but recent comprehensive metabolic panel is normal.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32193241",
+        "sourceDate": "2015-06-30",
+        "sourceSnippet": "COMPREHENSIVE METABOLIC PANEL 04/02/2015 NORMAL"
+      }
+    },
+    {
+      "problemName": "Hematuria",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "No recurrence of hematuria noted.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32193241",
+        "sourceDate": "2015-06-30",
+        "sourceSnippet": "Current Status: HEMATURIA (Working Diagnosis), No Recurrence."
+      }
+    },
+    {
+      "problemName": "Myalgias due to Pravachol",
+      "severity": "Yellow",
+      "status": "Active",
+      "reasoning": "Patient developed myalgias as an allergic reaction to Pravachol.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32193241",
+        "sourceDate": "2015-06-30",
+        "sourceSnippet": "Allergies: PRAVACHOL - Developed myalgias."
+      }
+    }
+  ]
+}

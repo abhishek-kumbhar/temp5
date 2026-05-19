@@ -1,0 +1,20 @@
+=== VISIT INFORMATION ===
+Visit Date: 03/02/2001 14:58  
+Visit Code: 10614835  
+Visit Type: Office Visit  
+
+=== CHIEF COMPLAINT ===
+Back pain
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 50-year-old male presenting with left flank pain for one week. The patient has been consuming excess calcium in orange juice. There is no history of stones, no radiation, and no fever reported.
+
+=== ASSESSMENT AND PLAN ===
+
+BACK PAIN (Working Diagnosis)
+- Onset Date: 03/02/2001 13:20
+- Current Status: BACK PAIN (Working Diagnosis).
+- Assessment: On exam no findings. With trace urine blood and symptoms, this is most likely a stone. Will strain urine, get IVP vs fast CT. Give Tylenol #3 and strain urine. Stop the heavy calcium, check blood. For one stone, would not recommend 24 hr urines.
+- Historical Context: Onset on 03/02/2001. Last visit on 03/02/2001.
+
+=== END OF VISIT NOTE ===

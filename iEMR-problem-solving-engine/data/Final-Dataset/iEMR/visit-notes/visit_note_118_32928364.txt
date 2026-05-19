@@ -1,0 +1,53 @@
+=== VISIT INFORMATION ===
+Visit Date: 03/29/2021 12:16
+Visit Code: 32928364
+Visit Type: Laboratory Order
+
+=== CHIEF COMPLAINT ===
+Preventive Care
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 72-year-old male with a history of preventive care management. The onset of preventive care was on 03/17/2003. Historical tests include:
+
+- CBC on 03/27/2013, 11/23/2011, 08/03/2011, and 01/21/2011, all normal.
+- CBC with diff on 09/26/2007, normal.
+- CMP on 11/23/2011, normal.
+- Fast Coronary CT on 11/24/2012, normal with a total calcium score of 8 indicating minimal plaque burden and low CVD risk.
+- Glycohemoglobin (GHb), Total on 11/23/2011, normal at 6.6.
+- Lipid Panel on 09/26/2007 and 11/23/2011, both high.
+- PSA on 02/14/2005, 11/23/2011, and 09/26/2007, all normal.
+- T4 on 09/26/2007, 03/27/2013, and 11/23/2011, all normal.
+- TSH on 09/26/2007, normal.
+- UA on 11/23/2011, normal.
+- Urinalysis on 09/26/2007, normal.
+- Vitamin D, 25-Hydroxy on 11/23/2011 and 01/21/2011, both low.
+
+Discontinued Medications:
+- Zostrix for prevention of shingles, one dose administered at pharmacy.
+
+Last seen for preventive care on 11/02/2022 with a working diagnosis of preventive care.
+
+=== ASSESSMENT AND PLAN ===
+
+PREVENTIVE CARE (Working Diagnosis)
+- Onset Date: 03/17/2003
+- Current Status: Working Diagnosis
+- Assessment: Preventive care management with ongoing monitoring of lab results.
+- Clinical Notes: Dr. Shapiro lab results on 03/29/21 indicate elevated cholesterol levels and low vitamin D.
+- Historical Context: Preventive care initiated on 03/17/2003 with regular follow-ups and lab tests.
+- Plan: Continue monitoring lab results and adjust preventive measures as necessary.
+
+=== ADDITIONAL CLINICAL NOTES ===
+Dr. Shapiro's lab results on 03/29/21 indicate:
+- FSH: 11.2 H (Reference Range: 1.6-8.0 mIU/mL)
+- LH: 5.9 (Reference Range: 1.6-15.2 mIU/mL)
+- Cholesterol, Total: 219 H (Reference Range: <200 mg/dL)
+- HDL Cholesterol: 33 L (Reference Range: >= 40 mg/dL)
+- Triglycerides: 192 H (Reference Range: <150 mg/dL)
+- LDL-Cholesterol: 153 H mg/dL (calc) (Reference Range: <100 mg/dL)
+- Hemoglobin A1c: 5.7 H (Reference Range: <5.7 % of total Hgb)
+- Vitamin D, 25-OH, Total, IA: 19 L (Reference Range: 30-100 ng/mL)
+- T3 Uptake: 37 H (Reference Range: 22-35 %)
+- Cortisol, Total: 2.8 L mcg/dL (Reference Range: For 8 a.m. Specimen: 4.0-22.0)
+
+=== END OF VISIT NOTE ===

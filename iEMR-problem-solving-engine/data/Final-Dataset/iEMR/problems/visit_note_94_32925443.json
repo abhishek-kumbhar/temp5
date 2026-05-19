@@ -1,0 +1,78 @@
+{
+  "filename": "visit_note_94_32925443.txt",
+  "visitDate": "07-31-2020",
+  "problems": [
+    {
+      "problemName": "Elevated PSA #2",
+      "severity": "Red",
+      "status": "Under Evaluation",
+      "reasoning": "PSA jumped quite a bit with recent physical. MRI and new biopsy performed, no cancer found. Symptoms of penile pain with erection suggest prostatitis.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32925443",
+        "sourceDate": "2020-07-31",
+        "sourceSnippet": "His PSA jumped quite a bit with his recent physical. Had been stable after 2012 by Chrenoff. Had MRI and new biopsy. No cancer. However, repeat PSA after biopsy even higher."
+      }
+    },
+    {
+      "problemName": "Erectile Pain",
+      "severity": "Yellow",
+      "status": "Under Evaluation",
+      "reasoning": "Patient continues to experience symptoms of erectile pain. Treated with Cipro.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32925443",
+        "sourceDate": "2020-07-31",
+        "sourceSnippet": "The patient continues to experience symptoms of erectile pain but does not have dysuria."
+      }
+    },
+    {
+      "problemName": "CAD",
+      "severity": "Yellow",
+      "status": "Under Evaluation",
+      "reasoning": "Persistent higher than desired cholesterol, increased Crestor/Rosuvastatin to 10mg. Follow-up numbers needed.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32925443",
+        "sourceDate": "2020-07-31",
+        "sourceSnippet": "Due to persistent higher than desired cholesterol, he has recently increased his Crestor/Rosuvastatin to 10mg. Will get follow-up numbers."
+      }
+    },
+    {
+      "problemName": "Abnormal LFT's",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "LFT's remain normal 15 years later. Likely related to wine back in 2005.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32925443",
+        "sourceDate": "2020-07-31",
+        "sourceSnippet": "LFT's remain normal 15 years later. Likely related to wine back in 2005."
+      }
+    },
+    {
+      "problemName": "Low Vitamin D Level",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Doing well on medication. Plan to check Vitamin D level.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32925443",
+        "sourceDate": "2020-07-31",
+        "sourceSnippet": "LOW VITAMIN D LEVEL, Doing Well on Medication."
+      }
+    },
+    {
+      "problemName": "BPH",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Asymptomatic, may be contributing to the elevation in PSA.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32925443",
+        "sourceDate": "2020-07-31",
+        "sourceSnippet": "BPH, Asymptomatic. May be contributing to the elevation in PSA."
+      }
+    }
+  ]
+}

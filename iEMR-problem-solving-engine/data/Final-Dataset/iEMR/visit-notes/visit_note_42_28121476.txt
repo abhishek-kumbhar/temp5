@@ -1,0 +1,29 @@
+=== VISIT INFORMATION ===
+Visit Date: 12/28/2009 17:22  
+Visit Code: 28121476  
+Visit Type: Email  
+
+=== CHIEF COMPLAINT ===
+Personal history of colon polyps.
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 59-year-old male with a personal history of colon polyps. He had an adenomatous polyp identified during a 2003 exam by Dr. Tsang. The patient is seeking a provider who accepts his insurance for a colonoscopy.
+
+=== ASSESSMENT AND PLAN ===
+
+COLON POLYPS (Working Diagnosis)
+- Onset Date: 09/25/2007 12:20
+- Current Status: Personal History of this.
+- Assessment: COLON POLYPS (Working Diagnosis), Personal History of this.
+- Clinical Notes: has Adenomatous Polyp on 2003 exam. Tsang. Wants someone who takes his insurance. Needs a Colonoscope.
+- Historical Context: Onset on 09/25/2007. First seen by me for COLON POLYPS on 09/25/2007 12:10 PM. Last seen by me for COLON POLYPS on 12/21/2009 03:14 PM. ASSESSMENT at that time was: COLON POLYPS (Working Diagnosis), Personal History of this. Note: called Dr. Tsang to send me the Colon Polyp info
+- Plan: COLONOSCOPY
+
+=== ORDERS AND PLANS ===
+- COLONOSCOPY (Tests)
+  Status: Pending
+  Order Date: 12/28/2009 17:23
+  Description: COLONOSCOPY
+  Instructions: COLONOSCOPY Dr. Laura Bianchi Pending
+
+=== END OF VISIT NOTE ===

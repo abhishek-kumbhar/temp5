@@ -1,0 +1,66 @@
+{
+  "filename": "visit_note_28_25825950.txt",
+  "visitDate": "10-06-2006",
+  "problems": [
+    {
+      "problemName": "Chest Pain",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "New sharp chest pain onset 2 days ago, possibly esophageal irritation or neuralgia. Advised Zantac and follow-up.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "25825950",
+        "sourceDate": "2006-10-06",
+        "sourceSnippet": "The patient has noticed a sharp area around his nipple for the last 2 days, occurring after eating pizza. The discomfort comes and goes, does not last long, and is a very circumscribed area. It sounds like esophageal irritation or neuralgia, not cardiac."
+      }
+    },
+    {
+      "problemName": "Abnormal LFTs",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Abnormal LFTs likely due to fatty liver, close to goal.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "25825950",
+        "sourceDate": "2006-10-06",
+        "sourceSnippet": "Abnormal LFTs, likely fatty liver."
+      }
+    },
+    {
+      "problemName": "Hypercholesterolemia",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Hypercholesterolemia under fair control.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "25825950",
+        "sourceDate": "2006-10-06",
+        "sourceSnippet": "Hypercholesterolemia, fair control."
+      }
+    },
+    {
+      "problemName": "Back Pain",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Back pain resolved, previously musculoskeletal in origin.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "25825950",
+        "sourceDate": "2006-10-06",
+        "sourceSnippet": "Back pain, much improved. Etiology never clear, seemed musculoskeletal in origin."
+      }
+    },
+    {
+      "problemName": "Hemorrhoids",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Hemorrhoids resolved with treatment.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "25825950",
+        "sourceDate": "2006-10-06",
+        "sourceSnippet": "Hemorrhoids, resolved. The patient had a palpable lump, and Anusol helped but worsened with exercise."
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "filename": "visit_note_102_32927945.txt",
+  "visitDate": "06-26-2022",
+  "problems": [
+    {
+      "problemName": "High PSA",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "PSA levels have been consistently high, with the most recent high value of 4.6 on 06/01/2021. This requires ongoing monitoring.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32927945",
+        "sourceDate": "2022-06-26",
+        "sourceSnippet": "PSA on 06/01/2021 12:00 AM - HIGH 4.6."
+      }
+    },
+    {
+      "problemName": "Hyperlipidemia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient is on Crestor for hyperlipidemia, with a history of high cholesterol levels. The most recent lipid panel from 04/02/2015 showed high cholesterol.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32927945",
+        "sourceDate": "2022-06-26",
+        "sourceSnippet": "LIPID PANEL on 04/02/2015 06:10 AM - HIGH Cholesterol, Total: 230 mg/dL, HDL - 34, LDL Cholesterol - 156 mg/dL."
+      }
+    },
+    {
+      "problemName": "Vitamin D deficiency",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Patient is taking Vitamin D3 supplements. Previous low levels were noted, but recent levels are normal.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32927945",
+        "sourceDate": "2022-06-26",
+        "sourceSnippet": "Vitamin D, 25-Hydroxy on 03/27/2013 07:09 AM - LOW 27.0 ng/mL."
+      }
+    },
+    {
+      "problemName": "Allergy to Pravachol",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Patient developed myalgias with Pravachol and is no longer taking it.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32927945",
+        "sourceDate": "2022-06-26",
+        "sourceSnippet": "Allergies: PRAVACHOL - Developed myalgias."
+      }
+    }
+  ]
+}

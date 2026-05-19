@@ -1,0 +1,42 @@
+{
+  "filename": "Diagnostic-Cardiology_Advocate Aurora Health_2022-10-13_100bb876d3ed5d6a62dbcbafe075a169.txt",
+  "visitDate": "10-13-2022",
+  "problems": [
+    {
+      "problemName": "Bradycardia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient was monitored for bradycardia with primary rhythm being sinus rhythm and an average heart rate of 81 bpm. Further evaluation and monitoring may be necessary.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2022-10-13",
+        "sourceSnippet": "The patient was monitored for bradycardia and other cardiac events. The primary rhythm was sinus rhythm with an average heart rate of 81 bpm."
+      }
+    },
+    {
+      "problemName": "Tachycardia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient experienced episodes of tachycardia with a max heart rate of 140 bpm. Further evaluation and monitoring may be necessary.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2022-10-13",
+        "sourceSnippet": "The patient experienced episodes of tachycardia and PVCs with a burden of 26.41%."
+      }
+    },
+    {
+      "problemName": "Premature Ventricular Contractions (PVCs)",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "PVC burden was 26.41% with max count per 24 hours being 31,173. Further evaluation and monitoring may be necessary.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2022-10-13",
+        "sourceSnippet": "The patient experienced episodes of tachycardia and PVCs with a burden of 26.41%."
+      }
+    }
+  ]
+}

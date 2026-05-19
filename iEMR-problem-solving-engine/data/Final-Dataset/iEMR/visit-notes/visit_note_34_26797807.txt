@@ -1,0 +1,70 @@
+=== VISIT INFORMATION ===
+Visit Date: 04/14/2008 14:11  
+Visit Code: 26797807  
+Visit Type: Laboratory Order  
+
+=== CHIEF COMPLAINT ===
+Preventive Care  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 57-year-old male. Current visit history for preventive care with onset on 03/17/2003. First seen for preventive care on 01/18/2008.  
+
+=== ASSESSMENT AND PLAN ===
+
+PREVENTIVE CARE (Working Diagnosis)
+- Onset Date: 03/17/2003 00:00
+- Current Status: PREVENTIVE CARE (Working Diagnosis).
+- Historical Context: Onset on 03/17/2003. First seen by me for PREVENTIVE CARE on 01/18/2008 02:47 PM. Problem details include tests such as CBC with diff, LIPID PANEL, PSA, T4, TSH, and URINALYSIS with various results.
+- Plan: 
+  - LIPID PANEL (Tests)
+    Status: Pending
+    Order Date: 04/14/2008 14:12
+    Description: Please scheduled a LIPID PANEL. The reason for this test is PREVENTIVE CARE.
+    Instructions: LIPID PANEL Pending
+
+  - T4 (Tests)
+    Status: Pending
+    Order Date: 04/14/2008 14:12
+    Description: Instructions for T4. The reason for this instruction is PREVENTIVE CARE.
+    Instructions: T4 Pending
+
+  - CBC with diff (Tests)
+    Status: Pending
+    Order Date: 04/14/2008 14:12
+    Description: Please scheduled a CBC with diff. The reason for this test is PRE-OPERATIVE EXAMINATION.
+    Instructions: CBC with diff Pending
+
+  - URINALYSIS (Tests)
+    Status: Pending
+    Order Date: 04/14/2008 14:12
+    Description: Please scheduled a URINALYSIS. The reason for this test is PNEUMONIA.
+    Instructions: URINALYSIS Pending
+
+  - TSH (Tests)
+    Status: Pending
+    Order Date: 04/14/2008 14:12
+    Description: Instructions for TSH. The reason for this instruction is PREVENTITIVE HEALTH CARE.
+    Instructions: TSH Pending
+
+  - COMPREHENSIVE METABOLIC PANEL (Tests)
+    Status: Pending
+    Order Date: 04/14/2008 14:12
+    Description: COMPREHENSIVE METABOLIC PANEL
+    Instructions: COMPREHENSIVE METABOLIC PANEL Pending
+
+  - PSA (Tests)
+    Status: Pending
+    Order Date: 04/14/2008 14:12
+    Description: PSA
+    Instructions: PSA Pending
+
+=== DISCONTINUED MEDICATIONS ===
+- PREDNISONE 10 MG TAB
+  Prescription: PO As dir (Prednisone instructions: 4 tablets for 4 days, 3 tablets for 4 days, 2 tablets for 4 days, then one a day for a week.). May not Substitute. Quantity: #43 Ref. None.
+  Start Date: 01/20/2005
+  Reason: BACK PAIN
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies: No known allergies  
+
+=== END OF VISIT NOTE ===

@@ -1,0 +1,20 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 06/12/2024
+Encounter Type: Procedure Pass
+Organization: Northwestern Memorial HealthCare
+Location: NM Radiology
+Location Type: Radiology
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-847-344-0849
+Email: frankrad@yahoo.com
+Address: 1310 Saint William Dr, Libertyville, IL 60048-1274
+
+=== SOCIAL HISTORY ===
+Sex : Male (finding) at 05/12/2016; Sex assigned at birth at 08/28/1950; Related person: Theresa Kepic (Spouse, emergency contact) | phone: +1-847-899-4809, phone: +1-847-362-0079; Alcoholic beverage intake : Current drinker of alcohol (finding) at 04/12/2017; Tobacco smoking status NHIS : Never smoked tobacco
+
+=== END OF VISIT NOTE ===

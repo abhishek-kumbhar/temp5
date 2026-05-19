@@ -1,0 +1,26 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Diagnostic-Cardiac
+Document Date: 02/27/2023
+Organization: Advocate Aurora Health
+
+=== PATIENT INFORMATION ===
+Name: FRANK NAEYMI-RAD
+Date of Birth: 08/28/1950
+Gender: Male
+
+=== CHIEF COMPLAINT / REASON FOR VISIT ===
+Reason for Exercise Test: CP
+
+=== PHYSICAL EXAMINATION ===
+The patient exercised according to the BRUCE protocol for 8:00 min:s, achieving a work level of Max. METS: 10.10. The resting heart rate of 62 bpm rose to a maximal heart rate of 136 bpm. This value represents 91% of the maximal, age-predicted heart rate. The resting blood pressure of 122/67 mmHg rose to a maximum blood pressure of 180/91 mmHg. The exercise test was stopped due to Target heart rate achieved.
+
+=== VITAL SIGNS ===
+- Resting Heart Rate: 62 bpm
+- Maximal Heart Rate: 136 bpm
+- Resting Blood Pressure: 122/67 mmHg
+- Maximum Blood Pressure: 180/91 mmHg
+
+=== DOCUMENT TEXT (FULL) ===
+The patient exercised according to the BRUCE protocol for 8:00 min:s, achieving a work level of Max. METS: 10.10. The resting heart rate of 62 bpm rose to a maximal heart rate of 136 bpm. This value represents 91% of the maximal, age-predicted heart rate. The resting blood pressure of 122/67 mmHg rose to a maximum blood pressure of 180/91 mmHg. The exercise test was stopped due to Target heart rate achieved.
+
+=== END OF VISIT NOTE ===

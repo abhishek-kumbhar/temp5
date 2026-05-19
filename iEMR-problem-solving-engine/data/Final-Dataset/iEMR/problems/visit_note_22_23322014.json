@@ -1,0 +1,18 @@
+{
+  "filename": "visit_note_22_23322014.txt",
+  "visitDate": "01-21-2005",
+  "problems": [
+    {
+      "problemName": "Back Pain",
+      "severity": "Yellow",
+      "status": "Improving",
+      "reasoning": "The patient is feeling much better today. He took 3 prednisone's, and at this point, he would like to go to just Motrin.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "23322014",
+        "sourceDate": "2005-01-21",
+        "sourceSnippet": "The patient is feeling much better today. He took 3 prednisone's, and at this point, he would like to go to just Motrin."
+      }
+    }
+  ]
+}

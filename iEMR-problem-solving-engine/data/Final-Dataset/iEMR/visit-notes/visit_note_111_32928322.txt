@@ -1,0 +1,73 @@
+=== VISIT INFORMATION ===
+Visit Date: 06/07/2021 12:47
+Visit Code: 32928322
+Visit Type: Office Visit
+
+=== CHIEF COMPLAINT ===
+Mr. Naeymi-Rad is a 70-year-old male here for his MDVIP Wellness Program visit.
+
+=== HISTORY OF PRESENT ILLNESS ===
+Frank presents for his physical exam. He has been in his usual state of health without illness or hospitalization. He denies a personal or family history of skin cancer or abnormal skin lesions. He sleeps about 5 hours per night, going to bed at 9 PM and waking at 2 AM to start working. He exercises daily at 6 AM. He has occasional naps in the afternoon but otherwise denies sleepiness. He denies snoring or apnea. He exercises at Orange Theory doing a combination of cardiovascular training and weight training. He feels that this reduces his intermittent and chronic low back pain. He has an occasional Motrin after working out. He also uses an Apple Watch to track his activity and exercise along with a phone app to track his progress. He does not eat junk food, fast foods, or excessive salt. He minimizes red meat and processed foods. He has occasional soft drinks. Food portions are well controlled. His weight is close to normal range and we discussed his body composition analysis in detail. He typically eats a light breakfast or no breakfast at all. Lunch is also light. He eats dinner between 5 and 8 PM and typically chooses healthy foods. He does not drink coffee but has occasional chai tea. He does not smoke, vape, or chew tobacco. He averages 6 glasses of wine per week. As mentioned during his previous visit, he has issues with elevated PSA, BPH, and Peyronie's plaques. He saw the local urologist who referred him to Dr. Lawrence Levine at Rush. He was given some "type of tablet" after his last visit to the urologist but this has not helped with erections. He notes that he is still able to ejaculate. He saw Dr. Levine at Rush urology where he was given shots for Peyronie's plaques along with several different tools such as a vacuum pump and a weight band to help stretch the penile tissue. He also has some symptomatic varicose veins in the right lower extremity. He is a bit frustrated with urologists. He saw the PA for elevated PSA and BPH and eventually underwent a prostate biopsy. He notes that since he had the prostate biopsy (which was negative) that he has experienced a significant decline in libido and erectile function. He has been started on levothyroxine 50 mcg daily and rosuvastatin 10 mg daily. He was given some "type of tablet" after his last visit to the urologist but this has not helped with erections. He notes that he is still able to ejaculate. He saw Dr. Levine at Rush urology where he was given shots for Peyronie's plaques along with several different tools such as a vacuum pump and a weight band to help stretch the penile tissue.
+
+Interim history/physical exam June 7, 2021:
+Patient did not complete his patient prephysical questionnaire. We reviewed multiple different issues today. He notes that he does not like taking medication and is not compliant with his levothyroxine or rosuvastatin. He received a varicose vein evaluation at Vein Clinics of America. He has been pursuing health and wellness evaluation at Fountain Life in San Francisco, California. He was referred to dermatology once again. He has cataracts but declined lens replacement surgery. He is up-to-date with his dentist. He still has not completed a living will and power of attorney. He had the Pfizer Covid vaccine x2 in February 2021 and notes that his sinuses are more clear than they have been in years after the vaccination. He is still due for hepatitis A, hepatitis B, and shingles vaccine. The patient has not been exercising regularly. His diet is somewhat more variable. He has gained about 5 pounds since his last visit. We reviewed his body composition analysis today. He still sleeps only 5 to 6 hours a night and wakes up at 2 AM. No daytime naps or fatigue. He drinks 1 large coffee a day and several cups of tea. He has increased his wine intake to 1 1/2 bottles per week. He does have occasional sativa marijuana to help spur creativity. He does not use nicotine products. Most of his stress revolves around his company and potential sale.
+
+=== REVIEW OF SYSTEMS ===
+CONSTITUTIONAL: Positive for unintentional weight gain. Negative for chills, fatigue, fever, night sweats, or unintentional weight loss.
+EYES: Positive for blurred vision (bilaterally) and use of glasses. Negative for eye drainage, eye pain, or photophobia.
+E/N/T: Negative for hearing problems, E/N/T pain, congestion, rhinorrhea, epistaxis, hoarseness, and dental problems.
+CARDIOVASCULAR: Negative for chest pain, palpitations, tachycardia, orthopnea, and edema.
+RESPIRATORY: Negative for cough, dyspnea, and hemoptysis.
+GASTROINTESTINAL: Negative for abdominal pain, heartburn, constipation, diarrhea, and stool changes.
+GENITOURINARY: Positive for impotence and decreased force of urine stream. Negative for dysuria, lesions on external genitalia, hematuria, high-risk sexual behavior, unprotected intercourse, history of recurrent UTIs, nocturia, polyuria, or urinary incontinence.
+MUSCULOSKELETAL: Positive for arthralgias and joint stiffness. Negative for back pain, limb pain, or myalgias.
+INTEGUMENTARY: Negative for atypical moles, dry skin, pruritus, and rashes.
+NEUROLOGICAL: Negative for dizziness, headaches, paresthesias, and weakness.
+HEMATOLOGIC/LYMPHATIC: Negative for easy bruising, bleeding, and lymphadenopathy.
+ENDOCRINE: Negative
+ALLERGIC/IMMUNOLOGIC: Negative
+PSYCHIATRIC: Positive for feelings of stress. Negative for anxiety, crying spells, depression, anhedonia, personality change, difficulty concentrating, recreational drug use, sadness, sleep disturbance, or suicidal thoughts.
+
+=== PHYSICAL EXAMINATION ===
+GENERAL: Well developed and nourished; appropriately groomed; in no apparent distress.
+EYES: EOMI; PERRLA; normal lids, conjunctiva, and fundoscopic exam.
+E/N/T: Normal EACs, TMs, nasal/oral mucosa, teeth, gingiva, and oropharynx.
+NECK: Supple, full ROM; no thyromegaly; no carotid bruits.
+RESPIRATORY: Lungs clear to auscultation and percussion; symmetric expansion; no dyspnea.
+CARDIOVASCULAR: Regular rate and rhythm; normal S1, S2; no murmur, rub, or gallop; normal PMI; 2+ carotid, radial, femoral, and pedal pulses; no aortic or femoral bruits.
+GASTROINTESTINAL: Nontender, nondistended; no hepatosplenomegaly or masses; no bruits; rectal exam: patient declined.
+GENITOURINARY: Patient declined.
+LYMPHATICS: No adenopathy in cervical, supraclavicular, axillary, or inguinal regions.
+SKIN: No significant rashes or lesions; no suspicious moles.
+MUSCULOSKELETAL: Normal range of motion, strength, and tone.
+NEUROLOGICAL: Cranial nerves, motor and sensory function, reflexes, gait, and coordination are all intact.
+PSYCHIATRIC: Appropriate affect and demeanor; normal speech pattern; grossly normal memory.
+
+=== PAST MEDICAL HISTORY ===
+Hyperlipidemia: Hypercholesterolemia; Hypertriglyceridemia
+Benign Prostatic Hypertrophy
+Erectile Dysfunction
+
+=== SOCIAL HISTORY ===
+Previously a patient of Northwestern Memorial Hospital concierge service with Dr. Chang; also was a patient of Dr. Meyers of North Shore medical system. Owner of Intelligent Medical Objects EHR diagnostics company; was recently purchased and has a new CEO. He is slowly phasing to retirement and engaging in more philanthropy. He has a PhD in computer science from Illinois Institute of Technology. His wife Ivana is an OB/GYN and retired from the VA North Chicago/Rosalind Franklin medical school. Marital Status: Married. Children: 2 children. Tobacco: He has never smoked. Alcohol: Drinks alcohol on a social basis only.
+
+=== FAMILY HISTORY ===
+Father died age 86. Was a general in the Iran Air Force and was a pilot. History of intestinal ulcers, peptic ulcers, anal fistula, and stroke. Mother died age 86 after a head trauma. Jewish ancestry. Brother Fred, 5 years older, CAD/MI with CABG. Brother Brad, 3 1/2 years older, healthy. Brother Selin, 6 years younger, mild obesity. Sister Farrah, 7 years older with breast cancer. Daughter Ivana born in 1981, healthy. Son Andrei born in 1985, healthy.
+
+=== ASSESSMENT AND PLAN ===
+
+PREVENTIVE CARE (Working Diagnosis)
+- Onset Date: 03/17/2003
+- Current Status: Under Evaluation
+- Assessment: PREVENTIVE CARE (Working Diagnosis), Under Evaluation.
+- Clinical Notes: Office/Outpatient Visit. Visit Date: Mon, Jun 7, 2021 10:02 am. Provider: Chyna, Mark J., MD (Supervisor: Chyna, Mark J., MD; Assistant: Kibltlewski, Sandy). Location: Illinois Internal Medicine. Electronically signed by Mark Chyna, MD on 06/11/2021 04:42:51 PM. Printed on 12/28/2022 at 11:53 am.
+- Historical Context: Onset on 03/17/2003. First seen by me for PREVENTIVE CARE on 03/17/2003 12:41 PM. Last seen by me for PREVENTIVE CARE on 11/02/2022 08:14 AM. ASSESSMENT at that time was: PREVENTIVE CARE (Working Diagnosis), Better.
+- Plan: MDVIP Wellness Program Based on your current physical examination I would make the following recommendations: You should watch your diet carefully. Calorie and portion control is the most important aspect of maintaining an ideal weight. Try to minimize portion sizes. Keep carbohydrate intake to a minimum. Many diets such as Keto, Paleo, and Atkins minimize carbohydrates to control weight. But they may permit unhealthy "inflammatory" foods in place of carbohydrates. Choose healthy foods whenever possible including fruits, vegetables, seeds, and nuts. This should comprise the bulk of your diet. Lean protein such as fish, poultry, and lean red meat are preferred over fatty meats or deep-fried meats. Avoid meats with hormones, antibiotics, or excessive nitrates. Try to avoid artificial sweeteners (may increase risk of stroke), chemical additives, food dyes, or highly preserved foods (increase colon cancer risk) such as cured meats, sausages, and bacon. It is permissible to include reasonable portions of eggs and dairy products in your regular diet. Avoid frequent snacking or late meals. Focus on drinks/fluids without significant calorie content such as coffee, tea, and water. Hydration is important but it is easy to overhydrate; this can cause kidney problems and rapid electrolyte shifts. Avoid fluid "cleanses" that use large volumes of oral fluid. Although there are many currently available dietary plans, concepts, and ideas, it is important to remember that each patient's genetics and metabolism are highly individualized and what works effectively for one person may not work well for you (or even be safe for you). Try to obtain some form of daily exercise. Sitting for extended periods of time at the desk, television, or computer is very detrimental to overall health. Try to stretch on a regular basis. Work on core abdominal and low back strength. Try to maintain balance and lower extremity strength, especially as you get older. This may help prevent falls. Engage in regular cardiovascular exercise and focus on interval (especially high-intensity interval training) cardiovascular training to avoid overuse injuries and fatigue. Make sure to get resistance training such as weightlifting or Pilates to maintain muscle strength. Using a trainer or "slow exercise" technique can strengthen muscle while minimizing risk of joint, tendon, ligament, and tendon injury. Slow and controlled weight lifting uses much lighter weights to achieve the same end results. Yoga and tai chi can also be very helpful for balance. Try to ensure adequate amounts of sleep every night. At least 7 hours total is ideal. Watch carefully for signs of apnea or snoring since sleep apnea can have a detrimental effect on lung and heart function over time. Make every attempt to avoid smoking or any tobacco products. Minimize alcohol intake whenever possible. Recent studies show harm from alcohol use at almost any frequency. Chronic regular alcohol use can damage the liver, heart, brain, and other organs, occasionally in a non-dose-dependent fashion. Follow up regularly with your dermatologist for skin cancer screening and checks. Always wear protective clothing in the sun including hats and sunglasses. Brush and floss daily and see your dentist twice yearly. Get regular screens with your optometrist or ophthalmologist. Missing a diagnosis of glaucoma, macular degeneration, or retinal abnormalities can lead to permanent visual loss. Wear eye protection when working with any type of tools or machines. Watch your bowel movements carefully. Continue regular screening colonoscopies to minimize risk of colon cancer. If you have a personal or family history of colon polyps or colon cancer you will need to be screened more regularly. Although we no longer recommend high doses of calcium for osteoporosis prevention (it can cause calcification of heart valves and arteries) vitamin D supplementation with 2000 International units daily during winter months is important. Osteoporosis can also be mitigated by regular exercise and avoiding tobacco and alcohol. Supplemental vitamins can be used, but only in moderation; they have never been shown to prevent heart attacks, stroke, or cancer (unlike a healthy plant-based diet). Avoid high-dose vitamin supplementation, since no overall health mortality benefit has been shown in scientific studies from using these supplements and patients can occasionally get harmful side effects. Supplemental vitamins can be poorly absorbed and it is more important to get vitamins and minerals from choosing healthy foods and eating them regularly. Maintain a current living will and power of attorney for health care. Refer to dermatology for yearly evaluations. Refer to audiology for evaluation of hearing loss. Restart regular exercise. Due for hepatitis A, hepatitis B, and Shingrix vaccines.
+
+=== ADDITIONAL CLINICAL NOTES ===
+Patient's Name: NAEYMI-RAD, FRANK
+MRN: NAEFR1101
+DOB: 08/28/1950
+Gender: Male
+
+=== END OF VISIT NOTE ===

@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_145_32931696.txt",
+  "visitDate": "09-17-2025",
+  "problems": [
+    {
+      "problemName": "Left Flank Pain",
+      "severity": "Yellow",
+      "status": "Under Evaluation",
+      "reasoning": "Persistent left flank pain since 01/07/2025 with normal CT except for extra renal pelvis. Under evaluation due to ongoing symptoms.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931696",
+        "sourceDate": "2025-09-17",
+        "sourceSnippet": "Assessment: Left Flank Pain (Working Diagnosis). Historical Context: Onset on 01/07/2025. First seen on 01/07/2025. Last seen on 03/14/2025. CT was normal except for extra renal pelvis."
+      }
+    },
+    {
+      "problemName": "Left Sided Buttocks Pain",
+      "severity": "Yellow",
+      "status": "Under Evaluation",
+      "reasoning": "New onset left upper buttocks pain interfering with sleep, unrelieved by Motrin. Likely musculoskeletal, possibly left lumbar disc.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931696",
+        "sourceDate": "2025-09-17",
+        "sourceSnippet": "Assessment: BUTTOCKS PAIN - LEFT SIDED (Working Diagnosis), Under Evaluation. Clinical Notes: Last few days, left upper buttocks pain, more noticeable when sitting or lying down, interfering with sleep. Motrin at night has not helped."
+      }
+    }
+  ]
+}

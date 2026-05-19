@@ -1,0 +1,94 @@
+=== VISIT INFORMATION ===
+Visit Date: 02/17/2025 12:14  
+Visit Code: 32931050  
+Visit Type: [Not specified in visit_text]
+
+=== CHIEF COMPLAINT ===
+Elevated PSA
+
+=== HISTORY OF PRESENT ILLNESS ===
+- **ELEVATED PSA**  
+  Presented as BORDERLINE PSA on 03/27/2013. BORDERLINE PSA replaced by ELEVATED PSA on 11/24/2013. Biopsy done at Cleveland Clinic (Dr. Jahid Farouk) was all negative for prostate cancer. Multiparametric MRI showed 3 nodules on periphery. Despite pre-planning, Cleveland Clinic did not receive MRI, so Dr. Farouk did a blind biopsy. At this point, it should still be okay, but perhaps it is worth watching PSA and/or PET. No clear guidelines, and this is his 3rd negative biopsy.  
+  - PET SCAN on 05/20/2024 was abnormal. PSMA PET/CT (Vertex to thighs) showed a few punctate foci of radiotracer uptake in the prostate gland, with one focus in the left seminal vesicle. No evidence of pelvic lymphadenopathy, extra-pelvic lymphadenopathy, osseous metastases, or soft tissue metastases. mi-M-stage: T1a, N0 M0.
+
+- **ERECTILE PAIN**  
+  Onset on 07/31/2020. Previously treated with Ciprofloxacin 500 mg 1 tab oral BID for 15 days, which was discontinued.
+
+- **TEST**  
+  Onset on 11/04/2024. Status changed to resolved.
+
+- **HYPOTHYROIDISM**  
+  Onset on 08/03/2020. Status changed to resolved.
+
+- **BRADYCARDIA**  
+  Onset on 12/20/2022. Status changed to resolved.
+
+- **SINUS PAIN**  
+  Onset on 12/20/2022. Status changed to resolved.
+
+- **Left Flank Pain**  
+  Onset on 01/07/2025. Under evaluation. CT was normal, ruling out renal pathology and lymphoma. No evidence of stomach pathology. Still has an itchy feeling in the area, possibly larger. Aggravated by eating and lying on it in bed. Sounds more neuralgic, possibly post-herpes without rash or other neuralgia. MRI of T Spine suggested for possible neuroma or disc issue.
+
+=== PAST MEDICAL HISTORY ===
+Allergies:  
+- CRESTOR - Developed myalgias.  
+- PRAVACHOL - Developed myalgias.
+
+=== ASSESSMENT AND PLAN ===
+
+**ELEVATED PSA (Working Diagnosis)**
+- Onset Date: 03/27/2013
+- End Date: 01/30/2024
+- Current Status: Biopsy Negative.
+- Assessment: ELEVATED PSA (Working Diagnosis), Biopsy Negative.
+- Historical Context: Presented as BORDERLINE PSA on 03/27/2013. BORDERLINE PSA replaced by ELEVATED PSA on 11/24/2013. Multiple negative biopsies.
+
+**ERECTILE PAIN (Working Diagnosis)**
+- Onset Date: 07/31/2020
+- End Date: 01/30/2024
+- Current Status: Stable.
+- Assessment: ERECTILE PAIN (Working Diagnosis), Stable.
+- Historical Context: Onset on 07/31/2020. Previously treated with Ciprofloxacin.
+
+**TEST (Established Diagnosis)**
+- Onset Date: 11/04/2024
+- End Date: 02/17/2025
+- Current Status: Resolved.
+- Assessment: TEST (Established Diagnosis) (Status changed to Resolved).
+
+**HYPOTHYROIDISM (Established Diagnosis)**
+- Onset Date: 08/03/2020
+- End Date: 02/17/2025
+- Current Status: Resolved.
+- Assessment: HYPOTHYROIDISM (Established Diagnosis) (Status changed to Resolved), Resolved.
+
+**BRADYCARDIA (Established Diagnosis)**
+- Onset Date: 12/20/2022
+- End Date: 02/17/2025
+- Current Status: Doing Well.
+- Assessment: BRADYCARDIA (Established Diagnosis) (Status changed to Resolved), Doing Well.
+
+**SINUS PAIN (Established Diagnosis)**
+- Onset Date: 12/20/2022
+- End Date: 02/17/2025
+- Current Status: No Recurrence.
+- Assessment: SINUS PAIN (Established Diagnosis) (Status changed to Resolved), No Recurrence.
+
+**Left Flank Pain (Working Diagnosis)**
+- Onset Date: 01/07/2025
+- Current Status: Under Evaluation.
+- Assessment: Left Flank Pain (Working Diagnosis), Under Evaluation.
+- Clinical Notes: CT was normal, ruling out renal pathology and lymphoma. No evidence of stomach pathology. Still has an itchy feeling in the area, possibly larger. Aggravated by eating and lying on it in bed. Sounds more neuralgic, possibly post-herpes without rash or other neuralgia. MRI of T Spine suggested for possible neuroma or disc issue.
+
+=== ACTIVE MEDICATIONS ===
+- VITAMIN D3 1000 int. units
+  Prescription: 3 TABLET PO QD
+
+=== DISCONTINUED MEDICATIONS ===
+- CIPROFLOXACIN 500 MG
+  Prescription: 1 TAB ORAL BID for 15 days
+
+=== ADDITIONAL CLINICAL NOTES ===
+- Left Flank Pain: Now a bit over 3 months. CT was normal so we have effectively ruled out renal pathology and lymphoma. No evidence of stomach pathology. Still has an itchy feeling in the area. Might be a bit larger. I have a picture of the area in a text he sent. Still aggravated by eating and if he lays on it in bed. Still sounding more neuralgic than anything. I would be inclined to think this could be post herpes without rash or other neuralgia. Due to persistence, would get an MRI of T Spine for possible neuroma or disc or even more rarely tumor of thoracic spine. Gave him ICD-10 for same. Has a GI person and I am fine with looking at his stomach, but I would be more inclined to do T spine first.
+
+=== END OF VISIT NOTE ===

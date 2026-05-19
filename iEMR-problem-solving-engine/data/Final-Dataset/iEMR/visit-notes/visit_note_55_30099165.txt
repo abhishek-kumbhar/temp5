@@ -1,0 +1,32 @@
+=== VISIT INFORMATION ===
+Visit Date: 10/18/2012 14:01  
+Visit Code: 30099165  
+Visit Type: Transcription  
+
+=== CHIEF COMPLAINT ===
+[Not explicitly stated in the provided data]
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 62-year-old male.
+
+=== PAST MEDICAL HISTORY ===
+Allergies: No known allergies  
+
+=== ACTIVE MEDICATIONS ===
+- PRAVASTATIN 20 MG  
+  Prescription: 1 TAB ORAL QHS  
+- VITAMIN D3 1000 int. units  
+  Prescription: 1 TABLET PO QD  
+
+=== ORDERS AND PLANS ===
+- STRESS ECHOCARDIOGRAM (STRESS ECHOCARDIOGRAM)  
+  Status: Complete  
+  Order Date: 10/18/2012 14:01  
+  Description: STRESS ECHOCARDIOGRAM  
+  Results/Findings: Non-ischemic echocardiographic response to exercise  
+  Adjudication Notes: NORMAL Non-ischemic echocardiographic response to exercise.  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Rx for Zostrix Dx: Prevention of Shingles. One Dose, administer at Pharmacy  
+
+=== END OF VISIT NOTE ===

@@ -1,0 +1,42 @@
+{
+  "filename": "visit_note_119_32928370.txt",
+  "visitDate": "12-24-2019",
+  "problems": [
+    {
+      "problemName": "High cholesterol",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Lipid panels have shown high cholesterol levels on multiple occasions. Active medications include Crestor 5 mg.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928370",
+        "sourceDate": "2019-12-24",
+        "sourceSnippet": "Lipid panels have shown high cholesterol levels on multiple occasions, and vitamin D levels have been low at times."
+      }
+    },
+    {
+      "problemName": "Low vitamin D levels",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Vitamin D levels have been low at times. Active medications include Vitamin D3 1000 IU.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928370",
+        "sourceDate": "2019-12-24",
+        "sourceSnippet": "Lipid panels have shown high cholesterol levels on multiple occasions, and vitamin D levels have been low at times."
+      }
+    },
+    {
+      "problemName": "Allergy to Pravachol",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "The patient has a history of allergies to Pravachol, which caused myalgias.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928370",
+        "sourceDate": "2019-12-24",
+        "sourceSnippet": "The patient has a history of allergies to Pravachol, which caused myalgias."
+      }
+    }
+  ]
+}

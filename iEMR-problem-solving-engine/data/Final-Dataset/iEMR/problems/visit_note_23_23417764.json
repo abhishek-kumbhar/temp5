@@ -1,0 +1,18 @@
+{
+  "filename": "visit_note_23_23417764.txt",
+  "visitDate": "02-03-2005",
+  "problems": [
+    {
+      "problemName": "Back pain",
+      "severity": "Yellow",
+      "status": "Improving",
+      "reasoning": "The patient reports feeling much better today after taking prednisone. He was advised to resume prednisone and avoid Motrin, with Tylenol as an alternative.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "23417764",
+        "sourceDate": "2005-02-03",
+        "sourceSnippet": "The patient reports feeling much better today after taking prednisone. He expressed a desire to switch to Motrin, which was deemed a reasonable approach as he continues to improve."
+      }
+    }
+  ]
+}

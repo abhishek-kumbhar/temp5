@@ -1,0 +1,42 @@
+{
+  "filename": "visit_note_124_32930457.txt",
+  "visitDate": "01-30-2024",
+  "problems": [
+    {
+      "problemName": "Colon Polyps",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Colon polyps are under evaluation with a recent colonoscopy showing a small benign polyp. Multiple colonoscopies have been pending historically.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930457",
+        "sourceDate": "2024-01-30",
+        "sourceSnippet": "COLON POLYPS (Working Diagnosis). Last seen on 01/30/2024. Small tubular adenomas noted in 2013 and 2003."
+      }
+    },
+    {
+      "problemName": "Allergy to Crestor",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Patient developed myalgias with Crestor, indicating an allergy.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "",
+        "sourceSnippet": "Allergies: - CRESTOR - Developed myalgias."
+      }
+    },
+    {
+      "problemName": "Allergy to Pravachol",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Patient developed myalgias with Pravachol, indicating an allergy.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "",
+        "sourceSnippet": "Allergies: - PRAVACHOL - Developed myalgias."
+      }
+    }
+  ]
+}

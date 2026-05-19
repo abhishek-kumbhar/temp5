@@ -1,0 +1,18 @@
+{
+  "filename": "visit_note_80_31372768.txt",
+  "visitDate": "06-10-2014",
+  "problems": [
+    {
+      "problemName": "Elevated PSA",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Elevated PSA with a high level of 5.8 ng/mL on 11/23/2013. Biopsy was negative, but PSA remains elevated.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "31372768",
+        "sourceDate": "2014-06-10",
+        "sourceSnippet": "ELEVATED PSA (Working Diagnosis), Biopsy Negative."
+      }
+    }
+  ]
+}

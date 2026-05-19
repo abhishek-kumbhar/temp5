@@ -1,0 +1,18 @@
+{
+  "filename": "visit_note_24_23477418.txt",
+  "visitDate": "02-11-2005",
+  "problems": [
+    {
+      "problemName": "Back pain",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient's back pain worsened after a flight, described as sharp pain in the right buttocks. Advised to continue medications and consider physical therapy.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "23477418",
+        "sourceDate": "2005-02-11",
+        "sourceSnippet": "He is a bit tender in the right upper side above his box. It looks to me that he's got some type of ligamentous strain that we'll just together with time. At this point would not image further unless he worsens. Will continue the Vicodin and ibuprofen and Valium."
+      }
+    }
+  ]
+}

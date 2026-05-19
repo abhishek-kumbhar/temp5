@@ -1,0 +1,747 @@
+=== VISIT INFORMATION ===
+Visit Date: 03/14/2025 20:44
+Visit Code: 32931342
+Visit Type: Visit on 03/14/2025
+
+=== CHIEF COMPLAINT ===
+Hematuria
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 74-year-old male presenting with hematuria, which began on 08/14/2011. Previous urinalysis tests on 04/02/2015, 03/27/2013, and 08/24/2011 were normal. Urine cytology on 08/24/2011 was negative. The patient also reports left flank pain, which started on 01/07/2025. He describes the pain as a vague tingling sensation that worsens with eating. Ibuprofen initially relieved the pain, but it persists as of 03/14/2025. A CT scan in January 2025 showed an extra renal pelvis. An MRI mentioned panniculitis. Differential diagnoses include a small kidney stone, BPH (80 gram prostate), bladder cancer, polyp, or other pathology. A urine culture was negative two days ago, and a urinalysis showed 10-20 RBCs.
+
+The patient also has a history of colon polyps, with onset on 09/25/2007. A colonoscopy on 12/20/2013 revealed a 5 mm polyp in the ascending colon and a 4 mm polyp in the transverse colon. Pathology reports indicated tubular adenomas.
+
+=== PAST MEDICAL HISTORY ===
+- Hemorrhoids #2, onset on 12/11/2012, treated with rectal suppository.
+- Cauterization of hemorrhoids on 01/01/1962, hospitalized.
+
+=== SOCIAL HISTORY ===
+Reviewed
+
+=== FAMILY HISTORY ===
+Reviewed
+
+=== ASSESSMENT AND PLAN ===
+
+HEMATURIA (Working Diagnosis)
+- Onset Date: 08/14/2011
+- Current Status: Under Evaluation
+- Assessment: He also has a vague flank pain on the LEFT which is more of a tingling that seems to worsen with eating. He tried Ibuprofen which initially told me that it eliminated the pain after a few weeks. However, on 3/14/2025 he said he thinks it is still there. Has had a CT which showed an extra renal pelvis in 1/2025. I believe he had MRI as well and there was a mention of Panniculitis. Will have Nikolina send me reports on both. At this point, the ddx is small kidney stone, BPH (80 gram prostate), bladder ca, polyp or other pathology. Urine Culture negative 2 days ago. I believe UA showed 10 - 20 RBC's.
+- Historical Context: Onset on 08/14/2011. First seen by me for HEMATURIA on 08/14/2011 03:03 PM. Last seen by me for HEMATURIA on 11/14/2024 12:05 PM.
+
+Left Flank Pain (Working Diagnosis)
+- Onset Date: 01/07/2025
+- Current Status: Under Evaluation
+- Assessment: CT was normal save for extra renal pelvis.
+- Historical Context: Onset on 01/07/2025. First seen by me for Left Flank Pain on 01/07/2025 04:53 PM. Last seen by me for Left Flank Pain on 02/17/2025 12:14 PM.
+
+COLON POLYPS (Working Diagnosis)
+- Onset Date: 09/25/2007
+- Current Status: Up to Date on follow up
+- Historical Context: Onset on 09/25/2007. First seen by me for COLON POLYPS on 09/25/2007 12:10 PM. Last seen by me for COLON POLYPS on 12/04/2013 09:56 AM.
+
+=== DISCONTINUED MEDICATIONS ===
+- VITAMIN D3
+  Prescription: VITAMIN D3 1000 int. units 1 TABLET PO QD (Discontinue). May not Substitute. This drug is also known as CHOLECALCIFEROL. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. This medication was started on 01/21/2011.
+  Start Date: 01/21/2011 14:28
+
+- CRESTOR
+  Prescription: CRESTOR 5 MG 1 TAB ORAL QD (Discontinue). May substitute. This drug is also known as ROSUVASTATIN. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. This medication was started on 08/06/2014, was ended on 01/30/2022.
+  Start Date: 08/06/2014 17:09
+  End Date: 01/30/2022 00:00
+
+- CIPROFLOXACIN
+  Prescription: CIPROFLOXACIN 500 MG 1 TAB ORAL BID for 15 days (Discontinue). May substitute. Quantity: #30 Ref. Quantity: #60 x1. This medication was started on 07/31/2020, was taken for 15 dayss.
+  Start Date: 07/31/2020 12:00
+
+- ZETIA
+  Prescription: ZETIA 10 MG 1 TABLET PO QD (Discontinue). May substitute. This drug is also known as EZETIMIBE. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. This medication was started on 10/30/2012.
+  Start Date: 10/30/2012 15:37
+
+- OMEPRAZOLE
+  Prescription: OMEPRAZOLE 40 MG 1 CAP ENTERIC COATED ORAL QD (Discontinue). May substitute. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. This medication was started on 08/06/2014.
+  Start Date: 08/06/2014 17:18
+
+- MOTRIN
+  Prescription: MOTRIN 200 MG 1 - 2 TAB PO BID (Discontinue). May not Substitute. This drug is also known as IBUPROFEN. This medication was started on 08/06/2014.
+  Start Date: 08/06/2014 17:18
+
+- CYCLOBENZAPRINE
+  Prescription: CYCLOBENZAPRINE 5 MG 1 or 2 at bedtime & every 8 hours as needed TAB ORAL (Discontinue). May substitute. Quantity: #30 Ref. Quantity: #30 x3. This medication was started on 09/17/2015.
+  Start Date: 09/17/2015 15:37
+
+- ORAL TYPHOID VACCINE
+  Prescription: ORAL TYPHOID VACCINE 1 PO QOD (Discontinue) (The TYPHOID VACCINE capsules should be kept refrigerated and taken with cool liquid. Protection is achieved seven days after the last dose. Side-effects are uncommon and may include abdominal discomfort, nausea, and rash or hives. Oral typhoid vaccine sho). Comment: FOR 4 DOSES. May not Substitute. This drug is also known as TYPHOID VACCINE. Quantity: #4 Ref. None. This medication was started on 06/30/2015.
+  Start Date: 06/30/2015 16:38
+
+- Rx for Physical Therapy
+  Prescription: Rx for Physical Therapy Evaluate and Treat: Back Pain (Discontinue). May not Substitute. This medication was started on 04/01/2015.
+  Start Date: 04/01/2015 09:11
+
+- TRAMADOL
+  Prescription: TRAMADOL 50 MG 1 TABLET PO TID PRN Pain (Discontinue). May substitute. Quantity: #30 Ref. Quantity: #30 x3. Warning: \b May Cause Constipation.\b0 . This medication was started on 12/23/2013.
+  Start Date: 12/23/2013 12:28
+
+- ZETIA
+  Prescription: ZETIA 10 MG 1 TABLET PO QD (Discontinue). May substitute. This drug is also known as EZETIMIBE. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. This medication was started on 03/27/2014.
+  Start Date: 03/27/2014 10:55
+
+- CRESTOR
+  Prescription: CRESTOR 5 MG 1 TAB ORAL QD (Discontinue). May substitute. This drug is also known as ROSUVASTATIN. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. This medication was started on 03/27/2013.
+  Start Date: 03/27/2013 17:09
+
+- NASONEX
+  Prescription: NASONEX 2 puffs into each Nostril twice a day for a week, then once a day BID (Discontinue). May substitute. This drug is also known as MOMETASONE. Samples given. Quantity: #1 Ref. Quantity: #1 x1. This medication was started on 03/26/2013.
+  Start Date: 03/26/2013 12:24
+
+- ANUSOL HC
+  Prescription: ANUSOL HC 25 MG 1 SUPP PR QD (Discontinue). May substitute. This drug is also known as HYDROCORTISONE. Quantity: #7 Ref. x1. This medication was started on 12/11/2012.
+  Start Date: 12/11/2012 14:45
+
+- ATROVENT NASAL
+  Prescription: ATROVENT NASAL 2 puffs, 0.03% Nasal TID (Discontinue). May substitute. This drug is also known as IPRATROPIUM. Quantity: #1 Ref. Quantity: #1 x1. This medication was started on 01/17/2013.
+  Start Date: 01/17/2013 10:10
+
+- ALLEGRA D
+  Prescription: ALLEGRA D 60;120 MG;MG 1 TAB FILM COATED ER PO BID PRN (Discontinue). May substitute. This drug is also known as FEXOFENADINE-PSEUDOEPHEDRINE. Quantity: #14 Ref. Quantity: #14 x3. This medication was started on 03/26/2013.
+  Start Date: 03/26/2013 12:25
+
+- ZITHROMAX
+  Prescription: ZITHROMAX 250 mg 2 now, then one a day for 4 days Tab PO QD (Discontinue). May substitute. This drug is also known as AZITHROMYCIN. Quantity: #6 Ref. Quantity: #6 None. This medication was started on 01/17/2013.
+  Start Date: 01/17/2013 10:09
+
+- Rx for Zostrix
+  Prescription: Rx for Zostrix Dx: Prevention of Shingles. One Dose, administer at Pharmacy (Discontinue). May not Substitute. This medication was started on 11/22/2011.
+  Start Date: 11/22/2011 15:56
+
+- PRAVASTATIN
+  Prescription: PRAVASTATIN 20 MG 1 TAB ORAL QHS (Discontinue). May substitute. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. This medication was started on 11/23/2011.
+  Start Date: 11/23/2011 14:19
+
+- CRESTOR
+  Prescription: CRESTOR 10 MG 1 TAB ORAL QD (Discontinue). May not Substitute. This drug is also known as ROSUVASTATIN. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. This medication was started on 01/19/2011.
+  Start Date: 01/19/2011 12:35
+
+- LEVAQUIN
+  Prescription: LEVAQUIN 500 mg 1 Tab PO QD (Discontinue). May substitute. This drug is also known as LEVOFLOXACIN. Quantity: #7 Ref. Quantity: #7 x1. This medication was started on 01/19/2011.
+  Start Date: 01/19/2011 12:39
+
+- AMBIEN
+  Prescription: AMBIEN 10 MG 1 TAB ORAL QHS PRN (Discontinue). May substitute. This drug is also known as ZOLPIDEM. Quantity: #10 Ref. Quantity: #10 x1. This medication was started on 01/19/2011.
+  Start Date: 01/19/2011 12:38
+
+- ASPIRIN
+  Prescription: ASPIRIN 325 MG 1 TAB PO QD (Discontinue). May not Substitute. Quantity: #90 Ref. Quantity: #90 PRN x1 Year. Warning: \b Take with food. Stop if stomach upset, abnormal bleeding or black bowel movements\b0 . This medication was started on 12/23/2009.
+  Start Date: 12/23/2009 17:48
+
+- NIASPAN
+  Prescription: NIASPAN 500 MG 1 TAB ER PO QD (Discontinue). May substitute. This drug is also known as NIACIN. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. Warning: \b Take an aspirin with start of breakfast. Then take Niaspan 30 minutes later. Can cause flushing reaction which is greatly reduced if taken this way. Stop both aspirin and Niaspan if nausea or stomach upset.\b0 . This medication was started on 12/23/2009.
+  Start Date: 12/23/2009 17:46
+
+- MOTRIN
+  Prescription: MOTRIN 800 MG 1 TAB ORAL BID PRN Pain (Discontinue). May substitute. This drug is also known as IBUPROFEN. Quantity: #30 Ref. Quantity: #30 x3. Warning: \b Take with food. Stop if stomach upset, black or bloody bowel movements.\b0 . This medication was started on 05/06/2009.
+  Start Date: 05/06/2009 10:33
+
+- PROTONIX
+  Prescription: PROTONIX 40 MG 1 TAB PO QD (Discontinue) (Stomach Ulcer prevention.). May not Substitute. This drug is also known as PANTOPRAZOLE. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. This medication was started on 02/11/2005.
+  Start Date: 02/11/2005 11:07
+
+- NULYTELY
+  Prescription: NULYTELY As dir (Discontinue). May not Substitute. This drug is also known as POLYETHYLENE GLYCOL 3350-POTASSIUM-SODIUM BICARBONATE-SODIUM. Quantity: #1 gallon. This medication was started on 04/28/2005.
+  Start Date: 04/28/2005 19:17
+
+- IBUPROFEN
+  Prescription: IBUPROFEN 800 MG 1 TAB COATED PO TID (Discontinue). May not Substitute. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. This medication was started on 02/11/2005.
+  Start Date: 02/11/2005 11:06
+
+- VICODIN
+  Prescription: VICODIN 500;5 MG;MG 1-2 TAB PO QID PRN (Discontinue). May not Substitute. Quantity: #30 Ref. Quantity: #30 x3. This medication was started on 01/20/2005.
+  Start Date: 01/20/2005 12:04
+
+- VALIUM
+  Prescription: VALIUM 5 MG TAB PO PRN (Discontinue). May not Substitute. Quantity: #10 Ref. Quantity: #10 x1. This medication was started on 01/20/2005.
+  Start Date: 01/20/2005 12:04
+
+- RX MRI of Brain with Infusion
+  Prescription: RX MRI of Brain with Infusion and MRA Neck without infusion, DX: transient visual loss and Headache (Discontinue). May not Substitute. This medication was started on 09/20/2007.
+  Start Date: 09/20/2007 14:34
+
+- Ultram
+  Prescription: Ultram 50 mg Tab PO TID PRN (Discontinue). May not Substitute.
+  Start Date: 
+
+- ADVAIR DISKUS
+  Prescription: ADVAIR DISKUS 1 Inhalation BID (Discontinue). May not Substitute. This medication was started on 12/20/2004.
+  Start Date: 12/20/2004 12:17
+
+- BIAXIN
+  Prescription: BIAXIN 500 mg Tab PO BID (Discontinue). Comment: x 1 week. May not Substitute. Quantity: #14. This medication was started on 12/20/2004.
+  Start Date: 12/20/2004 12:18
+
+- GARAMYCIN
+  Prescription: GARAMYCIN 0.3 % 1 drop SOLN,OPH OPHTH QID (Discontinue). May not Substitute. This drug is also known as GENTAMICIN. Quantity: #qs Ref. Quantity: #qs None. This medication was started on 12/20/2004.
+  Start Date: 12/20/2004 12:17
+
+- HYCODAN
+  Prescription: HYCODAN 1 Teaspoon Liquid PO QID PRN cough (Discontinue). May not Substitute. Quantity: #240 cc Ref. Quantity: #240 cc. This medication was started on 12/20/2004.
+  Start Date: 12/20/2004 12:17
+
+- PREDNISONE
+  Prescription: PREDNISONE 10 MG TAB PO As dir (Prednisone instructions: 4 tablets for 4 days, 3 tablets for 4 days, 2 tablets for 4 days, then one a day for a week.). May not Substitute. Quantity: #43 Ref. None. Reason: BACK PAIN. This medication was started on 01/20/2005.
+  Start Date: 01/20/2005 12:03
+  End Date: 02/11/2005 10:54
+
+=== ORDERS AND PLANS ===
+- Cardiometabolic Report
+  Status: Final
+  Order Date: 02/25/2025 11:13
+  Description: Cardiometabolic Report
+  Results/Findings: Elevated cardiovascular and metabolic risks
+
+- PET SCAN
+  Status: Complete
+  Order Date: 06/09/2024 11:24
+  Description: PET SCAN
+  Results/Findings: PSMA PET/CT (Vertex to thighs): 5/20/2024 9:20 AM. No evidence of pelvic lymphadenopathy, extra-pelvic lymphadenopathy, osseous metastases, or soft tissue metastases.
+
+- CT ABDOMEN
+  Status: Complete
+  Order Date: 03/22/2001 16:05
+  Description: CT ABDOMEN
+  Results/Findings: NORMAL
+
+- COLONOSCOPY
+  Status: Complete
+  Order Date: 01/30/2024 16:50
+  Description: COLONOSCOPY
+  Results/Findings: Small Colon Polyp. Benign on Pathology
+
+- Multi-cancer early detection test
+  Status: Complete
+  Order Date: 06/29/2022 15:22
+  Description: Multi-cancer early detection test
+  Results/Findings: Cancer signal not detected
+
+- LabCorp
+  Status: Complete
+  Order Date: 01/21/2024 11:09
+  Description: LabCorp
+  Results/Findings: Hemoglobin A1c A, 6.1 High; Apolipoprotein B - 164 High
+
+- COVID
+  Status: Complete
+  Order Date: 12/20/2022 15:06
+  Description: COVID
+
+- COVID
+  Status: Complete
+  Order Date: 12/20/2022 15:04
+  Description: COVID
+  Results/Findings: SARS-CoV-2 RT PCR (Not Detected)
+
+- COVID
+  Status: Complete
+  Order Date: 12/20/2022 15:00
+  Description: COVID
+  Results/Findings: SARS-CoV-2 RT PCR (Not Detected)
+
+- HEMOGLOBIN A1C
+  Status: Complete
+  Order Date: 07/09/2021 09:16
+  Description: HEMOGLOBIN A1C
+  Results/Findings: 5.6
+
+- SEDIMENTATION RATE
+  Status: Complete
+  Order Date: 02/08/2016 15:53
+  Description: SEDIMENTATION RATE
+  Results/Findings: 3
+
+- URINALYSIS
+  Status: Pending
+  Order Date: 04/01/2015 09:09
+  Description: URINALYSIS
+
+- LIPID PANEL
+  Status: Pending
+  Order Date: 04/01/2015 09:09
+  Description: LIPID PANEL
+
+- COMPREHENSIVE METABOLIC PANEL
+  Status: Pending
+  Order Date: 04/01/2015 09:09
+  Description: COMPREHENSIVE METABOLIC PANEL
+
+- Restorative Medicine Consent Form
+  Status: Complete
+  Order Date: 04/02/2015 16:59
+  Description: Restorative Medicine Consent Form
+
+- PSA
+  Status: Pending
+  Order Date: 04/01/2015 09:09
+  Description: PSA
+
+- CONSULT LETTER
+  Status: Complete
+  Order Date: 12/16/2013 11:14
+  Description: CONSULT LETTER
+  Results/Findings: Dr. Chernoff: levofloxacin 500 mg tablet - Take 1 tablet(s) every 24 hours by oral route for 3 days
+
+- COLONOSCOPY
+  Status: Complete
+  Order Date: 03/17/2014 17:32
+  Description: COLONOSCOPY
+  Results/Findings: Impressions: - One 5 mm polyp in the ascending colon. Resected and retrieved. - One 4 mm polyp in the transverse colon.
+
+- PSA
+  Status: Pending
+  Order Date: 06/11/2014 10:40
+  Description: PSA
+
+- PATHOLOGY REPORT
+  Status: Complete
+  Order Date: 03/17/2014 17:32
+  Description: PATHOLOGY REPORT
+  Results/Findings: Colon, ascending, hot polypectomy: Multiple fragments of tubular adenomaColon, transverse, cold polypectomy: Tubular adenoma
+
+- FAST CORONARY CT
+  Status: Complete
+  Order Date: 12/11/2012 12:52
+  Description: FAST CORONARY CT
+  Results/Findings: Your total calcium score is 8. Diagnosis: Minimal plaque burden Low CVD risk
+
+- CT ABDOMEN & PELVIS
+  Status: Complete
+  Order Date: 08/23/2011 11:36
+  Description: CT ABDOMEN & PELVIS
+  Results/Findings: There is a tiny low-density focus left kidney posteriorly image 32 series 4 and this is too small for accurate CT density determination or characterization
+
+- PSA
+  Status: Pending
+  Order Date: 08/02/2011 08:31
+  Description: PSA
+
+- PSA
+  Status: Pending
+  Order Date: 01/19/2011 10:06
+  Description: PSA
+
+- PATHOLOGY REPORT
+  Status: Complete
+  Order Date: 01/19/2011 09:59
+  Description: PATHOLOGY REPORT
+  Results/Findings: Large intestine, ascending colon, endoscopic biopsy: - Hyperplastic polyp. B) Large intestine, sigrnoid colon, endoscopic biopsy: Tubular adenoma.
+
+- CONSULT LETTER
+  Status: Complete
+  Order Date: 08/06/2014 17:04
+  Description: CONSULT LETTER
+  Results/Findings: Dr. Blum: seen by Allan Chernoff who did an MRI/US fusion biopsy April 2014
+
+- Lipid Panel
+  Status: Pending
+  Order Date: 06/11/2014 10:40
+  Description: Lipid Panel
+
+- CONSULT LETTER
+  Status: Complete
+  Order Date: 03/17/2014 17:32
+  Description: CONSULT LETTER
+  Results/Findings: Cataract Monocular functional status (due to trauma and probable amblyopia right eye): The importance of full-time use of protective eyewear and an annual full eye exam were discussed.
+
+- STRESS ECHOCARDIOGRAM
+  Status: Complete
+  Order Date: 12/23/2013 12:27
+  Description: STRESS ECHOCARDIOGRAM
+
+- Vitamin D, 25-Hydroxy
+  Status: Pending
+  Order Date: 11/13/2013 15:10
+  Description: Vitamin D, 25-Hydroxy
+
+- Lipid Panel
+  Status: Pending
+  Order Date: 11/13/2013 15:12
+  Description: Lipid Panel
+
+- Comp. Metabolic Panel (14)
+  Status: Pending
+  Order Date: 11/13/2013 15:12
+  Description: Comp. Metabolic Panel (14)
+
+- EKG
+  Status: Complete
+  Order Date: 03/27/2013 17:02
+  Description: EKG
+
+- LIPID PANEL
+  Status: Pending
+  Order Date: 03/25/2013 15:49
+  Description: LIPID PANEL
+
+- URINALYSIS
+  Status: Pending
+  Order Date: 03/25/2013 15:49
+  Description: URINALYSIS
+
+- T4
+  Status: Pending
+  Order Date: 03/25/2013 15:49
+  Description: T4
+
+- CBC
+  Status: Pending
+  Order Date: 03/25/2013 15:49
+  Description: CBC
+
+- COMPREHENSIVE METABOLIC PANEL
+  Status: Pending
+  Order Date: 03/25/2013 15:49
+  Description: COMPREHENSIVE METABOLIC PANEL
+
+- Vitamin D, 25-Hydroxy
+  Status: Pending
+  Order Date: 03/25/2013 15:49
+  Description: Vitamin D, 25-Hydroxy
+
+- Lipid Panel
+  Status: Pending
+  Order Date: 10/22/2012 17:08
+  Description: Lipid Panel
+
+- STRESS ECHOCARDIOGRAM
+  Status: Complete
+  Order Date: 10/18/2012 14:01
+  Description: STRESS ECHOCARDIOGRAM
+
+- Comp. Metabolic Panel (14)
+  Status: Pending
+  Order Date: 10/22/2012 17:08
+  Description: Comp. Metabolic Panel (14)
+
+- Vitamin D, 25-Hydroxy
+  Status: Pending
+  Order Date: 10/22/2012 17:08
+  Description: Vitamin D, 25-Hydroxy
+
+- CBC
+  Status: Pending
+  Order Date: 11/22/2011 13:45
+  Description: CBC
+
+- Lipid Panel
+  Status: Pending
+  Order Date: 11/22/2011 13:45
+  Description: Lipid Panel
+
+- UA
+  Status: Pending
+  Order Date: 11/22/2011 13:45
+  Description: UA
+
+- T4
+  Status: Pending
+  Order Date: 11/22/2011 13:45
+  Description: T4
+
+- Vitamin D, 25-Hydroxy
+  Status: Pending
+  Order Date: 11/22/2011 13:45
+  Description: Vitamin D, 25-Hydroxy
+
+- CMP
+  Status: Pending
+  Order Date: 11/22/2011 13:45
+  Description: CMP
+
+- Glycohemoglobin (GHb),Total
+  Status: Pending
+  Order Date: 11/22/2011 13:46
+  Description: Glycohemoglobin (GHb),Total
+
+- Urine Cytology
+  Status: Pending
+  Order Date: 08/23/2011 11:36
+  Description: Urine Cytology
+
+- URINALYSIS
+  Status: Pending
+  Order Date: 08/23/2011 11:36
+  Description: URINALYSIS
+
+- Please scheduled a URINALYSIS. The reason for this test is URINARY TRACT INFECTION.
+  Status: Pending
+  Order Date: 08/02/2011 08:31
+  Description: Please scheduled a URINALYSIS. The reason for this test is URINARY TRACT INFECTION.
+
+- CBC
+  Status: Pending
+  Order Date: 08/02/2011 08:32
+  Description: CBC
+
+- Comp. Metabolic Panel (14)
+  Status: Pending
+  Order Date: 08/02/2011 08:31
+  Description: Comp. Metabolic Panel (14)
+
+- Lipid Panel
+  Status: Pending
+  Order Date: 08/02/2011 08:31
+  Description: Lipid Panel
+
+- Vitamin D, 25-Hydroxy
+  Status: Pending
+  Order Date: 08/02/2011 08:31
+  Description: Vitamin D, 25-Hydroxy
+
+- Please scheduled a URINE CULTURE. The reason for this test is URINARY TRACT INFECTION.
+  Status: Pending
+  Order Date: 01/19/2011 10:05
+  Description: Please scheduled a URINE CULTURE. The reason for this test is URINARY TRACT INFECTION.
+
+- Vitamin D, 25-Hydroxy
+  Status: Pending
+  Order Date: 01/19/2011 10:06
+  Description: Vitamin D, 25-Hydroxy
+
+- Please scheduled a URINALYSIS. The reason for this test is URINARY TRACT INFECTION.
+  Status: Pending
+  Order Date: 01/19/2011 10:05
+  Description: Please scheduled a URINALYSIS. The reason for this test is URINARY TRACT INFECTION.
+
+- CBC
+  Status: Pending
+  Order Date: 01/19/2011 10:06
+  Description: CBC
+
+- Lipid Panel
+  Status: Pending
+  Order Date: 01/19/2011 10:06
+  Description: Lipid Panel
+
+- COMPREHENSIVE METABOLIC PANEL
+  Status: Pending
+  Order Date: 01/19/2011 10:06
+  Description: COMPREHENSIVE METABOLIC PANEL
+
+- EKG
+  Status: Complete
+  Order Date: 12/23/2009 17:42
+  Description: EKG
+
+- Vitamin D, 25-Hydroxy
+  Status: Pending
+  Order Date: 12/21/2009 14:43
+  Description: Vitamin D, 25-Hydroxy
+
+- Lipid Panel
+  Status: Pending
+  Order Date: 12/21/2009 14:43
+  Description: Lipid Panel
+
+- CMP
+  Status: Pending
+  Order Date: 12/21/2009 14:43
+  Description: CMP
+
+- CBC
+  Status: Pending
+  Order Date: 12/21/2009 14:43
+  Description: CBC
+
+- UA
+  Status: Pending
+  Order Date: 12/21/2009 14:43
+  Description: UA
+
+- T4
+  Status: Pending
+  Order Date: 12/21/2009 14:43
+  Description: T4
+
+- SEDIMENTATION RATE, ERYTHROCYTE
+  Status: Pending
+  Order Date: 09/25/2007 09:58
+  Description: SEDIMENTATION RATE, ERYTHROCYTE
+
+- COMPREHENSIVE METABOLIC PANEL
+  Status: Pending
+  Order Date: 09/25/2007 09:58
+  Description: COMPREHENSIVE METABOLIC PANEL
+
+- Instructions for T4. The reason for this instruction is PREVENTIVE CARE.
+  Status: Pending
+  Order Date: 09/25/2007 09:58
+  Description: Instructions for T4. The reason for this instruction is PREVENTIVE CARE.
+
+- Instructions for TSH. The reason for this instruction is PREVENTITIVE HEALTH CARE.
+  Status: Pending
+  Order Date: 09/25/2007 09:58
+  Description: Instructions for TSH. The reason for this instruction is PREVENTITIVE HEALTH CARE.
+
+- Please scheduled a URINALYSIS. The reason for this test is PNEUMONIA.
+  Status: Pending
+  Order Date: 09/25/2007 09:58
+  Description: Please scheduled a URINALYSIS. The reason for this test is PNEUMONIA.
+
+- Please scheduled a LIPID PANEL. The reason for this test is PREVENTIVE CARE.
+  Status: Pending
+  Order Date: 09/25/2007 09:58
+  Description: Please scheduled a LIPID PANEL. The reason for this test is PREVENTIVE CARE.
+
+- Please scheduled a CBC with diff. The reason for this test is PRE-OPERATIVE EXAMINATION.
+  Status: Pending
+  Order Date: 09/25/2007 09:58
+  Description: Please scheduled a CBC with diff. The reason for this test is PRE-OPERATIVE EXAMINATION.
+
+- ....LIPID PANEL
+  Status: Pending
+  Order Date: 03/20/2003 13:25
+  Description: ....LIPID PANEL
+
+- PSA
+  Status: Pending
+  Order Date: 03/20/2003 13:25
+  Description: PSA
+
+- ....COMPLETE BLOOD COUNT
+  Status: Pending
+  Order Date: 03/20/2003 13:20
+  Description: ....COMPLETE BLOOD COUNT
+
+- ....COMPREHENSIVE METABOLIC PANEL
+  Status: Pending
+  Order Date: 03/20/2003 13:20
+  Description: ....COMPREHENSIVE METABOLIC PANEL
+
+- ....URINALYSIS
+  Status: Pending
+  Order Date: 03/20/2003 13:21
+  Description: ....URINALYSIS
+
+- ....LIPID PANEL
+  Status: Pending
+  Order Date: 03/20/2003 13:22
+  Description: ....LIPID PANEL
+
+- ..EKG
+  Status: Pending
+  Order Date: 03/17/2003 14:41
+  Description: ..EKG
+
+- CT ABDOMEN & PELVIS
+  Status: Complete
+  Order Date: 02/11/2005 10:48
+  Description: CT ABDOMEN & PELVIS
+  Results/Findings: Non - infused Exam
+
+- CT ABDOMEN W/CONTRAST
+  Status: Pending
+  Order Date: 05/16/2003 15:31
+  Description: CT ABDOMEN W/CONTRAST
+  Results/Findings: Postsurgical changes related to the pt's recent hernia repair with what appears to be a small trauma and/or hematoma just external to the surgical site and external to the peritoneal cavity
+
+- MRI BRAIN
+  Status: Complete
+  Order Date: 09/26/2007 19:50
+  Description: MRI BRAIN
+  Results/Findings: Unremarkable MRI of the brain without and with contrast.
+
+- MRA NECK
+  Status: Complete
+  Order Date: 09/26/2007 19:50
+  Description: MRA NECK
+  Results/Findings: Unremarkable MRA of the extracranial circulation (carotod and vertebral arteries)
+
+- PSA
+  Status: Complete
+  Order Date: 02/21/2005 12:26
+  Description: PSA
+  Results/Findings: 1.8
+
+- CMP
+  Status: Complete
+  Order Date: 02/21/2005 12:26
+  Description: CMP
+  Results/Findings: ALT (SGPT) 41, GGT 67
+
+- CHOL/HDL/LDL
+  Status: Complete
+  Order Date: 04/28/2005 18:57
+  Description: CHOL/HDL/LDL
+  Results/Findings: 225/43/144
+
+- CMP
+  Status: Complete
+  Order Date: 04/28/2005 18:57
+  Description: CMP
+
+- URINALYSIS
+  Status: Complete
+  Order Date: 04/28/2005 18:57
+  Description: URINALYSIS
+
+- T4
+  Status: Complete
+  Order Date: 02/21/2005 12:26
+  Description: T4
+  Results/Findings: 5.9
+
+- CBC
+  Status: Complete
+  Order Date: 02/21/2005 12:26
+  Description: CBC
+
+- SEDIMENTATION RATE
+  Status: Complete
+  Order Date: 02/21/2005 12:26
+  Description: SEDIMENTATION RATE
+  Results/Findings: 2
+
+- CHEST XRAY
+  Status: Pending
+  Order Date: 05/02/2003 14:34
+  Description: CHEST XRAY
+
+- CHEST XRAY
+  Status: Pending
+  Order Date: 04/29/2003 11:16
+  Description: CHEST XRAY
+
+- ....LIPID PANEL
+  Status: Pending
+  Order Date: 04/29/2003 11:16
+  Description: ....LIPID PANEL
+
+- ....COMPLETE BLOOD COUNT
+  Status: Pending
+  Order Date: 04/29/2003 11:15
+  Description: ....COMPLETE BLOOD COUNT
+
+- ....COMPLETE BLOOD COUNT
+  Status: Pending
+  Order Date: 04/29/2003 09:12
+  Description: ....COMPLETE BLOOD COUNT
+
+- ...CHOL/LDL
+  Status: Pending
+  Order Date: 04/29/2003 09:11
+  Description: ...CHOL/LDL
+
+- CONSULTATION DR. WINCHESTER, DAVID
+  Status: Pending
+  Order Date: 04/28/2003 15:23
+  Description: CONSULTATION DR. WINCHESTER, DAVID
+
+- ..EKG
+  Status: Pending
+  Order Date: 04/25/2003 12:18
+  Description: ..EKG
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies: CRESTOR - Developed myalgias. PRAVACHOL - Developed myalgias.
+
+Electronically signed by Dr. Kim Meyers
+
+=== END OF VISIT NOTE ===

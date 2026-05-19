@@ -1,0 +1,24 @@
+=== VISIT INFORMATION ===
+Visit Date: 04/09/2009 14:25  
+Visit Code: 27622800  
+Visit Type: Phone Encounter  
+
+=== CHIEF COMPLAINT ===
+Upper respiratory infection
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 58-year-old male with a history of upper respiratory infection. The current visit is for the evaluation of this condition.
+
+=== ASSESSMENT AND PLAN ===
+
+UPPER RESPIRATORY INFECTION #2 (Working Diagnosis)
+- Onset Date: 04/09/2009 14:25
+- Current Status: Under Evaluation
+- Assessment: UPPER RESPIRATORY INFECTION #2 (Working Diagnosis), Under Evaluation.
+- Clinical Notes: will give Zpack for what sounds like sinus, yellow discharge.
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies: No known allergies  
+Test History: REVIEWED  
+
+=== END OF VISIT NOTE ===

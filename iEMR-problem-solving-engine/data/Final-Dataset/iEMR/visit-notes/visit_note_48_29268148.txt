@@ -1,0 +1,144 @@
+=== VISIT INFORMATION ===
+Visit Date: 08/14/2011 15:03  
+Visit Code: 29268148  
+Visit Type: Lab Review  
+
+=== CHIEF COMPLAINT ===
+Lab Review  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 60-year-old male.  
+
+- **HYPERCHOLESTEROLEMIA**: Diet controlled.  
+  Onset on 04/25/2003. First seen on 04/25/2003. Last seen on 08/02/2011.  
+  Lipid Panel on 01/21/2011 showed high cholesterol, total: 273 mg/dL, triglycerides: 243 mg/dL, HDL: 42, LDL: 183 mg/dL.  
+
+- **PERINEAL PAIN**: Under evaluation.  
+  Onset on 01/19/2011. First seen on 01/19/2011. Last seen on 08/02/2011.  
+  Urinalysis pending.  
+
+- **HEMATURIA**: Under evaluation.  
+  Onset on 08/14/2011.  
+  Microscopic, possibly work-related. Could have stone with perineal pain. CT scan of the abdomen needs to be done.  
+
+- **LOW VITAMIN D LEVEL**:  
+  Onset on 01/21/2011. First seen on 01/21/2011. Last seen on 08/02/2011.  
+  Vitamin D level is low. Will start treatment. Patient advised to repeat Vitamin D level in approximately 4 months.  
+
+- **FOREIGN TRAVEL**: Status changed to resolved.  
+  Onset on 01/19/2011. First seen on 01/19/2011. Last seen on 08/02/2011.  
+
+=== ASSESSMENT AND PLAN ===
+
+**LOW VITAMIN D LEVEL** (Working Diagnosis)  
+- Onset Date: 01/21/2011 14:27  
+- Current Status: Starting Treatment  
+- Assessment: LOW VITAMIN D LEVEL (Working Diagnosis)  
+- Historical Context: Onset on 01/21/2011. First seen on 01/21/2011. Last seen on 08/02/2011.  
+- Plan: Instruction on starting Vitamin D  
+
+**HYPERCHOLESTEROLEMIA** (Working Diagnosis)  
+- Onset Date: 04/25/2003 12:17  
+- Current Status: Diet Controlled  
+- Assessment: HYPERCHOLESTEROLEMIA (Working Diagnosis), Diet Controlled  
+- Clinical Notes: good enough with hard work.  
+- Historical Context: Onset on 04/25/2003. First seen on 04/25/2003. Last seen on 08/02/2011.  
+- Plan: Lipid Panel  
+
+**PREVENTIVE CARE** (Working Diagnosis)  
+- Onset Date: 03/17/2003 00:00  
+- Current Status: Under Evaluation  
+- Assessment: PREVENTIVE CARE (Working Diagnosis)  
+- Historical Context: Onset on 03/17/2003. First seen on 03/17/2003. Last seen on 08/02/2011.  
+- Plan: PSA, CBC  
+
+**PERINEAL PAIN** (Working Diagnosis)  
+- Onset Date: 01/19/2011 10:04  
+- Current Status: Under Evaluation  
+- Assessment: PERINEAL PAIN (Working Diagnosis)  
+- Historical Context: Onset on 01/19/2011. First seen on 01/19/2011. Last seen on 08/02/2011.  
+- Plan: URINALYSIS  
+
+**HEMATURIA** (Working Diagnosis)  
+- Onset Date: 08/14/2011 15:04  
+- Current Status: Under Evaluation  
+- Assessment: HEMATURIA (Working Diagnosis)  
+- Clinical Notes: Microscopic, Hopefully work out related. Could have stone with Perineal pain, Will get CT A CT Scan of the Abdomen needs to be done.  
+- Plan: CT SCAN OF ABDOMEN and PELVIS with and without Contrast  
+
+**FOREIGN TRAVEL** (Established Diagnosis)  
+- Onset Date: 01/19/2011 12:38  
+- End Date: 08/14/2011 15:33  
+- Current Status: Resolved  
+- Assessment: FOREIGN TRAVEL (Established Diagnosis)  
+
+**Low Normal Vitamin D level** (Working Diagnosis)  
+- Onset Date: 08/14/2011 15:38  
+- Current Status: Will start treatment  
+- Assessment: Low Normal Vitamin D level (Working Diagnosis)  
+- Clinical Notes: The Vitamin D level is low. Will start treatment. Patient advised to repeat Vitamin D level in approximately 4 months.  
+
+=== ORDERS AND PLANS ===
+
+- **Vitamin D, 25-Hydroxy** (plan)  
+  Status: Pending  
+  Order Date: 08/02/2011 08:31  
+  Description: Vitamin D, 25-Hydroxy  
+  Instructions: Vitamin D, 25-Hydroxy Pending  
+  Results/Findings: 36  
+  Adjudication Notes: NORMAL 36.  
+
+- **Lipid Panel** (plan)  
+  Status: Pending  
+  Order Date: 08/02/2011 08:31  
+  Description: Lipid Panel  
+  Instructions: Lipid Panel Pending  
+  Results/Findings: Cholesterol - 184, Triglycerides: 189 mg/dL, HDL Cholesterol: 33 mg/dL, LDL Cholesterol - 113 mg/dL  
+  Adjudication Notes: CLOSE TO GOAL Cholesterol - 184, Triglycerides: 189 mg/dL, HDL Cholesterol: 33 mg/dL, LDL Cholesterol - 113 mg/dL.  
+
+- **Comp. Metabolic Panel (14)** (plan)  
+  Status: Pending  
+  Order Date: 08/02/2011 08:31  
+  Description: Comp. Metabolic Panel (14)  
+  Instructions: Comp. Metabolic Panel (14) Pending  
+  Adjudication Notes: NORMAL  
+
+- **PSA** (plan)  
+  Status: Pending  
+  Order Date: 08/02/2011 08:31  
+  Description: PSA  
+  Instructions: PSA Pending  
+  Results/Findings: 3  
+  Adjudication Notes: NORMAL 3.  
+
+- **CBC** (plan)  
+  Status: Pending  
+  Order Date: 08/02/2011 08:32  
+  Description: CBC  
+  Instructions: CBC Pending  
+  Adjudication Notes: NORMAL  
+
+- **URINALYSIS** (Tests)  
+  Status: Pending  
+  Order Date: 08/02/2011 08:31  
+  Description: Please schedule a URINALYSIS. The reason for this test is URINARY TRACT INFECTION.  
+  Instructions: URINALYSIS Pending  
+  Results/Findings: Abnormal Results: Specific Gravity: >=1.030, RBC: 4-10 /hpf  
+  Adjudication Notes: ABNORMAL Abnormal Results: Specific Gravity: >=1.030, RBC: 4-10 /hpf.  
+
+- **Instruction on starting Vitamin D** (plan)  
+  Status: Pending  
+  Order Date: 08/14/2011 15:40  
+  Description: Instruction on starting Vitamin D  
+  Instructions: Instruction on starting Vitamin D Details Pending  
+
+- **CT SCAN OF ABDOMEN and PELVIS with and without Contrast** (Tests)  
+  Status: Pending  
+  Order Date: 08/14/2011 15:40  
+  Description: CT SCAN OF ABDOMEN and PELVIS with and without Contrast  
+  Instructions: CT SCAN OF ABDOMEN and PELVIS with and without Contrast ENH CT Scan Contrast Warning Pending  
+
+=== ADDITIONAL CLINICAL NOTES ===
+The Vitamin D level is low. Will start treatment. Patient advised to repeat Vitamin D level in approximately 4 months.  
+
+=== END OF VISIT NOTE ===

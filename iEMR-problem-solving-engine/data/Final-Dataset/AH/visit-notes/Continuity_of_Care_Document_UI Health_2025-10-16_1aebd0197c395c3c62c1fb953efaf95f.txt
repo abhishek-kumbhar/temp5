@@ -1,0 +1,40 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Clinical Summary
+Organization: BLUE CROSS BLUE SHIELD
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-630-347-5653
+Address: 1310 Saint Williams Street, LIBERTYVILLE, IL 60048
+
+=== MEDICAL HISTORY ===
+Elevated PSA [R97.20 ICD-10] started on 2014-07-02.
+Pure hypercholesterolemia [E78.00 ICD-10] started on 2014-07-02.
+
+=== SOCIAL HISTORY ===
+Related person: Theresa Kepic (Spouse, Personal Relationship) | phone: +1-847-899-4809; Tobacco smoking status NHIS : Tobacco smoking consumption unknown at 01/22/2021; Sex at 12/10/2020; Sex assigned at birth at 08/28/1950
+
+=== ACTIVE MEDICATIONS ===
+esomeprazole (NexIUM) 40 MG DR capsule
+rosuvastatin (CRESTOR) 40 MG tablet
+
+=== IMMUNIZATIONS ===
+Influenza, split virus, trivalent, PF given on 10/27/2017.
+Influenza given on 09/25/2020.
+Pneumococcal Conjugate 13-Valent (Prevnar 13) given on 07/03/2017.
+Tdap given on 04/14/2016.
+
+=== PROVIDERS ===
+Name: Michelle Martinez RN
+Specialty: Nursing
+
+Name: Sharee McElroy MA
+
+Name: Shirley Stephenson APRN-FPA
+Specialty: Family Medicine
+Address: 3240 W Division St. Chicago IL 60651
+Phone: +1-312-413-7425
+
+=== END OF VISIT NOTE ===

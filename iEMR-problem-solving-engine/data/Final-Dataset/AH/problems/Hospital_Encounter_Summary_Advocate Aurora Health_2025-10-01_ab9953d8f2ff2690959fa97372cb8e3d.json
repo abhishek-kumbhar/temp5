@@ -1,0 +1,30 @@
+{
+  "filename": "Hospital_Encounter_Summary_Advocate Aurora Health_2025-10-01_ab9953d8f2ff2690959fa97372cb8e3d.txt",
+  "visitDate": "10-01-2025",
+  "problems": [
+    {
+      "problemName": "Multilevel advanced spondylosis with annular disc bulges and facet disease",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Impression: Multilevel advanced spondylosis with annular disc bulges and facet disease causing mild central stenosis and foraminal stenosis as described.",
+      "reasoningSource": {
+        "sourceType": "imagingReport",
+        "sourceId": "",
+        "sourceDate": "2025-10-02",
+        "sourceSnippet": "IMPRESSION: Multilevel advanced spondylosis with annular disc bulges and facet disease causing mild central stenosis and foraminal stenosis as described."
+      }
+    },
+    {
+      "problemName": "Lumbar radiculopathy",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Clinical indication for MRI was lumbar radiculopathy, indicating ongoing evaluation.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2025-10-01",
+        "sourceSnippet": "CLINICAL INDICATION: Lumbar radiculopathy"
+      }
+    }
+  ]
+}

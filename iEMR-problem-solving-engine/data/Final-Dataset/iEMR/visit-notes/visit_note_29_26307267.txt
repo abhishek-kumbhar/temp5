@@ -1,0 +1,54 @@
+=== VISIT INFORMATION ===
+Visit Date: 09/20/2007 14:21  
+Visit Code: 26307267  
+Visit Type: Imaging Order  
+
+=== CHIEF COMPLAINT ===
+Abnormal LFT's  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 57-year-old male.  
+
+**ABNORMAL LFT'S**  
+- Onset on 02/21/2005.  
+- Encounter Office Visit by Kim Meyers on 02/21/2005 12:26 pm.  
+  - Assessment at that time was: ABNORMAL LFT'S (Working Diagnosis).  
+  - Note: will check LFTs. Likely fatty liver  
+- Encounter Office Visit by Kim Meyers on 10/06/2006 04:54 pm.  
+  - Assessment at that time was: ABNORMAL LFT'S (Working Diagnosis), Close to Goal.  
+
+=== ASSESSMENT AND PLAN ===
+
+ABNORMAL LFT'S (Working Diagnosis)  
+- Onset Date: 02/21/2005 12:28  
+- Current Status: ABNORMAL LFT'S (Working Diagnosis).  
+- Historical Context: Onset on 02/21/2005. Encounter Office Visit by Kim Meyers on 02/21/2005 12:26 pm. Assessment at that time was: ABNORMAL LFT'S (Working Diagnosis). Note: will check LFTs. Likely fatty liver. Encounter Office Visit by Kim Meyers on 10/06/2006 04:54 pm. Assessment at that time was: ABNORMAL LFT'S (Working Diagnosis), Close to Goal.  
+
+HEADACHE (Working Diagnosis)  
+- Onset Date: 09/20/2007 14:32  
+- Current Status: HEADACHE (Working Diagnosis).  
+- Plan: RX MRI of Brain with Infusion and MRA Neck without infusion, DX: transient visual loss and Headache  
+
+VISUAL LOSS, ONE EYE (Working Diagnosis)  
+- Onset Date: 09/20/2007 14:32  
+- Current Status: VISUAL LOSS, ONE EYE (Working Diagnosis).  
+
+=== ACTIVE MEDICATIONS ===
+- RX MRI of Brain with Infusion  
+  Prescription: RX MRI of Brain with Infusion and MRA Neck without infusion, DX: transient visual loss and Headache. May not Substitute. Reason: HEADACHE.  
+  Start Date: 09/20/2007 14:34  
+
+=== ORDERS AND PLANS ===
+- MRI, BRAIN W/O THEN W/ CONTRAST (Tests)  
+  Status: Pending  
+  Order Date: 09/20/2007 14:33  
+  Description: MRI, BRAIN W/O THEN W/ CONTRAST  
+  Instructions: MRI, BRAIN W/O THEN W/ CONTRAST Medical Imaging of Northbrook MRI Pending  
+
+- MRA, NECK; W/O CONTRAST MATL(S) (plan)  
+  Status: Pending  
+  Order Date: 09/20/2007 14:33  
+  Description: MRA, NECK; W/O CONTRAST MATL(S)  
+  Instructions: MRA, NECK; W/O CONTRAST MATL(S) Medical Imaging of Northbrook MRI Pending  
+
+=== END OF VISIT NOTE ===

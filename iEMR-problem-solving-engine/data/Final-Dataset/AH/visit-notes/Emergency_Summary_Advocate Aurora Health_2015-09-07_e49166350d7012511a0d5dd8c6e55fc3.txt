@@ -1,0 +1,101 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 09/07/2015
+Encounter Type: Emergency
+Organization: HISTORICAL DATA MIGRATION
+Location: ADVOCATE CERNER CONVERSION
+
+=== PATIENT INFORMATION ===
+Name: Frank F Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-847-344-0849
+Email: frankrad@yahoo.com
+Address: 1240 woodfield lane, LIBERTYVILLE, IL 60048-1274
+
+=== SOCIAL HISTORY ===
+Sex at 10/03/2018; Sex assigned at birth at 08/28/1950; Related person: Theresa Kepic (Spouse, emergency contact) | phone: +1-847-899-4809; Tobacco smoking status NHIS : Tobacco smoking consumption unknown
+
+=== LABORATORY RESULTS ===
+EPITHELIAL CASTS: NOT APPLICABLE at 09/07/2015
+WBC CASTS: NOT APPLICABLE at 09/07/2015
+ALT/SGPT at 09/07/2015
+HYPH YEAST, URINE: NOT APPLICABLE at 09/07/2015
+YEAST: NOT APPLICABLE at 09/07/2015
+Amorphous Material: NOT APPLICABLE at 09/07/2015
+RBC: 1 to 3 at 09/07/2015
+NITRITE: NEGATIVE at 09/07/2015
+BUN/Creatinine Ratio at 09/07/2015
+Creatinine: 1.00mg/dL at 09/07/2015
+PROTEIN(URINE): NEGATIVE at 09/07/2015
+Trichomonas: NOT APPLICABLE at 09/07/2015
+LEUKOCYTE ESTERASE: NEGATIVE at 09/07/2015
+GFR Estimate, African American: >60 at 09/07/2015
+PTH CALCIUM: 8.1mg/dL at 09/07/2015
+WAXY CASTS: NOT APPLICABLE at 09/07/2015
+MCV: 86.9fL at 09/07/2015
+GRANULAR CASTS: NOT APPLICABLE at 09/07/2015
+UROBILINOGEN: 0.2mg/dL at 09/07/2015
+BLOOD:: SMALL at 09/07/2015
+BASO: 0% at 09/07/2015
+Potassium: 3.7mmol/L at 09/07/2015
+APPEARANCE: CLEAR at 09/07/2015
+MONO: 4% at 09/07/2015
+Carbon Dioxide: 26mmol/L at 09/07/2015
+Glucose: 92mg/dL at 09/07/2015
+SPECIMEN TYPE: URINE, CLEAN CATCH/MIDSTREAM at 09/07/2015
+EOSIN: 1% at 09/07/2015
+Sodium: 142mmol/L at 09/07/2015
+LYMPH: 37% at 09/07/2015
+WBC: 1 to 5 at 09/07/2015
+BUN: 11mg/dL at 09/07/2015
+Squamous EPI''S: NONE SEEN at 09/07/2015
+RDW-CV: 12.4% at 09/07/2015
+TOTAL BILIRUBIN: 0.6mg/dL at 09/07/2015
+Lab Interpretation: Abnormal at 09/07/2015
+KETONES: NEGATIVE at 09/07/2015
+Hyaline Casts: NONE SEEN at 09/07/2015
+Anion Gap: 16mmol/L at 09/07/2015
+COLOR:: STRAW at 09/07/2015
+GLUCOSE(URINE): NEGATIVE at 09/07/2015
+BILIRUBIN: NEGATIVE at 09/07/2015
+Neutrophil: 58% at 09/07/2015
+Hematocrit: 43.1% at 09/07/2015
+Chloride: 104mmol/L at 09/07/2015
+MCH: 31.0pg at 09/07/2015
+GFR Estimate, Non African American: >60 at 09/07/2015
+
+=== PROCEDURES ===
+CBC & Auto Differential(final) at 09/07/2015
+Comprehensive Metabolic Panel(final) at 09/07/2015
+Lipase Level(final) at 09/07/2015
+Urinalysis with Micro & Culture if Indicated(final) at 09/07/2015
+XR HISTORICAL PROCEDURE(final) at 09/07/2015
+
+=== PROVIDERS ===
+Name: Advocate (ADMG) Identity
+Date: 09/07/2015
+
+Name: Cameron Colvig MD
+Specialty: Emergency Medicine
+Address: 801 S MILWAUKEE AVE EMERGENCY DEPARTMENT LIBERTYVILLE IL 60048
+Phone: +1-847-990-5300
+Date: 09/07/2015
+
+Name: Lynne Hembd RN
+Specialty: Registered Nurse
+Date: 09/07/2015
+
+=== DOCUMENT TEXT (FULL) ===
+1. Nonobstructive bowel gas pattern with no free air.
+**** F I N A L ****
+Transcribed By: TP
+09/08/15 9:04 am
+Dictated By: COURY-MD, CHRISTOPHER A
+Electronically Reviewed and Approved By: COURY-MD, CHRISTOPHER A 09/08/15 9:05 am
+EXAM: XR ABDOMEN OBSTRUCTIVE SERIES
+CLINICAL INDICATION:, distension
+COMPARISON: No priors.
+FINDINGS: There is scattered gas in nondistended small and large bowel to the level of the rectum. No dilated loops or air-fluid levels. No free intraperitoneal air. Moderate stool in the cecum is noted, correlate for constipation. Clips are noted projecting over the left hemipelvis.
+
+=== END OF VISIT NOTE ===

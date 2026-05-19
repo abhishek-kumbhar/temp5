@@ -1,0 +1,40 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 09/23/2025
+Encounter Type: Orders Only
+Organization: Advocate Aurora Health
+Location: ADMC CND TRAN ORDERS
+
+=== PATIENT INFORMATION ===
+Name: Frank F Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-847-344-0849
+Email: frankrad@yahoo.com
+Address: 1240 woodfield lane, LIBERTYVILLE, IL 60048-1274
+
+=== MEDICAL HISTORY ===
+Lumbar radiculopathy [M54.16 ICD-10]
+
+=== SOCIAL HISTORY ===
+Related person: Theresa Kepic (Spouse, emergency contact) | phone: +1-847-899-4809; Sex assigned at birth at 08/28/1950; History of tobacco use : Current smoker; Tobacco smoking status NHIS : Ex-smoker at 04/22/2019; Sex at 10/03/2018; Tobacco use and exposure : Smokeless tobacco non-user at 04/22/2019
+
+=== ORDERS ===
+Patient referral (status: active)
+
+=== PROVIDERS ===
+Name: Advocate (ADMG) Identity
+Date: 09/23/2025
+
+Name: Lynne Hembd RN
+Specialty: Registered Nurse
+Date: 09/23/2025
+
+Name: Provider System
+Specialty: General Practice Physician
+Date: 09/23/2025
+
+Name: Shakia Hamilton
+Date: 09/23/2025
+
+=== END OF VISIT NOTE ===

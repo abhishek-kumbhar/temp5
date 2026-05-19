@@ -1,0 +1,67 @@
+=== VISIT INFORMATION ===
+Visit Date: 12/20/2004 11:36  
+Visit Code: 23023478  
+Visit Type: Phone Encounter  
+
+=== CHIEF COMPLAINT ===
+Upper Respiratory Infection
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 54-year-old male with an upper respiratory infection. The onset was on 12/16/2004. He was first seen for this condition on 12/16/2004 at 01:19 PM. The assessment at that time was an upper respiratory infection (working diagnosis). A bacterial upper respiratory infection was considered a reasonable cause of symptoms, and treatment with Biaxin was initiated. The patient denies any history of allergy to Biaxin. He was advised to call with progress in 2-3 days or immediately if symptoms worsened.
+
+=== PAST MEDICAL HISTORY ===
+- Cauterization of Hemorrhoids - 01/01/1962 - Hospitalized.
+
+=== SOCIAL HISTORY ===
+- Exercise: Jogs 2 miles/day five days per week since 2000.
+- Alcohol: Wine 2-3 glasses per week for 4 years.
+- Employment: CEO of Intelligent Medical Objects since 1994.
+- Married with children: Daughter (Ivana) is 21 and son (Andre) is 18. Ivana is top of her class in computer science at UCSF. Son is going to Dominican University next year, also to study computer science. Wife (Theresa) is a gynecologist.
+- Tobacco: Used to smoke tobacco occasionally in the 1970s.
+
+=== FAMILY HISTORY ===
+- Brother (Brad): Alive, healthy.
+- Brother (Frydown): Alive, healthy, peptic ulcer disease.
+- Brother (Shon): Alive, healthy.
+- Father (Mahmood): Deceased, cause of death CVA. Had ulcer in intestines, HTN with low pulse, colonic fistulas.
+- Mother (Telat): Alive, healthy, memory problems likely related to head trauma.
+- Sister (Faridh): Alive, healthy.
+
+=== ASSESSMENT AND PLAN ===
+
+UPPER RESPIRATORY INFECTION (Working Diagnosis)
+- Onset Date: 12/16/2004 13:19
+- Current Status: Working Diagnosis
+- Assessment: Upper respiratory infection with conjunctivitis. Gentamicin drops added. Patient had responded to Biaxin but stopped it; advised to resume.
+- Clinical Notes: Now has conjunctivitis, so gentamicin drops were added. Had responded to Biaxin, then stopped it; advised to resume.
+- Historical Context: Onset on 12/16/2004. First seen on 12/16/2004 at 01:19 PM. Last seen on 12/16/2004 at 01:19 PM. Assessment at that time was upper respiratory infection (working diagnosis). A bacterial infection was considered likely. Treatment with Biaxin was initiated. Patient denies allergy to Biaxin. Advised to call with progress in 2-3 days or immediately if worsening.
+- Plan: Medications include Advair Diskus, Hycodan, Garamycin, and Biaxin. A chest X-ray PA & LAT is pending.
+
+=== ACTIVE MEDICATIONS ===
+- ADVAIR DISKUS  
+  Prescription: 1 Inhalation BID. May not Substitute. Reason: Upper Respiratory Infection.  
+  Start Date: 12/20/2004 12:17
+
+- HYCODAN  
+  Prescription: 1 Teaspoon Liquid PO QID PRN cough. May not Substitute. Quantity: #240 cc Ref. Quantity: #240 cc. Reason: Upper Respiratory Infection.  
+  Start Date: 12/20/2004 12:17
+
+- GARAMYCIN  
+  Prescription: 0.3 % 1 drop SOLN, OPH OPHTH QID. May not Substitute. Reason: Upper Respiratory Infection.  
+  Start Date: 12/20/2004 12:17
+
+- BIAXIN  
+  Prescription: 500 mg Tab PO BID. Comment: x 1 week. May not Substitute. Quantity: #14. Reason: Upper Respiratory Infection.  
+  Start Date: 12/20/2004 12:18
+
+=== ORDERS AND PLANS ===
+- CHEST X-RAY PA & LAT (Tests)  
+  Status: Pending  
+  Order Date: 12/20/2004 12:17  
+  Description: Please schedule a CHEST X-RAY PA & LAT. The reason for this test is Upper Respiratory Infection.  
+  Instructions: CHEST X-RAY PA & LAT ENH Radiology Pending
+
+=== ADDITIONAL CLINICAL NOTES ===
+- The patient was advised to call with progress in 2-3 days or immediately if symptoms worsen.
+
+=== END OF VISIT NOTE ===

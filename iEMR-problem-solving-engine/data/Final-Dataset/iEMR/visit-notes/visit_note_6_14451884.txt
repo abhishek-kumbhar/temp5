@@ -1,0 +1,63 @@
+=== VISIT INFORMATION ===
+Visit Date: 03/17/2003 12:41  
+Visit Code: 14451884  
+Visit Type: Office Visit  
+
+=== CHIEF COMPLAINT ===
+Back pain
+
+=== HISTORY OF PRESENT ILLNESS ===
+BACK PAIN:  
+Onset on 03/02/2001.  
+Last Office Visit on 03/02/2001.  
+Assessment: BACK PAIN (Working Diagnosis).  
+Note: On exam no findings. With trace urine blood and symptoms, this is most likely a stone. Will strain urine, get IVP vs fast CT. Give Tylenol #3 and strain urine. Stop the heavy calcium, check blood. For one stone, would not recommend 24 hr urines.
+
+=== REVIEW OF SYSTEMS ===
+GEN: 5 lb. weight gain over last 1 1/2 months, no fever or night sweats  
+HEENT: no headache, diplopia, earache, trouble swallowing  
+CHEST: no cough  
+COR: No chest pain, pleurisy, DOE, PND, SOB, occasional fast heartbeat at night (wakes up and thinks something is going on --- maybe stress)  
+ABD: no pain, change in bowel habits, blood in stool, constipation, diarrhea  
+GU: no hematuria, nocturia, difficulty with stream, difficulty emptying  
+SKIN: no rash, easy bruising, + mole on back of neck and skin lesion on arm  
+EXT: no swelling, claudication  
+M-S: no arthritis, joint swelling, back pain, gout, +right knee pain after jogging 2-3 miles  
+
+=== PHYSICAL EXAMINATION ===
+BP: 110/75 (Sitting Left Arm Medium Cuff)  
+HR: 65 (Regular)  
+Wt: 173 (Clothed Without Shoes)  
+T: 97.6 (taken on 03/17/2003 13:21)  
+
+General - Appears well, NAD  
+Skin - No rash, no suspicious moles, does not appear pale  
+HEENT - Fundi normal, TM's clear, Throat normal  
+Neck - No thyromegaly, no Bruits  
+Chest - Clear to A & P  
+Heart: S1, S2 normal. Rhythm Regular. No murmurs  
+Abdomen - Nontender, no masses, no palpable aneurysm, No hepatosplenomegaly  
+GU: Prostate without mass, normal in size, Rectum without mass, Guiac - negative  
+Extremities: Pulses 2 plus, no edema.  
+
+=== ASSESSMENT AND PLAN ===
+
+BACK PAIN (Working Diagnosis)  
+- Onset Date: 03/02/2001 13:20  
+- Current Status: Much improved.  
+- Assessment: BACK PAIN (Working Diagnosis), much improved.  
+- Historical Context: Onset on 03/02/2001. Last Office Visit on 03/02/2001. Assessment: BACK PAIN (Working Diagnosis). Note: On exam no findings. With trace urine blood and symptoms, this is most likely a stone. Will strain urine, get IVP vs fast CT. Give Tylenol #3 and strain urine. Stop the heavy calcium, check blood. For one stone, would not recommend 24 hr urines.
+
+PREVENTIVE CARE (Working Diagnosis)  
+- Onset Date: 03/17/2003 00:00  
+- Current Status: Working Diagnosis.  
+- Assessment: PREVENTIVE CARE (Working Diagnosis).  
+- Clinical Notes: Will schedule colonoscopy and get PSA today as well as CMP, Lipid Profile, UA, CBC, and Thyroid test.
+
+CAUTERIZATION OF HEMORRHOIDS (PMH)  
+- Onset Date: 01/01/1962 13:00  
+
+=== ADDITIONAL CLINICAL NOTES ===
+The patient is a 52-year-old male.  
+
+=== END OF VISIT NOTE ===

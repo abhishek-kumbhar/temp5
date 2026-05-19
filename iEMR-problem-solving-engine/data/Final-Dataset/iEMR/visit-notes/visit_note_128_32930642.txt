@@ -1,0 +1,49 @@
+=== VISIT INFORMATION ===
+Visit Date: 06/09/2024 11:23  
+Visit Code: 32930642  
+Visit Type: Transcription  
+
+=== CHIEF COMPLAINT ===
+Biochemical recurrence/subsequent treatment  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 73-year-old male with a history of elevated PSA.  
+
+=== PAST MEDICAL HISTORY ===
+Allergies:  
+- CRESTOR - Developed myalgias.  
+- PRAVACHOL - Developed myalgias.  
+
+=== ACTIVE MEDICATIONS ===
+- VITAMIN D3 1000 int. units  
+  Prescription: 3 TABLET PO QD  
+
+=== ORDERS AND PLANS ===
+- PET SCAN (Complete)  
+  Status: Complete  
+  Order Date: 06/09/2024 11:24  
+  Description: PET SCAN  
+  Results/Findings:  
+  Exam Status: Final  
+  PSMA PET/CT (Vertex to thighs): 5/20/2024 9:20 AM  
+  REASON FOR THE STUDY: Biochemical recurrence/subsequent treatment  
+  CLINICAL HISTORY: 73 years old with elevated PSA.  
+  RADIOPHARMACEUTICAL: This study was performed using the indicated radiopharmaceutical, which targets the prostate specific membrane antigen (PSMA) protein found on most prostate cancers.  
+  CONTRAST MEDIA AND RADIOPHARMACEUTICALS: 10.5 mCi 18F-DCFPyL.  
+  TECHNIQUE: Following intravenous administration of the indicated radiopharmaceutical, a low dose, non-contrast, nondiagnostic CT was acquired from the head to the thighs. This was followed by an emission PET scan acquired from vertex to thighs which started minutes after PSMA Injection. PET images were corrected for attenuation using the CT transmission data. Acquired and fused PET/CT images were reviewed alongside the PET images.  
+  RADIATION DOSE INDICATORS: Exposure Events: 3, CTDlvol Min: 0.1 mGy, CTDlvol Max: 2.9 mGy, OLP: 316.4 mGy.cm.  
+  FINDINGS:  
+  - Prostate bed: There are a few punctate foci of radiotracer uptake in the prostate gland, visualized on PET image 36, 39, and 41, with one focus in the left seminal vesicle.  
+  - Regional lymph nodes: No evidence of pelvic lymphadenopathy.  
+  - ml-N-stage: NO  
+  - Distant sites of disease:  
+    - Extrapelvic nodes: No evidence of extra-pelvic lymphadenopathy.  
+    - Bones: No evidence of osseous metastases.  
+    - Soft tissue metastases: No evidence of soft tissue metastases.  
+  - mi-M-stage: MO  
+  Adjudicated on 06/09/2024 by Kim Meyers.  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Test History: REVIEWED  
+
+=== END OF VISIT NOTE ===

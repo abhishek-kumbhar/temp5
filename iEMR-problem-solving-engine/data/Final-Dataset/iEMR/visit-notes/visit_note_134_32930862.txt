@@ -1,0 +1,31 @@
+=== VISIT INFORMATION ===
+Visit Date: 11/04/2024 21:51  
+Visit Code: 32930862  
+Visit Type: Visit Addendum  
+
+=== CHIEF COMPLAINT ===
+TEST, Under Evaluation  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 74-year-old male.  
+
+=== ASSESSMENT AND PLAN ===
+
+TEST (Working Diagnosis)  
+- Onset Date: 11/04/2024 21:52  
+- Current Status: TEST (Working Diagnosis), Under Evaluation.  
+- Assessment: TEST (Working Diagnosis), Under Evaluation.  
+- Clinical Notes: trying to see if new problem saved as every time I close I get this Multi Parameter Error.  
+
+=== ACTIVE MEDICATIONS ===
+- VITAMIN D3 1000 int. units  
+  Prescription: 3 TABLET PO QD  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies:  
+CRESTOR - Developed myalgias.  
+PRAVACHOL - Developed myalgias.  
+
+Test History: REVIEWED  
+
+=== END OF VISIT NOTE ===

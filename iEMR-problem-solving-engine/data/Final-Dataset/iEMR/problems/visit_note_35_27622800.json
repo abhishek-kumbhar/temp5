@@ -1,0 +1,18 @@
+{
+  "filename": "visit_note_35_27622800.txt",
+  "visitDate": "04-09-2009",
+  "problems": [
+    {
+      "problemName": "Upper respiratory infection",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Working diagnosis of upper respiratory infection with yellow discharge, Zpack prescribed.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "27622800",
+        "sourceDate": "2009-04-09",
+        "sourceSnippet": "UPPER RESPIRATORY INFECTION #2 (Working Diagnosis), Under Evaluation. Clinical Notes: will give Zpack for what sounds like sinus, yellow discharge."
+      }
+    }
+  ]
+}

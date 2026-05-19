@@ -1,0 +1,148 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 04/22/2019
+Encounter Type: Walk In
+Organization: Advocate Aurora Health
+Location: Advocate Medical Group Libertyville 825 S Milwaukee
+Location Type: Urgent Care
+Reason for Visit: Rash
+
+=== PATIENT INFORMATION ===
+Name: Frank F Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-847-344-0849
+Email: frankrad@yahoo.com
+Address: 1240 woodfield lane, LIBERTYVILLE, IL 60048-1274
+
+=== CHIEF COMPLAINT / REASON FOR VISIT ===
+Patient presents with a red itchy rash on the medial aspect of the right ankle for 7 days, spreading to the foot. The rash worsened with hydrocortisone cream.
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is here with a 7-day onset of a red, flat patchy rash on the right medial side of the leg, about two inches above the right ankle. No fever or chills. The rash resembles a previous fungal infection of the right foot, and the site of the original fungus appears red again. The rash is characterized by redness and itchiness, with no exposure to any known irritants. Pertinent negatives include no anorexia, congestion, cough, diarrhea, eye pain, facial edema, fatigue, fever, joint pain, nail changes, rhinorrhea, shortness of breath, or vomiting. Past treatments include topical steroids, which provided no relief.
+
+=== REVIEW OF SYSTEMS ===
+Constitutional: Negative for fatigue and fever.
+HENT: Negative for congestion and rhinorrhea.
+Eyes: Negative for pain.
+Respiratory: Negative for cough and shortness of breath.
+Gastrointestinal: Negative for anorexia, diarrhea, and vomiting.
+Genitourinary: Negative.
+Musculoskeletal: Negative for joint pain.
+Skin: Positive for rash. Negative for nail changes.
+Neurological: Negative.
+Hematological: Negative.
+Psychiatric/Behavioral: Negative.
+
+=== PHYSICAL EXAMINATION ===
+Constitutional: Oriented to person, place, and time. Appears well-developed and well-nourished.
+Cardiovascular: Normal rate, regular rhythm, and normal heart sounds.
+Pulmonary/Chest: Normal effort and breath sounds.
+Neurological: Alert and oriented to person, place, and time.
+Skin: Warm.
+Psychiatric: Normal mood and affect. Normal behavior, judgment, and thought content.
+
+=== VITAL SIGNS ===
+SBP: 113 mm[Hg] at 04/22/2019
+DBP: 69 mm[Hg] at 04/22/2019
+HR: 56 /min at 04/22/2019
+Temp.: 36.44 Cel at 04/22/2019
+RR: 16 /min at 04/22/2019
+Weight: 79.8 kg at 04/22/2019
+Sp02: 98% at 04/22/2019
+
+=== MEDICAL HISTORY ===
+Tinea corporis [B35.4 ICD-10]
+
+=== SOCIAL HISTORY ===
+Related person: Theresa Kepic (Spouse, emergency contact) | phone: +1-847-899-4809
+Tobacco smoking status NHIS: Ex-smoker at 04/22/2019
+Tobacco use and exposure: Smokeless tobacco non-user at 04/22/2019
+History of tobacco use: Current smoker
+Sex assigned at birth at 08/28/1950
+Sex at 10/03/2018
+
+=== ASSESSMENT AND PLAN ===
+Diagnoses: Tinea corporis
+Orders: Miconazole (MITRAZOLE) 2% cream; Apply topically 2 times daily.
+Return if symptoms worsen or fail to improve. The plan was discussed verbally and key components were summarized in the discharge instructions and printed on the AVS. All questions were answered. Additional testing may be necessary, and outpatient evaluation is frequently required to ensure complete care. If any new or uncontrolled symptoms occur, or if there are any other concerns, they are advised to seek medical evaluation immediately.
+
+=== PROVIDERS ===
+Name: Admg Icc RN
+Specialty: Registered Nurse
+Date: 04/22/2019
+
+Name: Advocate (ADMG) Identity
+Date: 04/22/2019
+
+Name: Ann Herzmann APNP
+Specialty: Nurse Practitioner
+Address: 910 N RAND RD LAKE ZURICH IL 60047-3201
+Phone: +1-800-323-8622
+Date: 04/22/2019
+
+Name: Lynne Hembd RN
+Specialty: Registered Nurse
+Date: 04/22/2019
+
+=== DOCUMENT TEXT (FULL) ===
+Chief Complaint
+Patient presents with
+• Rash
+Red itchy rash medial aspect right ankle x 7 days. Spreading to foot. Washed with betadine and used cortisone cream. Cream helped the itching but made it worse
+
+Pt is here with 7 days onset of red, flat patchy rash on the R medial side of the leg about two inches above the right ankle. No fever, no chills. Tried hydrocortisone cream which made the rash worse. Has had a fungal infection of the R foot in the past, this resembles that and he feels the site of the original fungus is starting to look red again as well.
+
+Rash
+This is a new problem. The current episode started in the past 7 days. The problem has been gradually worsening since onset. The affected locations include the right lower leg. The rash is characterized by redness and itchiness. He was exposed to nothing. Pertinent negatives include no anorexia, congestion, cough, diarrhea, eye pain, facial edema, fatigue, fever, joint pain, nail changes, rhinorrhea, shortness of breath or vomiting. Past treatments include topical steroids. The treatment provided no relief.
+
+Review of Systems
+Constitutional: Negative. Negative for fatigue and fever.
+HENT: Negative for congestion and rhinorrhea.
+Eyes: Negative for pain.
+Respiratory: Negative. Negative for cough and shortness of breath.
+Gastrointestinal: Negative for anorexia, diarrhea and vomiting.
+Genitourinary: Negative.
+Musculoskeletal: Negative. Negative for joint pain.
+Skin: Positive for rash. Negative for nail changes.
+Neurological: Negative.
+Hematological: Negative.
+Psychiatric/Behavioral: Negative.
+
+Vitals:
+04/22/19 0840
+BP: 113/69
+Pulse: 56
+Resp: 16
+Temp: 97.6 °F (36.4 °C)
+TempSrc: Oral
+SpO2: 98%
+Weight: 79.8 kg (175 lb 14.8 oz)
+
+Physical Exam
+Constitutional: He is oriented to person, place, and time. He appears well-developed and well-nourished.
+Cardiovascular: Normal rate, regular rhythm and normal heart sounds.
+Pulmonary/Chest: Effort normal and breath sounds normal.
+Neurological: He is alert and oriented to person, place, and time.
+Skin: Skin is warm.
+Psychiatric: He has a normal mood and affect. His behavior is normal. Judgment and thought content normal.
+Nursing note and vitals reviewed.
+
+No results found for this visit on 04/22/19.
+
+Frank was seen today for rash.
+
+Diagnoses and all orders for this visit:
+
+Tinea corporis
+
+Other orders
+- miconazole (MITRAZOLE) 2 % cream; Apply topically 2 times daily.
+
+Return if symptoms worsen or fail to improve.
+
+The plan was discussed verbally and key components were summarized in the discharge instructions and printed on the AVS. All questions were answered. In discussing management and follow-up, they are advised that the plan is based only on information available at the time of this evaluation. Additional testing may be necessary, and outpatient evaluation is frequently required to ensure complete care. At the same time, there is always potential for symptoms to recur or worsen, or for additional signs or symptoms to develop that could substantially affect the treatment plan. If any new or uncontrolled symptoms occur, or if there are any other concerns, they are advised to seek medical evaluation immediately.
+
+Electronically signed by Herzmann, Ann M, CNP at 04/22/2019 9:04 AM CDT
+
+=== END OF VISIT NOTE ===

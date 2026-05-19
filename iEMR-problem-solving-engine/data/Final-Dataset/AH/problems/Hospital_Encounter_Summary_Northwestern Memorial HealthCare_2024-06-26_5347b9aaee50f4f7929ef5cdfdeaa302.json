@@ -1,0 +1,66 @@
+{
+  "filename": "Hospital_Encounter_Summary_Northwestern Memorial HealthCare_2024-06-26_5347b9aaee50f4f7929ef5cdfdeaa302.txt",
+  "visitDate": "06-26-2024",
+  "problems": [
+    {
+      "problemName": "PI-RADS 4 lesion left peripheral zone",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Impression: Index PI-RADS 4 lesion left peripheral zone. Clinically significant cancer is likely to be present.",
+      "reasoningSource": {
+        "sourceType": "imagingReport",
+        "sourceId": "",
+        "sourceDate": "2024-06-27",
+        "sourceSnippet": "Impression: Index PI-RADS 4 lesion left peripheral zone. Smaller PI-RADS 4 lesion right peripheral zone upgraded due to dynamic contrast enhancement."
+      }
+    },
+    {
+      "problemName": "PI-RADS 4 lesion right peripheral zone",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Impression: Smaller PI-RADS 4 lesion right peripheral zone upgraded due to dynamic contrast enhancement.",
+      "reasoningSource": {
+        "sourceType": "imagingReport",
+        "sourceId": "",
+        "sourceDate": "2024-06-27",
+        "sourceSnippet": "Impression: Index PI-RADS 4 lesion left peripheral zone. Smaller PI-RADS 4 lesion right peripheral zone upgraded due to dynamic contrast enhancement."
+      }
+    },
+    {
+      "problemName": "PI-RADS 3 lesion left transition zone",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Impression: Additional PI-RADS 3 lesion left transition zone. The presence of clinically significant cancer is equivocal.",
+      "reasoningSource": {
+        "sourceType": "imagingReport",
+        "sourceId": "",
+        "sourceDate": "2024-06-27",
+        "sourceSnippet": "Lesion #3: Location: Left mid anterior transition zone near the junction with the base. Size: 1.9 x 1.2 cm. PI-RADS Category: PI-RADS 3 (the presence of clinically significant cancer is equivocal)"
+      }
+    },
+    {
+      "problemName": "Nodular prostate without urinary obstruction",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "History of nodular prostate without urinary obstruction. MRI findings consistent with BPH.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2024-06-26",
+        "sourceSnippet": "The patient has a history of nodular prostate without urinary obstruction. The transition zone has encapsulated nodules consistent with BPH."
+      }
+    },
+    {
+      "problemName": "Elevated prostate specific antigen (PSA)",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Elevated PSA noted in medical history, correlating with PI-RADS findings.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2024-06-26",
+        "sourceSnippet": "Elevated prostate specific antigen (PSA) [R97.20 ICD-10]"
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+=== VISIT INFORMATION ===
+Visit Date: 11/24/2013 18:03  
+Visit Code: 30958090  
+Visit Type: Phone Encounter  
+
+=== CHIEF COMPLAINT ===
+Follow-up for CAD management  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 63-year-old male with a history of CAD. The onset of CAD was on 12/11/2012. The patient was first seen for CAD on 12/11/2012. A comprehensive metabolic panel on 03/27/2013 was normal. A fast coronary CT on 11/24/2012 showed a total calcium score of 8, indicating minimal plaque burden and low CVD risk. Lipid panels have shown varying cholesterol levels, with the most recent on 11/23/2013 being at goal with cholesterol at 203, HDL at 39, and LDL at 99. The patient has had trouble with statins but is tolerating 5 mg of Crestor daily.  
+
+=== ASSESSMENT AND PLAN ===
+
+CAD (Working Diagnosis)  
+- Onset Date: 12/11/2012 14:46  
+- Current Status: Close to Goal  
+- Assessment: CAD (Working Diagnosis), Close to Goal. He has not been on Zetia for some time. Tolerating 5 mg of Crestor daily. After PSA behind us, will look into 10 mg a day.  
+- Historical Context: Onset on 12/11/2012. First seen by me for CAD on 12/11/2012 02:45 PM. Last seen by me for CAD on 11/24/2013 03:34 PM. Assessment at that time was CAD (Working Diagnosis), Close to Goal. LDL -99. Had low amount of plaque on Fast CT and trouble with statins. Perhaps can go up to 10 qod Crestor in time.  
+
+=== ACTIVE MEDICATIONS ===
+- CRESTOR  
+  Prescription: CRESTOR 5 MG 1 TAB ORAL QD (Refill). May substitute. This drug is also known as ROSUVASTATIN. Quantity: #30 Ref. Quantity: #30 PRN x1 Year.  
+  Start Date: 03/27/2013  
+
+=== DISCONTINUED MEDICATIONS ===
+- ZETIA  
+  Prescription: ZETIA 10 MG 1 TABLET PO QD (Discontinue). May substitute. This drug is also known as EZETIMIBE. Quantity: #30 Ref. Quantity: #30 PRN x1 Year.  
+  Start Date: 10/30/2012  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies: PRAVACHOL - Developed myalgias.  
+
+=== END OF VISIT NOTE ===

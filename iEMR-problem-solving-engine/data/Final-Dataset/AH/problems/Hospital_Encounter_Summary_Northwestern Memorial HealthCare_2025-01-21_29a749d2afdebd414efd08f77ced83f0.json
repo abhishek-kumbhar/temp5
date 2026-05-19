@@ -1,0 +1,30 @@
+{
+  "filename": "Hospital_Encounter_Summary_Northwestern Memorial HealthCare_2025-01-21_29a749d2afdebd414efd08f77ced83f0.txt",
+  "visitDate": "01-21-2025",
+  "problems": [
+    {
+      "problemName": "Mild mesenteric panniculitis",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Impression: Mild mesenteric panniculitis, otherwise no acute intra-abdominal pathology. Suggests mesenteric panniculitis based on CT findings.",
+      "reasoningSource": {
+        "sourceType": "imagingReport",
+        "sourceId": "",
+        "sourceDate": "2025-01-20",
+        "sourceSnippet": "IMPRESSION:\n1. Mild mesenteric panniculitis, otherwise no acute intra-abdominal pathology."
+      }
+    },
+    {
+      "problemName": "Subcentimeter left renal lesion",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Impression: A subcentimeter left renal lesion is probably benign Bosniak II lesion. Considered probably benign based on CT imaging.",
+      "reasoningSource": {
+        "sourceType": "imagingReport",
+        "sourceId": "",
+        "sourceDate": "2025-01-20",
+        "sourceSnippet": "IMPRESSION:\n2. A subcentimeter left renal lesion is probably benign Bosniak II lesion."
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "filename": "visit_note_149_32931794.txt",
+  "visitDate": "10-10-2025",
+  "problems": [
+    {
+      "problemName": "Lumbar Radiculopathy",
+      "severity": "Yellow",
+      "status": "Improving",
+      "reasoning": "The patient is doing well on medication, with buttocks and groin pain now gone. However, there is some recurrence of pain, not as bad as before. May need to adjust medication dosage.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931794",
+        "sourceDate": "2025-10-10",
+        "sourceSnippet": "Assessment: LUMBAR RADICULOPATHY (Working Diagnosis), Doing Well on Medication. Note: Spoke again to him later in the day and his buttocks pain and groin pain are now gone."
+      }
+    }
+  ]
+}

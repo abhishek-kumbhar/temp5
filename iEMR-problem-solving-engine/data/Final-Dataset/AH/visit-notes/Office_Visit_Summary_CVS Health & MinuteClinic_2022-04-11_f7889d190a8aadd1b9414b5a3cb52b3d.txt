@@ -1,0 +1,69 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 04/11/2022
+Encounter Type: Office Visit
+Organization: MC POCT 678
+Location: BUFFALO GROVE - 20 E DUNDEE RD POCT Covid - 19 Testing Site
+Location Type: COVID-19 Testing
+Reason for Visit: Poc Onsite Covid19 Testing
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-630-347-5653
+Email: frankrad@gmail.com
+Address: 1310 Saint William Dr, Libertyville, IL 60048
+
+=== CHIEF COMPLAINT / REASON FOR VISIT ===
+Poc Onsite Covid19 Testing
+
+=== VITAL SIGNS ===
+SBP: 102 mm[Hg] at 04/11/2022
+DBP: 70 mm[Hg] at 04/11/2022
+HR: 76 /min at 04/11/2022
+Temp.: 36.83 Cel at 04/11/2022
+RR: 18 /min at 04/11/2022
+Height: 172.7 cm at 04/11/2022
+Weight: 77.111 kg at 04/11/2022
+BMI: 25.85 kg/m2 at 04/11/2022
+Sp02: 98 % at 04/11/2022
+
+=== MEDICAL HISTORY ===
+Contact with and (suspected) exposure to covid-19 [Z20.822 ICD-10]
+Encounter for observation for suspected exposure to other biological agents ruled out [Z03.818 ICD-10]
+
+=== SOCIAL HISTORY ===
+Sex assigned at birth at 08/28/1950; Tobacco smoking status NHIS : Tobacco smoking consumption unknown
+
+=== LABORATORY RESULTS ===
+Lab Interpretation: Normal at 04/11/2022
+Test Brand Name_Covid-19: Lumiradx Sars-Cov-2 AG Test at 04/11/2022
+LumiraDX SARS-COV-2 Rapid Result Antigen Test: Negative at 04/11/2022
+INTERNAL CONTROLS VALID: Yes--Test working appropriately at 04/11/2022
+
+=== PROCEDURES ===
+LumiraDX SARS-COV-2 Rapid Result Antigen Test(final) at 04/11/2022
+
+=== PROVIDERS ===
+Name: Il2788poct Grove
+Specialty: 20 E DUNDEE RD BUFFALO GROVE IL 60089
+Date: 04/11/2022
+
+Name: Monica Sokol RN
+Specialty: MinuteClinic
+Address: 20 E DUNDEE RD BUFFALO GROVE IL 60089
+Phone: +1-866-389-2727
+Date: 04/11/2022
+
+Name: Swapna Babu NP
+Specialty: Family Medicine
+Address: 20 E DUNDEE RD BUFFALO GROVE IL 60089-4384
+Phone: +1-866-389-2727
+Date: 04/11/2022
+
+=== DOCUMENT TEXT (FULL) ===
+State Department of Health notified of results per regulations
+Electronically signed by Monica Sokol at 04/11/2022 2:25 PM EDT
+
+=== END OF VISIT NOTE ===

@@ -1,0 +1,132 @@
+=== VISIT INFORMATION ===
+Visit Date: 11/22/2011 13:45  
+Visit Code: 29451775  
+Visit Type: Laboratory Order  
+
+=== CHIEF COMPLAINT ===
+Hematuria  
+
+=== HISTORY OF PRESENT ILLNESS ===
+Current Visit History for HEMATURIA:  
+Onset on 08/14/2011.  
+
+Current Visit History for PREVENTIVE CARE:  
+Onset on 03/17/2003.  
+
+=== ASSESSMENT AND PLAN ===
+
+HEMATURIA (Working Diagnosis)
+- Onset Date: 08/14/2011 15:04
+- Current Status: HEMATURIA (Working Diagnosis).
+- Assessment: HEMATURIA (Working Diagnosis).
+- Historical Context: Onset on 08/14/2011.  
+  First seen by me for HEMATURIA on 08/14/2011 03:03 PM.  
+  Last seen by me for HEMATURIA on 08/23/2011 11:36 AM.  
+  ASSESSMENT at that time was:  
+  HEMATURIA (Working Diagnosis), Under Evaluation.  
+  Note: CT neg. Will check the patient's labs.
+- Plan:  
+  - URINALYSIS  
+  - Urine Cytology  
+
+PREVENTIVE CARE (Working Diagnosis)
+- Onset Date: 03/17/2003 00:00
+- Current Status: PREVENTIVE CARE (Working Diagnosis).
+- Assessment: PREVENTIVE CARE (Working Diagnosis).
+- Historical Context: Onset on 03/17/2003.  
+  First seen by me for PREVENTIVE CARE on 03/17/2003 12:41 PM.  
+  Problem details:  
+  Tests:  
+    CBC 08/03/2011 NORMAL  
+    CBC 01/21/2011 NORMAL  
+    CBC with diff 09/26/2007 NORMAL  
+    LIPID PANEL 09/26/2007 HIGH Cholesterol, Total: 229 mg/dL, Triglycerides: 327 mg/dL, HDL Cholesterol: 31 mg/dL, LDL Cholesterol Calc: 133 mg/dL  
+    PSA 02/14/2005 NORMAL 1.8  
+    PSA 08/03/2011 NORMAL 3  
+    PSA 01/21/2011 NORMAL 3  
+    PSA 09/26/2007 NORMAL 1.7  
+    T4 09/26/2007 NORMAL 6.4  
+    TSH 09/26/2007 NORMAL 2.33  
+    URINALYSIS 09/26/2007 NORMAL  
+    Vitamin D, 25-Hydroxy 01/21/2011 LOW 11.2 ng/mL  
+  Last seen by me for PREVENTIVE CARE on 08/14/2011 03:03 PM.  
+  ASSESSMENT at that time was:  
+  PREVENTIVE CARE (Working Diagnosis).
+- Plan:  
+  - CBC (Pending)  
+  - CMP (Pending)  
+  - Lipid Panel (Pending)  
+  - UA (Pending)  
+  - Vitamin D, 25-Hydroxy (Pending)  
+  - T4 (Pending)  
+  - PSA (Pending)  
+  - Glycohemoglobin (GHb), Total  
+
+=== ORDERS AND PLANS ===
+
+- URINALYSIS (Tests)
+  Status: 
+  Order Date: 08/23/2011 11:36
+  Description: URINALYSIS
+  Instructions: URINALYSIS Pending
+  Results/Findings: NORMAL 
+
+- Urine Cytology (plan)
+  Status: 
+  Order Date: 08/23/2011 11:36
+  Description: Urine Cytology
+  Instructions: Urine Cytology Pending
+  Results/Findings: NEGATIVE 
+
+- CBC (plan)
+  Status: Pending
+  Order Date: 11/22/2011 13:45
+  Description: CBC
+  Instructions: CBC Pending
+
+- CMP (plan)
+  Status: Pending
+  Order Date: 11/22/2011 13:45
+  Description: CMP
+  Instructions: CMP Pending
+
+- Lipid Panel (plan)
+  Status: Pending
+  Order Date: 11/22/2011 13:45
+  Description: Lipid Panel
+  Instructions: Lipid Panel Pending
+
+- UA (plan)
+  Status: Pending
+  Order Date: 11/22/2011 13:45
+  Description: UA
+  Instructions: UA Pending
+
+- Vitamin D, 25-Hydroxy (plan)
+  Status: Pending
+  Order Date: 11/22/2011 13:45
+  Description: Vitamin D, 25-Hydroxy
+  Instructions: Vitamin D, 25-Hydroxy Pending
+
+- T4 (plan)
+  Status: Pending
+  Order Date: 11/22/2011 13:45
+  Description: T4
+  Instructions: T4 Pending
+
+- PSA (plan)
+  Status: Pending
+  Order Date: 11/22/2011 13:45
+  Description: PSA
+  Instructions: PSA Pending
+
+- Glycohemoglobin (GHb),Total (plan)
+  Status: Pending
+  Order Date: 11/22/2011 13:46
+  Description: Glycohemoglobin (GHb),Total
+  Instructions: Glycohemoglobin (GHb),Total Pending
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies: No known allergies  
+
+=== END OF VISIT NOTE ===

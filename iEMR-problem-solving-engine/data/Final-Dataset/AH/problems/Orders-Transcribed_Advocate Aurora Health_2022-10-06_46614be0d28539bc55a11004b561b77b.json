@@ -1,0 +1,30 @@
+{
+  "filename": "Orders-Transcribed_Advocate Aurora Health_2022-10-06_46614be0d28539bc55a11004b561b77b.txt",
+  "visitDate": "10-06-2022",
+  "problems": [
+    {
+      "problemName": "Bradycardia with PVCs",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient presents with bradycardia and PVCs, which are being evaluated with multiple cardiac tests.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2022-10-06",
+        "sourceSnippet": "Bradycardia with PVC's and fatigue drainage, persistent left sinus pain."
+      }
+    },
+    {
+      "problemName": "Persistent left sinus pain",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Persistent left sinus pain noted as a reason for visit, indicating ongoing evaluation.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2022-10-06",
+        "sourceSnippet": "Bradycardia with PVC's and fatigue drainage, persistent left sinus pain."
+      }
+    }
+  ]
+}

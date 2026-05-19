@@ -1,0 +1,59 @@
+=== VISIT INFORMATION ===
+Visit Date: 12/23/2019 14:59  
+Visit Code: 32928334  
+Visit Type: Office Visit  
+
+=== CHIEF COMPLAINT ===
+Preventive care and elevated PSA  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 72-year-old male with a history of elevated PSA. He reports a mild urinary stream abnormality but no incomplete voiding, hematuria, or urgency. He had a prostate biopsy done in 2014 that was negative. He also reports a history of a condyloma removed from his urethra in 1970 and now has a widened urethra. The patient suspects a small Peyronie's plaque due to some leftward deviation during erections.  
+
+=== REVIEW OF SYSTEMS ===
+CONSTITUTIONAL: Negative for chills, fatigue, fever, and weight change.  
+CARDIOVASCULAR: Negative for chest pain, palpitations, tachycardia, orthopnea, and edema.  
+RESPIRATORY: Negative for cough, dyspnea, and hemoptysis.  
+GASTROINTESTINAL: Negative for abdominal pain, heartburn, constipation, diarrhea, and stool changes.  
+GENITOURINARY: Positive for change in urine stream. Negative for dysuria, lesions on external genitalia, hematuria, high-risk sexual behavior, unprotected intercourse, history of recurrent UTIs, impotence, nocturia, polyuria, or urinary incontinence.  
+MUSCULOSKELETAL: Negative for arthralgias, back pain, and myalgias.  
+INTEGUMENTARY: Negative  
+NEUROLOGICAL: Negative  
+HEMATOLOGIC/LYMPHATIC: Negative  
+
+=== PHYSICAL EXAMINATION ===
+GENERAL: Well developed and nourished; appropriately groomed; in no apparent distress.  
+RESPIRATORY: Lungs clear to auscultation and percussion; symmetric expansion; no dyspnea.  
+CARDIOVASCULAR: Regular rate and rhythm; normal S1, S2; no murmur, rub, or gallop; normal PMI; 2+ carotid, radial, femoral, and pedal pulses; no aortic or femoral bruits.  
+GASTROINTESTINAL: Nontender, nondistended; no hepatosplenomegaly or masses; no bruits.  
+GENITOURINARY: Penis circumcised; small area of scar tissue posterior to left glans penis. Widened urethra. Prostate diffusely enlarged with slight asymmetry, larger on the right, no nodularity. Heme-negative stool.  
+
+=== PAST MEDICAL HISTORY ===
+Hyperlipidemia  
+
+=== SOCIAL HISTORY ===
+Previously a patient of Northwestern Memorial Hospital concierge service with Dr. Chang; also was a patient of Dr. Meyers of North Shore medical system. Owner of Intelligent Medical Objects EHR diagnostics company; was recently purchased and has a new CEO. He is slowly phasing to retirement and engaging in more philanthropy. He has a PhD in computer science from Illinois Institute of Technology. His wife Ivana is an OB/GYN and retired from the VA North Chicago/Rosalind Franklin medical school.  
+
+=== FAMILY HISTORY ===
+Father died age 86. Was a general in the Iran Air Force and was a pilot. History of intestinal ulcers, peptic ulcers, anal fistula, and stroke.  
+Mother died age 86 after a head trauma. Jewish ancestry.  
+Brother Fred, 5 years older, CAD/MI with CABG.  
+Brother Brad, 3½ years older, healthy.  
+Brother Sean, 6 years younger, mild obesity.  
+Sister Farrah, 7 years older with breast cancer.  
+Daughter Ivana born in 1981, healthy.  
+Son Andrei born in 1985, healthy.  
+
+=== ASSESSMENT AND PLAN ===
+
+PREVENTIVE CARE (Working Diagnosis)
+- Onset Date: 03/17/2003
+- Current Status: Better
+- Assessment: Elevated PSA, BPH, Peyronie's plaque. The patient has a history of elevated PSA and a prostate biopsy done in 2014 that was negative. Reports mild urinary stream abnormality.
+- Clinical Notes: He had a condyloma removed from his urethra in 1970 and now has a widened urethra. Suspects a small Peyronie's plaque.
+- Historical Context: Onset on 03/17/2003. First seen for preventive care on 03/17/2003. Last seen for preventive care on 09/16/2021.
+- Plan: Referral to urology for evaluation and possible prostate MRI. Possible prostate biopsy. Urinalysis in clinic reveals microscopic hematuria and will be sent for culture.
+
+=== ADDITIONAL CLINICAL NOTES ===
+The patient had a life insurance physical done with labs and they thought a PSA of 7.3. He reports a history of elevated PSA in the past.  
+
+=== END OF VISIT NOTE ===

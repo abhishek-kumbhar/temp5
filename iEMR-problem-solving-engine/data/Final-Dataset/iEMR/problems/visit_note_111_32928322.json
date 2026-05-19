@@ -1,0 +1,102 @@
+{
+  "filename": "visit_note_111_32928322.txt",
+  "visitDate": "06-07-2021",
+  "problems": [
+    {
+      "problemName": "Elevated PSA",
+      "severity": "Red",
+      "status": "Under Evaluation",
+      "reasoning": "Patient has issues with elevated PSA and underwent a prostate biopsy which was negative. He is frustrated with urologists and has experienced a decline in libido and erectile function since the biopsy.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928322",
+        "sourceDate": "2021-06-07",
+        "sourceSnippet": "As mentioned during his previous visit, he has issues with elevated PSA, BPH, and Peyronie's plaques. He saw the local urologist who referred him to Dr. Lawrence Levine at Rush."
+      }
+    },
+    {
+      "problemName": "Peyronie's plaques",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Patient received shots for Peyronie's plaques and several tools to help stretch penile tissue. No mention of worsening symptoms.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928322",
+        "sourceDate": "2021-06-07",
+        "sourceSnippet": "He saw Dr. Levine at Rush urology where he was given shots for Peyronie's plaques along with several different tools such as a vacuum pump and a weight band to help stretch the penile tissue."
+      }
+    },
+    {
+      "problemName": "Varicose veins",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient has symptomatic varicose veins in the right lower extremity and received an evaluation at Vein Clinics of America.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928322",
+        "sourceDate": "2021-06-07",
+        "sourceSnippet": "He received a varicose vein evaluation at Vein Clinics of America."
+      }
+    },
+    {
+      "problemName": "Cataracts",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Patient has cataracts but declined lens replacement surgery. No mention of worsening vision.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928322",
+        "sourceDate": "2021-06-07",
+        "sourceSnippet": "He has cataracts but declined lens replacement surgery."
+      }
+    },
+    {
+      "problemName": "Erectile Dysfunction",
+      "severity": "Yellow",
+      "status": "Worsening",
+      "reasoning": "Patient notes a significant decline in erectile function since prostate biopsy and treatment has not helped with erections.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928322",
+        "sourceDate": "2021-06-07",
+        "sourceSnippet": "He notes that since he had the prostate biopsy (which was negative) that he has experienced a significant decline in libido and erectile function."
+      }
+    },
+    {
+      "problemName": "Hyperlipidemia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient is on rosuvastatin 10 mg daily but is not compliant with medication.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928322",
+        "sourceDate": "2021-06-07",
+        "sourceSnippet": "He has been started on levothyroxine 50 mcg daily and rosuvastatin 10 mg daily. He notes that he does not like taking medication and is not compliant with his levothyroxine or rosuvastatin."
+      }
+    },
+    {
+      "problemName": "Benign Prostatic Hypertrophy (BPH)",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Patient has BPH and underwent a prostate biopsy which was negative. No mention of worsening symptoms.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928322",
+        "sourceDate": "2021-06-07",
+        "sourceSnippet": "As mentioned during his previous visit, he has issues with elevated PSA, BPH, and Peyronie's plaques."
+      }
+    },
+    {
+      "problemName": "Chronic Low Back Pain",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Patient reports that exercise reduces his intermittent and chronic low back pain.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928322",
+        "sourceDate": "2021-06-07",
+        "sourceSnippet": "He exercises at Orange Theory doing a combination of cardiovascular training and weight training. He feels that this reduces his intermittent and chronic low back pain."
+      }
+    }
+  ]
+}

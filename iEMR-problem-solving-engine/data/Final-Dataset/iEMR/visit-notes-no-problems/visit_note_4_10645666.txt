@@ -1,0 +1,21 @@
+=== VISIT INFORMATION ===
+Visit Date: 03/06/2001 14:08  
+Visit Code: 10645666  
+Visit Type: Laboratory/Imaging Order  
+
+=== CHIEF COMPLAINT ===
+Laboratory/Imaging Order  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Patient's Name: NAEYMI-RAD, MD, FRANK  
+MRN: NAEFR1101  
+DOB: 08/28/1950  
+The patient is a 50-year-old Male.  
+
+=== ORDERS AND PLANS ===
+- PSA (Laboratory)  
+  Status: Pending  
+  Order Date: 03/06/2001 14:12  
+  Adjudication Notes: 1.2.  Added to Test History.  Adjudicated on 03/06/2001 by Kim Meyers (code: 37).  
+
+=== END OF VISIT NOTE ===

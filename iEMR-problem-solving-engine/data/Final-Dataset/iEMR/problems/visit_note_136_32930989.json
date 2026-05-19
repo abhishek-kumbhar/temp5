@@ -1,0 +1,78 @@
+{
+  "filename": "visit_note_136_32930989.txt",
+  "visitDate": "11-14-2024",
+  "problems": [
+    {
+      "problemName": "Painful Wound",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "New onset wound noted on 11/14/2024. Patient came with a wound.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930989",
+        "sourceDate": "2024-11-14",
+        "sourceSnippet": "Patient came with a wound."
+      }
+    },
+    {
+      "problemName": "Elevated PSA",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Elevated PSA with abnormal PET scan on 05/20/2024. Biopsy negative for prostate cancer.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930989",
+        "sourceDate": "2024-11-14",
+        "sourceSnippet": "PET SCAN (05/20/2024) ABNORMAL, PSA (04/02/2015) HIGH"
+      }
+    },
+    {
+      "problemName": "CAD",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Patient is doing well on medication. CT Angiography showed no critical stenoses.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930989",
+        "sourceDate": "2024-11-14",
+        "sourceSnippet": "CAD (Working Diagnosis), Doing Well on Medication."
+      }
+    },
+    {
+      "problemName": "Colon Polyps",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Abnormal colonoscopy on 11/30/2023. History of small tubular adenoma.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930989",
+        "sourceDate": "2024-11-14",
+        "sourceSnippet": "COLONOSCOPY (11/30/2023) ABNORMAL, COLONOSCOPY (12/20/2013) ABNORMAL"
+      }
+    },
+    {
+      "problemName": "Right Shoulder Pain",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "No recurrence of pain. Full thickness rotator cuff tear noted in 2022.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930989",
+        "sourceDate": "2024-11-14",
+        "sourceSnippet": "Right SHOULDER PAIN (Working Diagnosis), No Recurrence."
+      }
+    },
+    {
+      "problemName": "Hematuria",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "No recurrence of hematuria. Previous urinalysis normal.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930989",
+        "sourceDate": "2024-11-14",
+        "sourceSnippet": "HEMATURIA (Working Diagnosis), No Recurrence."
+      }
+    }
+  ]
+}

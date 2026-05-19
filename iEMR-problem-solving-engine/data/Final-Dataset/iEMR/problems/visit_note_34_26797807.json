@@ -1,0 +1,18 @@
+{
+  "filename": "visit_note_34_26797807.txt",
+  "visitDate": "04-14-2008",
+  "problems": [
+    {
+      "problemName": "Back Pain",
+      "severity": "Yellow",
+      "status": "Resolved",
+      "reasoning": "Prednisone was discontinued, indicating resolution of back pain. No current symptoms noted.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "26797807",
+        "sourceDate": "2008-04-14",
+        "sourceSnippet": "DISCONTINUED MEDICATIONS - PREDNISONE 10 MG TAB... Reason: BACK PAIN"
+      }
+    }
+  ]
+}

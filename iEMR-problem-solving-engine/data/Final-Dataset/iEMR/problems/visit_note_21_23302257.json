@@ -1,0 +1,42 @@
+{
+  "filename": "visit_note_21_23302257.txt",
+  "visitDate": "01-20-2005",
+  "problems": [
+    {
+      "problemName": "Back Pain",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Acute worsening after shoveling snow, severe enough to affect work and sleep. Prescribed prednisone, Vicodin, and Valium.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "23302257",
+        "sourceDate": "2005-01-20",
+        "sourceSnippet": "BACK PAIN (Working Diagnosis). Clinical Notes: This sounds like he has a disc. For that reason, we will give him a prednisone dose pack, and some Vicodin and Valium for his pain."
+      }
+    },
+    {
+      "problemName": "Upper Respiratory Infection",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Resolved as of 01/20/2005. Previously developed conjunctivitis and was advised to resume Biaxin.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "23302257",
+        "sourceDate": "2005-01-20",
+        "sourceSnippet": "UPPER RESPIRATORY INFECTION (Established Diagnosis) (Status changed to Resolved)."
+      }
+    },
+    {
+      "problemName": "Tooth Abscess",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Resolved as of 01/20/2005. Related to a bad root canal.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "23302257",
+        "sourceDate": "2005-01-20",
+        "sourceSnippet": "TOOTH ABSCESS (Established Diagnosis) (Status changed to Resolved)."
+      }
+    }
+  ]
+}

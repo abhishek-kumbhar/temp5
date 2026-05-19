@@ -1,0 +1,42 @@
+{
+  "filename": "Orders_Advocate Aurora Health_2022-10-18_dd0584bff9a3a21f320dbae00e2f66c4.txt",
+  "visitDate": "10-18-2022",
+  "problems": [
+    {
+      "problemName": "Bradycardia with PVCs",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Diagnosis required for bradycardia with PVCs, indicating ongoing evaluation. Multiple imaging and diagnostic tests ordered.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2022-10-18",
+        "sourceSnippet": "Diagnosis required: bradycardia with PVC's, fatigue, persistent left simis pain with drainage."
+      }
+    },
+    {
+      "problemName": "Fatigue",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Fatigue listed as a reason for visit, suggesting it is a current issue under evaluation.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2022-10-18",
+        "sourceSnippet": "Diagnosis required: bradycardia with PVC's, fatigue, persistent left simis pain with drainage."
+      }
+    },
+    {
+      "problemName": "Persistent left simis pain with drainage",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Persistent pain with drainage noted, indicating an ongoing problem requiring further investigation.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2022-10-18",
+        "sourceSnippet": "Diagnosis required: bradycardia with PVC's, fatigue, persistent left simis pain with drainage."
+      }
+    }
+  ]
+}

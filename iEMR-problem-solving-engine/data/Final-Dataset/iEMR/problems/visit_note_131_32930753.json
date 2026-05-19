@@ -1,0 +1,18 @@
+{
+  "filename": "visit_note_131_32930753.txt",
+  "visitDate": "11-04-2024",
+  "problems": [
+    {
+      "problemName": "Myalgias",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient developed myalgias with CRESTOR and PRAVACHOL. Allergies to these medications due to myalgias.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930753",
+        "sourceDate": "2024-11-04",
+        "sourceSnippet": "Allergies:  - CRESTOR: Developed myalgias.  - PRAVACHOL: Developed myalgias."
+      }
+    }
+  ]
+}

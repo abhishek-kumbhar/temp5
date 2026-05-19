@@ -1,0 +1,18 @@
+{
+  "filename": "Procedure_Visit_Summary_NorthShore University HealthSystem_2011-11-29_44bc22ad12263861d588ef94e8934ffb.txt",
+  "visitDate": "11-29-2011",
+  "problems": [
+    {
+      "problemName": "Chest pain",
+      "severity": "Yellow",
+      "status": "Resolved",
+      "reasoning": "The stress echocardiogram was performed due to chest pain, but the results showed a non-ischemic response and normal exercise tolerance, indicating resolution of the issue.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2011-11-29",
+        "sourceSnippet": "IMPRESSION:\nNon-ischemic echocardiographic response to exercise.\n\nNormal exercise tolerance. Normal ST segment response to exercise. No arrhythmias. Normal symptom response to exercise. Normal blood pressure response to exercise."
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 08/19/2011
+Encounter Type: Hospital Encounter
+Organization: NORTHSHORE UNIVERSITY HEALTHSYSTEM
+Location: CLOSED CT NORTHBROOK
+Location Type: CT
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-847-272-1242
+Address: 1310 ST. WILLIAM DR., LIBERTYVILLE, IL 60048
+
+=== MEDICAL HISTORY ===
+Hematuria [R31.9 ICD-10]
+
+=== SOCIAL HISTORY ===
+Alcoholic beverage intake at 04/02/2003; Sex assigned at birth at 08/28/1950; Alcoholic beverage intake : Current drinker of alcohol (finding) at 04/02/2003; Tobacco smoking status NHIS : Never smoked tobacco; Related person: Theresa Kepic (Wife, Personal Relationship) | phone: +1-847-362-0079
+
+=== ASSESSMENT AND PLAN ===
+HISTORY Hematuria. CT urogram CT images obtained from the diaphragm to the symphysis pubis. Oral contrast was not administered which limits bowel evaluation. IV contrast was administered without adverse reaction. Pre- and postinfusion images were obtained. CT urogram reconstructions were obtained as part of the study. Comparison There are no prior CT studies available for comparison There are no renal, ureteral, or bladder stones. Right ureter passes close to a vascular calcification which is not in the ureter image 64 series 2. There is a tiny low-density focus left kidney posteriorly image 32 series 4 and this is too small for accurate CT density determination or characterization but likely due to a cyst. there is an extrarenal right renal pelvis image 29 series 6. There is no hydronephrosis. There is no bladder lesion identified. Liver, gallbladder, bile ducts, pancreas, spleen, and adrenal glands normal in appearance. There is no bowel dilatation, or lymphadenopathy. There is a tiny quantity of fluid in the pelvis image 65 series 4 of uncertain etiology. Appendix normal in appearance. There are surgical clips in the left groin. There are several sclerotic foci in bone image 84 series 4 likely due to bone island. There are degenerative changes in the spine. IMPRESSION There is no renal stone or hydronephrosis.
+
+=== LABORATORY RESULTS ===
+Radiology Study observation (narrative) on 08/19/2011
+
+=== PROCEDURES ===
+CT ABDOMEN AND PELVIS WITHOUT AND WITH CONTRAST(final) on 08/19/2011
+
+=== ORDERS ===
+Patient referral (status: unknown)
+
+=== PROVIDERS ===
+Name: Kim Zzmeyers MD
+Specialty: Internal Medicine
+Date: 08/19/2011
+
+Name: Susan Golovan
+Date: 08/19/2011
+
+=== END OF VISIT NOTE ===

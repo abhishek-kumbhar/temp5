@@ -1,0 +1,42 @@
+{
+  "filename": "visit_note_148_32931788.txt",
+  "visitDate": "10-09-2025",
+  "problems": [
+    {
+      "problemName": "Lumbar Radiculopathy",
+      "severity": "Yellow",
+      "status": "Improving",
+      "reasoning": "The patient was without pain while on Prednisone 4mg a day, fully active, walking, and moving. With Gabapentin, he has been sleeping through the night. However, on 30mg a day, he is noticing some recurrence of pain, though not as severe.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931788",
+        "sourceDate": "2025-10-09",
+        "sourceSnippet": "Assessment: Was without pain for the time he was on Prednisone 4mg a day. Fully active, walking and moving and with Gabapentin he has been sleeping through the night. However, now on 30mg a day and he is noticing some recurrence of pain."
+      }
+    },
+    {
+      "problemName": "Allergy to Crestor",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "The patient developed myalgias as a reaction to Crestor.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931788",
+        "sourceDate": "2025-10-09",
+        "sourceSnippet": "Allergies: CRESTOR - Developed myalgias."
+      }
+    },
+    {
+      "problemName": "Allergy to Pravachol",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "The patient developed myalgias as a reaction to Pravachol.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931788",
+        "sourceDate": "2025-10-09",
+        "sourceSnippet": "Allergies: PRAVACHOL - Developed myalgias."
+      }
+    }
+  ]
+}

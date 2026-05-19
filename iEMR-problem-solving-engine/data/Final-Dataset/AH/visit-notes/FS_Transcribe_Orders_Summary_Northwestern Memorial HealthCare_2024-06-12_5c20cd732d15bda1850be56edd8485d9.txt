@@ -1,0 +1,34 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 06/12/2024
+Encounter Type: FS Transcribe Orders
+Organization: Northwestern Memorial HealthCare
+Location: NM Central Scheduling
+Location Type: Central Scheduling
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-847-344-0849
+Email: frankrad@yahoo.com
+Address: 1310 Saint William Dr, Libertyville, IL 60048-1274
+
+=== MEDICAL HISTORY ===
+- Elevated prostate specific antigen (PSA) [R97.20 ICD-10]
+- Nodular prostate without urinary obstruction [N40.2 ICD-10]
+
+=== SOCIAL HISTORY ===
+Sex assigned at birth at 08/28/1950; Tobacco smoking status NHIS : Never smoked tobacco; Related person: Theresa Kepic (Spouse, emergency contact) | phone: +1-847-899-4809, phone: +1-847-362-0079; Alcoholic beverage intake : Current drinker of alcohol (finding) at 04/12/2017
+
+=== PROVIDERS ===
+Name: Abby Renteria
+Date: 06/12/2024
+
+Name: Kim Meyers MD
+Specialty: Internal Medicine
+Address: 1713 CENTRAL ST EVANSTON IL 60201
+Phone: +1-847-869-5050
+Date: 06/12/2024
+
+=== END OF VISIT NOTE ===

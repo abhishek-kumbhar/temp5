@@ -1,0 +1,38 @@
+=== VISIT INFORMATION ===
+Visit Date: 01/21/2024 11:05  
+Visit Code: 32930401  
+Visit Type: Transcription  
+
+=== CHIEF COMPLAINT ===
+Preventive Care  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 73-year-old male. Current visit history for preventive care with onset on 03/17/2003.  
+
+=== PAST MEDICAL HISTORY ===
+Cauterization of hemorrhoids - 01/01/1962 - Hospitalized.  
+
+=== SOCIAL HISTORY ===
+Reviewed  
+
+=== ASSESSMENT AND PLAN ===
+
+PREVENTIVE CARE (Working Diagnosis)
+- Onset Date: 03/17/2003 00:00
+- Current Status: PREVENTIVE CARE (Working Diagnosis).
+- Assessment: PREVENTIVE CARE (Working Diagnosis).
+- Historical Context: Onset on 03/17/2003. First seen by me for PREVENTIVE CARE on 03/17/2003 12:41 PM. Last seen by me for PREVENTIVE CARE on 12/24/2019 12:20 PM. Assessment at that time was: PREVENTIVE CARE (Working Diagnosis).
+- Plan: Linked to LabCorp plan.
+
+=== ORDERS AND PLANS ===
+- LabCorp (LabCorp)
+  Status: Complete
+  Order Date: 01/21/2024 11:09
+  Description: Naeymi-Rad, Frank F DOB: 08/28/1950 Patient ReportPatient ID: Age: 73 Account Number: 31218700Specimen ID: 005-305-6818-0 Sex: Male Ordering Physician: S AHLUWALIADate Collected: 01/05/2024 Date Received: 01/05/2024 Date Reported: 01/09/2024 Fasting: YesOrdered Items: Hemoglobin A1c; Uric Acid; Triglycerides; Insulin; Apolipoprotein B; VenipunctureDate Collected: 01/05/2024Hemoglobin A1cTest Current Result and Flag Previous Result and Date Units Reference IntervalHemoglobin A1c A, 01 6.1 High % 4.8-5.6Please Note: A, 01Prediabetes: 5.7 - 6.4Diabetes: >6.4Glycemic control for adults with diabetes: <7.0Uric AcidTest Current Result and Flag Previous Result and Date Units Reference IntervalUric Acid A, 01 5.8 mg/dL 3.8-8.4Therapeutic target for gout patients: <6.0TriglyceridesTest Current Result and Flag Previous Result and Date Units Reference IntervalTriglycerides A, 01 138 mg/dL 0-149InsulinTest Current Result and Flag Previous Result and Date Units Reference IntervalInsulin B, 01 8.3 uIU/mL 2.6-24.9Apolipoprotein BTest Current Result and Flag Previous Result and Date Units Reference IntervalApolipoprotein B C, 02 164 High mg/dL <90Desirable < 90Borderline High 90 - 99High 100 - 130Very High >130
+  Instructions: NORMAL Ordered Items: Hemoglobin A1c; Uric Acid; Triglycerides; Insulin; Apolipoprotein B; Venipuncture. Adjudicated on 01/21/2024 by Kim Meyers.
+  Results/Findings: Ordered Items: Hemoglobin A1c; Uric Acid; Triglycerides; Insulin; Apolipoprotein B; Venipuncture
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies: PRAVACHOL - Developed myalgias.  
+
+=== END OF VISIT NOTE ===

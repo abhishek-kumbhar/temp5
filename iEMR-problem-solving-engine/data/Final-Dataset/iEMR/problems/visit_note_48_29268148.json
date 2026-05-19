@@ -1,0 +1,66 @@
+{
+  "filename": "visit_note_48_29268148.txt",
+  "visitDate": "08-14-2011",
+  "problems": [
+    {
+      "problemName": "Hematuria",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "New onset of microscopic hematuria on 08/14/2011, possibly related to a stone. CT scan of the abdomen is planned.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "29268148",
+        "sourceDate": "2011-08-14",
+        "sourceSnippet": "HEMATURIA (Working Diagnosis) Clinical Notes: Microscopic, Hopefully work out related. Could have stone with Perineal pain, Will get CT A CT Scan of the Abdomen needs to be done."
+      }
+    },
+    {
+      "problemName": "Perineal Pain",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Persistent perineal pain under evaluation since 01/19/2011. Urinalysis pending.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "29268148",
+        "sourceDate": "2011-08-14",
+        "sourceSnippet": "PERINEAL PAIN (Working Diagnosis) Historical Context: Onset on 01/19/2011. First seen on 01/19/2011. Last seen on 08/02/2011. Plan: URINALYSIS"
+      }
+    },
+    {
+      "problemName": "Low Vitamin D Level",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Low Vitamin D level identified, treatment to start. Advised to repeat Vitamin D level in approximately 4 months.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "29268148",
+        "sourceDate": "2011-08-14",
+        "sourceSnippet": "Low Normal Vitamin D level (Working Diagnosis) Clinical Notes: The Vitamin D level is low. Will start treatment. Patient advised to repeat Vitamin D level in approximately 4 months."
+      }
+    },
+    {
+      "problemName": "Hypercholesterolemia",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Diet controlled hypercholesterolemia, lipid panel close to goal.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "29268148",
+        "sourceDate": "2011-08-14",
+        "sourceSnippet": "HYPERCHOLESTEROLEMIA (Working Diagnosis), Diet Controlled Clinical Notes: good enough with hard work."
+      }
+    },
+    {
+      "problemName": "Foreign Travel",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Foreign travel status resolved as of 08/14/2011.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "29268148",
+        "sourceDate": "2011-08-14",
+        "sourceSnippet": "FOREIGN TRAVEL (Established Diagnosis) End Date: 08/14/2011 15:33 Current Status: Resolved"
+      }
+    }
+  ]
+}

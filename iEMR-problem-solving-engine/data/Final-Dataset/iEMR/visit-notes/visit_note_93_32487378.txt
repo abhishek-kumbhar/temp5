@@ -1,0 +1,42 @@
+=== VISIT INFORMATION ===
+Visit Date: 02/08/2016 15:53  
+Visit Code: 32487378  
+Visit Type: Medication Order  
+
+=== CHIEF COMPLAINT ===
+CAD  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 65-year-old male with a history of coronary artery disease (CAD). The onset of CAD was on 12/11/2012, and the patient was first seen for this condition on the same day at 02:45 PM. The patient has a low plaque burden with a total calcium score of 8, indicating minimal plaque burden and low cardiovascular disease risk. The patient was last seen for CAD on 06/30/2015 at 11:32 AM.
+
+=== ASSESSMENT AND PLAN ===
+
+CAD (Working Diagnosis)
+- Onset Date: 12/11/2012 14:46
+- Current Status: CAD (Working Diagnosis).
+- Assessment: CAD (Working Diagnosis).
+- Clinical Notes: Refill prescription called to pharmacy for Crestor 5 mg 1 PO QD Q 30, refill Q 30 PRN times 1 year. KMc.
+- Historical Context: Onset on 12/11/2012. First seen by me for CAD on 12/11/2012 02:45 PM. Problem details: Low plaque burden of 8. Tests: COMPREHENSIVE METABOLIC PANEL 04/02/2015 NORMAL, FAST CORONARY CT 11/24/2012 NORMAL Your total calcium score is 8. Diagnosis: Minimal plaque burden Low CVD risk Left Anterior Descending (LAD) 1 Left Circumflex (LCX) 1 Posterior Descending Artery (PDA) 6 Total 8. Lipid Panel results show varying cholesterol levels with some readings being high.
+- Plan: COMPREHENSIVE METABOLIC PANEL, LIPID PANEL (Pending)
+
+=== ACTIVE MEDICATIONS ===
+- CRESTOR  
+  Prescription: CRESTOR 5 MG 1 TAB ORAL QD. May substitute. This drug is also known as ROSUVASTATIN. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. Reason: CAD. This medication was started on 08/06/2014.
+
+=== DISCONTINUED MEDICATIONS ===
+- ZETIA  
+  Prescription: ZETIA 10 MG 1 TABLET PO QD (Discontinue)
+
+=== ORDERS AND PLANS ===
+- SEDIMENTATION RATE (Complete)  
+  Status: Complete  
+  Order Date: 02/08/2016 15:53  
+  Description: SEDIMENTATION RATE  
+  Results/Findings: 3  
+  Adjudication Notes: NORMAL 3. 
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies: PRAVACHOL - Developed myalgias.  
+Inactive Medications: PREDNISONE 10 MG TAB PO As dir (Prednisone instructions: 4 tablets for 4 days, 3 tablets for 4 days, 2 tablets for 4 days, then one a day for a week.). May not Substitute. Quantity: #43 Ref. None. Reason: BACK PAIN. This medication was started on 01/20/2005.  
+
+=== END OF VISIT NOTE ===

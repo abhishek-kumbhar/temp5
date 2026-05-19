@@ -1,0 +1,153 @@
+=== VISIT INFORMATION ===
+Visit Date: 08/02/2011 08:30  
+Visit Code: 29244508  
+Visit Type: Phone Encounter  
+
+=== CHIEF COMPLAINT ===
+Hypercholesterolemia, under evaluation  
+
+=== HISTORY OF PRESENT ILLNESS ===
+HYPERCHOLESTEROLEMIA  
+- Onset on 04/25/2003. First seen by me for HYPERCHOLESTEROLEMIA on 04/25/2003 11:46 AM.  
+- Tests:  
+  - CHOL/HDL/LDL 02/23/2005 ABNORMAL 225/43/144  
+  - LIPID PANEL 09/26/2007 HIGH Cholesterol, Total: 229 mg/dL, Triglycerides: 327 mg/dL, HDL Cholesterol: 31 mg/dL, LDL Cholesterol Calc: 133 mg/dL  
+  - Lipid Panel 01/21/2011 HIGH Cholesterol, Total: 273 mg/dL, Triglycerides: 243 mg/dL, HDL - 42, LDL Cholesterol -183 mg/dL  
+- Last seen by me for HYPERCHOLESTEROLEMIA on 01/21/2011 02:27 PM.  
+
+LOW VITAMIN D LEVEL  
+- Onset on 01/21/2011. First seen by me for LOW VITAMIN D LEVEL on 01/21/2011 02:27 PM.  
+- Last seen by me for LOW VITAMIN D LEVEL on 01/21/2011 02:27 PM.  
+
+PERINEAL PAIN  
+- Onset on 01/19/2011. First seen by me for PERINEAL PAIN on 01/19/2011 09:59 AM.  
+- Tests:  
+  - URINALYSIS 01/21/2011 NORMAL  
+  - URINE CULTURE 01/21/2011 NO GROWTH  
+- Last seen by me for PERINEAL PAIN on 01/19/2011 11:52 AM.  
+
+PREVENTIVE CARE  
+- Onset on 03/17/2003. First seen by me for PREVENTIVE CARE on 03/17/2003 12:41 PM.  
+- Tests:  
+  - CBC 01/21/2011 NORMAL  
+  - CBC with diff 09/26/2007 NORMAL  
+  - LIPID PANEL 09/26/2007 HIGH Cholesterol, Total: 229 mg/dL, Triglycerides: 327 mg/dL, HDL Cholesterol: 31 mg/dL, LDL Cholesterol Calc: 133 mg/dL  
+  - PSA 02/14/2005 NORMAL 1.8  
+  - PSA 01/21/2011 NORMAL 3  
+  - PSA 09/26/2007 NORMAL 1.7  
+  - T4 09/26/2007 NORMAL 6.4  
+  - TSH 09/26/2007 NORMAL 2.33  
+  - URINALYSIS 09/26/2007 NORMAL  
+  - Vitamin D, 25-Hydroxy 01/21/2011 LOW 11.2 ng/mL  
+- Last seen by me for PREVENTIVE CARE on 01/21/2011 02:27 PM.  
+
+FOREIGN TRAVEL  
+- Onset on 01/19/2011. First seen by me for FOREIGN TRAVEL on 01/19/2011 12:38 PM.  
+- Last seen by me for FOREIGN TRAVEL on 01/19/2011 12:38 PM.  
+
+=== ASSESSMENT AND PLAN ===
+
+HYPERCHOLESTEROLEMIA (Working Diagnosis)  
+- Onset Date: 04/25/2003 12:17  
+- Current Status: Under Evaluation  
+- Assessment: HYPERCHOLESTEROLEMIA (Working Diagnosis), Under Evaluation.  
+- Clinical Notes: Will need to draw lipid levels.  
+- Historical Context: Onset on 04/25/2003. First seen by me for HYPERCHOLESTEROLEMIA on 04/25/2003 11:46 AM.  
+- Plan: Lipid Panel  
+
+LOW VITAMIN D LEVEL (Working Diagnosis)  
+- Onset Date: 01/21/2011 14:27  
+- Current Status: Starting Treatment  
+- Assessment: LOW VITAMIN D LEVEL (Working Diagnosis), Starting Treatment.  
+- Clinical Notes: Check Vitamin D Level.  
+- Historical Context: Onset on 01/21/2011. First seen by me for LOW VITAMIN D LEVEL on 01/21/2011 02:27 PM.  
+- Plan: Vitamin D, 25-Hydroxy  
+
+PERINEAL PAIN (Working Diagnosis)  
+- Onset Date: 01/19/2011 10:04  
+- Current Status: Under Evaluation  
+- Assessment: PERINEAL PAIN (Working Diagnosis).  
+- Clinical Notes: Pt to come in for Urinalysis and Urine Culture.  
+- Historical Context: Onset on 01/19/2011. First seen by me for PERINEAL PAIN on 01/19/2011 09:59 AM.  
+- Plan: URINALYSIS  
+
+PREVENTIVE CARE (Working Diagnosis)  
+- Onset Date: 03/17/2003 00:00  
+- Current Status: Under Evaluation  
+- Assessment: PREVENTIVE CARE (Working Diagnosis).  
+- Clinical Notes: I advised he wear seat belts. Reviewed all preventive tests and vaccinations.  
+- Historical Context: Onset on 03/17/2003. First seen by me for PREVENTIVE CARE on 03/17/2003 12:41 PM.  
+- Plan: PSA, CMP, CBC  
+
+FOREIGN TRAVEL (Working Diagnosis)  
+- Onset Date: 01/19/2011 12:38  
+- Current Status: Under Evaluation  
+- Assessment: FOREIGN TRAVEL (Working Diagnosis).  
+- Historical Context: Onset on 01/19/2011. First seen by me for FOREIGN TRAVEL on 01/19/2011 12:38 PM.  
+
+=== DISCONTINUED MEDICATIONS ===
+- AMBIEN  
+  Prescription: AMBIEN 10 MG 1 TAB ORAL QHS PRN (Discontinue). May substitute. This drug is also known as ZOLPIDEM. Quantity: #10 Ref. Quantity: #10 x1. This medication was started on 01/19/2011.  
+  Start Date: 01/19/2011 12:38  
+
+- LEVAQUIN  
+  Prescription: LEVAQUIN 500 mg 1 Tab PO QD (Discontinue). May substitute. This drug is also known as LEVOFLOXACIN. Quantity: #7 Ref. Quantity: #7 x1. This medication was started on 01/19/2011.  
+  Start Date: 01/19/2011 12:39  
+
+- CRESTOR  
+  Prescription: CRESTOR 10 MG 1 TAB ORAL QD (Discontinue). May not Substitute. This drug is also known as ROSUVASTATIN. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. This medication was started on 01/19/2011.  
+  Start Date: 01/19/2011 12:35  
+
+- VITAMIN D3  
+  Prescription: VITAMIN D3 1000 int. units 1 TABLET PO QD (Discontinue). May not Substitute. This drug is also known as CHOLECALCIFEROL. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. This medication was started on 01/21/2011.  
+  Start Date: 01/21/2011 14:28  
+
+=== ORDERS AND PLANS ===
+- Lipid Panel (plan)  
+  Status: Pending  
+  Order Date: 08/02/2011 08:31  
+  Description: Lipid Panel  
+  Instructions: Lipid Panel Pending  
+
+- Comp. Metabolic Panel (14) (plan)  
+  Status: Pending  
+  Order Date: 08/02/2011 08:31  
+  Description: Comp. Metabolic Panel (14)  
+  Instructions: Comp. Metabolic Panel (14) Pending  
+
+- Vitamin D, 25-Hydroxy (plan)  
+  Status: Pending  
+  Order Date: 08/02/2011 08:31  
+  Description: Vitamin D, 25-Hydroxy  
+  Instructions: Vitamin D, 25-Hydroxy Pending  
+
+- URINALYSIS (Tests)  
+  Status: Pending  
+  Order Date: 08/02/2011 08:31  
+  Description: Please scheduled a URINALYSIS. The reason for this test is URINARY TRACT INFECTION.  
+  Instructions: URINALYSIS Pending  
+
+- PSA (plan)  
+  Status: Pending  
+  Order Date: 08/02/2011 08:31  
+  Description: PSA  
+  Instructions: PSA Pending  
+
+- CMP (plan)  
+  Status: Pending  
+  Order Date: 08/02/2011 08:32  
+  Description: CMP  
+  Instructions: CMP Pending  
+
+- CBC (plan)  
+  Status: Pending  
+  Order Date: 08/02/2011 08:32  
+  Description: CBC  
+  Instructions: CBC Pending  
+
+=== ADDITIONAL CLINICAL NOTES ===
+No known allergies.  
+
+Electronically signed by Dr. Kim Meyers  
+
+=== END OF VISIT NOTE ===

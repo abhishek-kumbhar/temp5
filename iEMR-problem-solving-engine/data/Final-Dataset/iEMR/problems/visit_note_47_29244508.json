@@ -1,0 +1,42 @@
+{
+  "filename": "visit_note_47_29244508.txt",
+  "visitDate": "08-02-2011",
+  "problems": [
+    {
+      "problemName": "Hypercholesterolemia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Cholesterol levels remain high with recent Lipid Panel showing Total Cholesterol 273 mg/dL. Lipid levels need to be drawn.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "29244508",
+        "sourceDate": "2011-08-02",
+        "sourceSnippet": "HYPERCHOLESTEROLEMIA (Working Diagnosis), Under Evaluation. Clinical Notes: Will need to draw lipid levels."
+      }
+    },
+    {
+      "problemName": "Low Vitamin D Level",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Vitamin D level was low at 11.2 ng/mL. Starting treatment with Vitamin D supplementation.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "29244508",
+        "sourceDate": "2011-08-02",
+        "sourceSnippet": "LOW VITAMIN D LEVEL (Working Diagnosis), Starting Treatment. Clinical Notes: Check Vitamin D Level."
+      }
+    },
+    {
+      "problemName": "Perineal Pain",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Perineal pain under evaluation with pending urinalysis and urine culture.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "29244508",
+        "sourceDate": "2011-08-02",
+        "sourceSnippet": "PERINEAL PAIN (Working Diagnosis). Clinical Notes: Pt to come in for Urinalysis and Urine Culture."
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_87_31999704.txt",
+  "visitDate": "04-01-2015",
+  "problems": [
+    {
+      "problemName": "Lumbar Radiculopathy",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Pain extends from right mid back to low back, reproduced with SLR. Implies pinched nerve, caudal injection and MRI considered if no improvement.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "31999704",
+        "sourceDate": "2015-04-01",
+        "sourceSnippet": "Right mid back to low back pain, felt with movements towards the ground when picking things up. Motrin 2 tabs helps. Pain reproduced with SLR right and left. Implies pinched nerve, will do caudal and MRI if not better."
+      }
+    },
+    {
+      "problemName": "Coronary Artery Disease (CAD)",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Patient is on Crestor for CAD, indicating ongoing management.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "",
+        "sourceSnippet": "Prescription: CRESTOR 5 MG 1 TAB ORAL QD. May substitute. This drug is also known as ROSUVASTATIN. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. Reason: CAD."
+      }
+    }
+  ]
+}

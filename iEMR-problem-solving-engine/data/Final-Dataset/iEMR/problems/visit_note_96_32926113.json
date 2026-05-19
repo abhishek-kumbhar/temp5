@@ -1,0 +1,114 @@
+{
+  "filename": "visit_note_96_32926113.txt",
+  "visitDate": "07-09-2021",
+  "problems": [
+    {
+      "problemName": "Elevated PSA #2",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Elevated PSA with penile pain. Recent PSA after biopsy even higher. Discontinued Ciprofloxacin.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32926113",
+        "sourceDate": "2021-07-09",
+        "sourceSnippet": "ELEVATED PSA #2, Unchanged. Plan: Discontinue Ciprofloxacin 500 MG 1 TAB ORAL BID for 15 days."
+      }
+    },
+    {
+      "problemName": "CAD",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Under evaluation with low plaque burden. Needs better LDL control. Crestor increased to 40mg.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32926113",
+        "sourceDate": "2021-07-09",
+        "sourceSnippet": "CAD, Under Evaluation. Low Plaque Burden. Needs better LDL control. Likely drifting into Syndrome X with Insulin resistance."
+      }
+    },
+    {
+      "problemName": "Erectile Pain",
+      "severity": "Yellow",
+      "status": "Improving",
+      "reasoning": "Erectile pain improves with Quinalone antibiotics. Starting treatment.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32926113",
+        "sourceDate": "2021-07-09",
+        "sourceSnippet": "ERECTILE PAIN, Starting Treatment. Improves with Quinalone Abx."
+      }
+    },
+    {
+      "problemName": "Low Vitamin D Level",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Doing well on medication with fluctuating Vitamin D levels.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32926113",
+        "sourceDate": "2021-07-09",
+        "sourceSnippet": "LOW VITAMIN D LEVEL, Doing Well on Medication."
+      }
+    },
+    {
+      "problemName": "Hypothyroidism",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Asymptomatic hypothyroidism.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32926113",
+        "sourceDate": "2021-07-09",
+        "sourceSnippet": "HYPOTHYROIDISM."
+      }
+    },
+    {
+      "problemName": "Abnormal LFT's",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "LFTs remain normal 15 years later. Doing well.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32926113",
+        "sourceDate": "2021-07-09",
+        "sourceSnippet": "ABNORMAL LFT'S, Doing Well."
+      }
+    },
+    {
+      "problemName": "Hematuria",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "No recurrence of hematuria.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32926113",
+        "sourceDate": "2021-07-09",
+        "sourceSnippet": "HEMATURIA, No Recurrence."
+      }
+    },
+    {
+      "problemName": "Colon Polyps",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Up to date on follow-up for colon polyps.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32926113",
+        "sourceDate": "2021-07-09",
+        "sourceSnippet": "COLON POLYPS, Up to Date on follow up."
+      }
+    },
+    {
+      "problemName": "BPH",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Asymptomatic BPH.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32926113",
+        "sourceDate": "2021-07-09",
+        "sourceSnippet": "BPH, Asymptomatic."
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 10/01/2025
+Encounter Type: Hospital Encounter
+Organization: AURORA HEALTH CARE RADIOLOGY
+Location: CONDELL MED CTR IMAGING MRI - LIBERTYVILE
+Location Type: Radiology
+
+=== PATIENT INFORMATION ===
+Name: Frank F Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-847-344-0849
+Email: frankrad@yahoo.com
+Address: 1240 woodfield lane, LIBERTYVILLE, IL 60048-1274
+
+=== HISTORY OF PRESENT ILLNESS ===
+Multilevel advanced spondylosis with annular disc bulges and facet disease causing mild central stenosis and foraminal stenosis as described.
+
+=== MEDICAL HISTORY ===
+Lumbar radiculopathy [M54.16 ICD-10]
+
+=== SOCIAL HISTORY ===
+Related person: Theresa Kepic (Spouse, emergency contact) | phone: +1-847-899-4809; Sex assigned at birth at 08/28/1950; History of tobacco use: Current smoker; Tobacco smoking status NHIS: Ex-smoker at 04/22/2019; Sex at 10/03/2018; Tobacco use and exposure: Smokeless tobacco non-user at 04/22/2019
+
+=== ASSESSMENT AND PLAN ===
+Multilevel advanced spondylosis with annular disc bulges and facet disease causing mild central stenosis and foraminal stenosis as described.
+
+=== ACTIVE MEDICATIONS ===
+miconazole (MITRAZOLE) 2 % cream: 10/01/2025
+
+=== LABORATORY RESULTS ===
+Radiology Study observation (narrative) of Spine, Date: 10/01/2025
+
+=== PROCEDURES ===
+MRI LUMBAR SPINE WO CONTRAST(final), Date: 10/02/2025
+
+=== ORDERS ===
+Patient referral (status: unknown)
+
+=== PROVIDERS ===
+Name: Advocate (ADMG) Identity, Date: 10/01/2025
+Name: Lynne Hembd RN, Specialty: Registered Nurse, Date: 10/01/2025
+Name: Mark Chyna MD, Specialty: Internal Medicine, Address: 890 GARFIELD AVE STE 209 LIBERTYVILLE IL 60048, Phone: +1-847-367-3843, Date: 10/01/2025
+
+=== DOCUMENT TEXT (FULL) ===
+EXAM: MRI LUMBAR SPINE WO CONTRAST
+CLINICAL INDICATION: Lumbar radiculopathy
+COMPARISON: No previous available.
+FINDINGS: Multiplanar and multisequence MR study is performed without contrast. Advanced degenerative changes upper lumbar spine L1-L4 level seen with disc degeneration and disc space narrowing most severe L3-4 level. There is endplate reactive signal changes. There is no acute vertebral compression fracture. Alignment is intact without spondylolysis or spondylolisthesis. Conus seen at T12 level without cord compression.
+L1-L2: Disc degeneration and mild annular bulge without focal herniation or central stenosis. Neuroforamina intact.
+L2-L3: Disc degeneration with annular bulge causing mild indentation dural sac and mild central stenosis. Mild bilateral foraminal stenosis due to foraminal bulges.
+L3-L4: Advanced spondylosis with marked disc space narrowing and disc degeneration with endplate reactive changes. Mild annular bulge causing indentation dural sac and mild central stenosis without focal herniation. Mild bilateral foraminal stenosis due to foraminal bulge and osteophyte.
+L4-L5: Disc degeneration with annular bulge and mild facet arthropathy causing mild central stenosis. Moderate left and mild right foraminal stenosis due to foraminal bulge.
+L5-S1: No disc herniation or central stenosis. Neuroforamina intact.
+IMPRESSION: Multilevel advanced spondylosis with annular disc bulges and facet disease causing mild central stenosis and foraminal stenosis as described.
+Electronically Signed by: DANIEL KIM, M.D.
+Signed on: 10/2/2025 9:02 AM
+Workstation ID: 24RADDCK3YP54
+
+=== END OF VISIT NOTE ===

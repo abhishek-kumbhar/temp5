@@ -1,0 +1,42 @@
+{
+  "filename": "Ancillary_Orders_Summary_Northwestern Memorial HealthCare_2024-06-12_a03a91ab13845ed997fee3affb377505.txt",
+  "visitDate": "06-12-2024",
+  "problems": [
+    {
+      "problemName": "PI-RADS 4 lesion",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Impression: Index PI-RADS 4 lesion left peripheral zone. Smaller PI-RADS 4 lesion right peripheral zone upgraded due to dynamic contrast enhancement.",
+      "reasoningSource": {
+        "sourceType": "imagingReport",
+        "sourceId": "",
+        "sourceDate": "2024-06-26",
+        "sourceSnippet": "Impression: Index PI-RADS 4 lesion left peripheral zone. Smaller PI-RADS 4 lesion right peripheral zone upgraded due to dynamic contrast enhancement."
+      }
+    },
+    {
+      "problemName": "PI-RADS 3 lesion",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Impression: Additional PI-RADS 3 lesion left transition zone.",
+      "reasoningSource": {
+        "sourceType": "imagingReport",
+        "sourceId": "",
+        "sourceDate": "2024-06-26",
+        "sourceSnippet": "Impression: Additional PI-RADS 3 lesion left transition zone."
+      }
+    },
+    {
+      "problemName": "Nodular prostate without urinary obstruction",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "History: Nodular prostate without urinary obstruction.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2024-06-12",
+        "sourceSnippet": "HISTORY: Nodular prostate without urinary obstruction."
+      }
+    }
+  ]
+}

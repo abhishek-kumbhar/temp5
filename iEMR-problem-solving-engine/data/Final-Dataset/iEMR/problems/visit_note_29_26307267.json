@@ -1,0 +1,42 @@
+{
+  "filename": "visit_note_29_26307267.txt",
+  "visitDate": "09-20-2007",
+  "problems": [
+    {
+      "problemName": "Abnormal LFTs",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Abnormal LFTs noted since 02/21/2005, likely fatty liver. Recent status remains abnormal, close to goal previously.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "26307267",
+        "sourceDate": "2007-09-20",
+        "sourceSnippet": "Assessment at that time was: ABNORMAL LFT'S (Working Diagnosis), Close to Goal."
+      }
+    },
+    {
+      "problemName": "Headache",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "New onset headache with transient visual loss. MRI and MRA ordered for evaluation.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "26307267",
+        "sourceDate": "2007-09-20",
+        "sourceSnippet": "Plan: RX MRI of Brain with Infusion and MRA Neck without infusion, DX: transient visual loss and Headache"
+      }
+    },
+    {
+      "problemName": "Visual Loss, One Eye",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "New onset visual loss in one eye, associated with headache. Imaging ordered for further evaluation.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "26307267",
+        "sourceDate": "2007-09-20",
+        "sourceSnippet": "Current Status: VISUAL LOSS, ONE EYE (Working Diagnosis)."
+      }
+    }
+  ]
+}

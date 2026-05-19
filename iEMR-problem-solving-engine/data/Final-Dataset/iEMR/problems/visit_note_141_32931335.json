@@ -1,0 +1,42 @@
+{
+  "filename": "visit_note_141_32931335.txt",
+  "visitDate": "02-25-2025",
+  "problems": [
+    {
+      "problemName": "Abnormal lipid panel",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Abnormal lipid panel with high cholesterol, triglycerides, and LDL. Cardiometabolic Report ordered on 02/25/2025.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931335",
+        "sourceDate": "2025-02-25",
+        "sourceSnippet": "Results/Findings: Elevated cardiovascular and metabolic risks. Abnormal lipid panel with high cholesterol, triglycerides, and LDL."
+      }
+    },
+    {
+      "problemName": "Low vitamin D levels",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Low vitamin D levels noted in Cardiometabolic Report. Vitamin D3 supplementation ongoing.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931335",
+        "sourceDate": "2025-02-25",
+        "sourceSnippet": "Results/Findings: Elevated cardiovascular and metabolic risks. Abnormal lipid panel with high cholesterol, triglycerides, and LDL. Low vitamin D levels."
+      }
+    },
+    {
+      "problemName": "Myalgias due to CRESTOR and PRAVACHOL",
+      "severity": "Yellow",
+      "status": "Resolved",
+      "reasoning": "Patient developed myalgias from CRESTOR and PRAVACHOL, indicating resolved medication-related side effects.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931335",
+        "sourceDate": "2025-02-25",
+        "sourceSnippet": "Allergies: CRESTOR - Developed myalgias. PRAVACHOL - Developed myalgias."
+      }
+    }
+  ]
+}

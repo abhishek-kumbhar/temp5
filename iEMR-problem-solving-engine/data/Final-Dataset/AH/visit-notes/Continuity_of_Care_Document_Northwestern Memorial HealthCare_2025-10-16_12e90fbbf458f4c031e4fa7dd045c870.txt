@@ -1,0 +1,73 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Clinical Summary
+Document Date: 04/12/2017
+Encounter Type: Ancillary Orders
+Organization: NORTHWESTERN MEMORIAL HOSPITAL LAB
+Location: NM Northwestern Memorial Hospital
+Location Type: Central Scheduling
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-847-344-0849
+Email: frankrad@yahoo.com
+Address: 1310 Saint William Dr, Libertyville, IL 60048-1274
+
+=== VITAL SIGNS ===
+SBP: 116 mm[Hg] at 04/12/2017
+DBP: 76 mm[Hg] at 04/12/2017
+HR: 52 /min at 04/12/2017
+Height: 171.5 cm at 04/12/2017
+Weight: 75.297 kg at 04/12/2017
+BMI: 25.62 kg/m2 at 04/12/2017
+
+=== MEDICAL HISTORY ===
+Abnormal radiological findings in skin and subcutaneous tissue [R93.89 ICD-10]
+Annual physical exam [Z00.00 ICD-10] started on 2016-03-07.
+Elevated PSA [R97.20 ICD-10]
+Elevated PSA [R97.20 ICD-10] started on 2016-03-07.
+Elevated fasting glucose [R73.01 ICD-10] started on 2016-04-14.
+Pure hypercholesterolemia [E78.00 ICD-10] started on 2016-04-14.
+Stress [F43.9 ICD-10] started on 2016-10-12.
+
+=== SOCIAL HISTORY ===
+Sex : Male (finding) at 05/12/2016; Tobacco smoking status NHIS : Never smoked tobacco; Related person: Theresa Kepic (Spouse, emergency contact) | phone: +1-847-899-4809, phone: +1-847-362-0079; Alcoholic beverage intake : Current drinker of alcohol (finding) at 04/12/2017; Sex assigned at birth at 08/28/1950
+
+=== FAMILY HISTORY ===
+Sister 2: Breast Cancer; Unknown family member: High Cholesterol; Unknown family member: Coronary Artery Disease, Diabetes; Father 2: Stroke
+
+=== ASSESSMENT AND PLAN ===
+Abnormal radiological findings in skin and subcutaneous tissue [R93.89 ICD-10]
+Elevated PSA [R97.20 ICD-10]
+Elevated fasting glucose [R73.01 ICD-10]
+Pure hypercholesterolemia [E78.00 ICD-10]
+Stress [F43.9 ICD-10]
+
+=== ACTIVE MEDICATIONS ===
+rosuvastatin 10 mg tablet: 04/12/2017
+desonide 0.05 % ointment: 04/12/2017
+
+=== LABORATORY RESULTS ===
+LDL Cholesterol: 137 mg/dL at 07/03/2017
+Triglycerides: 223 mg/dL at 07/03/2017
+Non-HDL Cholesterol: 182 mg/dL at 07/03/2017
+Hepatitis C Antibody: Nonreactive at 04/12/2017
+HDL Cholesterol: 32 mg/dL at 07/03/2017
+Total Cholesterol: 214 mg/dL at 07/03/2017
+
+=== PROCEDURES ===
+Hepatitis C Antibody, Reflex Confirmation(final) at 04/12/2017
+Lipid Panel(AMA) w/LDL Calculated(final) at 07/03/2017
+
+=== IMMUNIZATIONS ===
+Pneumococcal Conjugate Vaccine PCV13 (Prevnar 13) given on 07/03/2017.
+Tdap given on 04/14/2016.
+
+=== PROVIDERS ===
+Benjamin Marks MD, Dermatology, 2701 Patriot Blvd Glenview IL 60026, +1-847-535-7664, 04/12/2017
+Catherine Cheng MD, Internal Medicine, 633 N St Clair St Ste 6000 Chicago IL 60611, +1-312-926-1300, 04/12/2017
+Kevin Dominguez, 04/12/2017
+Kim Meyers MD, Internal Medicine, 1713 CENTRAL ST EVANSTON IL 60201, +1-847-869-5050, 04/12/2017
+
+=== END OF VISIT NOTE ===

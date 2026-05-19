@@ -1,0 +1,30 @@
+{
+  "filename": "Hospital_Encounter_Summary_NorthShore University HealthSystem_2012-11-24_83c0b9b88e27ec81464faadac4aaacc7.txt",
+  "visitDate": "11-27-2012",
+  "problems": [
+    {
+      "problemName": "Hypercholesteremia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient has a history of hypercholesteremia. Coronary Artery Calcium Score indicates minimal plaque burden, suggesting ongoing risk management is necessary.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2012-11-27",
+        "sourceSnippet": "Hypercholesteremia [E78.00 ICD-10]"
+      }
+    },
+    {
+      "problemName": "Minimal Coronary Artery Plaque Burden",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Coronary Artery Calcium Score is 2, indicating minimal plaque burden and low risk compared to peers.",
+      "reasoningSource": {
+        "sourceType": "labReport",
+        "sourceId": "",
+        "sourceDate": "2012-11-27",
+        "sourceSnippet": "YOUR CORONARY ARTERY CALCIUM SCORE IS 2   Plaque Burden Minimal   Comparison to patient's of same age and gender Low less than 25th percentile"
+      }
+    }
+  ]
+}

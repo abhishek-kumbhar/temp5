@@ -1,0 +1,42 @@
+{
+  "filename": "visit_note_121_32930401.txt",
+  "visitDate": "01-21-2024",
+  "problems": [
+    {
+      "problemName": "Prediabetes",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Hemoglobin A1c level is 6.1%, which falls in the prediabetes range (5.7 - 6.4).",
+      "reasoningSource": {
+        "sourceType": "labReport",
+        "sourceId": "005-305-6818-0",
+        "sourceDate": "2024-01-09",
+        "sourceSnippet": "Hemoglobin A1c A, 01 6.1 High % 4.8-5.6Please Note: A, 01Prediabetes: 5.7 - 6.4Diabetes: >6.4"
+      }
+    },
+    {
+      "problemName": "Hyperlipidemia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Apolipoprotein B level is 164 mg/dL, categorized as Very High (>130).",
+      "reasoningSource": {
+        "sourceType": "labReport",
+        "sourceId": "005-305-6818-0",
+        "sourceDate": "2024-01-09",
+        "sourceSnippet": "Apolipoprotein B C, 02 164 High mg/dL <90Desirable < 90Borderline High 90 - 99High 100 - 130Very High >130"
+      }
+    },
+    {
+      "problemName": "Allergy to PRAVACHOL",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient developed myalgias after taking PRAVACHOL.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930401",
+        "sourceDate": "2024-01-21",
+        "sourceSnippet": "Allergies: PRAVACHOL - Developed myalgias."
+      }
+    }
+  ]
+}

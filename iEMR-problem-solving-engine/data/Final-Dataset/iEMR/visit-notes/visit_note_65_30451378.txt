@@ -1,0 +1,199 @@
+=== VISIT INFORMATION ===
+Visit Date: 03/26/2013 11:18  
+Visit Code: 30451378  
+Visit Type: Complete H&P  
+
+=== CHIEF COMPLAINT ===
+Sinus infection  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 62-year-old male. He reports feeling well but has a stuffy and runny nose with a cold. He will use a nasal steroid and antihistamine for treatment.  
+
+HEMORRHOIDS #2  
+- Onset Date: 12/11/2012 12:52  
+- Assessment: Status changed to Inactive, Doing Well.  
+- Historical Context: First seen for HEMORRHOIDS #2 on 12/11/2012. Treated with rectal suppository.  
+
+SINUS INFECTION  
+- Onset Date: 03/13/2013 15:44  
+- Assessment: Better. Feels well but stuffy and runny nose with cold. Will go with nasal steroid, and antihistamine.  
+
+HYPERCHOLESTEROLEMIA  
+- Onset Date: 04/25/2003 12:17  
+- Assessment: Under Evaluation. Coronary Calcium score is very low, so will prescribe Zetia if he can tolerate that.  
+
+LOW VITAMIN D LEVEL  
+- Onset Date: 01/21/2011 14:27  
+- Assessment: Under Evaluation. Check Vitamin D Level.  
+
+COLON POLYPS  
+- Onset Date: 09/25/2007 12:20  
+- Assessment: Personal History of this. Needs a Colonoscope.  
+
+BPH  
+- Onset Date: 12/21/2009 16:09  
+- Assessment: Asymptomatic.  
+
+ABNORMAL LFT'S  
+- Onset Date: 02/21/2005 12:28  
+- Assessment: Doing Well.  
+
+HEMATURIA  
+- Onset Date: 08/14/2011 15:04  
+- Assessment: No Recurrence.  
+
+CAD  
+- Onset Date: 12/11/2012 14:46  
+- Assessment: Not at Goal. Check Labs.  
+
+=== REVIEW OF SYSTEMS ===
+GENERAL - Negative for Night Sweats, Weight Loss > 5 lbs, Fatigue, Weight Gain >10 lbs, Chills, Fever.  
+HEAD AND NECK - Negative for Headache, Neck Pain, Dizziness.  
+EYES - Negative for Double Vision, Visual Changes, Blurry Vision.  
+ENT - Negative for Discharge, Vertigo, Sore Throat, Dry mouth, Hearing loss, Congestion.  
+CARDIOVASCULAR - Negative for Shortness of Breath, Orthopnea, Paroxysmal Nocturnal Dyspnea, Chest Pain, Edema, Palpitations.  
+RESPIRATORY - Negative for Wheezing, Cough, Hemoptysis, Shortness of breath.  
+GASTROINTESTINAL - Negative for Bloody stools, Nausea, Vomiting, Change in Bowel Habits, Constipation, Diarrhea, Abdominal Pain, Heartburn, Dysphagia, Bloating, Incontinence.  
+GENITOURINARY - Negative for Blood in the Urine, Nocturia, Dysuria, Frequency.  
+MUSCULOSKELETAL - Negative for Pain, Back Pain, Arthritis, Muscle Weakness.  
+NEUROLOGICAL - Negative for Ataxia, Slurred Speech, Numbness.  
+PSYCHIATRIC - Negative for Depression, Anxiety, Difficulty Sleeping.  
+SKIN - Negative for New Moles, Rash.  
+
+=== PHYSICAL EXAMINATION ===
+BP: 115/70 (Sitting, Left Arm, Medium Cuff) HR: 70 (Regular) Wt: 168 (Clothed Without Shoes)  
+General - Relaxed and well kempt.  
+Skin - No suspicious moles, not pale.  
+HEENT - Ears clear, TMs normal bilaterally, Fundi normal, Sclera Non Icteric, Throat without erythema or exudate.  
+Neck - No carotid bruits, No JVD.  
+Lymph - Normal: nonpalpable.  
+Chest - Clear to Auscultation Bilaterally: CTA-B.  
+Heart - Normal: RRR, Normal S1, S2, No murmurs, rubs or gallops.  
+Abdomen - Soft and non-tender, No palpable masses, No organomegaly, No palpable aneurysm.  
+Rectal - No Masses, Prostate 3 Plus: Heme Negative.  
+Extremities - No cyanosis, clubbing or edema, Dorsalis Pedis and Posterior Tibial pulses are 2 Plus.  
+Neurological - A&O x 3, Non-focal.  
+
+=== PAST MEDICAL HISTORY ===
+HEMORRHOIDS #2 - 12/11/2012  
+CAUTERIZATION OF HEMORRHOIDS - 01/01/1962 - Hospitalized.  
+
+=== SOCIAL HISTORY ===
+Exercise - Starting 2 miles/day last few days, weight lifting  
+Alcohol - Wine 1 glass a day  
+Employment - CEO of Intelligent Medical Objects Since 1994.  
+Married - Married with children -- Wife (Theresa) is a gynecologist.  
+Tobacco - Used to smoke tobacco occasionally in 1970's.  
+
+=== FAMILY HISTORY ===
+Brother (Brad) - Healthy.  
+Brother (Frydown) - Healthy, Peptic ulcer disease.  
+Brother (Shon) - Healthy.  
+Daughter (Ivana) - Healthy.  
+Father (Mahmood) - Deceased, Cause of Death: CVA. Had ulcer in intestines, HTN with low pulse, colonic fistulas.  
+Mother (Telat) - Deceased, Healthy. Memory problems likely related to head trauma.  
+Sister (Faridh) - Healthy. BREAST CANCER, age 68.  
+Son (Andrei) - Healthy.  
+
+=== ASSESSMENT AND PLAN ===
+
+HEMORRHOIDS #2 (Working Diagnosis)  
+- Onset Date: 12/11/2012 12:52  
+- End Date: 03/26/2013 11:54  
+- Current Status: Status changed to Inactive, Doing Well.  
+- Historical Context: Onset on 12/11/2012. First seen for HEMORRHOIDS #2 on 12/11/2012.  
+
+SINUS INFECTION (Working Diagnosis)  
+- Onset Date: 03/13/2013 15:44  
+- Current Status: Better.  
+- Assessment: Feels well but stuffy and runny nose with cold. Will go with nasal steroid, and antihistamine.  
+- Plan: NASONEX, ALLEGRA D, NEILMED SINUS RINSE  
+
+HYPERCHOLESTEROLEMIA (Working Diagnosis)  
+- Onset Date: 04/25/2003 12:17  
+- Current Status: Under Evaluation.  
+- Assessment: Coronary Calcium score is very low, so will prescribe Zetia if he can tolerate that.  
+- Plan: ZETIA  
+
+LOW VITAMIN D LEVEL (Working Diagnosis)  
+- Onset Date: 01/21/2011 14:27  
+- Current Status: Under Evaluation.  
+- Assessment: Check Vitamin D Level.  
+
+COLON POLYPS (Working Diagnosis)  
+- Onset Date: 09/25/2007 12:20  
+- Current Status: Personal History of this.  
+- Assessment: Needs a Colonoscope.  
+
+BPH (Working Diagnosis)  
+- Onset Date: 12/21/2009 16:09  
+- Current Status: Asymptomatic.  
+
+ABNORMAL LFT'S (Working Diagnosis)  
+- Onset Date: 02/21/2005 12:28  
+- Current Status: Doing Well.  
+
+HEMATURIA (Working Diagnosis)  
+- Onset Date: 08/14/2011 15:04  
+- Current Status: No Recurrence.  
+
+CAD (Working Diagnosis)  
+- Onset Date: 12/11/2012 14:46  
+- Current Status: Not at Goal.  
+- Assessment: Check Labs.  
+
+=== ACTIVE MEDICATIONS ===
+- ZETIA  
+  Prescription: ZETIA 10 MG 1 TABLET PO QD. May substitute. This drug is also known as EZETIMIBE. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. Reason: HYPERCHOLESTEROLEMIA.  
+  Start Date: 10/30/2012 15:37  
+
+- NASONEX  
+  Prescription: NASONEX 2 puffs into each Nostril twice a day for a week, then once a day BID. May substitute. This drug is also known as MOMETASONE. Samples given. Quantity: #1 Ref. Quantity: #1 x1. Reason: SINUS INFECTION.  
+  Start Date: 03/26/2013 12:24  
+
+- ALLEGRA D  
+  Prescription: ALLEGRA D 60;120 MG;MG 1 TAB FILM COATED ER PO BID PRN. May substitute. This drug is also known as FEXOFENADINE-PSEUDOEPHEDRINE. Quantity: #14 Ref. Quantity: #14 x3. Reason: SINUS INFECTION.  
+  Start Date: 03/26/2013 12:25  
+
+=== ORDERS AND PLANS ===
+- STRESS ECHOCARDIOGRAM  
+  Status: Complete  
+  Order Date: 10/18/2012 14:01  
+  Description: STRESS ECHOCARDIOGRAM  
+  Results/Findings: Non-ischemic echocardiographic response to exercise  
+  Adjudication Notes: NORMAL Non-ischemic echocardiographic response to exercise. Adjudicated on 03/26/2013 by Kim Meyers.  
+
+- Lipid Panel (plan)  
+  Status: Pending  
+  Order Date: 10/22/2012 17:08  
+  Description: Lipid Panel  
+  Instructions: Lipid Panel Pending  
+  Results/Findings: Cholesterol, Total: 231 mg/dL, HDL Cholesterol: 38 mg/dL, LDL Cholesterol Calc: 164 mg/dL  
+  Adjudication Notes: HIGH Cholesterol, Total: 231 mg/dL, HDL Cholesterol: 38 mg/dL, LDL Cholesterol Calc: 164 mg/dL. Adjudicated on 03/26/2013 by Kim Meyers.  
+
+- FAST CORONARY CT  
+  Status: Complete  
+  Order Date: 12/11/2012 12:52  
+  Description: FAST CORONARY CT  
+  Results/Findings: Your total calcium score is 8. Diagnosis: Minimal plaque burden Low CVD risk Left Anterior Descending (LAD) 1 Left Circumflex (LCX) 1 Posterior Descending Artery (PDA) 6 Total 8  
+  Adjudication Notes: NORMAL Your total calcium score is 8. Diagnosis: Minimal plaque burden Low CVD risk Left Anterior Descending (LAD) 1 Left Circumflex (LCX) 1 Posterior Descending Artery (PDA) 6 Total 8. Adjudicated on 03/26/2013 by Kim Meyers.  
+
+- NEILMED SINUS RINSE (plan)  
+  Status: Pending  
+  Order Date: 03/26/2013 12:24  
+  Description: NEILMED SINUS RINSE  
+  Instructions: NEILMED SINUS RINSE Details Pending  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies: PRAVACHOL - Developed myalgias.  
+
+Immunization History:  
+2009 FLU SHOT (12/21/2009)  
+FLU SHOT (11/22/2011)  
+BOOSTRIX (12/21/2009)  
+HEMOPHILUS INFLUENZA B VACCINE (03/26/2013)  
+PREVENAR (03/26/2013)  
+
+Electronically signed by Dr. Kim Meyers  
+
+=== END OF VISIT NOTE ===

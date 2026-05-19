@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_41_28117745.txt",
+  "visitDate": "12-23-2009",
+  "problems": [
+    {
+      "problemName": "Hypercholesterolemia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Hypercholesterolemia is under evaluation with high total cholesterol and low HDL. Aspirin and Niaspan prescribed for management.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "28117745",
+        "sourceDate": "2009-12-23",
+        "sourceSnippet": "Assessment: HYPERCHOLESTEROLEMIA (Working Diagnosis), Under Evaluation. Clinical Notes: His Hdl is low. The LDL is 137. Will try Aspirin and Niaspan."
+      }
+    },
+    {
+      "problemName": "Low Vitamin D",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Vitamin D level is low at 16.9 ng/mL, indicating deficiency.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "28117745",
+        "sourceDate": "2009-12-23",
+        "sourceSnippet": "Vitamin D, 25-Hydroxy (plan) Results/Findings: 16.9 ng/mL Adjudication Notes: LOW 16.9 ng/mL."
+      }
+    }
+  ]
+}

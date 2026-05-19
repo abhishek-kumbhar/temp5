@@ -1,0 +1,66 @@
+{
+  "filename": "visit_note_118_32928364.txt",
+  "visitDate": "03-29-2021",
+  "problems": [
+    {
+      "problemName": "Elevated cholesterol levels",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Cholesterol, Total: 219 H (Reference Range: <200 mg/dL). Ongoing monitoring of lab results.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928364",
+        "sourceDate": "2021-03-29",
+        "sourceSnippet": "Dr. Shapiro's lab results on 03/29/21 indicate elevated cholesterol levels and low vitamin D."
+      }
+    },
+    {
+      "problemName": "Low vitamin D",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Vitamin D, 25-OH, Total, IA: 19 L (Reference Range: 30-100 ng/mL). Ongoing monitoring of lab results.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928364",
+        "sourceDate": "2021-03-29",
+        "sourceSnippet": "Dr. Shapiro's lab results on 03/29/21 indicate elevated cholesterol levels and low vitamin D."
+      }
+    },
+    {
+      "problemName": "Elevated FSH",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "FSH: 11.2 H (Reference Range: 1.6-8.0 mIU/mL).",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928364",
+        "sourceDate": "2021-03-29",
+        "sourceSnippet": "Dr. Shapiro's lab results on 03/29/21 indicate: FSH: 11.2 H (Reference Range: 1.6-8.0 mIU/mL)"
+      }
+    },
+    {
+      "problemName": "Elevated Triglycerides",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Triglycerides: 192 H (Reference Range: <150 mg/dL).",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928364",
+        "sourceDate": "2021-03-29",
+        "sourceSnippet": "Dr. Shapiro's lab results on 03/29/21 indicate: Triglycerides: 192 H (Reference Range: <150 mg/dL)"
+      }
+    },
+    {
+      "problemName": "Low Cortisol",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Cortisol, Total: 2.8 L mcg/dL (Reference Range: For 8 a.m. Specimen: 4.0-22.0).",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928364",
+        "sourceDate": "2021-03-29",
+        "sourceSnippet": "Dr. Shapiro's lab results on 03/29/21 indicate: Cortisol, Total: 2.8 L mcg/dL (Reference Range: For 8 a.m. Specimen: 4.0-22.0)"
+      }
+    }
+  ]
+}

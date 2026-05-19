@@ -1,0 +1,26 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 12/12/2013
+Encounter Type: Hospital Encounter
+Organization: Northwestern Memorial HealthCare
+Location: HISTORICAL NC CONVERSION
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-847-344-0849
+Email: frankrad@yahoo.com
+Address: 1310 Saint William Dr, Libertyville, IL 60048-1274
+
+=== SOCIAL HISTORY ===
+Related person: Theresa Kepic (Spouse, emergency contact) | phone: +1-847-899-4809, phone: +1-847-362-0079; Tobacco smoking status NHIS : Tobacco smoking consumption unknown; Sex assigned at birth at 08/28/1950
+
+=== PROVIDERS ===
+Name: Micah Eimer MD
+Specialty: Cardiology
+Address: 2701 Patriot Blvd Glenview IL 60026
+Phone: +1-847-534-3278
+Date: 12/12/2013
+
+=== END OF VISIT NOTE ===

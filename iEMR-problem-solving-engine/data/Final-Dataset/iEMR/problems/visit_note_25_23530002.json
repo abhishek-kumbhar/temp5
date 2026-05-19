@@ -1,0 +1,42 @@
+{
+  "filename": "visit_note_25_23530002.txt",
+  "visitDate": "02-21-2005",
+  "problems": [
+    {
+      "problemName": "Back Pain",
+      "severity": "Yellow",
+      "status": "Improving",
+      "reasoning": "Pain near the iliac crest is improving but still bothersome after meals and at night. Continue medications; consider further imaging if no improvement.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "23530002",
+        "sourceDate": "2005-02-21",
+        "sourceSnippet": "The pain is actually off to the right side near the iliac crest. It is improving. I still have some concerns, as he feels if he has a full meal that it bothers him, and that it still can wake him up at night."
+      }
+    },
+    {
+      "problemName": "Hypercholesterolemia",
+      "severity": "Green",
+      "status": "Improving",
+      "reasoning": "Recheck shows improvement. Will work on diet and recheck in 3 months.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "23530002",
+        "sourceDate": "2005-02-21",
+        "sourceSnippet": "Recheck is improved. Will work on diet and check again in 3 months."
+      }
+    },
+    {
+      "problemName": "Abnormal LFTs",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Likely fatty liver; LFTs to be checked.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "23530002",
+        "sourceDate": "2005-02-21",
+        "sourceSnippet": "Will check LFTs. Likely fatty liver."
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "filename": "visit_note_129_32930648.txt",
+  "visitDate": "06-16-2024",
+  "problems": [
+    {
+      "problemName": "Elevated PSA",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Recent PSA readings were 5.0 on 01/24 and 7.08 on 03/24. A PSMA PET scan showed three punctate lesions, including one in the seminal vesicle. Further evaluation with a parametric MRI and an ISO-PSA is planned.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930648",
+        "sourceDate": "2024-06-16",
+        "sourceSnippet": "Recent PSA readings were 5.0 on 01/24 and 7.08 on 03/24. A PSMA PET scan showed three punctate lesions, including one in the seminal vesicle. Further evaluation with a parametric MRI and an ISO-PSA is planned."
+      }
+    },
+    {
+      "problemName": "Obstructive symptoms",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Dr. Faouk is also aware of the patient's obstructive symptoms, such as incomplete voiding on ultrasound, which will be further assessed with the MRI.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930648",
+        "sourceDate": "2024-06-16",
+        "sourceSnippet": "Dr. Faouk is also aware of the patient's obstructive symptoms, such as incomplete voiding on ultrasound, which will be further assessed with the MRI."
+      }
+    },
+    {
+      "problemName": "Myalgias due to Crestor and Pravachol",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Allergies: CRESTOR: Developed myalgias. PRAVACHOL: Developed myalgias.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930648",
+        "sourceDate": "2024-06-16",
+        "sourceSnippet": "Allergies: CRESTOR: Developed myalgias. PRAVACHOL: Developed myalgias."
+      }
+    }
+  ]
+}

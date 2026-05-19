@@ -1,0 +1,18 @@
+{
+  "filename": "After_Visit_Summary_UI Health_2020-12-11_064b091244d30d0548e589b1a658d241.txt",
+  "visitDate": "12-11-2020",
+  "problems": [
+    {
+      "problemName": "COVID-19 testing",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient underwent SARS-COV-2 RT PCR testing to diagnose a current infection with SARS-COV-2. Encounter for laboratory testing for COVID-19 virus.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2020-12-11",
+        "sourceSnippet": "Done Today: SARS-COV-2 RT PCR for Encounter for laboratory testing for COVID-19 virus."
+      }
+    }
+  ]
+}

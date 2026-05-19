@@ -1,0 +1,104 @@
+=== VISIT INFORMATION ===
+Visit Date: 01/18/2008 14:47  
+Visit Code: 26589631  
+Visit Type: Transcription  
+
+=== CHIEF COMPLAINT ===
+Preventive care and evaluation of multiple ongoing conditions.
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 57-year-old male with a history of multiple ongoing conditions. The current visit is focused on preventive care and the evaluation of several health issues.
+
+- **Preventive Care**: Onset on 03/17/2003. Previous tests include CBC with diff, comprehensive metabolic panel, lipid panel (high cholesterol), PSA, T4, TSH, and urinalysis. The patient has been under preventive care since 2003, with regular assessments and lab reviews.
+
+- **Abnormal LFT's**: Onset on 02/21/2005. Initial tests showed normal CMP except for elevated ALT (SGPT) and GGT. The condition has been under evaluation with periodic assessments.
+
+- **Headache**: Onset on 09/20/2007. The patient experienced transient visual loss and headache, leading to an MRI of the brain and MRA of the neck. The MRI and MRA were normal, and the headache was attributed to a lack of sleep.
+
+- **Visual Loss, One Eye**: Onset on 09/20/2007. The patient reported visual loss in one eye, which was evaluated alongside the headache. The condition was attributed to a lack of sleep and sleeping on the eye.
+
+- **Hypercholesterolemia**: Onset on 04/25/2003. The patient has been managing hypercholesterolemia with dietary adjustments and regular monitoring. Recent lipid panel results showed high cholesterol levels.
+
+- **Colon Polyps**: Onset on 09/25/2007. The patient has a personal history of colon polyps, with a colonoscopy planned for 2008.
+
+- **Hemorrhoids**: Onset on 04/28/2005. The patient experienced hemorrhoids, which were initially treated with Nulytely and Anusol. The condition was stable as of the last assessment.
+
+=== ASSESSMENT AND PLAN ===
+
+**PREVENTIVE CARE (Working Diagnosis)**
+- Onset Date: 03/17/2003
+- Current Status: Ongoing preventive care
+- Assessment: PREVENTIVE CARE (Working Diagnosis).
+- Historical Context: Regular assessments and lab reviews since 2003.
+- Plan: Continued monitoring and regular testing.
+
+**ABNORMAL LFT'S (Working Diagnosis)**
+- Onset Date: 02/21/2005
+- Current Status: Under evaluation
+- Assessment: ABNORMAL LFT'S (Working Diagnosis).
+- Historical Context: Elevated ALT (SGPT) and GGT noted in 2005.
+- Plan: Continued evaluation and monitoring.
+
+**HEADACHE (Working Diagnosis)**
+- Onset Date: 09/20/2007
+- Current Status: Under evaluation
+- Assessment: HEADACHE (Working Diagnosis).
+- Clinical Notes: MRI and MRA normal. Appears to be due to lack of sleep.
+- Historical Context: Transient visual loss and headache evaluated with imaging.
+- Plan: Discontinued MRI and MRA; monitoring for changes.
+
+**VISUAL LOSS, ONE EYE (Working Diagnosis)**
+- Onset Date: 09/20/2007
+- Current Status: Under evaluation
+- Assessment: VISUAL LOSS, ONE EYE (Working Diagnosis).
+- Clinical Notes: MRI and MRA normal. Likely due to lack of sleep and sleeping on eye.
+- Plan: Monitoring for changes.
+
+**HYPERCHOLESTEROLEMIA (Working Diagnosis)**
+- Onset Date: 04/25/2003
+- Current Status: Close to goal
+- Assessment: HYPERCHOLESTEROLEMIA (Working Diagnosis).
+- Historical Context: Managed with dietary adjustments; recent lipid panel showed high cholesterol.
+- Plan: Continued dietary management and monitoring.
+
+**COLON POLYPS (Working Diagnosis)**
+- Onset Date: 09/25/2007
+- Current Status: Personal history of colon polyps
+- Assessment: COLON POLYPS (Working Diagnosis).
+- Clinical Notes: Colonoscopy planned for 2008.
+- Plan: Schedule colonoscopy.
+
+**HEMORRHOIDS (Working Diagnosis)**
+- Onset Date: 04/28/2005
+- Current Status: Stable
+- Assessment: HEMORRHOIDS (Working Diagnosis).
+- Historical Context: Initially treated with Nulytely and Anusol; condition stable.
+- Plan: Discontinue Nulytely; continue monitoring.
+
+=== ORDERS AND PLANS ===
+
+- **COMPREHENSIVE METABOLIC PANEL (Tests)**
+  Status: Pending
+  Order Date: 09/25/2007 09:58
+  Description: COMPREHENSIVE METABOLIC PANEL
+  Instructions: COMPREHENSIVE METABOLIC PANEL Pending
+  Adjudication Notes: NORMAL Adjudicated on 01/18/2008 by Kathy McCarville RN.
+
+- **MRI BRAIN (Tests)**
+  Status: Complete
+  Order Date: 09/26/2007 19:50
+  Description: MRI BRAIN
+  Results/Findings: Unremarkable MRI of the brain without and with contrast.
+  Adjudication Notes: NORMAL Unremarkable MRI of the brain without and with contrast. Adjudicated on 01/18/2008 by Kathy McCarville RN.
+
+- **SEDIMENTATION RATE, ERYTHROCYTE (Tests)**
+  Status: Pending
+  Order Date: 09/25/2007 09:58
+  Description: SEDIMENTATION RATE, ERYTHROCYTE
+  Instructions: SEDIMENTATION RATE, ERYTHROCYTE Pending
+  Adjudication Notes: NORMAL For. Adjudicated on 01/18/2008 by Kathy McCarville RN.
+
+=== ADDITIONAL CLINICAL NOTES ===
+The patient has no known allergies. Previous medication history includes Prednisone for back pain, which was started on 01/20/2005.
+
+=== END OF VISIT NOTE ===

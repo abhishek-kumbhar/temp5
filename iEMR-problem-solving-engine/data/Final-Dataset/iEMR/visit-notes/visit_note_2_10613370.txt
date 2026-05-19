@@ -1,0 +1,17 @@
+=== VISIT INFORMATION ===
+Visit Date: 03/02/2001 13:19  
+Visit Code: 10613370  
+Visit Type: Visit Addendum  
+
+=== CHIEF COMPLAINT ===
+Back pain
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 50-year-old male.
+
+=== ASSESSMENT AND PLAN ===
+
+BACK PAIN (Working Diagnosis)
+- Onset Date: 03/02/2001 13:20
+
+=== END OF VISIT NOTE ===

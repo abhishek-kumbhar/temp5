@@ -1,0 +1,51 @@
+=== VISIT INFORMATION ===
+Visit Date: 11/02/2022 12:12  
+Visit Code: 32928358  
+Visit Type: Preventive Care  
+
+=== CHIEF COMPLAINT ===
+Preventive Care  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 72-year-old male. The current visit is for preventive care. The onset of preventive care was on 03/17/2003. The patient has undergone various tests over the years, including CBC, CMP, lipid panels, PSA, and others, with results ranging from normal to high cholesterol levels. The patient has a history of vitamin D deficiency and elevated PSA levels.  
+
+=== ASSESSMENT AND PLAN ===
+
+PREVENTIVE CARE (Working Diagnosis)
+- Onset Date: 03/17/2003 00:00
+- Current Status: Working Diagnosis
+- Assessment: PREVENTIVE CARE (Working Diagnosis).  
+  Note:  
+  URINALYSIS, COMPLETE  
+  Analyte Value  
+  COLOR YELLOW Reference Range: YELLOW  
+  APPEARANCE CLEAR Reference Range: CLEAR  
+  SPECIFIC GRAVITY 1.018 Reference Range: 1.001-1.035  
+  PH 6.0 Reference Range: 5.0-8.0  
+  GLUCOSE NEGATIVE Reference Range: NEGATIVE  
+  BILIRUBIN NEGATIVE Reference Range: NEGATIVE  
+  KETONES NEGATIVE Reference Range: NEGATIVE  
+  OCCULT BLOOD TRACE Reference Range: NEGATIVE  
+  PROTEIN NEGATIVE Reference Range: NEGATIVE  
+  NITRITE NEGATIVE Reference Range: NEGATIVE  
+  LEUKOCYTE ESTERASE NEGATIVE Reference Range: NEGATIVE  
+  WBC NONE SEEN Reference Range: < OR = 5 /HPF  
+  RBC NONE SEEN Reference Range: < OR = 2 /HPF  
+  SQUAMOUS EPITHELIAL CELLS NONE SEEN Reference Range: < OR = 5 /HPF  
+  BACTERIA NONE SEEN Reference Range: NONE SEEN /HPF  
+  HYALINE CAST NONE SEEN Reference Range: NONE SEEN /LPF  
+  CULTURE, URINE, ROUTINE  
+  Analyte Value  
+  CULTURE, URINE, ROUTINE SEE NOTE  
+  CULTURE, URINE, ROUTINE  
+  Micro Number: 12143245  
+  Test Status: Final  
+  Specimen Source: Urine  
+  Specimen Quality: Adequate  
+  Result: Mixed genital flora isolated. These superficial bacteria are not indicative of a urinary tract infection. No further organism identification is warranted on this specimen. If clinically indicated, recollect clean-catch, mid-stream urine and transfer immediately.
+- Historical Context: Onset on 03/17/2003. First seen for preventive care on 03/17/2003. Last seen for preventive care on 11/02/2022. Various tests have been conducted over the years, including CBC, CMP, lipid panels, PSA, and others, with results ranging from normal to high cholesterol levels.  
+
+=== ADDITIONAL CLINICAL NOTES ===
+The patient has a history of allergies to PRAVACHOL, which caused myalgias.  
+
+=== END OF VISIT NOTE ===

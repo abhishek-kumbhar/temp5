@@ -1,0 +1,25 @@
+=== VISIT INFORMATION ===
+Visit Date: 03/17/2003 14:40  
+Visit Code: 14452620  
+Visit Type: Laboratory/Imaging Order  
+
+=== CHIEF COMPLAINT ===
+[Not specified in the provided data]
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 52-year-old male.
+
+=== ASSESSMENT AND PLAN ===
+
+=== ORDERS AND PLANS ===
+- ..EKG (Laboratory)  
+  Status: Pending  
+  Order Date: 03/17/2003 14:41  
+  Results/Findings: Result: NORMAL. Added to Test History. Adjudicated on 03/17/2003 by Kim Meyers (code: 37).  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Patient's Name: NAEYMI-RAD, MD, FRANK  
+MRN: NAEFR1101  
+DOB: 08/28/1950  
+
+=== END OF VISIT NOTE ===

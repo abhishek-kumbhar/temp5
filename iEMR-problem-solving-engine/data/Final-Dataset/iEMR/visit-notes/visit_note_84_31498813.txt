@@ -1,0 +1,68 @@
+=== VISIT INFORMATION ===
+Visit Date: 08/06/2014 17:04  
+Visit Code: 31498813  
+Visit Type: Office Visit  
+
+=== CHIEF COMPLAINT ===
+Back pain  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 63-year-old male presenting with left-sided back pain for 4 days. He attributes the pain to lifting with bad shoes, exacerbated by air travel. The pain is relieved by rest and sleeping. He reports no fever, muscle weakness, or radiation down the leg.  
+
+=== PHYSICAL EXAMINATION ===
+BP: 115/70 (Sitting, Left Arm, Medium Cuff) HR: 70 (Regular) Wt: 168 (Clothed Without Shoes) (taken on 08/06/2014 17:07)  
+BP: 122/79 (Sitting, Left Arm, Medium Cuff) HR: 72 (Regular) Wt: 168 (Clothed Without Shoes) (taken on 08/06/2014 17:09)  
+
+=== ASSESSMENT AND PLAN ===
+
+BACK PAIN #4 (Working Diagnosis)
+- Onset Date: 08/06/2014 17:07
+- Current Status: Under Evaluation
+- Assessment: The patient has had a left-sided back pain for 4 days. He feels it's related to lifting with bad shoes. This has been exacerbated by air travel. It is relieved by rest and sleeping. He does not have a fever. He has no muscle weakness. He has no radiation down the leg. I found about an 88 she rectangular area that we injected. After the injections, he was free of pain. We will use an oral anti-inflammatory to treat this pain. Recommended using a stomach acid suppressant while on anti-inflammatory medication. Email office in 2 days.
+- Plan: Use of oral anti-inflammatory medication and stomach acid suppressant. Email office in 2 days.
+
+CAD (Working Diagnosis)
+- Onset Date: 12/11/2012 14:46
+- Current Status: No Recurrence
+- Assessment: He is now using the Crestor samples. We will need to get a lipid panel reasonably soon. Good news is he is not having side effects.
+- Historical Context: Onset on 12/11/2012. First seen by me for CAD on 12/11/2012 02:45 PM. Low plaque burden of 8. Tests include comprehensive metabolic panel and lipid panels with varying results. Last seen for CAD on 06/12/2014 with assessment close to goal.
+- Plan: Continue Crestor and obtain a lipid panel soon.
+
+=== ACTIVE MEDICATIONS ===
+- CRESTOR
+  Prescription: CRESTOR 5 MG 1 TAB ORAL QD. May substitute. This drug is also known as ROSUVASTATIN. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. Reason: CAD. This medication was started on 08/06/2014.
+
+- MOTRIN
+  Prescription: MOTRIN 200 MG 1 - 2 TAB PO BID. May not Substitute. This drug is also known as IBUPROFEN. Reason: BACK PAIN #4. This medication was started on 08/06/2014.
+
+- OMEPRAZOLE
+  Prescription: OMEPRAZOLE 40 MG 1 CAP ENTERIC COATED ORAL QD. May substitute. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. Reason: BACK PAIN #4. This medication was started on 08/06/2014.
+
+=== DISCONTINUED MEDICATIONS ===
+- ZETIA
+  Prescription: ZETIA 10 MG 1 TABLET PO QD (Discontinue). May substitute. This drug is also known as EZETIMIBE. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. This medication was started on 03/27/2014.
+
+=== ORDERS AND PLANS ===
+- CONSULT LETTER
+  Status: Complete
+  Order Date: 08/06/2014 17:04
+  Description: Consult Letter
+  Results/Findings: Dr. Blum: seen by Allan Chernoff who did an MRI/US fusion biopsy April 2014. Reassured. Follow-up 6 mo.
+  Adjudication Notes: CONSULT Dr. Blum: seen by Allan Chernoff who did an MRI/US fusion biopsy April 2014. Reassured. Follow-up 6 mo.
+
+- Statin Warnings
+  Status: Pending
+  Order Date: 08/06/2014 17:09
+  Description: Statin Warnings
+  Instructions: Statin Warnings Statin Warnings - Crestor Pending
+
+- Email Office
+  Status: Pending
+  Order Date: 08/06/2014 17:20
+  Description: Email Office
+  Instructions: Email Office Email me in 2 days Pending
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies: PRAVACHOL - Developed myalgias.  
+
+=== END OF VISIT NOTE ===

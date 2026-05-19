@@ -1,0 +1,33 @@
+=== VISIT INFORMATION ===
+Visit Date: 09/30/2023 15:36  
+Visit Code: 32929784  
+Visit Type: Email  
+
+=== CHIEF COMPLAINT ===
+Follow-up for colon polyps  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 73-year-old male with a history of colon polyps. The onset of the condition was on 09/25/2007. The patient has had small tubular adenomas identified in 2013 and 2003. A colonoscopy performed on 12/20/2013 revealed a 5 mm polyp in the ascending colon, which was resected and retrieved, and a 4 mm polyp in the transverse colon. Pathology reports from 12/20/2013 indicated multiple fragments of tubular adenoma in the ascending colon and tubular adenoma in the transverse colon. A previous pathology report from 04/03/2003 showed a hyperplastic polyp in the ascending colon and a tubular adenoma in the sigmoid colon.  
+
+=== SOCIAL HISTORY ===
+Reviewed  
+
+=== ASSESSMENT AND PLAN ===
+
+COLON POLYPS (Working Diagnosis)  
+- Onset Date: 09/25/2007 12:20  
+- Current Status: Under Evaluation  
+- Assessment: COLON POLYPS (Working Diagnosis), Under Evaluation.  
+- Clinical Notes: Overdue for Colonoscope to follow up on Tubular adenoma removed in 12/2023. Ascending Colon. 5 mm in size  
+- Historical Context: First seen by me for COLON POLYPS on 09/25/2007 12:10 PM. Last seen by me for COLON POLYPS on 07/09/2021 08:43 AM. Assessment at that time was: COLON POLYPS (Working Diagnosis), Up to Date on follow up.  
+
+=== ACTIVE MEDICATIONS ===
+- CRESTOR 5 MG  
+  Prescription: 1 TAB ORAL QD  
+- VITAMIN D3 1000 int. units  
+  Prescription: 3 TABLET PO QD  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies: PRAVACHOL - Developed myalgias.  
+
+=== END OF VISIT NOTE ===

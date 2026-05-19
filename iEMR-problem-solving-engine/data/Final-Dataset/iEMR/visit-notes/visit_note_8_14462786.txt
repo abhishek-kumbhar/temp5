@@ -1,0 +1,45 @@
+=== VISIT INFORMATION ===
+Visit Date: 03/20/2003 13:20  
+Visit Code: 14462786  
+Visit Type: Laboratory/Imaging Order  
+
+=== CHIEF COMPLAINT ===
+[Not specified in the provided data]
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 52-year-old male.
+
+=== ASSESSMENT AND PLAN ===
+
+=== ORDERS AND PLANS ===
+- ....COMPLETE BLOOD COUNT (Laboratory)  
+  Status: Pending  
+  Order Date: 03/20/2003 13:20  
+  Adjudication Notes: Result: NORMAL. Added to Test History. Adjudicated on 03/20/2003 by Kim Meyers (code: 37).
+
+- ....COMPREHENSIVE METABOLIC PANEL (Laboratory)  
+  Status: Pending  
+  Order Date: 03/20/2003 13:20  
+  Adjudication Notes: Result: NORMAL EXCEPT. Sgpt 45. Added to Test History. Adjudicated on 03/20/2003 by Kim Meyers (code: 37).
+
+- ....URINALYSIS (Laboratory)  
+  Status: Pending  
+  Order Date: 03/20/2003 13:21  
+  Adjudication Notes: Result: NORMAL. Added to Test History. Adjudicated on 03/20/2003 by Kim Meyers (code: 37).
+
+- ....LIPID PANEL (Laboratory)  
+  Status: Pending  
+  Order Date: 03/20/2003 13:22  
+  Adjudication Notes: Chol. 249 Trigly. 511 HDL 31. Added to Test History. Adjudicated on 03/20/2003 by Kim Meyers (code: 37).
+
+- ....LIPID PANEL (Laboratory)  
+  Status: Pending  
+  Order Date: 03/20/2003 13:25  
+  Adjudication Notes: 6.6. Added to Test History. Adjudicated on 03/20/2003 by Kim Meyers (code: 37).
+
+- PSA (Laboratory)  
+  Status: Pending  
+  Order Date: 03/20/2003 13:25  
+  Adjudication Notes: 1.4. Added to Test History. Adjudicated on 03/20/2003 by Kim Meyers (code: 37).
+
+=== END OF VISIT NOTE ===

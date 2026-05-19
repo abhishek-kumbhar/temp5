@@ -1,0 +1,33 @@
+=== VISIT INFORMATION ===
+Visit Date: 10/07/2015 12:13  
+Visit Code: 32354082  
+
+=== CHIEF COMPLAINT ===
+Back Pain
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 65-year-old male presenting with back pain. The onset of the back pain was on 03/02/2001. The patient has a history of back pain with various assessments and treatments over the years. Notably, there was a recent flare-up over the last weekend, leading to a visit to the Condell Hospital ER, where it was initially thought to be constipation. However, the patient describes muscular pain in both sacroiliac (SI) areas, which worsens in certain positions and improves with stretching and sometimes walking. There are no radicular symptoms, and past evaluations have been negative for serious disease. The patient reports tenderness in both SI joints, negative leg raise, and no neurological deficits, spinal tenderness, or CVA tenderness. Urinalysis at Condell showed trace heme. The condition is thought to be muscular, and the patient has been prescribed Motrin and PRN Flexeril, especially at bedtime. The patient is advised to work and travel with precautions and exercises from a back book provided. A sed rate was done to screen for bony involvement.
+
+=== ASSESSMENT AND PLAN ===
+
+BACK PAIN (Working Diagnosis)
+- Onset Date: 03/02/2001 13:20
+- End Date: 01/20/2005 11:56
+- Current Status: BACK PAIN (Working Diagnosis).
+- Assessment: BACK PAIN (Working Diagnosis). Note: Called in Cyclobenzaprine 5mg 1-2 PO at HS and every 8 hours PRN, #450, w/ 1 refill. Walgreens 847-247-0682. JElman, RN
+- Clinical Notes: Called in Cyclobenzaprine 5mg 1-2 PO at HS and every 8 hours PRN, #450, w/ 1 refill. Walgreens 847-247-0682. JElman, RN
+- Historical Context: Onset on 03/02/2001. Problem details: Meds: CYCLOBENZAPRINE 5 MG 1 or 2 at bedtime & every 8 hours as needed TAB ORAL. Encounter Visit Addendum by Kim Meyers on 03/02/2001 01:19 pm. ASSESSMENT at that time was: BACK PAIN (Working Diagnosis). Note: On exam no findings. With trace urine blood and symptoms this is most likely a stone. Will strain urine, get IVP vs fast CT. Give tylenol #3 and strain urine. Stop the heavy calcium, check blood. For one stone, would not recommend 24 hr urines. Encounter Office Visit by Kim Meyers on 03/17/2003 12:41 pm. ASSESSMENT at that time was: BACK PAIN (Working Diagnosis), much improved. Encounter Complete H&P by Kim Meyers on 04/25/2003 11:46 am. ASSESSMENT at that time was: BACK PAIN (Working Diagnosis). Encounter Phone Encounter by Kim Meyers on 01/20/2005 11:55 am. ASSESSMENT at that time was: BACK PAIN (Working Diagnosis) (Status changed to Resolved). Encounter Office Visit by Harry Jaffe on 09/17/2015 02:50 pm. ASSESSMENT at that time was: BACK PAIN (Working Diagnosis). Note: Recently had another flare-up over the last weekend, & went to the Condell Hosp ER. They thought that it was constipation, since Frank told them that it gets much better after a BM. However, he clearly describes muscular pain in both SI areas, which is worse in certain positions & gets better with stretching & sometimes by walking. No radicular symptoms. Past evaluation has been negative for serious disease. Tender in both SI joints. Negative leg raise, & no neurological deficits. No spinal tenderness or CVA tenderness. His urinalysis at Condell did have trace heme. I think this is muscular. Will prescribe with motrin & prn flexeril, especially at bedtime. He can work & travel, & I gave him our back book for precautions & exercises. Warned about lifting a suitcase. I did a sed rate to screen for bony involvement with anything.
+
+=== ACTIVE MEDICATIONS ===
+- CRESTOR 5 MG 1 TAB ORAL QD
+- CYCLOBENZAPRINE 5 MG 1 or 2 at bedtime & every 8 hours as needed TAB ORAL
+- MOTRIN 200 MG 1 - 2 TAB PO BID
+- OMEPRAZOLE 40 MG 1 CAP ENTERIC COATED ORAL QD
+- ORAL TYPHOID VACCINE 1 PO QOD (The TYPHOID VACCINE capsules should be kept refrigerated and taken with cool liquid. Protection is achieved seven days after the last dose. Side-effects are uncommon and may include abdominal discomfort, nausea, and rash or hives. Oral typhoid vaccine sho) - FOR 4 DOSES.
+- VITAMIN D3 1000 int. units 3 TABLET PO QD
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies: PRAVACHOL - Developed myalgias.  
+Test History: REVIEWED  
+
+=== END OF VISIT NOTE ===

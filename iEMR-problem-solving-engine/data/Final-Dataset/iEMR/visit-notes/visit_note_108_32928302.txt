@@ -1,0 +1,47 @@
+=== VISIT INFORMATION ===
+Visit Date: 12/29/2022 07:57
+Visit Code: 32928302
+Visit Type: Transcription
+
+=== CHIEF COMPLAINT ===
+Preventive care, sinus pain, bradycardia
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 72-year-old male.
+
+**Preventive Care:**
+- Onset Date: 03/17/2003
+- Historical Context: First seen for preventive care on 03/17/2003. Last seen on 12/20/2022. Various tests have been conducted over the years, including CBC, CMP, lipid panels, and PSA tests, with some results indicating high cholesterol and low vitamin D levels.
+
+**Sinus Pain:**
+- Onset Date: 12/20/2022
+- Historical Context: First seen for sinus pain on 10/20/2022. CT Sinuses without contrast showed very minimal maxillary sinus mucosal thickening and mild rightward nasal septal deviation.
+
+**Bradycardia:**
+- Onset Date: 12/20/2022
+- Historical Context: First seen for bradycardia on 10/13/2022. A 48-hour ambulatory rhythm monitoring was performed, showing normal sinus rhythm with no pathologic bradycardia. There was a significant burden of ventricular ectopy, suggesting pseudobradycardia.
+
+=== ASSESSMENT AND PLAN ===
+
+PREVENTIVE CARE (Working Diagnosis)
+- Onset Date: 03/17/2003
+- Current Status: Doing Well on Medication
+- Assessment: PREVENTIVE CARE (Working Diagnosis), Doing Well on Medication.
+- Historical Context: First seen for preventive care on 03/17/2003. Last seen on 12/20/2022. Various tests have been conducted over the years, including CBC, CMP, lipid panels, and PSA tests, with some results indicating high cholesterol and low vitamin D levels.
+
+SINUS PAIN (Working Diagnosis)
+- Onset Date: 12/20/2022
+- Current Status: Under Evaluation
+- Assessment: SINUS PAIN (Working Diagnosis)
+- Historical Context: First seen for sinus pain on 10/20/2022. CT Sinuses without contrast showed very minimal maxillary sinus mucosal thickening and mild rightward nasal septal deviation.
+
+BRADYCARDIA (Working Diagnosis)
+- Onset Date: 12/20/2022
+- Current Status: Under Evaluation
+- Assessment: BRADYCARDIA (Working Diagnosis)
+- Historical Context: First seen for bradycardia on 10/13/2022. A 48-hour ambulatory rhythm monitoring was performed, showing normal sinus rhythm with no pathologic bradycardia. There was a significant burden of ventricular ectopy, suggesting pseudobradycardia.
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies: PRAVACHOL - Developed myalgias.
+
+=== END OF VISIT NOTE ===

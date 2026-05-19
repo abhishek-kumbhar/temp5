@@ -1,0 +1,49 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 11/09/2023
+Encounter Type: Office Visit
+Organization: CHICAGO 14D2048154
+Location: Pioneer IL MC
+Location Type: COVID-19 Testing
+Reason for Visit: B2B COVID POCT
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-630-347-5653
+Email: frankrad@gmail.com
+Address: 1310 Saint William Dr, Libertyville, IL 60048
+
+=== CHIEF COMPLAINT / REASON FOR VISIT ===
+B2B COVID POCT
+
+=== MEDICAL HISTORY ===
+Contact with and (suspected) exposure to covid-19 [Z20.822 ICD-10]
+
+=== SOCIAL HISTORY ===
+Tobacco smoking status NHIS : Tobacco smoking consumption unknown; Sex assigned at birth at 08/28/1950
+
+=== LABORATORY RESULTS ===
+Lot Number on 11/09/2023
+BINAXNOW COVID-19 AG TEST BRAND: BinaxNOW COVID-19 Ag on 11/09/2023
+Expiration Date: 11/23/2023 on 11/09/2023
+BinaxNOW COVID-19 Ag: Negative on 11/09/2023
+INTERNAL CONTROLS VALID: Yes--Test working appropriately on 11/09/2023
+Lab Interpretation: Normal on 11/09/2023
+
+=== PROCEDURES ===
+BinaxNOW COVID-19 Ag(final) on 11/09/2023
+
+=== PROVIDERS ===
+Name: Matthew Yau NP
+Specialty: MinuteClinic
+Address: 2656 N ELSTON AVE CHICAGO IL 60647-2019
+Phone: +1-866-389-2727
+Date: 11/09/2023
+
+=== DOCUMENT TEXT (FULL) ===
+State Department of Health notified of results per regulations
+Electronically signed by Matthew Yau, NP at 11/09/2023 5:10 PM EST
+
+=== END OF VISIT NOTE ===

@@ -1,0 +1,194 @@
+=== VISIT INFORMATION ===
+Visit Date: 07/31/2020 11:46
+Visit Code: 32925443
+Visit Type: Consultation
+
+=== CHIEF COMPLAINT ===
+Further elevation of PSA and symptoms of erectile pain.
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 69-year-old male presenting with further elevation of his PSA. An MRI and biopsy have been performed. The patient continues to experience symptoms of erectile pain but does not have dysuria.
+
+=== PAST MEDICAL HISTORY ===
+- Hemorrhoids #2 - 12/11/2012
+- Colon Polyps - 09/25/2007 - Small Tubular adenoma in 2013 and 2003
+- Cauterization of Hemorrhoids - 01/01/1962 - Hospitalized
+
+=== SOCIAL HISTORY ===
+- Exercise: Starting 2 miles/day last few days, weight lifting
+- Alcohol: Wine 1 glass a day
+- Employment: CEO of Intelligent Medical Objects since 1994. Company sold in 2016. Now doing research projects through his company Leap of Faith.
+- Married: Married with children. Wife (Theresa) is a retired gynecologist.
+- Tobacco: Used to smoke tobacco occasionally in the 1970s.
+
+=== FAMILY HISTORY ===
+- Brother (Brad): Alive, healthy.
+- Brother (Frydown): Alive, healthy, peptic ulcer disease.
+- Brother (Shon): Alive, healthy.
+- Daughter (Ivana): Alive, healthy.
+- Father (Mahmood): Deceased, cause of death: CVA. Had ulcer in intestines, HTN with low pulse, colonic fistulas.
+- Mother (Telat): Deceased, healthy, memory problems likely related to head trauma.
+- Sister (Faridh): Alive, healthy, breast cancer at age 68.
+- Son (Andrei): Alive, healthy.
+
+=== ASSESSMENT AND PLAN ===
+
+TRAVEL #2 (Established Diagnosis)
+- Onset Date: 06/30/2015 16:38
+- End Date: 07/31/2020 11:46
+- Current Status: Resolved
+- Assessment: TRAVEL #2 (Status changed to Resolved).
+- Historical Context: Onset on 06/30/2015. First seen for TRAVEL #2 on 06/30/2015.
+- Plan: None
+
+BACK PAIN (Established Diagnosis)
+- Onset Date: 03/02/2001 13:20
+- End Date: 07/31/2020 11:46
+- Current Status: Resolved
+- Assessment: BACK PAIN (Status changed to Resolved).
+- Historical Context: Onset on 03/02/2001. First seen for BACK PAIN on 03/02/2001.
+- Plan: None
+
+ABNORMAL LFT'S (Working Diagnosis)
+- Onset Date: 02/21/2005 12:28
+- Current Status: Doing Well
+- Assessment: ABNORMAL LFT'S, Doing Well.
+- Clinical Notes: LFT's remain normal 15 years later. Likely related to wine back in 2005. He does not exceed 2 glasses of wine on weekends since 2005 issue.
+- Historical Context: Onset on 02/21/2005. First seen for ABNORMAL LFT'S on 02/21/2005.
+- Plan: Comprehensive Metabolic Panel
+
+CAD (Working Diagnosis)
+- Onset Date: 12/11/2012 14:46
+- Current Status: Under Evaluation
+- Assessment: CAD, Under Evaluation.
+- Clinical Notes: Due to persistent higher than desired cholesterol, he has recently increased his Crestor/Rosuvastatin to 10mg. Will get follow-up numbers. If he does not respond to this, will need further increase. His overall plaque burden is not high, however, we will want to get his LDL 70-80 for his CAD. If still not at goal, will consider follow-up Coronary CT and Repatha if Rosuvastatin does not lower cholesterol enough.
+- Historical Context: Onset on 12/11/2012. First seen for CAD on 12/11/2012.
+- Plan: None
+
+LOW VITAMIN D LEVEL (Working Diagnosis)
+- Onset Date: 01/21/2011 14:27
+- Current Status: Doing Well on Medication
+- Assessment: LOW VITAMIN D LEVEL, Doing Well on Medication.
+- Historical Context: Onset on 01/21/2011. First seen for LOW VITAMIN D LEVEL on 01/21/2011.
+- Plan: Check Vitamin D Level
+
+ELEVATED PSA (Working Diagnosis)
+- Onset Date: 03/27/2013 19:55
+- Current Status: Under Evaluation
+- Assessment: ELEVATED PSA, Under Evaluation.
+- Clinical Notes: Remained on high side, then jumped again. Dr. Chernof Bx in 2012 negative for cancer. Please see Elevated PSA #2.
+- Historical Context: Presented as BORDERLINE PSA on 03/27/2013. First seen for BORDERLINE PSA on 03/27/2013.
+- Plan: PSA
+
+ELEVATED PSA #2 (Working Diagnosis)
+- Onset Date: 07/31/2020 11:53
+- Current Status: Under Evaluation
+- Assessment: ELEVATED PSA #2, Under Evaluation.
+- Clinical Notes: Check PSA. His PSA jumped quite a bit with his recent physical. Had been stable after 2012 by Chrenoff. Had MRI and new biopsy. No cancer. However, repeat PSA after biopsy even higher. He does have symptom of penile pain circa head of penis with erection. This certainly brings up likelihood of prostatitis. Will give 15 day Cipro and he will email symptoms in 2 and 4 weeks. Will get a PSA in 4-5 weeks and he will send me that along with MRI of the prostate and biopsy of prostate results. No medication allergies. Treat with Cipro.
+- Plan: CIPROFLOXACIN 500 MG 1 TAB ORAL BID for 15 days
+
+ERECTILE PAIN (Working Diagnosis)
+- Onset Date: 07/31/2020 11:54
+- Current Status: Under Evaluation
+- Assessment: ERECTILE PAIN (Working Diagnosis).
+- Plan: CIPROFLOXACIN 500 MG 1 TAB ORAL BID for 15 days
+
+LUMBAR RADICULOPATHY (Established Diagnosis)
+- Onset Date: 03/27/2015 12:48
+- End Date: 07/31/2020 11:58
+- Current Status: Resolved
+- Assessment: LUMBAR RADICULOPATHY, Doing Well.
+- Plan: None
+
+XEROSIS (Established Diagnosis)
+- Onset Date: 12/21/2009 16:08
+- End Date: 07/31/2020 11:59
+- Current Status: Resolved
+- Assessment: XEROSIS (Status changed to Resolved).
+- Plan: None
+
+BPH (Working Diagnosis)
+- Onset Date: 12/21/2009 16:09
+- Current Status: Asymptomatic
+- Assessment: BPH, Asymptomatic.
+- Clinical Notes: May be contributing to the elevation in PSA.
+- Historical Context: Onset on 12/21/2009. First seen for BPH on 12/21/2009.
+- Plan: None
+
+=== ACTIVE MEDICATIONS ===
+- CIPROFLOXACIN
+  Prescription: CIPROFLOXACIN 500 MG 1 TAB ORAL BID for 15 days
+  Start Date: 07/31/2020 12:00
+  Reason: ELEVATED PSA #2, ERECTILE PAIN
+
+=== DISCONTINUED MEDICATIONS ===
+- Rx for Physical Therapy
+  Prescription: Rx for Physical Therapy Evaluate and Treat: Back Pain (Discontinue). May not Substitute. This medication was started on 04/01/2015.
+  Start Date: 04/01/2015 09:11
+- ORAL TYPHOID VACCINE
+  Prescription: ORAL TYPHOID VACCINE 1 PO QOD (Discontinue) (The TYPHOID VACCINE capsules should be kept refrigerated and taken with cool liquid. Protection is achieved seven days after the last dose. Side-effects are uncommon and may include abdominal discomfort, nausea, and rash or hives. Oral typhoid vaccine sho). Comment: FOR 4 DOSES. May not Substitute. This drug is also known as TYPHOID VACCINE. Quantity: #4 Ref. None. This medication was started on 06/30/2015.
+  Start Date: 06/30/2015 16:38
+- CYCLOBENZAPRINE
+  Prescription: CYCLOBENZAPRINE 5 MG 1 or 2 at bedtime & every 8 hours as needed TAB ORAL (Discontinue). May substitute. Quantity: #30 Ref. Quantity: #30 x3. This medication was started on 09/17/2015.
+  Start Date: 09/17/2015 15:37
+- MOTRIN
+  Prescription: MOTRIN 200 MG 1 - 2 TAB PO BID (Discontinue). May not Substitute. This drug is also known as IBUPROFEN. This medication was started on 08/06/2014.
+  Start Date: 08/06/2014 17:18
+- OMEPRAZOLE
+  Prescription: OMEPRAZOLE 40 MG 1 CAP ENTERIC COATED ORAL QD (Discontinue). May substitute. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. This medication was started on 08/06/2014.
+  Start Date: 08/06/2014 17:18
+
+=== ORDERS AND PLANS ===
+- PSA (Tests)
+  Status: Pending
+  Order Date: 07/31/2020 12:01
+  Description: PSA
+  Instructions: PSA for 30 days Pending
+
+=== ADDITIONAL CLINICAL NOTES ===
+Patient's Name: NAEYMI-RAD, FRANK  
+MRN: NAEFR1101  
+DOB: 08/28/1950  
+Gender: Male  
+
+Kim Meyers - 07/31/2020 11:46 - Consultation  
+Page 1  
+
+Dr. Kim Meyers  
+1713 Central Street  
+Evanston, IL 60201  
+847-869-5050  
+
+Patient's Name: NAEYMI-RAD, FRANK  
+DOB: 08/28/1950  
+
+Address:  
+1310 ST. WILLIAM DRIVE  
+LIBERTYVILLE, IL 60048  
+(847) 362-0079  (847) 272-1242  
+
+Visit on 07/31/2020 - Consultation  
+
+The patient is a 69-year-old male.  
+Patient complaining of further elevation of his PSA. MRI done as well as Bx. Still with symptoms of Erectile Pain. Does not have dysuria.  
+
+History:  
+Allergies:  
+PRAVACHOL - Developed myalgias.  
+
+Active Medications:  
+CIPROFLOXACIN 500 MG 1 TAB ORAL BID for 15 days  
+CRESTOR 5 MG 1 TAB ORAL QD  
+VITAMIN D3 1000 int. units 3 TABLET PO QD  
+
+Immunization History:  
+2009 FLU SHOT (12/21/2009)  
+FLU SHOT (11/22/2011)  
+BOOSTRIX (12/21/2009)  
+HEMOPHILUS INFLUENZA B VACCINE (03/26/2013)  
+PREVENAR (03/26/2013)  
+TYPHOID VACCINE, LIVE, ORAL (06/30/2015)  
+
+Electronically signed by Dr. Kim Meyers
+
+=== END OF VISIT NOTE ===

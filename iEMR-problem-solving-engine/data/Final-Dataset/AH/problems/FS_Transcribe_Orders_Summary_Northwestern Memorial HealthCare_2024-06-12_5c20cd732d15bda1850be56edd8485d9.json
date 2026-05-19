@@ -1,0 +1,30 @@
+{
+  "filename": "FS_Transcribe_Orders_Summary_Northwestern Memorial HealthCare_2024-06-12_5c20cd732d15bda1850be56edd8485d9.txt",
+  "visitDate": "06-12-2024",
+  "problems": [
+    {
+      "problemName": "Elevated prostate specific antigen (PSA)",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient has a history of elevated PSA levels, which is being monitored. No recent test results provided.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2024-06-12",
+        "sourceSnippet": "- Elevated prostate specific antigen (PSA) [R97.20 ICD-10]"
+      }
+    },
+    {
+      "problemName": "Nodular prostate without urinary obstruction",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "The patient has a nodular prostate condition noted in medical history, requiring monitoring.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2024-06-12",
+        "sourceSnippet": "- Nodular prostate without urinary obstruction [N40.2 ICD-10]"
+      }
+    }
+  ]
+}

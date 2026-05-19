@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_120_32929784.txt",
+  "visitDate": "09-30-2023",
+  "problems": [
+    {
+      "problemName": "Colon Polyps",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Overdue for Colonoscope to follow up on Tubular adenoma removed in 12/2023. Ascending Colon. 5 mm in size.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32929784",
+        "sourceDate": "2023-09-30",
+        "sourceSnippet": "Overdue for Colonoscope to follow up on Tubular adenoma removed in 12/2023. Ascending Colon. 5 mm in size"
+      }
+    },
+    {
+      "problemName": "Allergy to Pravachol",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Allergies: PRAVACHOL - Developed myalgias.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32929784",
+        "sourceDate": "2023-09-30",
+        "sourceSnippet": "Allergies: PRAVACHOL - Developed myalgias."
+      }
+    }
+  ]
+}

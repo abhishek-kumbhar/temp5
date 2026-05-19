@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_19_22978164.txt",
+  "visitDate": "12-16-2004",
+  "problems": [
+    {
+      "problemName": "Upper Respiratory Infection",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Bacterial upper respiratory infection suspected due to symptoms of congestion and headache with yellow sputum. Treated with Biaxin.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "22978164",
+        "sourceDate": "2004-12-16",
+        "sourceSnippet": "Assessment: In this case, a bacterial upper respiratory infection has a reasonable chance of being the cause of symptoms. Will treat with Biaxin."
+      }
+    },
+    {
+      "problemName": "Tooth Abscess",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Possible tooth abscess related to a bad root canal. Referral to Canzona for further evaluation.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "22978164",
+        "sourceDate": "2004-12-16",
+        "sourceSnippet": "Assessment: He also relates a possible tooth abscess to bad root canal. Will have him see Canzona."
+      }
+    }
+  ]
+}

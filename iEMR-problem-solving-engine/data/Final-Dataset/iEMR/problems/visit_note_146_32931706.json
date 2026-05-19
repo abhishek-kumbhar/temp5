@@ -1,0 +1,18 @@
+{
+  "filename": "visit_note_146_32931706.txt",
+  "visitDate": "09-22-2025",
+  "problems": [
+    {
+      "problemName": "Left-sided buttocks pain",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Worsening left-sided buttocks pain extending to the left knee and calf, with nocturnal symptoms indicating higher risk of cancer or intrathecal lesion. Imaging is planned.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931706",
+        "sourceDate": "2025-09-22",
+        "sourceSnippet": "The patient is experiencing worsening left-sided buttocks pain, now extending to the left knee and calf. There is difficulty falling asleep due to the pain. No fever is present. Motrin is not effective, and Medrol has been ordered by Dr. Chyna. Imaging is indicated due to nocturnal symptoms, with a suspicion of a disc issue or higher risk of cancer or intrathecal lesion."
+      }
+    }
+  ]
+}

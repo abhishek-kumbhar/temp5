@@ -1,0 +1,41 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 02/24/2023
+Encounter Type: Hospital Encounter
+Organization: Advocate Aurora Health
+Location: CONDELL MED CTR CARDIO VASCULAR
+Location Type: Cardiology
+
+=== PATIENT INFORMATION ===
+Name: Frank F Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-847-344-0849
+Email: frankrad@yahoo.com
+Address: 1240 woodfield lane, LIBERTYVILLE, IL 60048-1274
+
+=== SOCIAL HISTORY ===
+Related person: Theresa Kepic (Spouse, emergency contact) | phone: +1-847-899-4809; Sex assigned at birth at 08/28/1950; History of tobacco use : Current smoker; Tobacco smoking status NHIS : Ex-smoker at 04/22/2019; Sex at 10/03/2018; Tobacco use and exposure : Smokeless tobacco non-user at 04/22/2019
+
+=== ACTIVE MEDICATIONS ===
+miconazole (MITRAZOLE) 2 % cream: 02/24/2023
+technetium Tc 99m tetrofosmin (MYOVIEW) injection 32.8 millicurie: 02/24/2023
+
+=== PROVIDERS ===
+Name: Advocate (ADMG) Identity
+Date: 02/24/2023
+
+Name: Lynne Hembd RN
+Specialty: Registered Nurse
+Date: 02/24/2023
+
+Name: Mark Chyna MD
+Specialty: Internal Medicine
+Address: 890 GARFIELD AVE STE 209 LIBERTYVILLE IL 60048
+Phone: +1-847-367-3843
+Date: 02/24/2023
+
+Name: Vijaya Samba
+Date: 02/24/2023
+
+=== END OF VISIT NOTE ===

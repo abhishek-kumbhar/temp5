@@ -1,0 +1,18 @@
+{
+  "filename": "visit_note_5_10918148.txt",
+  "visitDate": "03-22-2001",
+  "problems": [
+    {
+      "problemName": "Punctate calcification in right upper renal pole",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Impression; Punctate calcification in right upper renal pole, which may be cortical in location. No other urinary tract calculi are identified.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "10918148",
+        "sourceDate": "2001-03-22",
+        "sourceSnippet": "Impression; Punctate calcification in right upper renal pole, which may be cortical in location. No other urinary tract calculi are identified."
+      }
+    }
+  ]
+}

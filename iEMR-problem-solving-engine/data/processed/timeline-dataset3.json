@@ -1,0 +1,1921 @@
+{
+  "success": true,
+  "data": [
+    {
+      "row_index": 54,
+      "admit_date": "11/25/2025",
+      "visit_index": 54,
+      "problem_name_header": "ABNORMAL MRI LUMBAR SPINE",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Imaging / Diagnostics\nMRI Lumbar Spine Without Contrast (10/01/2025).\nSocial History\nFormer smoker; never used smokeless tobacco. Housing social determinant score recorded as 0 on 04/11/2022. Sex: male.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Abnormal MRI Lumbar Spine",
+            "severity": "Red",
+            "status": "Under Evaluation",
+            "reasoning": "MRI Lumbar Spine Without Contrast (10/01/2025) showed abnormalities.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "MRI Lumbar Spine Without Contrast (10/01/2025)",
+              "sourceDate": "2025-10-01",
+              "sourceSnippet": "MRI Lumbar Spine Without Contrast (10/01/2025) showed abnormalities."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 53,
+      "admit_date": "10/20/2025",
+      "visit_index": 53,
+      "problem_name_header": "TOBACCO USE",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "History of Present Illness\nEncounter involving orders review in Internal Medicine.\nSocial History\nTobacco history includes documentation of both current smoking and ex-smoker status in prior records; smokeless tobacco non-user.\nSex: Male.\nEmergency contact listed.\nAssessment / Impressions\nNo diagnostic studies or treatments documented during this encounter.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Tobacco Use",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "History of current smoking and ex-smoker status documented in prior records.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "VISIT_ID_or_REPORT_ID_if_available_else_empty_string",
+              "sourceDate": "2024-06-13",
+              "sourceSnippet": "Tobacco history includes documentation of both current smoking and ex-smoker status in prior records; smokeless tobacco non-user."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 52,
+      "admit_date": "10/16/2025",
+      "visit_index": 52,
+      "problem_name_header": "ELEVATED PSA",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "History of Present Illness\nEncounter focused on ancillary orders and clinical review.\nRelevant Past History\nAbnormal radiological findings in skin and subcutaneous tissue (ICD-10: R93.89)\nElevated PSA (ICD-10: R97.20)\nSocial History\nCurrent alcohol use; reported intake includes daily red wine.\nTobacco: Never smoker; smokeless tobacco never used.\nSex: Male.\nEmergency contact listed.\nImaging / Labs / Diagnostics\nHistorical laboratory studies (from prior years):\nLipid panel (07/03/2017)\nHepatitis C antibody with reflex confirmation (04/12/2017)\nAssessment / Impressions\nActive patient referral placed.\nPast medical history notable for elevated PSA and abnormal radiologic findings of skin/subcutaneous tissue, prompting ongoing evaluation.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Elevated PSA",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "History of elevated PSA noted in past medical history.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": ","
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 51,
+      "admit_date": "10/01/2025",
+      "visit_index": 51,
+      "problem_name_header": "LUMBAR RADICULOPATHY",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Chief Complaint / Indication\nLumbar radiculopathy.\nHistory of Present Illness\nThe patient presented for lumbar spine evaluation due to lumbar radiculopathy.\nRelevant Past History\nLumbar radiculopathy (ICD-10: M54.16).\nSocial History\nEx-smoker as of 04/22/2019; smokeless tobacco non-user. Additional record notes current smoking history in prior documentation. Housing social determinant score recorded as 0 on 04/11/2022.\nMedications\nMiconazole 2% cream (10/01/2025)\nImaging / Diagnostics\nMRI Lumbar Spine Without Contrast\n10/01/2025–10/02/2025\nFindings:\nAdvanced degenerative changes from L1–L4 with disc degeneration and disc space narrowing, most severe at L3–4. Endplate reactive signal changes present.\nNo acute vertebral compression fracture. Alignment intact without spondylolysis or spondylolisthesis.\nConus at T12 without cord compression.\nLevel-specific findings:\nL1–L2: Disc degeneration and mild annular bulge; no focal herniation or central stenosis; foramina intact.\nL2–L3: Disc degeneration with annular bulge causing mild dural sac indentation and mild central stenosis; mild bilateral foraminal stenosis.\nL3–L4: Advanced spondylosis with marked disc space narrowing, disc degeneration, and endplate changes; mild annular bulge with mild central stenosis; mild bilateral foraminal stenosis due to bulge and osteophyte.\nL4–L5: Disc degeneration with annular bulge and mild facet arthropathy causing mild central stenosis; moderate left and mild right foraminal stenosis.\nL5–S1: No disc herniation or central stenosis; foramina intact.\nImpression:\nMultilevel advanced spondylosis with annular disc bulges and facet disease resulting in mild central and foraminal stenosis as described.\nAssessment / Impressions\nFindings consistent with multilevel lumbar spondylosis and foraminal stenosis contributing to lumbar radiculopathy.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Lumbar radiculopathy",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Patient presented for lumbar spine evaluation due to lumbar radiculopathy. History of lumbar radiculopathy (ICD-10: M54.16).",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": ","
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 50,
+      "admit_date": "09/30/2025",
+      "visit_index": 50,
+      "problem_name_header": "LUMBAR RADICULOPATHY",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 09/30/2025\nEncounter Type: Orders Only\nChief Complaint / Indication\nLumbar radiculopathy (M54.16).\nSocial History\nHistory of tobacco use: previously documented as a current smoker; later documented as an ex-smoker (04/22/2019).\nSmokeless tobacco non-user.\nMale sex; sex assigned at birth male.\nEmergency contact listed.\nImaging / Diagnostics\nMRI Lumbar Spine (reported 10/02/2025)\nClinical Indication: Lumbar radiculopathy.\nFindings:\nAdvanced degenerative changes from L1–L4 with disc degeneration and disc space narrowing, most severe at L3–4, with endplate reactive changes.\nNo acute vertebral compression fracture; normal alignment without spondylolysis or spondylolisthesis.\nConus medullaris at T12 without compression.\nLevel-specific findings:\nL1–L2: Disc degeneration; mild annular bulge; no herniation or central stenosis; foramina intact.\nL2–L3: Annular bulge with mild dural sac indentation and mild central stenosis; mild bilateral foraminal stenosis.\nL3–L4: Advanced spondylosis with marked disc space narrowing; mild annular bulge causing mild central stenosis; mild bilateral foraminal stenosis due to bulge and osteophyte.\nL4–L5: Annular bulge and mild facet arthropathy causing mild central stenosis; moderate left and mild right foraminal stenosis.\nL5–S1: No herniation or central stenosis; foramina intact.\nImpression:\nMultilevel advanced spondylosis with annular disc bulges and facet disease causing mild central and foraminal stenosis.\nRadiologist: Daniel Kim, MD.\nOrders\nPatient referral.\nAssessment\nLumbar radiculopathy with imaging-confirmed multilevel degenerative lumbar spine disease and mild central/foraminal stenosis.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Lumbar radiculopathy",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Patient presents with lumbar radiculopathy. MRI Lumbar Spine (10/02/2025) shows multilevel degenerative lumbar spine disease and mild central/foraminal stenosis.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "09/30/2025",
+              "sourceDate": "2025-09-30",
+              "sourceSnippet": "Chief Complaint / Indication Lumbar radiculopathy (M54.16)."
+            }
+          },
+          {
+            "problemName": "Degenerative lumbar spine disease",
+            "severity": "Yellow",
+            "status": "Stable",
+            "reasoning": "MRI Lumbar Spine (10/02/2025) shows advanced degenerative changes from L1–L4 with disc degeneration and disc space narrowing, most severe at L3–4, with endplate reactive changes. Multilevel advanced spondylosis with annular disc bulges and facet disease causing mild central and foraminal stenosis.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "MRI Lumbar Spine",
+              "sourceDate": "2025-10-02",
+              "sourceSnippet": "Impression: Multilevel advanced spondylosis with annular disc bulges and facet disease causing mild central and foraminal stenosis."
+            }
+          },
+          {
+            "problemName": "Spinal stenosis",
+            "severity": "Yellow",
+            "status": "Stable",
+            "reasoning": "MRI Lumbar Spine (10/02/2025) shows mild central and foraminal stenosis due to disc bulges and facet disease.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "MRI Lumbar Spine",
+              "sourceDate": "2025-10-02",
+              "sourceSnippet": "Impression: Multilevel advanced spondylosis with annular disc bulges and facet disease causing mild central and foraminal stenosis."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 49,
+      "admit_date": "09/23/2025",
+      "visit_index": 49,
+      "problem_name_header": "LUMBAR RADICULOPATHY",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 09/23/2025\nEncounter Type: Orders Only\nMedical History\nLumbar radiculopathy (M54.16).\nSocial History\nHistory of tobacco use; current smoker noted previously, ex-smoker as of 04/22/2019.\nSmokeless tobacco: non-user.\nMale sex; sex assigned at birth male.\nEmergency contact listed.\nOrders\nPatient referral (active).\nAssessment\nLumbar radiculopathy; no additional clinical findings or diagnostics documented for this encounter.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Lumbar radiculopathy",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "History of lumbar radiculopathy (M54.16). No additional clinical findings or diagnostics documented for this encounter.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "09/23/2025",
+              "sourceDate": "2025-09-23",
+              "sourceSnippet": "Lumbar radiculopathy (M54.16)."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 48,
+      "admit_date": "04/10/2025",
+      "visit_index": 48,
+      "problem_name_header": "HYPERLIPIDEMIA",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 04/10/2025\nEncounter Type: Clinic Visit (Cardiology)\nMedications\nEvolocumab (Repatha) 140 mg/mL prefilled syringe.\nEvolocumab (Repatha) 140 mg/mL auto-injector.\nSocial History\nSex: male; sex assigned at birth: male.\nFormer smoker (quit >30 days ago).\nNo smokers in the household and no concerns about tobacco exposure.\nAssessment\nNo diagnostic studies, procedures, or clinical impressions documented for this encounter.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Hyperlipidemia",
+            "severity": "Yellow",
+            "status": "Stable",
+            "reasoning": "Patient is on Evolocumab (Repatha) for hyperlipidemia.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "04/10/2025",
+              "sourceDate": "2025-04-10",
+              "sourceSnippet": "Medications Evolocumab (Repatha) 140 mg/mL prefilled syringe. Evolocumab (Repatha) 140 mg/mL auto-injector."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 47,
+      "admit_date": "01/21/2025",
+      "visit_index": 47,
+      "problem_name_header": "LEFT FLANK PAIN",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 01/21/2025\nEncounter Type: Hospital Encounter (Radiology)\nChief Complaint / Indication\nLeft flank pain.\nLeft upper quadrant abdominal pain.\nMedications\nDesonide 0.05% ointment.\nRosuvastatin 10 mg tablet.\nIohexol (Omnipaque-350) 85 mL IV contrast administered for imaging.\nSocial History\nSex: male; sex assigned at birth: male.\nNever smoked tobacco.\nCurrent alcohol use.\nDiagnostics\nLaboratory Results (01/21/2025)\nCreatinine: 1.00 mg/dL.\neGFRcr (CKD-EPI 2021): 79 mL/min/1.73 m².\nInterpretation: Normal.\nImaging\nCT Abdomen with and without Contrast (performed 01/20–01/21/2025)\nMinimal dependent atelectasis; normal heart size.\nToo small to characterize hypodense right hepatic lesion.\nGallbladder without calcified stones; no bile duct dilation.\nNo splenomegaly; pancreas and adrenals unremarkable.\nNo renal or proximal ureteral stones; no perinephric fat stranding.\nMildly prominent right renal pelvis, possibly extrarenal pelvis.\nSubcentimeter hypodense left renal lesion, likely Bosniak II with thin internal septation.\nModerate stool retention; unremarkable appendix, bowel, and stomach.\nMild misty mesentery with subcentimeter lymph nodes suggestive of mesenteric panniculitis.\nNo enlarged upper abdominal or retroperitoneal lymph nodes.\nMild calcific atherosclerosis.\nSmall left lateral chest wall skin nodule.\nMultilevel degenerative changes of the spine.\nImpression\nMild mesenteric panniculitis; no acute intra-abdominal pathology.\nProbable benign left renal Bosniak II lesion.\nProcedures\nCT Abdomen with and without Contrast.\nPOCT Creatinine.\nAssessment / Impressions\nLeft flank and left upper quadrant pain with CT findings of mild mesenteric panniculitis.\nIncidental probable benign Bosniak II left renal lesion.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Left flank pain",
+            "severity": "Red",
+            "status": "Active",
+            "reasoning": "Patient presents with left flank pain on 01/21/2025. CT findings show mild mesenteric panniculitis.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "01/21/2025",
+              "sourceDate": "2025-01-21",
+              "sourceSnippet": "Chief Complaint / Indication Left flank pain."
+            }
+          },
+          {
+            "problemName": "Left upper quadrant abdominal pain",
+            "severity": "Red",
+            "status": "Active",
+            "reasoning": "Patient presents with left upper quadrant abdominal pain on 01/21/2025. CT findings show mild mesenteric panniculitis.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "01/21/2025",
+              "sourceDate": "2025-01-21",
+              "sourceSnippet": "Chief Complaint / Indication Left upper quadrant abdominal pain."
+            }
+          },
+          {
+            "problemName": "Mesenteric panniculitis",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "CT Abdomen with and without Contrast (performed 01/20–01/21/2025) shows mild misty mesentery with subcentimeter lymph nodes suggestive of mesenteric panniculitis.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "CT Abdomen with and without Contrast",
+              "sourceDate": "2025-01-21",
+              "sourceSnippet": "Mild misty mesentery with subcentimeter lymph nodes suggestive of mesenteric panniculitis."
+            }
+          },
+          {
+            "problemName": "Left renal lesion",
+            "severity": "Red",
+            "status": "Under Evaluation",
+            "reasoning": "CT Abdomen with and without Contrast (performed 01/20–01/21/2025) shows subcentimeter hypodense left renal lesion, likely Bosniak II with thin internal septation.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "CT Abdomen with and without Contrast",
+              "sourceDate": "2025-01-21",
+              "sourceSnippet": "Subcentimeter hypodense left renal lesion, likely Bosniak II with thin internal septation."
+            }
+          },
+          {
+            "problemName": "Hyperlipidemia",
+            "severity": "Yellow",
+            "status": "Stable",
+            "reasoning": "Patient is on Rosuvastatin 10 mg tablet.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "01/21/2025",
+              "sourceDate": "2025-01-21",
+              "sourceSnippet": "Medications Rosuvastatin 10 mg tablet."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 46,
+      "admit_date": "01/20/2025",
+      "visit_index": 46,
+      "problem_name_header": "ABNORMAL CT ABDOMEN",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 01/20/2025\nSocial History\nNever smoked tobacco; no smokeless tobacco use.\nCurrent alcohol use (1–2 glasses of red wine per day).\nLegal sex: male.\nDiagnostics / Procedures\nCT Abdomen with and without Contrast (Oral & IV) performed 01/20/2025.\nPOCT Creatinine performed 01/20/2025.\nAssessment\nNo clinical impression or interpretation documented in this note.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Abnormal CT Abdomen",
+            "severity": "Red",
+            "status": "Under Evaluation",
+            "reasoning": "CT Abdomen with and without Contrast (Oral & IV) performed 01/20/2025. No clinical impression or interpretation documented in this note.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "CT Abdomen with and without Contrast (Oral & IV) performed 01/20/2025",
+              "sourceDate": "2025-01-20",
+              "sourceSnippet": "CT Abdomen with and without Contrast (Oral & IV) performed 01/20/2025. No clinical impression or interpretation documented in this note."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 45,
+      "admit_date": "01/09/2025",
+      "visit_index": 45,
+      "problem_name_header": "LEFT FLANK PAIN",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 01/09/2025\nChief Complaint / Indication\nLeft flank pain.\nLeft upper quadrant abdominal pain.\nSocial History\nNever smoked tobacco.\nCurrent alcohol use.\nSex: male.\nSex assigned at birth: male.\nEmergency contact documented.\nDiagnostics\nCT Abdomen with and without Contrast (performed 01/20/2025; report signed 01/20/2025):\nMinimal dependent atelectasis; heart normal in size.\nToo small to characterize hypodense right hepatic lesion.\nGallbladder present without calcified gallstones; no bile duct dilation.\nNo splenomegaly; pancreas and adrenal glands unremarkable.\nNo renal or proximal ureteral stones; no perinephric fat stranding.\nMild prominent right renal pelvis possibly representing an extrarenal pelvis.\nSubcentimeter hypodense left renal lesion, likely Bosniak II with thin septation.\nModerate stool retention; appendix unremarkable; no bowel dilation, ascites, or free air.\nMild misty mesentery with subcentimeter mesenteric lymph nodes suggesting mesenteric panniculitis.\nNo enlarged upper abdominal or retroperitoneal lymph nodes.\nMild calcific atherosclerosis.\nSmall left lateral chest wall skin nodule.\nMultilevel degenerative spine changes.\nImpression:\nMild mesenteric panniculitis; no acute intra-abdominal pathology.\nSubcentimeter left renal lesion, probably benign Bosniak II.\nProcedures\nCT Abdomen with and without Contrast, Oral & IV (final).\nAssessment\nEtiology of flank and LUQ pain evaluated with CT; no acute pathology identified.\nMesenteric panniculitis and benign-appearing left renal lesion noted.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Left flank pain",
+            "severity": "Red",
+            "status": "Active",
+            "reasoning": "Patient presents with left flank pain on 01/09/2025. CT Abdomen with and without Contrast (01/20/2025) showed no acute intra-abdominal pathology.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "01/09/2025",
+              "sourceDate": "2025-01-09",
+              "sourceSnippet": "Chief Complaint / Indication: Left flank pain."
+            }
+          },
+          {
+            "problemName": "Left upper quadrant abdominal pain",
+            "severity": "Red",
+            "status": "Active",
+            "reasoning": "Patient presents with left upper quadrant abdominal pain on 01/09/2025. CT Abdomen with and without Contrast (01/20/2025) showed no acute intra-abdominal pathology.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "01/09/2025",
+              "sourceDate": "2025-01-09",
+              "sourceSnippet": "Chief Complaint / Indication: Left upper quadrant abdominal pain."
+            }
+          },
+          {
+            "problemName": "Abnormal CT Abdomen",
+            "severity": "Red",
+            "status": "Under Evaluation",
+            "reasoning": "CT Abdomen with and without Contrast (01/20/2025) showed a subcentimeter hypodense left renal lesion, probably benign Bosniak II.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "CT Abdomen with and without Contrast (performed 01/20/2025)",
+              "sourceDate": "2025-01-20",
+              "sourceSnippet": "Subcentimeter hypodense left renal lesion, likely Bosniak II with thin septation."
+            }
+          },
+          {
+            "problemName": "Mesenteric panniculitis",
+            "severity": "Yellow",
+            "status": "Stable",
+            "reasoning": "CT Abdomen with and without Contrast (01/20/2025) showed mild misty mesentery with subcentimeter mesenteric lymph nodes suggesting mesenteric panniculitis.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "CT Abdomen with and without Contrast (performed 01/20/2025)",
+              "sourceDate": "2025-01-20",
+              "sourceSnippet": "Mild misty mesentery with subcentimeter mesenteric lymph nodes suggesting mesenteric panniculitis."
+            }
+          },
+          {
+            "problemName": "Degenerative spine changes",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "CT Abdomen with and without Contrast (01/20/2025) showed multilevel degenerative spine changes.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "CT Abdomen with and without Contrast (performed 01/20/2025)",
+              "sourceDate": "2025-01-20",
+              "sourceSnippet": "Multilevel degenerative spine changes."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 44,
+      "admit_date": "08/06/2024",
+      "visit_index": 44,
+      "problem_name_header": "OFFICE VISIT",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 08/06/2024\nEncounter Type: Dental Interim Note\nChief Complaint / Indication\nOffice visit.\nSocial History\nSex: male.\nSex assigned at birth: male.\nGender identity: identifies as male.\nSexual orientation: heterosexual.\nTobacco smoking status: consumption unknown.\nAssessment\nNo dental procedures, imaging, labs, or treatment documented at this visit.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Office visit",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "Routine office visit.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "08/06/2024",
+              "sourceDate": "2024-08-06",
+              "sourceSnippet": "Office visit."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 43,
+      "admit_date": "07/10/2024",
+      "visit_index": 43,
+      "problem_name_header": "ELEVATED PROSTATE-SPECIFIC ANTIGEN (PSA)",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 07/10/2024\nLocation: NM Laboratory\nRelevant Medical History\nElevated prostate-specific antigen (PSA).\nSocial History\nNever smoked tobacco.\nCurrent alcohol use (documented 04/12/2017).\nSex assigned at birth: male.\nEmergency contact listed.\nDiagnostics\nTest results available; noted as “See Note” (07/10/2024).\nSample sent to Quest – Wooddale on 07/03/2024.\nProcedures\nMiscellaneous lab test, referred (final), performed 07/02/2024.\nAdditional Information\nAssociated laboratory organization: Cleveland Diagnostics, Inc., Cleveland, OH.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Elevated prostate-specific antigen (PSA)",
+            "severity": "Red",
+            "status": "Under Evaluation",
+            "reasoning": "Patient has history of elevated PSA. Recent lab tests available on 07/10/2024.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "07/10/2024",
+              "sourceDate": "2024-07-10",
+              "sourceSnippet": "Elevated prostate-specific antigen (PSA)."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 42,
+      "admit_date": "07/02/2024",
+      "visit_index": 42,
+      "problem_name_header": "ALCOHOL USE",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 07/02/2024\nEncounter Type: Laboratory Evaluation\nDiagnostics\nMiscellaneous lab test (referred), collected 07/02/2024 at 4:54 PM CDT.\nSocial History\nTobacco: Never smoked; no smokeless tobacco use.\nAlcohol: 1–2 glasses of red wine per day.\nSex assigned at birth: male.\nAssessment\nLaboratory referral completed; no additional clinical findings documented.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Alcohol use",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "Patient reports 1-2 glasses of red wine per day.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "07/02/2024",
+              "sourceDate": "2024-07-02",
+              "sourceSnippet": "Alcohol: 1–2 glasses of red wine per day."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 41,
+      "admit_date": "07/01/2024",
+      "visit_index": 41,
+      "problem_name_header": "ELEVATED PROSTATE SPECIFIC ANTIGEN (PSA)",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 07/01/2024\nLocation: NM Laboratory\nEncounter Type: Outpatient Testing\nChief Complaint / Indication\nOngoing evaluation of:\nElevated prostate specific antigen (PSA) [R97.20].\nNodular prostate without urinary obstruction [N40.2].\nRelevant Past History\nElevated PSA.\nNodular prostate without urinary obstruction.\nSocial History\nTobacco: Never smoked tobacco.\nAlcohol: Current drinker of alcohol (noted 04/12/2017).\nEmergency contact listed.\nSex assigned at birth: 08/28/1950.\nAssessment\nOutpatient laboratory encounter in the context of elevated PSA and nodular prostate without urinary obstruction.\nNo new test results or procedures documented in this note.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Elevated prostate specific antigen (PSA)",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Ongoing evaluation of elevated PSA.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "07/01/2024",
+              "sourceDate": "2024-07-01",
+              "sourceSnippet": "Ongoing evaluation of: Elevated prostate specific antigen (PSA) [R97.20]."
+            }
+          },
+          {
+            "problemName": "Nodular prostate without urinary obstruction",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Ongoing evaluation of nodular prostate without urinary obstruction.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "07/01/2024",
+              "sourceDate": "2024-07-01",
+              "sourceSnippet": "Ongoing evaluation of: Nodular prostate without urinary obstruction [N40.2]."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 40,
+      "admit_date": "06/26/2024",
+      "visit_index": 40,
+      "problem_name_header": "PROSTATE CANCER - UNDER EVALUATION",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 06/26/2024\nLocation: NM Radiology\nEncounter Type: Hospital Encounter\nChief Complaint / Indication\nEvaluation of elevated PSA and nodular prostate without urinary obstruction.\nUndergoing MRI of the prostate with and without contrast (UroNav protocol).\nRelevant Past History\nElevated prostate specific antigen (PSA) [R97.20].\nNodular prostate without urinary obstruction [N40.2].\nMedications on Day of Encounter\nDesonide 0.05% ointment.\nRosuvastatin 10 mg tablet.\nGadobutrol (GADAVIST) 1 mmol/mL IV solution, 7.5 mL (gadolinium-based contrast).\nSocial History\nTobacco: Never smoked tobacco.\nAlcohol: Current drinker of alcohol (documented 04/12/2017).\nEmergency contact listed.\nSex assigned at birth: 08/28/1950.\nImaging / Diagnostics\nMRI Prostate with and without Contrast (UroNav)\nExam date: 06/26/2024\nReport signed: 06/27/2024\nIndication: Nodular prostate without urinary obstruction; elevated PSA.\nTechnique: Multiparametric MRI of the prostate using pelvic coil with multiplanar T1- and T2-weighted sequences, diffusion-weighted imaging with ADC maps, and dynamic post-contrast T1-weighted imaging; kinetic analysis performed with CAD software.\nIntravenous contrast: 7.5 cc of Multihance gadolinium-based contrast.\nProstate and Zonal Anatomy\nProstate dimensions: 5.9 x 5.1 x 5.2 cm, total volume 81.7 cc.\nImage quality: Satisfactory.\nHemorrhage: Focal probable hemorrhagic and/or proteinaceous content near the far anterior right apex, confounding local interpretation.\nPeripheral zone: Few linear and/or wedge-shaped T2 hyperintense foci suggesting probable stigmata of prostatitis; right peripheral zone asymmetrically diminutive relative to left.\nTransition zone: Encapsulated/mostly encapsulated nodules with variable signal and enhancement, most consistent with BPH.\nLesion #1 – Index Lesion\nLocation: Left apical posterior peripheral zone.\nSize: 0.8 x 0.6 cm.\nT2: Circumscribed, homogeneous moderate hypointense focus.\nDWI: Focal marked hypointensity on ADC with marked hyperintensity on high b-value DWI.\nDCE: Positive.\nMargin: Indeterminate; capsular abutment along inferior margin without overt extraprostatic extension; local anatomic crowding at apex limits assessment.\nPI-RADS Category: 4 – clinically significant cancer likely.\nLesion #2\nLocation: Right mid lateral peripheral zone.\nSize: 0.4 x 0.4 cm.\nT2: Mostly circumscribed, homogeneous moderate hypointense focus.\nDWI: Focal moderate hypointensity on ADC with moderate hyperintensity on high b-value DWI.\nDCE: Positive.\nMargin: Subtle capsular abutment without overt extraprostatic extension.\nPI-RADS Category: 4 – clinically significant cancer likely (upgraded due to dynamic contrast enhancement).\nLesion #3\nLocation: Left mid anterior transition zone near junction with base.\nSize: 1.9 x 1.2 cm.\nT2: Mostly encapsulated nodule.\nDWI: Focal marked hypointensity on ADC with marked hyperintensity on high b-value DWI.\nDCE: Positive.\nMargin: Capsular abutment with subtle contour bulge, possibly related to partially protruding BPH nodule.\nPI-RADS Category: 3 – presence of clinically significant cancer equivocal.\nAdditional Findings\nOther prostate findings: None.\nNeurovascular bundles: No definite involvement; index lesion approaches rectal–prostate angle, increasing risk of neurovascular bundle involvement if malignant.\nSeminal vesicles: No definite involvement.\nPelvic lymph nodes: Few mildly prominent but not overtly enlarged nodes with preserved fatty hila (e.g., 9–10 mm short-axis left pelvic sidewall node with partial fatty hilum; 9 mm short-axis distal right external iliac node).\nOsseous structures: No aggressive osseous lesion; few small possible bone islands and mild degenerative marrow changes along sacroiliac joints and lumbar spine.\nBladder: Wall thickening, likely accentuated by partial underdistention.\nOther: Presumed prior inguinal hernia repair; small asymmetric fat in left inguinal canal.\nProcedures\nUroNav MRI Prostate with and without Contrast (final): Performed 06/26/2024, finalized 06/27/2024.\nAssessment / Impressions\nOverall PI-RADS assessment: 4 – clinically significant prostate cancer is likely to be present.\nIndex PI-RADS 4 lesion in left peripheral zone with additional PI-RADS 4 lesion in right peripheral zone and PI-RADS 3 lesion in left transition zone.\nEnlarged prostate with BPH changes and imaging features of prostatitis.\nNo definite extraprostatic extension, seminal vesicle invasion, neurovascular bundle involvement, or clearly pathologic pelvic lymphadenopathy identified.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Prostate Cancer - Under Evaluation",
+            "severity": "Red",
+            "status": "Under Evaluation",
+            "reasoning": "MRI shows multiple lesions suspicious for cancer (PI-RADS 4 and 3). Overall PI-RADS assessment: 4 – clinically significant prostate cancer is likely to be present.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "MRI Prostate with and without Contrast (UroNav)",
+              "sourceDate": "2024-06-27",
+              "sourceSnippet": "Overall PI-RADS assessment: 4 – clinically significant prostate cancer is likely to be present. Index PI-RADS 4 lesion in left peripheral zone with additional PI-RADS 4 lesion in right peripheral zone and PI-RADS 3 lesion in left transition zone."
+            }
+          },
+          {
+            "problemName": "Benign Prostatic Hyperplasia (BPH)",
+            "severity": "Yellow",
+            "status": "Stable",
+            "reasoning": "MRI shows encapsulated/mostly encapsulated nodules consistent with BPH.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "MRI Prostate with and without Contrast (UroNav)",
+              "sourceDate": "2024-06-27",
+              "sourceSnippet": "Transition zone: Encapsulated/mostly encapsulated nodules with variable signal and enhancement, most consistent with BPH."
+            }
+          },
+          {
+            "problemName": "Prostatitis",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "MRI shows features suggestive of prostatitis.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "MRI Prostate with and without Contrast (UroNav)",
+              "sourceDate": "2024-06-27",
+              "sourceSnippet": "Peripheral zone: Few linear and/or wedge-shaped T2 hyperintense foci suggesting probable stigmata of prostatitis;"
+            }
+          },
+          {
+            "problemName": "Elevated PSA",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "History of elevated PSA and current MRI for evaluation.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "Encounter Date: 06/26/2024",
+              "sourceDate": "2024-06-26",
+              "sourceSnippet": "Chief Complaint / Indication Evaluation of elevated PSA and nodular prostate without urinary obstruction."
+            }
+          },
+          {
+            "problemName": "Nodular Prostate",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "History of nodular prostate and current MRI for evaluation.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "Encounter Date: 06/26/2024",
+              "sourceDate": "2024-06-26",
+              "sourceSnippet": "Chief Complaint / Indication Evaluation of elevated PSA and nodular prostate without urinary obstruction."
+            }
+          },
+          {
+            "problemName": "Hyperlipidemia",
+            "severity": "Yellow",
+            "status": "Stable",
+            "reasoning": "Patient is on Rosuvastatin 10 mg tablet.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "Encounter Date: 06/26/2024",
+              "sourceDate": "2024-06-26",
+              "sourceSnippet": "Medications on Day of Encounter Rosuvastatin 10 mg tablet."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 39,
+      "admit_date": "06/12/2024",
+      "visit_index": 39,
+      "problem_name_header": "PROSTATE CANCER - UNDER EVALUATION",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 06/12/2024\nOrganization: Northwestern Memorial HealthCare\nChief Complaint / Indication\nEvaluation of elevated PSA and nodular prostate without urinary obstruction.\nImaging ordered: UroNav MRI prostate with and without contrast.\nRelevant Past History\nElevated prostate specific antigen (PSA) [R97.20].\nNodular prostate without urinary obstruction [N40.2].\nBenign prostatic hyperplasia (BPH) pattern on imaging.\nSocial History\nTobacco: Never smoked; smokeless tobacco never used.\nAlcohol: Current drinker; documentation includes ~1–2 glasses of red wine per day (noted 04/12/2017).\nSex: Male; sex assigned at birth 08/28/1950.\nEmergency contact listed.\nImaging / Diagnostics\nMRI Prostate with and without Contrast (UroNav), Pelvis\nExam date: 06/26/2024\nReport signed: 06/27/2024\nIndication: Nodular prostate without urinary obstruction; elevated PSA.\nTechnique: Multiparametric MRI of the prostate with pelvic coil, including T1/T2, diffusion-weighted imaging with ADC maps, and dynamic post-contrast T1-weighted imaging.\nContrast: 7.5 cc Multihance gadolinium IV.\nProstate size/volume: 5.9 x 5.1 x 5.2 cm; total volume 81.7 cc.\nImage quality: Satisfactory.\nKey Findings\nHemorrhage: Focal probable hemorrhagic/proteinaceous content near the far anterior right apex, confounding regional interpretation.\nPeripheral zone:\nFew linear/wedge-shaped T2 hyperintense foci with morphology suggesting stigmata of prostatitis.\nRight peripheral zone asymmetrically diminutive compared to the left.\nTransition zone:\nEncapsulated/mostly encapsulated nodules with variable signal and enhancement, most consistent with BPH.\nLesion #1 – Index Lesion\nLocation: Left apical posterior peripheral zone.\nSize: 0.8 x 0.6 cm.\nT2: Circumscribed, homogeneous moderate hypointense focus.\nDWI: Focal marked hypointensity on ADC with marked hyperintensity on high b-value DWI.\nDCE: Positive.\nProstate margin: Capsular abutment along inferior margin without overt extraprostatic extension; local anatomic crowding at apex limits assessment.\nPI-RADS Category: 4 – clinically significant cancer likely.\nLesion #2\nLocation: Right mid lateral peripheral zone.\nSize: 0.4 x 0.4 cm.\nT2: Mostly circumscribed, homogeneous moderate hypointense focus.\nDWI: Focal moderate hypointensity on ADC with moderate hyperintensity on high b-value DWI.\nDCE: Positive.\nProstate margin: Subtle capsular abutment without overt extraprostatic extension.\nPI-RADS Category: 4 – clinically significant cancer likely (upgraded due to dynamic contrast enhancement).\nLesion #3\nLocation: Left mid anterior transition zone near the base.\nSize: 1.9 x 1.2 cm.\nT2: Mostly encapsulated nodule.\nDWI: Focal marked hypointensity on ADC with marked hyperintensity on high b-value DWI.\nDCE: Positive.\nProstate margin: Capsular abutment with subtle contour bulge, possibly due to partially protruding BPH nodule.\nPI-RADS Category: 3 – presence of clinically significant cancer equivocal.\nOther Structures / Additional Findings\nNeurovascular bundles: No definite involvement; index lesion approaches rectal–prostate angle, which could increase risk for bundle involvement if malignant.\nSeminal vesicles: No definite involvement.\nPelvic lymph nodes: Few mildly prominent but not overtly enlarged nodes with preserved fatty hila (examples: 9–10 mm left pelvic sidewall node, 9 mm distal right external iliac node).\nBone: No aggressive osseous lesion; few small possible bone islands and mild degenerative marrow changes near sacroiliac joints and lumbar spine.\nBladder: Wall thickening, likely accentuated by partial underdistention.\nOther: Presumed prior inguinal hernia repair; small asymmetric fat in left inguinal canal.\nProcedures\nUroNav MRI Prostate with and without Contrast (final): Performed 06/26/2024, finalized 06/27/2024.\nAssessment / Impressions\nPI-RADS 4 overall assessment – clinically significant prostate cancer is likely to be present.\nIndex PI-RADS 4 lesion in the left peripheral zone with additional smaller PI-RADS 4 lesion in the right peripheral zone and a PI-RADS 3 lesion in the left transition zone.\nBackground BPH with enlarged prostate (81.7 cc) and imaging features consistent with prostatitis.\nNo definite extraprostatic extension, seminal vesicle involvement, neurovascular bundle involvement, or overtly pathologic pelvic lymphadenopathy identified.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Prostate Cancer - Under Evaluation",
+            "severity": "Red",
+            "status": "Under Evaluation",
+            "reasoning": "PI-RADS 4 overall assessment – clinically significant prostate cancer is likely to be present. Index PI-RADS 4 lesion in the left peripheral zone with additional smaller PI-RADS 4 lesion in the right peripheral zone and a PI-RADS 3 lesion in the left transition zone.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "MRI Prostate with and without Contrast (UroNav), Pelvis",
+              "sourceDate": "2024-06-27",
+              "sourceSnippet": "PI-RADS 4 overall assessment – clinically significant prostate cancer is likely to be present. Index PI-RADS 4 lesion in the left peripheral zone with additional smaller PI-RADS 4 lesion in the right peripheral zone and a PI-RADS 3 lesion in the left transition zone."
+            }
+          },
+          {
+            "problemName": "Benign Prostatic Hyperplasia (BPH)",
+            "severity": "Yellow",
+            "status": "Stable",
+            "reasoning": "Background BPH with enlarged prostate (81.7 cc) and imaging features consistent with prostatitis.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "MRI Prostate with and without Contrast (UroNav), Pelvis",
+              "sourceDate": "2024-06-27",
+              "sourceSnippet": "Background BPH with enlarged prostate (81.7 cc) and imaging features consistent with prostatitis."
+            }
+          },
+          {
+            "problemName": "Prostatitis",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Few linear/wedge-shaped T2 hyperintense foci with morphology suggesting stigmata of prostatitis.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "MRI Prostate with and without Contrast (UroNav), Pelvis",
+              "sourceDate": "2024-06-27",
+              "sourceSnippet": "Few linear/wedge-shaped T2 hyperintense foci with morphology suggesting stigmata of prostatitis."
+            }
+          },
+          {
+            "problemName": "Elevated Prostate Specific Antigen (PSA)",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Evaluation of elevated PSA.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "Encounter Date: 06/12/2024",
+              "sourceDate": "2024-06-12",
+              "sourceSnippet": "Evaluation of elevated PSA."
+            }
+          },
+          {
+            "problemName": "Nodular Prostate",
+            "severity": "Yellow",
+            "status": "Stable",
+            "reasoning": "Nodular prostate without urinary obstruction.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "Encounter Date: 06/12/2024",
+              "sourceDate": "2024-06-12",
+              "sourceSnippet": "Nodular prostate without urinary obstruction."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 38,
+      "admit_date": "11/09/2023",
+      "visit_index": 38,
+      "problem_name_header": "COVID-19 EXPOSURE",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 11/09/2023\nLocation: Pioneer IL MC – COVID-19 Testing\nChief Complaint / Indication\nEvaluation due to exposure to COVID-19 (B2B COVID POCT).\nRelevant Social History\nTobacco smoking status: consumption unknown.\nSex assigned at birth: male (08/28/1950).\nDiagnostics\nBinaxNOW COVID-19 Antigen Test (11/09/2023)\nInternal controls: valid; test functioning properly.\nResult: Negative.\nInterpretation: normal.\nTest lot expiration: 11/23/2023.\nState Department of Health notified of the result per regulations.\nAssessment / Impression\nExposure to COVID-19 with a negative point-of-care antigen test.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "COVID-19 Exposure",
+            "severity": "Green",
+            "status": "Resolved",
+            "reasoning": "Patient evaluated for COVID-19 exposure with a negative point-of-care antigen test on 11/09/2023.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "11/09/2023",
+              "sourceDate": "2023-11-09",
+              "sourceSnippet": "Evaluation due to exposure to COVID-19 (B2B COVID POCT)."
+            }
+          },
+          {
+            "problemName": "Negative COVID-19 Antigen Test",
+            "severity": "Green",
+            "status": "Resolved",
+            "reasoning": "BinaxNOW COVID-19 Antigen Test on 11/09/2023 was negative.",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "11/09/2023",
+              "sourceDate": "2023-11-09",
+              "sourceSnippet": "Result: Negative."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 37,
+      "admit_date": "02/27/2023",
+      "visit_index": 37,
+      "problem_name_header": "CHEST PAIN",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 02/27/2023\nLocation: Advocate Condell Medical Center – Cardiodiagnostics\nPatient: 72-year-old male (DOB 08/28/1950)\nChief Complaint / Indication\nChest pain (CP) – indication for exercise stress testing.\nImaging / Labs / Diagnostics\nExercise Stress Test (Bruce protocol; Stress Nuclear)\nStudy date: 02/27/2023\nTest type: Stress nuclear (Bruce protocol).\nTechnician: Lynne Wennerstrom, RN.\nExercise performance\nTotal exercise duration: 8:00 minutes.\nMaximum workload: 10.10 METS.\nReason for termination: target heart rate achieved.\nHemodynamic response\nResting heart rate: 62 bpm.\nPeak heart rate: 136 bpm (≈91% of age-predicted maximum).\nResting blood pressure: 122/67 mmHg.\nPeak blood pressure: 180/91 mmHg.\nStage data (selected)\nStage I: HR 103 bpm, BP 158/90 mmHg.\nLater stages up to HR 136 bpm with BP around 160/80 mmHg.\nRecovery (noted): HR 82 bpm, BP 152/79 mmHg.\n(Interpretation and formal conclusions were not documented in the provided text.)\nAssessment / Impressions\nChest pain evaluated with Bruce protocol nuclear stress test.\nGood exercise tolerance (10.10 METS) with appropriate heart rate and blood pressure rise to target levels; test stopped on achieving target heart rate.\nNo explicit ECG or perfusion interpretation is included in this report segment.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Chest pain",
+            "severity": "Yellow",
+            "status": "Under Evaluation",
+            "reasoning": "Patient presented with chest pain, indication for exercise stress testing on 02/27/2023. Stress test showed good exercise tolerance with appropriate hemodynamic response.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "Stress Test 02/27/2023",
+              "sourceDate": "2023-02-27",
+              "sourceSnippet": "Chest pain (CP) – indication for exercise stress testing."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 36,
+      "admit_date": "02/24/2023",
+      "visit_index": 36,
+      "problem_name_header": "CHEST PAIN",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 02/24/2023\nLocation: Condell Medical Center – Cardio Vascular (Cardiology)\nPatient: 72-year-old male (DOB 08/28/1950)\nChief Complaint / Indication\nChest pain, unspecified type\nChest pressure / fullness\nRelevant Past History / Risk Factors\nHypercholesterolemia [E78.00]\nHypertriglyceridemia [E78.1]\nHistory of tobacco use: current smoker documented; ex-smoker status noted on 04/22/2019\nSmokeless tobacco non-user\nEmergency contact information is documented.\nMedications on 02/24/2023\nMiconazole (MITRAZOLE) 2% cream\nTechnetium Tc 99m tetrofosmin (Myoview) injections:\n10.6 mCi IV at rest\n32.8 mCi IV at stress for myocardial perfusion imaging\nImaging / Labs / Diagnostics\nStress Electrocardiography (Bruce protocol)\nStudy date/time: 02/24/2023, 9:40 AM\nHeight: 177.8 cm; Weight: 79.8 kg; BMI: 25.2 kg/m²; BSA: 1.99 m²\nBaseline ECG: Normal sinus rhythm.\nBaseline BP/HR: 122/67 mmHg, HR 71 bpm (supine).\nExercise protocol: Bruce treadmill, exercised 8 minutes to stage 3, maximal workload 10.1 METS.\nExercise termination: at/around achievement of target heart rate.\nPeak exercise:\nMax HR: 136 bpm (92% of maximal predicted HR 148 bpm).\nPeak BP: approximately 160/80 mmHg.\nRate-pressure product at peak: 21,760 mmHg·bpm.\nNo chest pain or other reported symptoms during exercise.\nRecovery:\n1 min: HR 74 bpm, BP 180/91 mmHg, no symptoms.\n2 min: HR 86 bpm, BP 157/95 mmHg.\nStress ECG interpretation:\nStress ECG is normal.\nRhythm throughout described as normal sinus rhythm.\nDiagnostic physician: Fahd Jajeh, M.D. (electronically signed 02/24/2023 12:10).\nNuclear Myocardial Perfusion SPECT (NM MYOCARDIAL PERFUSION SPECT MULTI)\nDate: 02/24/2023\nClinical indication: 72-year-old male with chest pain.\nProtocol: One-day rest–stress myocardial perfusion study.\nRest images: IV 10.6 mCi technetium-99m Myoview.\nStress images: IV 32.8 mCi technetium-99m Myoview during exercise stress supervised by cardiology.\nHeart rate at time of stress injection: 126 bpm (described as optimal for age).\nFindings:\nOn SPECT dataset, no suspicious fixed or reversible perfusion abnormality is appreciated.\nFixed decrease in radiotracer intensity involving basal to mid inferior wall is noted, considered likely artifactual given normal wall motion and contractility in this region on gated images.\nEstimated left ventricular ejection fraction: 64% (normal).\nNo gross wall motion akinesis; normal wall thickening.\nImpression:\nNo scintigraphic finding of a suspicious focal reversible perfusion abnormality.\nInterpreting physician: Steven Reich, M.D. (electronically signed 02/24/2023, 11:36 AM).\nAssessment / Impressions\nChest pain and chest pressure in a 72-year-old male with hypercholesterolemia, hypertriglyceridemia, and tobacco use history.\nExercise treadmill stress test (Bruce protocol): normal stress ECG with good exercise capacity (10.1 METS), normal blood pressure and heart rate response, and no exercise-induced symptoms.\nMyocardial perfusion imaging: normal perfusion study with preserved LV systolic function (LVEF 64%) and no evidence of suspicious reversible ischemia; inferior wall perfusion defect favored to be artifact.\nOverall, current noninvasive cardiac testing on 02/24/2023 shows no objective evidence of inducible myocardial ischemia and preserved left ventricular function.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Chest pain",
+            "severity": "Red",
+            "status": "Active",
+            "reasoning": "Patient presents with chest pain and chest pressure. Evaluation with stress test and myocardial perfusion imaging was performed.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "02/24/2023",
+              "sourceDate": "2023-02-24",
+              "sourceSnippet": "Chief Complaint / Indication Chest pain, unspecified type Chest pressure / fullness"
+            }
+          },
+          {
+            "problemName": "Hypercholesterolemia",
+            "severity": "Yellow",
+            "status": "Stable",
+            "reasoning": "History of hypercholesterolemia.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "02/24/2023",
+              "sourceDate": "2023-02-24",
+              "sourceSnippet": "Relevant Past History / Risk Factors Hypercholesterolemia [E78.00]"
+            }
+          },
+          {
+            "problemName": "Hypertriglyceridemia",
+            "severity": "Yellow",
+            "status": "Stable",
+            "reasoning": "History of hypertriglyceridemia.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "02/24/2023",
+              "sourceDate": "2023-02-24",
+              "sourceSnippet": "Relevant Past History / Risk Factors Hypertriglyceridemia [E78.1]"
+            }
+          },
+          {
+            "problemName": "Tobacco use",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Current smoker documented.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "02/24/2023",
+              "sourceDate": "2023-02-24",
+              "sourceSnippet": "Relevant Past History / Risk Factors History of tobacco use: current smoker documented"
+            }
+          },
+          {
+            "problemName": "Abnormal Myocardial Perfusion SPECT",
+            "severity": "Red",
+            "status": "Under Evaluation",
+            "reasoning": "Fixed decrease in radiotracer intensity involving basal to mid inferior wall is noted, considered likely artifactual given normal wall motion and contractility in this region on gated images.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "02/24/2023",
+              "sourceDate": "2023-02-24",
+              "sourceSnippet": "Fixed decrease in radiotracer intensity involving basal to mid inferior wall is noted, considered likely artifactual given normal wall motion and contractility in this region on gated images."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 35,
+      "admit_date": "01/03/2023",
+      "visit_index": 35,
+      "problem_name_header": "HYPERTRIGLYCERIDEMIA",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 01/03/2023\nSetting: Illinois Internal Medicine\nChief Complaint / Indication\nLower chest pain\nChest fullness/pressure\nRelevant Medical History\nHypertriglyceridemia\nHypercholesterolemia\nAssessment / Plan\nThe patient reports lower chest pain described as fullness and pressure in the context of known hypertriglyceridemia and hypercholesterolemia. Radiology procedures were ordered for further evaluation (specific studies not selected in the provided content).",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Hypertriglyceridemia",
+            "severity": "Yellow",
+            "status": "Stable",
+            "reasoning": "Patient has a history of hypertriglyceridemia. No recent labs or changes mentioned.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "01/03/2023",
+              "sourceDate": "2023-01-03",
+              "sourceSnippet": "The patient reports lower chest pain described as fullness and pressure in the context of known hypertriglyceridemia and hypercholesterolemia."
+            }
+          },
+          {
+            "problemName": "Hypercholesterolemia",
+            "severity": "Yellow",
+            "status": "Stable",
+            "reasoning": "Patient has a history of hypercholesterolemia. No recent labs or changes mentioned.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "01/03/2023",
+              "sourceDate": "2023-01-03",
+              "sourceSnippet": "The patient reports lower chest pain described as fullness and pressure in the context of known hypertriglyceridemia and hypercholesterolemia."
+            }
+          },
+          {
+            "problemName": "Chest fullness/pressure",
+            "severity": "Red",
+            "status": "Active",
+            "reasoning": "Patient reports lower chest pain described as fullness and pressure. Further evaluation with radiology procedures ordered.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "01/03/2023",
+              "sourceDate": "2023-01-03",
+              "sourceSnippet": "The patient reports lower chest pain described as fullness and pressure in the context of known hypertriglyceridemia and hypercholesterolemia."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 34,
+      "admit_date": "10/20/2022",
+      "visit_index": 34,
+      "problem_name_header": "SINUS DRAINAGE",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 10/20/2022\nLocation: Condell Medical Center Imaging – CT Scan\nChief Complaint / Indication\nSinus pain\nSinus drainage\nRelevant Medical History\nSinus drainage (J34.89)\nSinus pain (J34.89)\nSocial History\nEx-smoker (04/22/2019)\nCurrent smoker (history noted)\nSmokeless tobacco non-user\nEmergency contact listed\nMedications\nMiconazole 2% cream (topical)\nImaging / Diagnostics\nCT Sinuses Without Contrast – 10/20/2022\nTechnique: Helical thin noncontrast cuts of the facial bones with coronal and sagittal reformats; automated dose-reduction applied.\nFindings:\nVery minimal mucosal thickening of the maxillary sinuses\nNo significant mucosal thickening or fluid in frontal, ethmoid, or sphenoid sinuses\nMild rightward nasal septal deviation and spurring\nNormal patency of the ostiomeatal units\nImpression:\nVery minimal maxillary sinus mucosal thickening without significant paranasal sinus disease.\nMild rightward nasal septal deviation and spurring with preserved ostiomeatal unit patency.\nReport electronically signed by Christopher Coury, MD on 10/20/2022 at 8:03 AM.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Sinus drainage",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "History of sinus drainage. CT Sinuses Without Contrast on 10/20/2022 showed very minimal maxillary sinus mucosal thickening without significant paranasal sinus disease.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "CT Sinuses Without Contrast – 10/20/2022",
+              "sourceDate": "2022-10-20",
+              "sourceSnippet": "Very minimal maxillary sinus mucosal thickening without significant paranasal sinus disease."
+            }
+          },
+          {
+            "problemName": "Sinus pain",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "History of sinus pain. CT Sinuses Without Contrast on 10/20/2022 showed very minimal maxillary sinus mucosal thickening without significant paranasal sinus disease.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "CT Sinuses Without Contrast – 10/20/2022",
+              "sourceDate": "2022-10-20",
+              "sourceSnippet": "Very minimal maxillary sinus mucosal thickening without significant paranasal sinus disease."
+            }
+          },
+          {
+            "problemName": "Nasal septal deviation",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "CT Sinuses Without Contrast on 10/20/2022 showed mild rightward nasal septal deviation and spurring.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "CT Sinuses Without Contrast – 10/20/2022",
+              "sourceDate": "2022-10-20",
+              "sourceSnippet": "Mild rightward nasal septal deviation and spurring with preserved ostiomeatal unit patency."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 33,
+      "admit_date": "10/18/2022",
+      "visit_index": 33,
+      "problem_name_header": "BRADYCARDIA WITH PVCS",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 10/06/2022 (orders printed 10/18/2022)\nSetting: Illinois Internal Medicine\nChief Complaint / Indication\nBradycardia with premature ventricular contractions (PVCs) and fatigue\nPersistent left sinus pain with drainage\nHistory of Present Illness\nThe patient reports fatigue along with documented bradycardia and PVCs. He also has persistent left-sided sinus pain associated with drainage.\nImaging / Labs / Diagnostics\nCardiac Holter monitor ordered on 10/06/2022 to evaluate bradycardia with PVCs and associated fatigue.\nAssessment / Impressions\nBradycardia with PVCs associated with fatigue\nPersistent left sinus pain with drainage (sinus symptoms)\nHolter monitoring was ordered to further characterize the bradycardia and PVC burden in the setting of fatigue.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Bradycardia with PVCs",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Patient reports fatigue along with documented bradycardia and PVCs. Holter monitor ordered on 10/06/2022 to evaluate.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "10/06/2022",
+              "sourceDate": "2022-10-06",
+              "sourceSnippet": "The patient reports fatigue along with documented bradycardia and PVCs."
+            }
+          },
+          {
+            "problemName": "Sinus symptoms",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Patient reports persistent left-sided sinus pain associated with drainage.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "10/06/2022",
+              "sourceDate": "2022-10-06",
+              "sourceSnippet": "He also has persistent left-sided sinus pain associated with drainage."
+            }
+          },
+          {
+            "problemName": "Fatigue",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Patient reports fatigue along with documented bradycardia and PVCs.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "10/06/2022",
+              "sourceDate": "2022-10-06",
+              "sourceSnippet": "The patient reports fatigue along with documented bradycardia and PVCs."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 32,
+      "admit_date": "10/13/2022",
+      "visit_index": 32,
+      "problem_name_header": "BRADYCARDIA",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 10/06/2022–10/08/2022\nStudy Type: 48-hour ambulatory cardiac Holter / ePatch monitoring\nIndication\nEvaluation of bradycardia (ICD-10: R00.1, bradycardia, unspecified)\nImaging / Labs / Diagnostics\nHolter / ePatch Summary\nMonitoring duration: approximately 48 hours (1 day 23 hours), from 10/06/22 to 10/08/22\nTotal beats: 231,963\nPrimary rhythm: sinus rhythm with narrow QRS and normal AV conduction\nHeart Rate\nAverage heart rate: 81 bpm\nMinimum heart rate: 55 bpm (no pathologic bradycardia)\nMaximum heart rate: 140 bpm\nTachycardia episodes: 76 (1.8% of time)\nAtrial Rhythm / Supraventricular Ectopy\nAtrial fibrillation/flutter: burden 0%; no episodes recorded\nSupraventricular ectopic beats (SVEs): total 37 (0.02%)\nSupraventricular tachycardia (SVT):\n1 event, 10-beat run, maximum rate 162 bpm (likely paroxysmal atrial tachycardia), asymptomatic\nVentricular Ectopy\nPVC burden: 26.4% of all beats (~61,270 PVCs)\nMorphology: single PVC morphology\nBigeminy: present ~14.7% of monitoring time\nTrigeminy: present ~6.4% of monitoring time\nNo ventricular tachycardia episodes reported\nConduction / Pauses\nNo pathologic bradycardia (minimum HR 55 bpm)\nNo significant AV block reported\nNo pauses recorded\nPatient-Recorded Events\nTwo symptomatic events marked by patient for perceived low heart rate and dizziness:\nEvent 1: patient believed HR to be ~40; strip showed normal sinus rhythm at 74 bpm with a single PVC\nEvent 2: dizziness after jumping out of bed; strip showed normal sinus rhythm at 78 bpm with a single PVC\nAssessment / Impressions\nBaseline sinus rhythm with normal AV conduction.\nNo true pathologic bradycardia, atrial fibrillation, or flutter detected.\nLow burden of supraventricular ectopy with one brief, asymptomatic 10-beat SVT (probable PAT).\nHigh burden of ventricular ectopy (PVCs) at 26.4%, single morphology, frequently in bigeminy and trigeminy.\nPatient’s perceived episodes of “bradycardia” likely represent pseudobradycardia due to frequent PVCs not sensed in the pulse.\nVentricular ectopy burden may warrant further evaluation and management if clinically indicated.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Bradycardia",
+            "severity": "Green",
+            "status": "Resolved",
+            "reasoning": "Holter monitor showed no pathologic bradycardia (minimum HR 55 bpm). Patient's perceived bradycardia episodes were likely pseudobradycardia due to PVCs.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "Holter / ePatch monitoring",
+              "sourceDate": "2022-10-06",
+              "sourceSnippet": "No true pathologic bradycardia, atrial fibrillation, or flutter detected."
+            }
+          },
+          {
+            "problemName": "Ventricular Ectopy (PVCs)",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Holter monitor showed high burden of PVCs (26.4%), single morphology, frequently in bigeminy and trigeminy.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "Holter / ePatch monitoring",
+              "sourceDate": "2022-10-06",
+              "sourceSnippet": "High burden of ventricular ectopy (PVCs) at 26.4%, single morphology, frequently in bigeminy and trigeminy."
+            }
+          },
+          {
+            "problemName": "Supraventricular Tachycardia (SVT)",
+            "severity": "Green",
+            "status": "Resolved",
+            "reasoning": "Holter monitor showed one brief, asymptomatic 10-beat SVT (probable PAT).",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "Holter / ePatch monitoring",
+              "sourceDate": "2022-10-06",
+              "sourceSnippet": "Low burden of supraventricular ectopy with one brief, asymptomatic 10-beat SVT (probable PAT)."
+            }
+          },
+          {
+            "problemName": "Dizziness",
+            "severity": "Green",
+            "status": "Resolved",
+            "reasoning": "Patient reported dizziness after jumping out of bed; Holter strip showed normal sinus rhythm.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "Holter / ePatch monitoring",
+              "sourceDate": "2022-10-06",
+              "sourceSnippet": "Event 2: dizziness after jumping out of bed; strip showed normal sinus rhythm at 78 bpm with a single PVC"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 31,
+      "admit_date": "10/06/2022",
+      "visit_index": 31,
+      "problem_name_header": "BRADYCARDIA",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 10/06/2022\nEncounter Types: Orders Only; Cardiology Evaluation; Radiology Evaluation; Hospital Encounter\nChief Complaints / Indications\nBradycardia with premature ventricular contractions (PVCs)\nFatigue\nPersistent left sinus pain and drainage\nSinus pain and sinus drainage prompting CT sinus evaluation\nSocial History\nTobacco use: documented as both current smoker and ex-smoker across encounters\nSmokeless tobacco: non-user\nSex assigned at birth: male (08/28/1950)\nEmergency contact listed\nMedical History\nBradycardia, unspecified\nFatigue, unspecified\nSinus drainage\nSinus pain\nDiagnostics\nCT Sinuses Without Contrast (10/20/2022)\nIndication: Sinus pain and sinus drainage\nFindings:\nVery minimal mucosal thickening of the maxillary sinuses\nNo significant mucosal thickening or fluid in frontal, ethmoid, or sphenoid sinuses\nMild rightward nasal septal deviation and spurring\nNormal patency of osteomeatal units\nImpression:\nVery minimal maxillary sinus mucosal thickening with no significant paranasal sinus disease\nMild rightward nasal septal deviation and spurring with normal osteomeatal unit patency\nHolter Monitor (approx. 48 hours)\nIndication: Evaluation of bradycardia\nFindings:\nBaseline rhythm: normal sinus rhythm with narrow QRS and normal AV conduction\nMinimum heart rate: 55 bpm (no pathologic bradycardia)\nNo atrial fibrillation or atrial flutter\nLow burden of isolated atrial ectopy with one 10-beat run of regular SVT (probable PAT), asymptomatic\nSignificant ventricular ectopy burden at 26.4%, all single PVCs\nBigeminy ~15% of monitoring interval\nTrigeminy ~6%\nTwo patient-marked events for perceived bradycardia showed normal sinus rhythm (74 bpm and 78 bpm) each with a single PVC\nInterpretation: Symptoms of bradycardia likely represent pseudobradycardia due to non-captured PVCs. Ventricular ectopy burden may warrant further investigation if clinically appropriate.\nProcedures\nCT Sinuses without contrast (completed 10/20/2022)\nCardiac Holter monitor\nMedications\nMiconazole 2% cream (Mitrazole), topical (listed on 10/06/2022)\nAssessment / Impressions\nSymptomatic concerns of bradycardia likely represent pseudobradycardia related to PVC burden.\nSignificant ventricular ectopy (26.4%) may require further evaluation.\nMinimal structural sinus disease on CT, with mild septal deviation.\nOngoing sinus drainage and pain consistent with mild chronic sinus findings.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Bradycardia",
+            "severity": "Yellow",
+            "status": "Under Evaluation",
+            "reasoning": "Patient presents with bradycardia and PVCs. Holter monitor showed no pathologic bradycardia (min HR 55 bpm) but significant ventricular ectopy (26.4%).",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "10/06/2022",
+              "sourceDate": "2022-10-06",
+              "sourceSnippet": "Patient presents with bradycardia and PVCs. Holter monitor showed no pathologic bradycardia (min HR 55 bpm) but significant ventricular ectopy (26.4%)."
+            }
+          },
+          {
+            "problemName": "Premature Ventricular Contractions (PVCs)",
+            "severity": "Yellow",
+            "status": "Under Evaluation",
+            "reasoning": "Holter monitor showed significant ventricular ectopy burden at 26.4%, all single PVCs, with bigeminy ~15% and trigeminy ~6%.",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "Holter Monitor",
+              "sourceDate": "2022-10-06",
+              "sourceSnippet": "Significant ventricular ectopy burden at 26.4%, all single PVCs, with bigeminy ~15% and trigeminy ~6%."
+            }
+          },
+          {
+            "problemName": "Fatigue",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "Patient presents with fatigue.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "10/06/2022",
+              "sourceDate": "2022-10-06",
+              "sourceSnippet": "Patient presents with fatigue."
+            }
+          },
+          {
+            "problemName": "Sinus Pain",
+            "severity": "Yellow",
+            "status": "Stable",
+            "reasoning": "Persistent left sinus pain and drainage prompting CT sinus evaluation. CT showed minimal maxillary sinus mucosal thickening.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "10/06/2022",
+              "sourceDate": "2022-10-06",
+              "sourceSnippet": "Persistent left sinus pain and drainage prompting CT sinus evaluation."
+            }
+          },
+          {
+            "problemName": "Sinus Drainage",
+            "severity": "Yellow",
+            "status": "Stable",
+            "reasoning": "Persistent left sinus pain and drainage prompting CT sinus evaluation. CT showed minimal maxillary sinus mucosal thickening.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "10/06/2022",
+              "sourceDate": "2022-10-06",
+              "sourceSnippet": "Persistent left sinus pain and drainage prompting CT sinus evaluation."
+            }
+          },
+          {
+            "problemName": "Abnormal CT Sinuses",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "CT Sinuses Without Contrast (10/20/2022) showed very minimal maxillary sinus mucosal thickening with no significant paranasal sinus disease.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "CT Sinuses Without Contrast",
+              "sourceDate": "2022-10-20",
+              "sourceSnippet": "Very minimal maxillary sinus mucosal thickening with no significant paranasal sinus disease"
+            }
+          },
+          {
+            "problemName": "Nasal Septal Deviation",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "CT Sinuses Without Contrast (10/20/2022) showed mild rightward nasal septal deviation and spurring.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "CT Sinuses Without Contrast",
+              "sourceDate": "2022-10-20",
+              "sourceSnippet": "Mild rightward nasal septal deviation and spurring"
+            }
+          },
+          {
+            "problemName": "Tobacco Use",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Documented as both current smoker and ex-smoker across encounters.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "10/06/2022",
+              "sourceDate": "2022-10-06",
+              "sourceSnippet": "Tobacco use: documented as both current smoker and ex-smoker across encounters"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 30,
+      "admit_date": "05/18/2022",
+      "visit_index": 30,
+      "problem_name_header": "BRADYCARDIA",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Clinical Summary – 05/18/2022\nVitals\nBlood pressure: 103/70 mmHg\nHeart rate: 45 bpm\nSocial History\nSex assigned at birth: male\nGender identity: identifies as male\nSexual orientation: heterosexual\nTobacco smoking status: consumption unknown\nNo diagnoses, symptoms, procedures, or medications documented for this encounter.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Bradycardia",
+            "severity": "Red",
+            "status": "Active",
+            "reasoning": "Heart rate 45 bpm noted on 05/18/2022.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "Clinical Summary – 05/18/2022",
+              "sourceDate": "2022-05-18",
+              "sourceSnippet": "Heart rate: 45 bpm"
+            }
+          },
+          {
+            "problemName": "Hypotension",
+            "severity": "Red",
+            "status": "Active",
+            "reasoning": "Blood pressure 103/70 mmHg noted on 05/18/2022.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "Clinical Summary – 05/18/2022",
+              "sourceDate": "2022-05-18",
+              "sourceSnippet": "Blood pressure: 103/70 mmHg"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 29,
+      "admit_date": "04/19/2022",
+      "visit_index": 29,
+      "problem_name_header": "TINEA CORPORIS",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Visit Date: 04/22/2019\nChief Complaint\nRash.\nAssessment\nTinea corporis.\nVitals\nWeight: 175 lb\nBlood pressure: 113/69 mmHg\nPulse: 56 bpm\nTemperature: 97.6°F (oral)\nRespiratory rate: 16/min\nOxygen saturation: 98%\nMedications\nMiconazole 2% cream (Mitrazole): apply topically twice daily.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Tinea corporis",
+            "severity": "Green",
+            "status": "Active",
+            "reasoning": "Patient presents with rash assessed as Tinea corporis. Treated with Miconazole 2% cream.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": ","
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 28,
+      "admit_date": "04/11/2022",
+      "visit_index": 28,
+      "problem_name_header": "COVID-19 EXPOSURE",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 04/11/2022\nEncounter Types: Office Visit; Telephone Encounter\nChief Complaint / Indication\nPoint-of-care onsite COVID-19 testing; information-only telephone encounter.\nVitals (04/11/2022)\nBP: 102/70 mmHg\nHR: 76 bpm\nTemp: 36.83°C\nRR: 18/min\nSpO₂: 98%\nHeight: 172.7 cm\nWeight: 77.1 kg\nBMI: 25.85 kg/m²\nSocial History\nTobacco use: history variably documented as current smoker, former smoker, or unknown consumption; smokeless tobacco non-user.\nSex assigned at birth: male (08/28/1950).\nHousing stability: reported as adequate (score 0).\nEmergency contact listed.\nDiagnostics\nCOVID-19 Testing (04/11/2022)\nLumiraDX SARS-CoV-2 Rapid Antigen Test: Negative.\nInternal controls valid.\nTest brand: LumiraDX SARS-CoV-2 AG.\nInterpretation: Normal.\nProcedures\nLumiraDX SARS-CoV-2 Rapid Result Antigen Test performed.\nAssessment / Plan\nEvaluation for possible COVID-19 exposure with onsite rapid antigen testing. Test result negative. State Department of Health notified per regulations.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "COVID-19 Exposure",
+            "severity": "Green",
+            "status": "Resolved",
+            "reasoning": "Patient evaluated for possible COVID-19 exposure with onsite rapid antigen testing. Test result negative.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": ","
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 27,
+      "admit_date": "03/08/2021",
+      "visit_index": 27,
+      "problem_name_header": "SARS-COV-2 EXPOSURE",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 03/08/2021\nEncounter Type: Travel-related evaluation\nSocial History\nPossible SARS-CoV-2 exposure: unsure.\nTobacco smoking status: consumption unknown.\nSex assigned at birth: male.\nAssessment\nTravel-related health encounter with no symptoms, diagnostics, or treatments documented.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "SARS-CoV-2 exposure",
+            "severity": "Red",
+            "status": "Under Evaluation",
+            "reasoning": "Patient has possible SARS-CoV-2 exposure but is unsure. No symptoms, diagnostics, or treatments documented during this travel-related evaluation.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "03/08/2021",
+              "sourceDate": "2021-03-08",
+              "sourceSnippet": "Possible SARS-CoV-2 exposure: unsure."
+            }
+          },
+          {
+            "problemName": "Tobacco smoking status unknown",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Tobacco smoking status is unknown.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "03/08/2021",
+              "sourceDate": "2021-03-08",
+              "sourceSnippet": "Tobacco smoking status: consumption unknown."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 26,
+      "admit_date": "01/27/2021",
+      "visit_index": 26,
+      "problem_name_header": "SARS-COV-2 EXPOSURE RISK",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 01/27/2021\nEncounter Type: Orders Only – Immunology\nChief Complaint / Indication\nNeed for vaccination.\nSocial History\nPossible SARS-CoV-2 exposure: unsure.\nMale sex.\nTobacco smoking status: consumption unknown.\nAssessment / Plan\nThe patient was evaluated for vaccination needs. No vitals, procedures, or laboratory tests were documented for this encounter.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "SARS-CoV-2 Exposure Risk",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Patient reported possible SARS-CoV-2 exposure; unsure.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "01/27/2021",
+              "sourceDate": "2021-01-27",
+              "sourceSnippet": "Possible SARS-CoV-2 exposure: unsure."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 25,
+      "admit_date": "01/23/2021",
+      "visit_index": 25,
+      "problem_name_header": "COVID-19 TESTING",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 01/23/2021\nEncounter Type: Office Visit – COVID-19 testing\nChief Complaint / Indication\nEvaluation for COVID-19 testing related to travel.\nHistory of Present Illness\nThe patient is a 70-year-old male presenting asymptomatically for COVID-19 testing due to recent travel. He denies fever, malaise, headache, shortness of breath, and myalgias.\nSocial History\nPossible SARS-CoV-2 exposure: unsure.\nMale sex.\nTobacco smoking status: consumption unknown.\nPhysical Exam\nAppears well, without respiratory compromise.\nSpeaking in full sentences and ambulating without difficulty.\nOxygen saturation documented as 98%.\nDiagnostics\nSARS-CoV-2 RT-PCR (01/22/2021): performed.\nSARS-CoV-2 RT-PCR (01/23/2021): Not Detected.\nLab interpretation: Normal.\nAssessment / Plan\nEncounter for laboratory testing for COVID-19 virus.\nAdvised to maintain distancing from household members and practice social isolation until results obtained.\nClinic to contact patient with results.\nCounseled on home care.\nPatient expressed understanding and left the clinic in stable condition.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "COVID-19 testing",
+            "severity": "Green",
+            "status": "Resolved",
+            "reasoning": "Asymptomatic patient tested for COVID-19 due to travel; negative result on 01/23/2021.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "01/23/2021",
+              "sourceDate": "2021-01-23",
+              "sourceSnippet": "SARS-CoV-2 RT-PCR (01/23/2021): Not Detected. Lab interpretation: Normal."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 24,
+      "admit_date": "01/22/2021",
+      "visit_index": 24,
+      "problem_name_header": "COVID-19 TESTING",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 01/22/2021\nProvider: APRN\nChief Complaint / Indication\nEvaluation for laboratory testing for COVID-19.\nSocial History\nTobacco use history: unknown.\nMale sex.\nRecent exposure to COVID-19: patient unsure.\nDiagnostics\nSARS-CoV-2 RT-PCR performed on 01/22/2021 at 11:46 AM.\nAssessment\nEncounter for COVID-19 testing. No additional symptoms, findings, or treatments documented.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "COVID-19 Testing",
+            "severity": "Green",
+            "status": "Resolved",
+            "reasoning": "Patient underwent SARS-CoV-2 RT-PCR testing on 01/22/2021. No further information regarding results or subsequent management provided.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": ","
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 23,
+      "admit_date": "01/19/2021",
+      "visit_index": 23,
+      "problem_name_header": "SARS-COV-2 EXPOSURE",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 01/19/2021\nEncounter Type: Travel-related evaluation\nSocial History\nPossible SARS-CoV-2 exposure: unsure.\nMale sex.\nTobacco use history unclear.\nAssessment\nTravel-related health evaluation with no documented symptoms, findings, diagnostics, or treatments.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "SARS-CoV-2 exposure",
+            "severity": "Red",
+            "status": "Under Evaluation",
+            "reasoning": "Patient has possible SARS-CoV-2 exposure; unsure. Travel-related health evaluation.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "01/19/2021",
+              "sourceDate": "2021-01-19",
+              "sourceSnippet": "Possible SARS-CoV-2 exposure: unsure. Travel-related health evaluation with no documented symptoms, findings, diagnostics, or treatments."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 22,
+      "admit_date": "12/13/2020",
+      "visit_index": 22,
+      "problem_name_header": "ASYMPTOMATIC",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 12/13/2020\nLocation: Mile Square–Humboldt Park\nEncounter Type: Office Visit\nChief Complaint / Indication\nCOVID-19 testing following recent travel.\nHistory of Present Illness\nThe patient is a 70-year-old male presenting for COVID-19 testing after returning from California, where he was also tested and received a negative result. He is asymptomatic. He denies fever, malaise, headache, shortness of breath, and myalgias.\nSocial History\nPossible SARS-CoV-2 exposure: unsure.\nMale.\nTobacco use history unclear.\nPhysical Examination\nWell appearing, no respiratory compromise.\nSpeaking in full sentences and ambulating without difficulty.\nDiagnostics\nSARS-CoV-2 RT PCR (12/13/2020): Not detected.\nInterpretation: Normal.\nPrevious test: SARS-CoV-2 RT PCR performed 12/11/2020.\nAssessment / Impression\nEncounter for laboratory testing for COVID-19.\nNo symptoms suggestive of active infection.\nPlan\nReviewed warning signs including worsening shortness of breath, chest pain, dizziness, vomiting, or inability to speak in full sentences; advised to seek emergency care if present.\nAdvised social distancing from household members until results obtained.\nHome care instructions provided.\nClinic to contact patient with results.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Asymptomatic",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "Patient is asymptomatic per HPI and exam on 12/13/2020.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": ","
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 21,
+      "admit_date": "12/11/2020",
+      "visit_index": 21,
+      "problem_name_header": "COVID-19 TESTING",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 12/11/2020\nProvider: APRN visit\nEncounter Type: Laboratory testing for COVID-19\nChief Complaint / Indication\nEncounter for laboratory testing for COVID-19.\nSocial History\nReports no known contact with confirmed or suspected COVID-19 cases in the past month (patient unsure).\nMale.\nTobacco history not clearly documented.\nMedications\nEsomeprazole 40 mg capsule.\nSimvastatin 10 mg tablet, taken nightly.\nLabs / Diagnostics\nSARS-CoV-2 RT PCR (12/11/2020): Test performed for COVID-19 evaluation.\nAssessment / Impression\nEncounter for COVID-19 viral testing.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "COVID-19 Testing",
+            "severity": "Green",
+            "status": "Resolved",
+            "reasoning": "Patient underwent SARS-CoV-2 RT PCR testing on 2020-12-11.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": ","
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 20,
+      "admit_date": "12/10/2020",
+      "visit_index": 20,
+      "problem_name_header": "SARS-COV-2 EXPOSURE RISK",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 12/10/2020\nEncounter Type: Travel-related evaluation\nSocial History\nPossible prior exposure to SARS-CoV-2 (patient unsure).\nMale sex assigned at birth.\nTobacco history unclear.\nAssessment\nTravel-related health evaluation with no documented acute complaints, findings, or interventions.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "SARS-CoV-2 Exposure Risk",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Patient unsure about prior exposure to SARS-CoV-2 during travel evaluation.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "12/10/2020",
+              "sourceDate": "2020-12-10",
+              "sourceSnippet": "Possible prior exposure to SARS-CoV-2 (patient unsure)."
+            }
+          },
+          {
+            "problemName": "Tobacco Use - Unclear",
+            "severity": "Green",
+            "status": "Active",
+            "reasoning": "Tobacco history unclear during travel evaluation.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": "12/10/2020",
+              "sourceDate": "2020-12-10",
+              "sourceSnippet": "Tobacco history unclear."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 19,
+      "admit_date": "10/23/2019",
+      "visit_index": 19,
+      "problem_name_header": "FIFTH METATARSAL FRACTURE, LEFT FOOT",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Chief Complaint\nLeft foot pain after rolling the ankle while walking downstairs.\nHistory of Present Illness\nA 73-year-old man reports inverting his left foot while descending stairs. He noted immediate onset of left foot pain but remained ambulatory with discomfort. He denies falling, head strike, loss of consciousness, or pain in the ankle, leg, or knee.\nVitals (10/19/2023 16:07)\nTemp: 37.1°C\nHR: 88 bpm\nRR: 15/min\nBP: 115/71 mmHg\nSpO₂: 97% on room air\nWeight: 77.1 kg\nPhysical Examination\nGeneral: Alert, well-appearing.\nSkin: Warm, dry, intact.\nHead/Neck: Normocephalic; neck supple without tenderness.\nEyes: PERRL; EOMI; normal conjunctiva.\nENT: Moist mucosa; no pharyngeal erythema or exudate.\nCardiovascular: Regular rate and rhythm; normal perfusion; no edema.\nRespiratory: Clear breath sounds; non-labored respirations.\nMusculoskeletal: Swelling and tenderness over the left fifth metatarsal. No tenderness elsewhere in the foot, ankle, leg, or knee. Distal neurovascular status intact.\nNeurological: Alert; moving all extremities.\nDiagnostics\nLeft Foot X-ray (3 views), 10/19/2023\nMild to moderate osteopenia.\nSlightly distracted fracture at the proximal base of the left fifth metatarsal.\nOther metatarsals, tarsals, and phalanges unremarkable.\nAnkle, subtalar, and talonavicular joints normal.\nImpression: Proximal left fifth metatarsal fracture with mild–moderate osteopenia.\nED Course\nX-ray confirmed a proximal fifth metatarsal fracture. The patient was placed in a walking boot and provided crutches. Orthopedics (Dr. X) was contacted and will follow up. No additional injuries identified and no further imaging indicated. The patient was discharged home in good condition with return precautions.\nAssessment\nFifth metatarsal fracture, left foot\nFoot pain\nPlan\nWalking boot and crutches\nOutpatient orthopedic follow-up\nReturn for worsening symptoms or concerns",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Fifth metatarsal fracture, left foot",
+            "severity": "Red",
+            "status": "Active",
+            "reasoning": "Patient sustained injury resulting in a proximal left fifth metatarsal fracture confirmed by X-ray.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "Left Foot X-ray (3 views), 10/19/2023",
+              "sourceDate": "2023-10-19",
+              "sourceSnippet": "Slightly distracted fracture at the proximal base of the left fifth metatarsal."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 18,
+      "admit_date": "04/22/2019",
+      "visit_index": 18,
+      "problem_name_header": "TINEA CORPORIS",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 04/22/2019\nEncounter Type: Walk-In / Urgent Care\nChief Complaint: Rash\nHistory of Present Illness\nThe patient reports a 7-day history of a red, flat, patchy, itchy rash on the right medial lower leg, approximately two inches above the ankle. The rash has been gradually worsening. Hydrocortisone cream worsened the rash. No fever, chills, anorexia, congestion, cough, diarrhea, eye pain, facial edema, fatigue, joint pain, rhinorrhea, shortness of breath, nail changes, or vomiting. History of prior fungal infection of the right foot, with similar appearance and early redness returning at the original site.\nRelevant Past History\nTinea corporis\nHistory of tobacco use; ex-smoker\nSmokeless tobacco non-user\nCurrent alcohol use noted in prior records\nVitals (04/22/2019)\nBP: 113/69 mmHg\nHR: 56 bpm\nTemp: 36.4°C\nRR: 16/min\nSpO₂: 98%\nWeight: 79.8 kg\nPhysical Exam\nGeneral: Alert, oriented, well-developed, well-nourished.\nCardiovascular: Normal rate and rhythm, normal heart sounds.\nRespiratory: Normal effort and breath sounds.\nNeurological: Alert and oriented ×3.\nSkin: Warm; rash present on right lower leg.\nPsychiatric: Normal mood, affect, behavior, judgment, and thought content.\nAssessment\nTinea corporis\nLumbar radiculopathy (from associated imaging order)\nImaging and Diagnostic Studies\nMRI Lumbar Spine (10/02/2025):\nMultilevel advanced spondylosis with annular disc bulges and facet disease.\nMild central stenosis at multiple lumbar levels.\nForaminal stenosis: mild bilaterally at L2–3 and L3–4; moderate left and mild right at L4–5.\nNo disc herniation or central stenosis at L5–S1.\nNo spondylolisthesis or acute fracture.\nConus normal at T12.\nPlan\nStart miconazole 2% cream, apply topically twice daily.\nReturn if symptoms worsen or fail to improve.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Tinea corporis",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Patient presents with a 7-day history of a red, flat, patchy, itchy rash on the right medial lower leg, worsening despite hydrocortisone cream. History of prior fungal infection.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": ","
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 17,
+      "admit_date": "04/12/2017",
+      "visit_index": 17,
+      "problem_name_header": "HYPERLIPIDEMIA",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 04/12/2017\nEncounter Type: Ancillary Orders\nMedications\nRosuvastatin 10 mg tablet\nDesonide 0.05% ointment\nVitals\nBP: 116/76 mmHg\nHR: 52 bpm\nHeight: 171.5 cm\nWeight: 75.3 kg\nBMI: 25.62 kg/m²\nImmunizations\nPneumococcal Conjugate Vaccine PCV13 (Prevnar 13) administered 07/03/2017\nTdap administered 04/14/2016\nLaboratory Results\nHepatitis C Screening (04/12/2017):\nHepatitis C Antibody: Nonreactive\nLipid Panel (07/03/2017):\nTotal Cholesterol: 214 mg/dL\nHDL: 32 mg/dL\nLDL: 137 mg/dL\nTriglycerides: 223 mg/dL\nNon-HDL Cholesterol: 182 mg/dL\nRelevant Medical History\nAbnormal radiological findings in skin and subcutaneous tissue\nElevated PSA\nElevated fasting glucose\nPure hypercholesterolemia\nStress\nAnnual physical exam\nSocial History\nNever smoked tobacco\nCurrent alcohol use\nMale sex assigned at birth\nFamily History\nHigh cholesterol\nBreast cancer in sister\nStroke in father\nCoronary artery disease and diabetes (family member unspecified)\nProcedures\nHepatitis C Antibody with reflex confirmation\nLipid Panel with calculated LDL",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Hyperlipidemia",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Patient has elevated Total Cholesterol (214 mg/dL), LDL (137 mg/dL), Triglycerides (223 mg/dL), and Non-HDL Cholesterol (182 mg/dL) on 07/03/2017. Patient is on Rosuvastatin.",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "LAB_ID_LIPID_PANEL_07032017",
+              "sourceDate": "2017-07-03",
+              "sourceSnippet": "Total Cholesterol: 214 mg/dL, HDL: 32 mg/dL, LDL: 137 mg/dL, Triglycerides: 223 mg/dL, Non-HDL Cholesterol: 182 mg/dL"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 16,
+      "admit_date": "12/27/2016",
+      "visit_index": 16,
+      "problem_name_header": "FRACTURE, PROXIMAL PHALANX, RIGHT 5TH FINGER",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 12/27/2016\nEncounter Type: Emergency Visit\nLocation: Advocate Cerner Conversion\nChief Complaint / Indication\nRight 5th finger pain and swelling after a fall the previous night.\nImaging / Diagnostics\nRight Hand X-ray (3 views)\nFindings:\nOblique nondisplaced fracture of the mid aspect of the proximal phalanx of the right 5th finger.\nOverlying soft tissue swelling.\nMild degenerative changes, most notable in the DIP joints.\nNo radiopaque foreign body.\nImpression:\nNondisplaced fracture of the proximal phalanx of the right 5th finger with soft tissue swelling.\nAssessment / Impression\nNondisplaced proximal phalanx fracture, right 5th finger.\nAssociated soft tissue swelling.\nUnderlying mild DIP degenerative changes.\nPlan\n(Not documented in source.)",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Fracture, Proximal Phalanx, Right 5th Finger",
+            "severity": "Red",
+            "status": "Active",
+            "reasoning": "Nondisplaced fracture of the proximal phalanx of the right 5th finger with soft tissue swelling identified on X-ray.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "Right Hand X-ray",
+              "sourceDate": "2016-12-27",
+              "sourceSnippet": "Oblique nondisplaced fracture of the mid aspect of the proximal phalanx of the right 5th finger. Overlying soft tissue swelling."
+            }
+          },
+          {
+            "problemName": "Degenerative Changes, DIP Joints",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "Mild degenerative changes noted in DIP joints on hand x-ray.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "Right Hand X-ray",
+              "sourceDate": "2016-12-27",
+              "sourceSnippet": "Mild degenerative changes, most notable in the DIP joints."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 15,
+      "admit_date": "09/07/2015",
+      "visit_index": 15,
+      "problem_name_header": "CONSTIPATION",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 09/07/2015\nEncounter Type: Emergency\nDiagnostic Studies\nAbdominal X-ray (Obstructive Series)\nIndication: Abdominal distension\nFindings:\nScattered gas throughout nondistended small and large bowel to the rectum.\nNo dilated loops, air–fluid levels, or free intraperitoneal air.\nModerate stool burden in the cecum, correlate for constipation.\nSurgical clips projecting over the left hemipelvis.\nImpression:\nNonobstructive bowel gas pattern with no free air.\nLaboratory Results (Selected Clinically Relevant Findings)\nCBC:\nHematocrit: 43.1%\nNeutrophils: 58%\nLymphocytes: 37%\nMonocytes: 4%\nEosinophils: 1%\nBasophils: 0%\nMCV: 86.9 fL\nMCH: 31 pg\nRDW: 12.4%\nComprehensive Metabolic Panel:\nGlucose: 92 mg/dL\nBUN: 11 mg/dL\nCreatinine: 1.00 mg/dL\nSodium: 142 mmol/L\nPotassium: 3.7 mmol/L\nChloride: 104 mmol/L\nCO₂: 26 mmol/L\nTotal bilirubin: 0.6 mg/dL\nAnion gap: 16 mmol/L\nUrinalysis:\nAppearance: clear\nColor: straw\nSpecific gravity: not reported\npH: not reported\nProtein: negative\nGlucose: negative\nKetones: negative\nBilirubin: negative\nNitrite: negative\nLeukocyte esterase: negative\nBlood: small\nRBCs: 1–3/hpf\nWBCs: 1–5/hpf\nSquamous epithelial cells: none seen\nHyaline casts: none seen\nBacteria: rare (reported as “E”)\nAssessment\nNonobstructive bowel gas pattern with moderate stool burden suggestive of constipation.\nMild hematuria on urinalysis.\nNo additional clinical impressions documented.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Constipation",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "Patient presented with abdominal distension; imaging showed moderate stool burden in the cecum.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "Abdominal X-ray (Obstructive Series)",
+              "sourceDate": "2015-09-07",
+              "sourceSnippet": "Moderate stool burden in the cecum, correlate for constipation."
+            }
+          },
+          {
+            "problemName": "Hematuria",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "Urinalysis showed small blood, RBCs 1-3/hpf.",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "Urinalysis",
+              "sourceDate": "2015-09-07",
+              "sourceSnippet": "Blood: small\nRBCs: 1–3/hpf"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 14,
+      "admit_date": "07/02/2014",
+      "visit_index": 14,
+      "problem_name_header": "HYPERLIPIDEMIA",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 07/02/2014\nLocation: Urology Highland Park Medical Building\nReason for Visit: Abnormal / Elevated PSA\nHistory of Present Illness\nThe patient presents for evaluation of an elevated PSA (5.8), previously in the 4s the year prior (per patient). Digital rectal exam prior to this visit was negative.\nMRI/ultrasound fusion biopsy performed April 2014 showed MRI abnormalities but negative biopsies.\nPatient reports no urinary symptoms and intact sexual function.\nPast history of condyloma (superficial and intraurethral), treated with negative follow-up endoscopy.\nFollow-up PSA decreased to 2.5–2.8 (patient report).\nRelevant Past History / Social History\nElevated PSA.\nHyperlipidemia.\nPast surgeries: hemorrhoidectomy, colonoscopy with polypectomy (2003), penile lesion destruction, left inguinal hernia repair (2006).\nNever smoker; never used smokeless tobacco.\nAlcohol use: approximately 18 oz/week (wine).\nNo family history of genitourinary disease.\nCurrent outpatient medication: rosuvastatin 5 mg nightly.\nPhysical Examination\nHeight: 175.3 cm.\nGeneral: alert, cooperative, well nourished; normal mood and orientation.\nNeck, respiratory effort, vasculature, lymphatic exam normal.\nAbdomen: no hepatosplenomegaly, no masses, bladder not palpable.\nNo hernias; back nontender; no CVA tenderness.\nExtremities: normal.\nNeurologic: grossly intact.\nGU exam:\nScrotum and cords normal.\nTestes symmetric without mass.\nUrethral meatus and urethra normal.\nPenis normal.\nSeminal vesicles not palpable.\nProstate: mildly enlarged (5.5 × 4 cm), normal landmarks, finely nodular consistency, nontender, no discrete nodules.\nRectal exam: no mass; normal sphincter tone.\nDiagnostics\nUrinalysis:\nDipstick: leukocyte esterase negative, nitrite negative, protein negative, pH 6.0, blood negative, ketones negative, bilirubin negative, glucose negative.\nMicroscopy: WBC 0–2/hpf, RBC 0–1/hpf, bacteria none.\nAssessment\nHistory of elevated PSA, now decreased and stable.\nHistory of external and urethral condyloma, resolved.\nNo current urinary symptoms; negative DRE aside from mild enlargement.\nNegative past MRI/US fusion biopsy.\nPlan\nReassurance provided.\nFollow-up PSA in 6 months.\nNo indication to repeat MRI/US fusion biopsy unless PSA rises.\nRequest prior PSA records from referring clinician.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Hyperlipidemia",
+            "severity": "Yellow",
+            "status": "Stable",
+            "reasoning": "History of hyperlipidemia, currently taking rosuvastatin 5mg nightly.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": ","
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 13,
+      "admit_date": "02/20/2014",
+      "visit_index": 13,
+      "problem_name_header": "EPIRETINAL MEMBRANE, RIGHT EYE",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 02/20/2014\nLocation: Wyse Eyecare\nReason for Visit: Spots and/or floaters\nHistory of Present Illness\nFloaters/spots in the right eye for 20 years, mild, more noticeable over the past 2 years; do not block vision.\nNo flashes of light.\nHistory of right eye trauma in childhood with decreased vision since injury.\nVision stable at distance and near; no halos or glare at night.\nDry eye well controlled without artificial tears.\nRelevant Past History / Social History\nEpiretinal membrane, right eye.\nNuclear cataracts.\nContusion of eyeball (remote).\nOpen-angle cupping of optic discs.\nNever smoked; current alcohol use.\nSmokeless tobacco non-user.\nImaging / Diagnostics\nVisual Field Testing:\nAdequately reliable; within normal limits in both eyes; no glaucomatous defects or neurologic field cuts.\nOCT (Optic Nerve):\nAdequately reliable.\nNerve fiber layer normal in both eyes, but optic nerve cupping present and suspicious for glaucoma.\nInferior NFL thinning in the right eye; minor diffuse NFL thinning in the left eye.\nPachymetry:\nCorneal thickness 520–590 microns (average); unlikely to significantly affect intraocular pressure readings.\nOphthalmic Examination Findings\nLeft Ventricle / other cardiac entries in text ignored (extraneous).\nRight eye: old trauma, decreased vision; no angle recession; no significant orbital damage.\nMild epiretinal membrane in the right eye; no intervention indicated.\nOptic nerve cupping but no additional signs of active glaucoma on today's glaucoma workup.\nCataracts moderate; no intervention needed; glasses prescription provided.\nAssessment / Impressions\nCataracts (moderate): Stable; no surgical intervention needed; updated glasses prescribed.\nMonocular functional status due to old right-eye trauma and probable amblyopia:\nAdvised full-time protective eyewear.\nAnnual full eye exam recommended.\nEpiretinal membrane, right eye: Mild; observation only.\nOptic nerve cupping:\nSuspicious for glaucoma; NFL thinning noted.\nEarly detection and close follow-up emphasized.\nDry eye: Well controlled.\nVisual field and OCT: Reliable, largely normal aside from noted thinning.\nPlan\nFollow-up in 1 year with full FDT and OCT.\nContinue monitoring for glaucoma progression.\nCall provider if any changes in vision occur.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Epiretinal membrane, right eye",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "Mild epiretinal membrane in the right eye; no intervention indicated.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": ","
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 12,
+      "admit_date": "12/11/2013",
+      "visit_index": 12,
+      "problem_name_header": "SHORTNESS OF BREATH",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 12/11/2013\nLocation: NM Cardiology\nProcedure: Exercise Stress Echocardiogram with Doppler\nChief Complaint / Indication\nCoronary artery disease; shortness of breath.\nSocial History\nTobacco smoking status: unknown.\nImaging / Diagnostics\nExercise Stress Echocardiogram (12/11/2013)\nBaseline:\nBP 119/77 mmHg, HR 56 bpm\nRhythm: Sinus\nSymptoms: Shortness of breath\nExercise:\nProtocol: Bruce\nDuration: 12:04 minutes\nMETs: 13.40\nPeak HR: 166 bpm (106% of predicted)\nPeak BP: 160/77 mmHg\nAchieved target heart rate with normal BP response\nNo ischemic symptoms\nECG Findings:\nResting: Normal sinus rhythm, left anterior fascicular block\nStress: No ischemia\nArrhythmias: None\nEchocardiographic Findings:\nLV size, systolic function, wall motion, and diastolic function: Normal\nEF 55%\nRV size and function: Normal\nLA and RA: Normal\nValves:\nAortic valve trileaflet, no stenosis or regurgitation\nMitral valve normal structure, mild regurgitation\nTricuspid valve normal structure, mild regurgitation\nPulmonic valve grossly normal, trace regurgitation\nPulmonary artery systolic pressure: Normal\nLV filling pressures: Normal\nNo pericardial effusion\nPost-exercise images: Appropriate LV augmentation with near cavity obliteration; no evidence of ischemia\nAssessment / Impression\nNormal exercise stress echocardiogram.\nNo clinical, ECG, or echocardiographic evidence of exercise-induced myocardial ischemia.\nMild mitral and tricuspid regurgitation; trace pulmonic regurgitation.\nNormal functional capacity with appropriate hemodynamic response to exercise.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Shortness of breath",
+            "severity": "Yellow",
+            "status": "Stable",
+            "reasoning": "Patient presents with shortness of breath. Normal exercise stress echocardiogram performed on 2013-12-11 showed normal functional capacity and no evidence of ischemia.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": ","
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 11,
+      "admit_date": "10/22/2013",
+      "visit_index": 11,
+      "problem_name_header": "BRADYCARDIA",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Ambulatory Rhythm Monitoring Report\nMonitoring Duration: ~48 hours\nIndication: Evaluation of bradycardia\nFindings\nBaseline rhythm: Normal sinus rhythm with normal AV conduction.\nHeart rate: Minimum 55 bpm; no pathologic bradycardia observed.\nAtrial rhythm: No atrial fibrillation or flutter.\nAtrial ectopy: Low burden, mostly isolated; one 10-beat run of regular SVT (likely PAT), asymptomatic.\nVentricular ectopy: Significant PVC burden at 26.4%, consisting entirely of isolated PVCs.\nBigeminy ~15% of monitoring interval\nTrigeminy ~6% of monitoring interval\nPatient-Recorded Events\nTwo patient-marked events for perceived bradycardia:\nBelieved HR to be 40 bpm; recording showed sinus rhythm at 74 bpm with a single PVC.\nSecond event recorded sinus rhythm at 78 bpm with a single PVC.\nEpisodes likely represent pseudobradycardia due to frequent bigeminy/trigeminy causing missed pulse counts.\nAssessment / Impression\nNo true bradycardia documented.\nHigh PVC burden with frequent bigeminy and trigeminy; may warrant further clinical evaluation depending on symptoms and risk profile.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Bradycardia",
+            "severity": "Green",
+            "status": "Resolved",
+            "reasoning": "Evaluation of bradycardia via ambulatory monitor showed no pathologic bradycardia. Assessment indicates no true bradycardia documented.",
+            "reasoningSource": {
+              "sourceType": "ambulatoryMonitorReport",
+              "sourceId": ","
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 10,
+      "admit_date": "11/27/2012",
+      "visit_index": 10,
+      "problem_name_header": "HYPERCHOLESTEROLEMIA",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 11/27/2012\nRelevant Past History / Social History\nHypercholesterolemia.\nNever smoked tobacco.\nCurrent alcohol use.\nImaging / Diagnostics\nCT Cardiac Scoring (performed 11/24/2012; reported 11/27/2012)\nCoronary Artery Calcium Score:\nLeft Main: 0\nLeft Anterior Descending: 1\nLeft Circumflex: 1\nRight Coronary: 0\nPosterior Descending Artery: 0\nTotal Score: 2\nPlaque Burden: Minimal\nPercentile: Low (<25th percentile for age and gender)\nExtracardiac Findings: Lung fields clear.\nAssessment / Impression\nMinimal coronary artery calcification (total score 2) indicating low plaque burden and low comparative cardiovascular risk.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Hypercholesterolemia",
+            "severity": "Yellow",
+            "status": "Stable",
+            "reasoning": "History of hypercholesterolemia noted in past history.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": ","
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 9,
+      "admit_date": "11/24/2012",
+      "visit_index": 9,
+      "problem_name_header": "CORONARY ARTERY CALCIUM SCORE",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 11/24/2012\nImaging / Diagnostics\nCT Cardiac Scoring (11/24/2012, 9:30 AM CST)\nCardiac CT calcium scoring study was performed.\nRelevant Social History\nNever smoked tobacco.\nCurrent alcohol use (wine).\nAssessment / Impression\nCT cardiac scoring completed; no additional diagnostic details provided in this summary.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Coronary Artery Calcium Score",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "Calcium score obtained via CT Cardiac Scoring on 11/24/2012.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "CT Cardiac Scoring (11/24/2012)",
+              "sourceDate": "2012-11-24",
+              "sourceSnippet": "Cardiac CT calcium scoring study was performed."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 8,
+      "admit_date": "11/29/2011",
+      "visit_index": 8,
+      "problem_name_header": "CHEST PAIN",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 11/29/2011\nLocation: Cardiovascular Associates of Glenbrook and Evanston\nReason for Visit: Stress Echocardiogram\nChief Complaint / Indication\nChest pain.\nVitals (11/29/2011)\nHeight: 175.3 cm\nWeight: 75.751 kg\nBMI: 24.66 kg/m²\nRelevant Past History / Social History\nChest pain (R07.9).\nNever smoked tobacco.\nCurrent alcohol use.\nProcedure\nExercise Stress Echocardiogram (11/29/2011)\nBaseline ECG: Normal sinus rhythm.\nExercise protocol: Bruce protocol to minute 2 of stage 4; stopped due to fatigue. METs achieved: 10.\nHeart rate: Rose from 70 bpm baseline to a maximum of 166 bpm (100% of age-predicted maximum).\nBlood pressure: Rest 120/80 mmHg → Peak 160/80 mmHg (normal response).\nSymptoms: None reported during exercise.\nECG response: Normal.\nRhythm findings: Rare PVCs during stress; no arrhythmias in recovery.\nEchocardiographic Findings\nBaseline: Normal LV size, systolic function, and regional wall motion.\nPost-exercise: Appropriate augmentation of contractility in all myocardial regions, appropriate cavity size reduction, and increased global systolic function.\nAssessment / Impression\nNon-ischemic echocardiographic response to exercise.\nNormal exercise tolerance and ST-segment response.\nNo exercise-induced arrhythmias.\nNormal symptomatic and blood pressure response to exercise.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Chest pain",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "History of chest pain (R07.9) noted in past history. Current stress echo shows non-ischemic response.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": ","
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 7,
+      "admit_date": "08/19/2011",
+      "visit_index": 7,
+      "problem_name_header": "HEMATURIA",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 08/19/2011\nLocation: Closed CT Northbrook\nChief Complaint / Indication\nHematuria.\nRelevant Past History / Social History\nHematuria (R31.9).\nNever smoked tobacco.\nCurrent alcohol use.\nImaging / Diagnostics\nCT Abdomen and Pelvis Without and With Contrast – CT Urogram (08/19/2011)\nTechnique: CT from diaphragm to symphysis pubis, IV contrast administered; no oral contrast. Pre- and post-infusion images and CT urogram reconstructions obtained.\nKidneys/Ureters/Bladder:\nNo renal, ureteral, or bladder stones.\nTiny low-density focus in left kidney, too small to characterize, likely a cyst.\nExtrarenal right renal pelvis.\nNo hydronephrosis.\nNo bladder lesion identified.\nOther abdominal organs (liver, gallbladder, bile ducts, pancreas, spleen, adrenal glands): Normal.\nBowel: No dilatation; appendix normal.\nPelvis: Tiny amount of pelvic fluid of uncertain etiology.\nAdditional findings: Surgical clips in left groin; several sclerotic bone foci likely bone islands; degenerative spine changes.\nImpression:\nNo renal stone or hydronephrosis.\nNo bladder lesion.\nTiny likely cyst in left kidney.\nAssessment / Impression\nCT urogram shows no identifiable cause for hematuria. No stones, obstruction, or bladder pathology detected. Findings include probable benign left renal cyst, extrarenal right renal pelvis, and incidental degenerative spine changes.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Hematuria",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Patient presents with Hematuria (R31.9). CT urogram shows no identifiable cause for hematuria.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": ","
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 6,
+      "admit_date": "10/22/2006",
+      "visit_index": 6,
+      "problem_name_header": "SINUS TACHYCARDIA",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Ambulatory Cardiac Monitoring Report\nMonitoring Period: 10/06/2022–10/08/2022 (1 day 23 hours)\nHeart Rhythm Summary\nPrimary Rhythm: Sinus rhythm.\nAverage HR: 81 bpm\nMinimum HR: 55 bpm (10/07/22 at 10:23:53 am)\nMaximum HR: 140 bpm (10/08/22 at 06:49:19 am)\nTachycardia Episodes: 76 (1.80%)\nBradycardia Episodes: None observed.\nSupraventricular Activity\nSVE burden: 0.02% (37 total; 27 isolated).\nSVT: 1 episode; longest and fastest event was 10 beats at 162 bpm on 10/07/22 at 07:46:51 pm.\nVentricular Ectopy\nPVC burden: 26.41% (61,270 PVCs).\nMorphologies: 1\nPatterns:\nBigeminy: 34,069 episodes (14.69%)\nTrigeminy: 14,927 episodes (6.44%)\nVentricular tachycardia: No episodes recorded.\nAtrial Fibrillation / Flutter\nAF/AFL burden: 0%\nNo episodes detected.\nConduction / Pause Events\nPauses: 0 events\nAV Block: None detected\nPatient-Recorded Events\nTwo symptomatic events were recorded:\n10/07/22 at 03:00:05 am: Patient noted low HR (“40”).\n10/08/22 at 07:10:05 am: Dizziness upon getting out of bed, required slowing down to control walking.\nImpression\nPredominant sinus rhythm with appropriate rate variability (55–140 bpm).\nLow burden supraventricular ectopy with a single brief SVT episode (10 beats at 162 bpm).\nHigh PVC burden (26.41%) with frequent bigeminy and trigeminy.\nNo atrial fibrillation, ventricular tachycardia, pauses, or AV block detected.\nSymptomatic episodes corresponded to sinus rhythm and sinus tachycardia.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Sinus Tachycardia",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Max HR 140 bpm during monitoring period. Symptomatic episode occurred at 162 bpm.",
+            "reasoningSource": {
+              "sourceType": "ambulatoryCardiacMonitoringReport",
+              "sourceId": ","
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 5,
+      "admit_date": "05/07/2003",
+      "visit_index": 5,
+      "problem_name_header": "LEFT INGUINAL HERNIA",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 05/07/2003\nLocation: Ambulatory Surgery, Glenbrook\nChief Complaint / Indication\nLeft inguinal hernia.\nHistory of Present Illness\nPatient presented for planned laparoscopic left inguinal hernia repair. Preanesthetic evaluation documented stable vital signs (BP 100/60, Pulse 56, Temp 97.1°F). No known allergies. Past surgical history includes hemorrhoidectomy and colonoscopy with polypectomy (04/02/2003). Social history notable for no tobacco use and moderate alcohol intake.\nPatient experienced postoperative urinary retention, nausea, and discomfort. Bladder scans showed residual volumes up to 384 cc; straight catheterization yielded 400 cc of dark yellow urine. Nausea improved with metoclopramide. Pain was minimal, and patient declined analgesics.\nMedications (Perioperative)\nMetoclopramide 10 mg\nVicodin 1–2 tablets\nHydrocodone–APAP 5–500 mg\nHydromorphone 2 mg/mL IV\nBupivacaine–epinephrine 0.5–1:200000%\nCefazolin 1 g\nVitals (05/07/2003)\nHeight: 179.1 cm\nWeight: 76.204 kg\nBMI: 23.76 kg/m²\nProcedure\nLaparoscopic Left Inguinal Hernia Repair\nPreoperative and postoperative diagnosis: Left inguinal hernia (postoperative diagnosis: left direct inguinal hernia).\nAnesthesia: General; ASA Class 2.\nTechnique: Laparoscopic herniorrhaphy with peritoneal flap creation, sac reduction, and placement of polypropylene mesh over Hesselbach’s triangle, secured with endostaples. Peritoneal flap closed with Endo-stitch. Trocar sites closed with Vicryl; Steri-Strips applied.\nEstimated blood loss: Minimal.\nSpecimen: None.\nFindings: Large indirect recurrent hernia noted.\nOutcome: No intraoperative complications. Patient awakened, extubated, and transferred to recovery in stable condition.\nPost-Anesthesia Note: Vital signs stable; patient met discharge criteria.\nAssessment / Impression\nLeft direct inguinal hernia, successfully repaired laparoscopically.\nPostoperative urinary retention, improved after catheterization.\nPostoperative nausea responsive to metoclopramide.\nPlan\nContinue postoperative monitoring.\nSupportive care for urinary retention and nausea.\nRoutine postoperative follow-up as per surgical protocol.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Left inguinal hernia",
+            "severity": "Green",
+            "status": "Resolved",
+            "reasoning": "Successfully repaired laparoscopically on 05/07/2003. Postoperative diagnosis: left direct inguinal hernia.",
+            "reasoningSource": {
+              "sourceType": "visitNote",
+              "sourceId": ","
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 4,
+      "admit_date": "04/25/2003",
+      "visit_index": 4,
+      "problem_name_header": "COUGH",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 04/25/2003\nLocation: Diagnostic Radiology\nChief Complaint / Indication\nCough.\nRelevant Past History / Social History\nHistory of cough (R05.9).\nNever smoked tobacco.\nCurrent alcohol use.\nImaging / Diagnostics\nChest X-ray (Frontal & Lateral), 04/25/2003\nClinical indication: Cough (ICD-9 786.2).\nFindings: Two-view chest radiographs are normal. The lungs are clear.\nAssessment / Impression\nNormal chest radiograph with no evidence of pulmonary abnormality.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Cough",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "Patient presents with cough. Chest X-ray was normal.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": ","
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 3,
+      "admit_date": "04/02/2003",
+      "visit_index": 3,
+      "problem_name_header": "TUBULAR ADENOMA",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Encounter Date: 04/02/2003\nLocation: Gastroenterology Lab, Glenbrook\nType: Hospital Encounter\nChief Complaint / Indication\nRectal bleeding.\nHistory of Present Illness\nPatient presented for screening and evaluation of rectal bleeding. Pre-procedure assessment noted normal airway, normal cardiac and pulmonary exam, soft and nontender abdomen, and normal mental status. No known allergies. Never smoked; current alcohol use (wine, ~30 standard drinks/week).\nSocial History\nCurrent alcohol use.\nNever smoked tobacco.\nMedications (Peri-procedural)\nMidazolam HCl 1 mg/mL IV (04/02/2003)\nMeperidine HCl 50 mg/mL IV (04/02/2003)\nVitals (04/02/2003)\nHeight: 179.1 cm\nWeight: 74.844 kg\nBMI: 23.34 kg/m²\nPre-procedure vitals: BP 111/66, Pulse 57, Temp 96.6°F, O₂ saturation 100%.\nProcedure\nColonoscopy with Polypectomy (04/02/2003)\nCecum reached; preparation excellent.\nSedation: Demerol 50 mg IV, Versed 3 mg IV.\nFindings:\nInternal and external hemorrhoids (small).\nAscending colon polyp, 8 mm, removed by hot biopsy.\nSigmoid colon polyp, 5 mm, removed by hot biopsy.\nNo complications. Patient recovered in stable condition.\nNursing Notes:\nPre-procedure: Sinus rhythm and sinus bradycardia (rate 54), pain score 0, no respiratory distress.\nIntra-procedure: Minimal abdominal pressure; abdomen slightly distended but soft; no pain reported.\nPost-procedure: Awake, alert, stable vitals; abdomen soft. Discharged home accompanied by son; no abdominal discomfort or bloating.\nPathology (Surgical Pathology Result, 04/03–04/05/2003)\nSpecimen A (Ascending colon polyp): Hyperplastic polyp.\nSpecimen B (Sigmoid colon polyp): Tubular adenoma.\nGross: Both specimens measured 0.2 cm and consisted of soft pink-tan tissue; each submitted entirely.\nMicroscopic examination performed; diagnoses as above.\nAssessment / Impression\nBenign-appearing colon polyps removed (ascending hyperplastic polyp; sigmoid tubular adenoma).\nSmall internal hemorrhoids.\nSmall external hemorrhoids.\nRecommendations\nAwait pathology (completed; adenoma present).\nRepeat colonoscopy in 3 years due to adenoma.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Tubular adenoma",
+            "severity": "Yellow",
+            "status": "Stable",
+            "reasoning": "Sigmoid colon polyp identified as tubular adenoma on pathology.",
+            "reasoningSource": {
+              "sourceType": "pathologyReport",
+              "sourceId": ","
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 2,
+      "admit_date": "03/03/2001",
+      "visit_index": 2,
+      "problem_name_header": "RIGHT RENAL CALCIFICATION",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Chief Complaint / Indication\nLeft flank pain (ICD-9 Code 789.09).\nHistory of Present Illness\nThe patient presented with left flank pain. A helical CT examination of the abdomen and pelvis was performed on 03/03/2001, without oral or intravenous contrast administration, to evaluate this symptom.\nRelevant Past History / Social History\nSex assigned at birth: male.\nLegal sex documented as male (02/16/2013 6:39 AM CST).\nTobacco use: tobacco smoking consumption unknown; smoking tobacco never assessed.\nRelated person: X X (X, X), contact phone +X.\nImaging / Labs / Diagnostics\nCT Abdomen and Pelvis without contrast\nDate/time: 03/03/2001 (CT abdomen and pelvis without contrast reported; abdomen and pelvis CT also documented at 03/03/2001 11:15 AM CST).\nTechnique: Helical CT examination of the abdomen and pelvis performed without oral or intravenous contrast.\nFindings\nKidneys:\nKidneys normal in location and size.\nA punctate calcification identified in the right upper renal pole, which may be cortical in location.\nNo other renal calculi identified.\nNo hydronephrosis.\nUrinary bladder:\nNo calculi detected within the urinary bladder.\nProstate:\nProstate gland measures approximately 4.8 cm in diameter.\nLiver:\nLiver normal in configuration and size.\nNo focal abnormalities identified within the liver, though this assessment is limited by the unenhanced technique.\nSpleen and pancreas:\nWithin the limitations of a noncontrast enhanced CT examination, no abnormalities detected in the spleen and pancreas.\nIntestinal tract:\nSmall bowel and colon not dilated.\nNonenhanced technique limits further assessment of the intestinal tract.\nAssessment / Impressions\nPunctate calcification in the right upper renal pole, which may be cortical in location. No other urinary tract calculi identified. No hydronephrosis.\nLimited abdominopelvic CT examination due to lack of oral and intravenous contrast utilization.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Right Renal Calcification",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "Punctate calcification identified in the right upper renal pole, which may be cortical in location. No other urinary tract calculi identified. No hydronephrosis.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "CT Abdomen and Pelvis without contrast",
+              "sourceDate": "2001-03-03",
+              "sourceSnippet": "Punctate calcification in the right upper renal pole, which may be cortical in location. No other urinary tract calculi identified. No hydronephrosis."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 1,
+      "admit_date": "",
+      "visit_index": 1,
+      "problem_name_header": "PURE HYPERCHOLESTEROLEMIA",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Medications\nEsomeprazole 40 mg DR capsule\nRosuvastatin 40 mg tablet\nRelevant Past History\nElevated PSA (onset 07/02/2014)\nPure hypercholesterolemia (onset 07/02/2014)\nImmunizations\nInfluenza (10/27/2017)\nInfluenza (09/25/2020)\nPneumococcal Conjugate 13-Valent (Prevnar 13) (07/03/2017)\nTdap (04/14/2016)\nSocial History\nTobacco smoking consumption unknown as of 01/22/2021. Sex: male. Emergency contact listed.",
+      "file_name": "",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Pure hypercholesterolemia",
+            "severity": "Yellow",
+            "status": "Stable",
+            "reasoning": "History of hypercholesterolemia since 07/02/2014, currently on Rosuvastatin 40 mg.",
+            "reasoningSource": {
+              "sourceType": "other",
+              "sourceId": ","
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

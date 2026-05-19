@@ -1,0 +1,54 @@
+{
+  "filename": "visit_note_66_30455102.txt",
+  "visitDate": "03-27-2013",
+  "problems": [
+    {
+      "problemName": "Coronary Artery Disease (CAD)",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "CAD is not at goal, and Crestor was started for management. Lipid panel shows high cholesterol.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30455102",
+        "sourceDate": "2013-03-27",
+        "sourceSnippet": "Assessment: Start Crestor. Given written info regarding Crestor potential side effects. Will start at QOD."
+      }
+    },
+    {
+      "problemName": "High Cholesterol",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Lipid panel shows high cholesterol with LDL 116 and total cholesterol 191.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30455102",
+        "sourceDate": "2013-03-27",
+        "sourceSnippet": "Adjudication Notes: HIGH Cholesterol - 191, HDL - 38, LDL - 116 Triglycerides 183."
+      }
+    },
+    {
+      "problemName": "Elevated PSA",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "PSA increased from 2.7 to 3.8 over 1.5 years, pending recheck.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30455102",
+        "sourceDate": "2013-03-27",
+        "sourceSnippet": "Assessment: PSA went from 2.7 to 3.8 in 1.5 years. Will recheck when he does Cholesterol."
+      }
+    },
+    {
+      "problemName": "Low Vitamin D",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Vitamin D level is low at 27.0 ng/mL.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30455102",
+        "sourceDate": "2013-03-27",
+        "sourceSnippet": "Adjudication Notes: LOW 27.0 ng/mL."
+      }
+    }
+  ]
+}

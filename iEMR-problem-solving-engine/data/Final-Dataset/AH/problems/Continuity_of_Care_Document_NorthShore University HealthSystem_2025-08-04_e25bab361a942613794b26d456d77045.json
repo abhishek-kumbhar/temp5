@@ -1,0 +1,30 @@
+{
+  "filename": "Continuity_of_Care_Document_NorthShore University HealthSystem_2025-08-04_e25bab361a942613794b26d456d77045.txt",
+  "visitDate": "07-02-2014",
+  "problems": [
+    {
+      "problemName": "Elevated PSA",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Newly identified on 2014-07-02, requires further evaluation by urology. Elevated PSA can indicate prostate issues.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2014-07-02",
+        "sourceSnippet": "Elevated PSA [R97.20 ICD-10] started on 2014-07-02."
+      }
+    },
+    {
+      "problemName": "Pure hypercholesterolemia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Newly identified on 2014-07-02, managed with Rosuvastatin. Hypercholesterolemia requires ongoing treatment.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2014-07-02",
+        "sourceSnippet": "Pure hypercholesterolemia [E78.00 ICD-10] started on 2014-07-02."
+      }
+    }
+  ]
+}

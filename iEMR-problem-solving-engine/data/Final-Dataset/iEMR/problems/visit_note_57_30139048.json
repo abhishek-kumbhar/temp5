@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_57_30139048.txt",
+  "visitDate": "10-30-2012",
+  "problems": [
+    {
+      "problemName": "Hypercholesterolemia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient unable to tolerate statins, started on Zetia. Recent lipid panel shows high cholesterol levels.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30139048",
+        "sourceDate": "2012-10-30",
+        "sourceSnippet": "Assessment: HYPERCHOLESTEROLEMIA (Working Diagnosis), Under Evaluation. Clinical Notes: Could not get along with Statins. Will have him try Zetia."
+      }
+    },
+    {
+      "problemName": "Low Vitamin D Level",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Vitamin D level is low at 23.1 ng/mL. Plan to increase Vitamin D3 dosage.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30139048",
+        "sourceDate": "2012-10-30",
+        "sourceSnippet": "Assessment: LOW VITAMIN D LEVEL (Working Diagnosis), Under Evaluation. Clinical Notes: Will increase Vitamin D3 to 3000 units daily. Should recheck in 4 months."
+      }
+    }
+  ]
+}

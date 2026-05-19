@@ -1,0 +1,40 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 03/03/2001
+Encounter Type: Orders Only
+Organization: NorthShore University HealthSystem
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-847-272-1242
+Address: 1310 ST. WILLIAM DR., LIBERTYVILLE, IL 60048
+
+=== SOCIAL HISTORY ===
+Tobacco smoking status NHIS : Tobacco smoking consumption unknown; Related person: Theresa Kepic (Wife, Personal Relationship) | phone: +1-847-362-0079; Sex assigned at birth at 08/28/1950
+
+=== LABORATORY RESULTS ===
+Name: TEXT
+Value: ICD-9 Code 789.09  Clinical Indication Left flank pain.  Comparison None.  Technique Helical CT examination of the abdomen and pelvis was performed, without oral or intravenous contrast administration.  Findings The kidneys are normal in location and size. A punctate calcification is identified in the right upper renal pole, which may be cortical in location. No other renal calculi are identified. There is no hydronephrosis. No calculi are detected within the urinary bladder. The prostate gland measures approximately 4.8 cm in diameter.  The liver is normal in configuration and size. No focal abnormalities are identified within the liver, though this assessment is limited by the unenhanced technique. Within the limitations of a noncontrast enhanced CT examination, no abnormalities are detected in the spleen and pancreas.  The small bowel and colon are not dilated. The nonenhanced technique limits further assessment of the intestinal tract.  IMPRESSION 1. Punctate calcification in right upper renal pole, which may be cortical in location. No other urinary tract calculi are identified. No hydronephrosis.  2. Limited abdominopelvic CT examination, given the lack of oral and IV contrast utilization.
+Date: 03/03/2001
+
+Name: Radiology Study observation (narrative) of Abdomen
+Date: 03/03/2001
+
+=== PROCEDURES ===
+Name: CT ABDOMEN W/O CONTRAST(final)
+Date: 03/03/2001
+
+Name: CT PELVIS W/O CONTRAST(final)
+Date: 03/03/2001
+
+=== PROVIDERS ===
+Name: Kelley Zzkinnucan
+Date: 03/03/2001
+
+Name: Kim Zzmeyers MD
+Specialty: Internal Medicine
+Date: 03/03/2001
+
+=== END OF VISIT NOTE ===

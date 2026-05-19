@@ -1,0 +1,18 @@
+{
+  "filename": "visit_note_49_29268222.txt",
+  "visitDate": "08-14-2011",
+  "problems": [
+    {
+      "problemName": "Low Normal Vitamin D level",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Low Vitamin D level noted, starting treatment. Patient advised to repeat Vitamin D level in approximately 4 months.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "29268222",
+        "sourceDate": "2011-08-14",
+        "sourceSnippet": "The Vitamin D level is low. Will start treatment. Patient advised to repeat Vitamin D level in approximately 4 months."
+      }
+    }
+  ]
+}

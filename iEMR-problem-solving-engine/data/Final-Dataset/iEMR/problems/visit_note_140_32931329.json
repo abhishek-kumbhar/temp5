@@ -1,0 +1,66 @@
+{
+  "filename": "visit_note_140_32931329.txt",
+  "visitDate": "02-21-2025",
+  "problems": [
+    {
+      "problemName": "Uncontrolled chronic hypercholesterolemia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Basic lipid panel is abnormal with total cholesterol of 289, triglycerides of 329, and LDL of 198. LDL particle number is extremely elevated at greater than 3283.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931329",
+        "sourceDate": "2025-02-21",
+        "sourceSnippet": "Basic lipid panel is abnormal with total cholesterol of 289, triglycerides of 329, and LDL of 198. Non-HDL cholesterol is 252. LDL particle number is extremely elevated at greater than 3283 with a small LDL particle number of greater than 1152."
+      }
+    },
+    {
+      "problemName": "Uncontrolled blood sugars",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Fasting glucose, hemoglobin A1c, and average glucose are elevated.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931329",
+        "sourceDate": "2025-02-21",
+        "sourceSnippet": "Fasting glucose, hemoglobin A1c, and average glucose are elevated."
+      }
+    },
+    {
+      "problemName": "Low vitamin D",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Vitamin D is low.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931329",
+        "sourceDate": "2025-02-21",
+        "sourceSnippet": "Vitamin D is low."
+      }
+    },
+    {
+      "problemName": "Elevated PSA",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "PSA remains elevated at 4.57.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931329",
+        "sourceDate": "2025-02-21",
+        "sourceSnippet": "PSA remains elevated at 4.57."
+      }
+    },
+    {
+      "problemName": "Allergy to CRESTOR and PRAVACHOL",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Allergies: CRESTOR and PRAVACHOL - Developed myalgias.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931329",
+        "sourceDate": "2025-02-21",
+        "sourceSnippet": "Allergies: CRESTOR and PRAVACHOL - Developed myalgias."
+      }
+    }
+  ]
+}

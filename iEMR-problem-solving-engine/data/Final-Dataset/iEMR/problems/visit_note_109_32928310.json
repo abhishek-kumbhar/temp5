@@ -1,0 +1,42 @@
+{
+  "filename": "visit_note_109_32928310.txt",
+  "visitDate": "10-06-2022",
+  "problems": [
+    {
+      "problemName": "Sinus congestion and nasal discharge",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Persistent issues with left upper sinus congestion and nasal discharge, worse in the morning. CT scan of the sinuses planned.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928310",
+        "sourceDate": "2022-10-06",
+        "sourceSnippet": "He presents for persistent issues with left upper sinus congestion and nasal discharge. He also has occasional postnasal drainage with a minimally productive cough."
+      }
+    },
+    {
+      "problemName": "Bradycardia",
+      "severity": "Red",
+      "status": "Under Evaluation",
+      "reasoning": "Significant bradycardia noted on pulse oximetry, asymptomatic. 48-hour Holter monitor planned with cardiology referral.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928310",
+        "sourceDate": "2022-10-06",
+        "sourceSnippet": "We noted that he has significant bradycardia on pulse oximetry. This is asymptomatic."
+      }
+    },
+    {
+      "problemName": "Knee pain",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Stopped rosuvastatin 40 mg due to symptomatic knee pain. May need to try reduced dose, alternate statin, or consider Repatha injections.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928310",
+        "sourceDate": "2022-10-06",
+        "sourceSnippet": "He stopped statins because the rosuvastatin 40 mg caused symptomatic knee pain."
+      }
+    }
+  ]
+}

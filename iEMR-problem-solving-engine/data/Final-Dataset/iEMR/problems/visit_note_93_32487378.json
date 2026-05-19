@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_93_32487378.txt",
+  "visitDate": "02-08-2016",
+  "problems": [
+    {
+      "problemName": "Coronary Artery Disease (CAD)",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Patient has a low plaque burden with a total calcium score of 8, indicating minimal plaque burden and low cardiovascular disease risk. Crestor is prescribed for CAD management.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32487378",
+        "sourceDate": "2016-02-08",
+        "sourceSnippet": "The patient is a 65-year-old male with a history of coronary artery disease (CAD). The onset of CAD was on 12/11/2012, and the patient was first seen for this condition on the same day at 02:45 PM. The patient has a low plaque burden with a total calcium score of 8, indicating minimal plaque burden and low cardiovascular disease risk."
+      }
+    },
+    {
+      "problemName": "Allergy to Pravachol",
+      "severity": "Yellow",
+      "status": "Resolved",
+      "reasoning": "Patient developed myalgias from Pravachol, indicating an allergy. Pravachol is no longer listed as an active medication.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32487378",
+        "sourceDate": "2016-02-08",
+        "sourceSnippet": "Allergies: PRAVACHOL - Developed myalgias."
+      }
+    }
+  ]
+}

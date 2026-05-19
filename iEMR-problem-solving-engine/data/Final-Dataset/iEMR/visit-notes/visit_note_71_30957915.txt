@@ -1,0 +1,119 @@
+=== VISIT INFORMATION ===
+Visit Date: 11/24/2013 15:34  
+Visit Code: 30957915  
+Visit Type: Lab Review  
+
+=== CHIEF COMPLAINT ===
+Elevated PSA, under evaluation.
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 63-year-old male.  
+- BPH: Prostate did not feel suspicious.  
+- Elevated PSA: Went up another 2 points in the last 6 months and now abnormal. Will consider U of Michigan Mi Prostate urine test. Uro eval Ask if PSA done after recent sex within a day.  
+- CAD: LDL -99. Had a low amount of plaque on Fast CT and trouble with statins. Perhaps can go up to 10 qod Crestia in time.  
+
+=== ASSESSMENT AND PLAN ===
+
+HYPERCHOLESTEROLEMIA (Working Diagnosis)
+- Onset Date: 04/25/2003 12:17
+- Current Status: Under Evaluation
+- Assessment: HYPERCHOLESTEROLEMIA (Working Diagnosis), Under Evaluation.
+- Historical Context: Onset on 04/25/2003. First seen by me for HYPERCHOLESTEROLEMIA on 04/25/2003 11:46 AM. Last seen by me for HYPERCHOLESTEROLEMIA on 11/13/2013 03:05 PM.
+- Plan: Comp. Metabolic Panel (14), Lipid Panel
+
+BORDERLINE PSA (Superceded Diagnosis)
+- Onset Date: 03/27/2013 19:55
+- End Date: 11/24/2013 15:39
+- Current Status: Superceded
+- Assessment: BORDERLINE PSA (Superceded Diagnosis) (Status changed to Superceded). Replaced by ELEVATED PSA (Working Diagnosis).
+- Historical Context: Onset on 03/27/2013. First seen by me for BORDERLINE PSA on 03/27/2013 05:10 PM. Last seen by me for BORDERLINE PSA on 11/13/2013 03:05 PM.
+- Plan: PSA
+
+LOW VITAMIN D LEVEL (Working Diagnosis)
+- Onset Date: 01/21/2011 14:27
+- Current Status: Doing Well on Medication
+- Assessment: LOW VITAMIN D LEVEL (Working Diagnosis), Doing Well on Medication.
+- Historical Context: Onset on 01/21/2011. First seen by me for LOW VITAMIN D LEVEL on 01/21/2011 02:27 PM. Last seen by me for LOW VITAMIN D LEVEL on 11/13/2013 03:05 PM.
+- Plan: Vitamin D, 25-Hydroxy
+
+BPH (Working Diagnosis)
+- Onset Date: 12/21/2009 16:09
+- Current Status: Asymptomatic
+- Assessment: BPH (Working Diagnosis), Asymptomatic.
+- Historical Context: Onset on 12/21/2009. First seen by me for BPH on 12/21/2009 03:14 PM. Last seen by me for BPH on 03/26/2013 11:18 AM.
+
+ELEVATED PSA (Working Diagnosis)
+- Onset Date: 03/27/2013 19:55
+- Current Status: Under Evaluation
+- Assessment: ELEVATED PSA (Working Diagnosis), Under Evaluation.
+- Clinical Notes: Went up another 2 points in last 6 months and now abnormal. Prostate did not feel suspicious. Will consider U of Michigan Mi Prostate urine test. Uro eval Ask if PSA done after recent sex within a day.
+
+CAD (Working Diagnosis)
+- Onset Date: 12/11/2012 14:46
+- Current Status: Close to Goal
+- Assessment: CAD (Working Diagnosis), Close to Goal.
+- Clinical Notes: LDL -99. Had low amount of plaque on Fast CT and trouble with statins. Perhaps can go up to 10 qod Crestia in time.
+- Historical Context: Onset on 12/11/2012. First seen by me for CAD on 12/11/2012 02:45 PM. Last seen by me for CAD on 11/14/2013 09:31 AM.
+
+=== ACTIVE MEDICATIONS ===
+- CRESTOR
+  Prescription: CRESTOR 5 MG 1 TAB ORAL QOD (Refill). May substitute. This drug is also known as ROSUVASTATIN. Quantity: #30 Ref. Quantity: #30 PRN x1 Year.
+  Start Date: 03/27/2013 17:09
+  Reason: CAD
+
+- ZETIA
+  Prescription: ZETIA 10 MG 1 TABLET PO QD (Refill). May substitute. This drug is also known as EZETIMIBE. Quantity: #30 Ref. Quantity: #30 PRN x1 Year.
+  Start Date: 10/30/2012 15:37
+  Reason: CAD
+
+=== DISCONTINUED MEDICATIONS ===
+- ATROVENT NASAL
+  Prescription: ATROVENT NASAL 2 puffs, 0.03% Nasal TID (Discontinue). May substitute. This drug is also known as IPRATROPIUM. Quantity: #1 Ref. Quantity: #1 x1.
+  Start Date: 01/17/2013 10:10
+
+- ANUSOL HC
+  Prescription: ANUSOL HC 25 MG 1 SUPP PR QD (Discontinue). May substitute. This drug is also known as HYDROCORTISONE. Quantity: #7 Ref. x1.
+  Start Date: 12/11/2012 14:45
+
+- NASONEX
+  Prescription: NASONEX 2 puffs into each Nostril twice a day for a week, then once a day BID (Discontinue). May substitute. This drug is also known as MOMETASONE. Samples given. Quantity: #1 Ref. Quantity: #1 x1.
+  Start Date: 03/26/2013 12:24
+
+=== ORDERS AND PLANS ===
+- Comp. Metabolic Panel (14) (plan)
+  Order Date: 11/13/2013 15:12
+  Description: Comp. Metabolic Panel (14)
+  Instructions: Comp. Metabolic Panel (14) Pending
+  Adjudication Notes: NORMAL 
+
+- PSA (Tests)
+  Order Date: 11/13/2013 15:10
+  Description: PSA
+  Instructions: PSA Pending
+  Results/Findings: 5.8 ng/mL
+  Adjudication Notes: HIGH 5.8 ng/mL. 
+
+- Lipid Panel (plan)
+  Order Date: 11/13/2013 15:12
+  Description: Lipid Panel
+  Instructions: Lipid Panel Pending
+  Results/Findings: Cholesterol - 203, HDL - 39, LDL - 99
+  Adjudication Notes: AT GOAL Cholesterol - 203, HDL - 39, LDL - 99. Adjudicated on 11/24/2013 by Kim Meyers.  
+
+- Vitamin D, 25-Hydroxy (plan)
+  Order Date: 11/13/2013 15:10
+  Description: Vitamin D, 25-Hydroxy
+  Instructions: Vitamin D, 25-Hydroxy Pending
+  Results/Findings: 36.3
+  Adjudication Notes: NORMAL 36.3. 
+
+- Dr. Allen Chernoff (plan)
+  Order Date: 11/24/2013 15:50
+  Description: Dr. Allen Chernoff
+  Instructions: Dr. Allen Chernoff Address Pending
+  Status: Pending
+
+=== ADDITIONAL CLINICAL NOTES ===
+The patient is a 63-year-old male with a history of BPH and elevated PSA under evaluation. The prostate did not feel suspicious. CAD is close to goal with LDL at 99, and there is a history of trouble with statins. The patient is currently on CRESTOR and ZETIA for CAD management.
+
+=== END OF VISIT NOTE ===

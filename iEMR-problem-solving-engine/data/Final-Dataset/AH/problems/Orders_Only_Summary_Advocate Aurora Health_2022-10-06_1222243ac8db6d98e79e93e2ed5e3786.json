@@ -1,0 +1,30 @@
+{
+  "filename": "Orders_Only_Summary_Advocate Aurora Health_2022-10-06_1222243ac8db6d98e79e93e2ed5e3786.txt",
+  "visitDate": "10-06-2022",
+  "problems": [
+    {
+      "problemName": "Ventricular ectopy",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Significant burden of ventricular ectopy at 26.4%, frequently in bigeminy and trigeminy. May warrant further investigation.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2022-10-06",
+        "sourceSnippet": "There was a significant burden of ventricular ectopy at 26.4%--all of these single PVCs but frequently in bigeminy at about the 15% of monitoring interval and another 6% in trigeminy."
+      }
+    },
+    {
+      "problemName": "Bradycardia",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "No pathologic bradycardia observed; minimum heart rate was 55 bpm. Reports of bradycardia likely pseudobradycardia.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2022-10-06",
+        "sourceSnippet": "There was no pathologic bradycardia--minimum heart rate was 55 bpm."
+      }
+    }
+  ]
+}

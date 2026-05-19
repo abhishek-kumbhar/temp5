@@ -1,0 +1,54 @@
+{
+  "filename": "visit_note_88_32002528.txt",
+  "visitDate": "04-02-2015",
+  "problems": [
+    {
+      "problemName": "Hematuria",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "No recurrence noted in the latest assessment. Urinalysis results were normal.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32002528",
+        "sourceDate": "2015-04-01",
+        "sourceSnippet": "Assessment at that time was: HEMATURIA (Working Diagnosis), No Recurrence."
+      }
+    },
+    {
+      "problemName": "CAD",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Low grade calcium score and LDL is 156, requiring medication.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32002528",
+        "sourceDate": "2015-04-01",
+        "sourceSnippet": "Assessment: CAD (Working Diagnosis), Low Grade Calcium Score."
+      }
+    },
+    {
+      "problemName": "Abnormal LFT's",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Doing well with no recent abnormal results.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32002528",
+        "sourceDate": "2015-04-01",
+        "sourceSnippet": "Assessment at that time was: ABNORMAL LFT'S (Working Diagnosis), Doing Well."
+      }
+    },
+    {
+      "problemName": "Elevated PSA",
+      "severity": "Yellow",
+      "status": "Improving",
+      "reasoning": "PSA level dropped but still elevated at 4.5 ng/mL.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32002528",
+        "sourceDate": "2015-04-01",
+        "sourceSnippet": "Assessment: ELEVATED PSA (Working Diagnosis), Level Dropped."
+      }
+    }
+  ]
+}

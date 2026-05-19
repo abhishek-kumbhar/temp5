@@ -1,0 +1,111 @@
+=== VISIT INFORMATION ===
+Visit Date: 01/21/2011 14:27  
+Visit Code: 28878998  
+Visit Type: Lab Review  
+
+=== CHIEF COMPLAINT ===
+Lab Review  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 60-year-old male.  
+
+- **ABNORMAL LFT'S**  
+  Onset Date: 02/21/2005 12:28  
+  The patient has been doing well with abnormal liver function tests.  
+
+- **LOW VITAMIN D LEVEL**  
+  Onset Date: 01/21/2011 14:27  
+  The Vitamin D level is low. Treatment is starting, and the patient is advised to repeat the Vitamin D level in approximately 4 months.  
+
+- **HYPERCHOLESTEROLEMIA**  
+  Onset Date: 04/25/2003 12:17  
+  Starting treatment for hypercholesterolemia.  
+
+=== ASSESSMENT AND PLAN ===
+
+**PREVENTIVE CARE** (Working Diagnosis)  
+- Onset Date: 03/17/2003 00:00  
+- Current Status: PREVENTIVE CARE (Working Diagnosis).  
+- Assessment: PREVENTIVE CARE (Working Diagnosis).  
+- Historical Context: Onset on 03/17/2003. First seen for preventive care on 03/17/2003. Last seen on 01/19/2011. Reviewed all preventive tests and vaccinations.  
+- Plan: CBC (Pending), PSA (Pending), Vitamin D, 25-Hydroxy (Pending)  
+
+**ABNORMAL LFT'S** (Working Diagnosis)  
+- Onset Date: 02/21/2005 12:28  
+- Current Status: ABNORMAL LFT'S (Working Diagnosis), Doing Well.  
+- Assessment: ABNORMAL LFT'S (Working Diagnosis).  
+- Historical Context: Onset on 02/21/2005. First seen for abnormal LFT's on 02/21/2005. Last seen on 01/19/2011.  
+
+**LOW VITAMIN D LEVEL** (Working Diagnosis)  
+- Onset Date: 01/21/2011 14:27  
+- Current Status: LOW VITAMIN D LEVEL (Working Diagnosis), Starting Treatment.  
+- Assessment: The Vitamin D level is low. Will start treatment. Patient advised to repeat Vitamin D level in approximately 4 months.  
+
+**HYPERCHOLESTEROLEMIA** (Working Diagnosis)  
+- Onset Date: 04/25/2003 12:17  
+- Current Status: HYPERCHOLESTEROLEMIA (Working Diagnosis), Starting Treatment.  
+- Assessment: HYPERCHOLESTEROLEMIA (Working Diagnosis), Under Evaluation.  
+- Historical Context: Onset on 04/25/2003. First seen for hypercholesterolemia on 04/25/2003. Last seen on 01/19/2011. Start Crestor.  
+
+=== ACTIVE MEDICATIONS ===
+- VITAMIN D3  
+  Prescription: VITAMIN D3 1000 int. units 1 TABLET PO QD. May not Substitute. This drug is also known as CHOLECALCIFEROL. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. Reason: LOW VITAMIN D LEVEL. This medication was started on 01/21/2011.  
+  Start Date: 01/21/2011 14:28  
+
+=== ORDERS AND PLANS ===
+- COMPREHENSIVE METABOLIC PANEL (Tests)  
+  Status: Pending  
+  Order Date: 01/19/2011 10:06  
+  Description: COMPREHENSIVE METABOLIC PANEL  
+  Instructions: COMPREHENSIVE METABOLIC PANEL Pending  
+  Adjudication Notes: NORMAL  
+
+- Lipid Panel (plan)  
+  Status: Pending  
+  Order Date: 01/19/2011 10:06  
+  Description: Lipid Panel  
+  Instructions: Lipid Panel Pending  
+  Results/Findings: Cholesterol, Total: 273 mg/dL, Triglycerides: 243 mg/dL, HDL - 42, LDL Cholesterol -183 mg/dL  
+  Adjudication Notes: HIGH Cholesterol, Total: 273 mg/dL, Triglycerides: 243 mg/dL, HDL - 42, LDL Cholesterol -183 mg/dL  
+
+- CBC (plan)  
+  Status: Pending  
+  Order Date: 01/19/2011 10:06  
+  Description: CBC  
+  Instructions: CBC Pending  
+  Adjudication Notes: NORMAL  
+
+- URINALYSIS (Tests)  
+  Status: Pending  
+  Order Date: 01/19/2011 10:05  
+  Description: Please scheduled a URINALYSIS. The reason for this test is URINARY TRACT INFECTION.  
+  Instructions: URINALYSIS Pending  
+  Adjudication Notes: NORMAL  
+
+- PSA (plan)  
+  Status: Pending  
+  Order Date: 01/19/2011 10:06  
+  Description: PSA  
+  Instructions: PSA Pending  
+  Results/Findings: 3  
+  Adjudication Notes: NORMAL 3.  
+
+- Vitamin D, 25-Hydroxy (plan)  
+  Status: Pending  
+  Order Date: 01/19/2011 10:06  
+  Description: Vitamin D, 25-Hydroxy  
+  Instructions: Vitamin D, 25-Hydroxy Pending  
+  Results/Findings: 11.2 ng/mL  
+  Adjudication Notes: LOW 11.2 ng/mL.  
+
+- URINE CULTURE (Tests)  
+  Status: Pending  
+  Order Date: 01/19/2011 10:05  
+  Description: Please scheduled a URINE CULTURE. The reason for this test is URINARY TRACT INFECTION.  
+  Instructions: URINE CULTURE Pending  
+  Adjudication Notes: NO GROWTH  
+
+=== ADDITIONAL CLINICAL NOTES ===
+The Vitamin D level is low. Will start treatment. Patient advised to repeat Vitamin D level in approximately 4 months.  
+
+=== END OF VISIT NOTE ===

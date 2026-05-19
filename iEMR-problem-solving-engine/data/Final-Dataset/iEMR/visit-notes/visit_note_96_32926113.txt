@@ -1,0 +1,127 @@
+=== VISIT INFORMATION ===
+Visit Date: 07/09/2021 08:43  
+Visit Code: 32926113  
+Visit Type: Email  
+
+=== CHIEF COMPLAINT ===
+Elevated PSA, CAD, Low Vitamin D Level, Hypothyroidism, Erectile Pain, Abnormal LFT's, Hematuria, Colon Polyps, BPH
+
+=== HISTORY OF PRESENT ILLNESS ===
+ELEVATED PSA #2  
+- Onset Date: 07/31/2020 11:53  
+- Historical Context: Onset on 07/31/2020. First seen on 07/31/2020 11:46 AM. Had MRI and new Biopsy. No Cancer. Repeat PSA after Biopsy even higher. Symptom of Penile Pain with Erection. Treated with Cipro.  
+
+CAD  
+- Onset Date: 12/11/2012 14:46  
+- Historical Context: Onset on 12/11/2012. First seen on 12/11/2012 02:45 PM. Low plaque burden of 8. Tests include multiple lipid panels showing high cholesterol and triglycerides.  
+
+ELEVATED PSA  
+- Onset Date: 03/27/2013 19:55  
+- Historical Context: Presented as BORDERLINE PSA on 03/27/2013. First seen on 03/27/2013 05:10 PM. BORDERLINE PSA replaced by ELEVATED PSA on 11/24/2013.  
+
+LOW VITAMIN D LEVEL  
+- Onset Date: 01/21/2011 14:27  
+- Historical Context: Onset on 01/21/2011. First seen on 01/21/2011 02:27 PM. Tests show fluctuating Vitamin D levels.  
+
+HYPOTHYROIDISM  
+- Onset Date: 08/03/2020 10:41  
+- Historical Context: Onset on 08/03/2020. First seen on 08/03/2020 10:37 AM. Asymptomatic.  
+
+ERECTILE PAIN  
+- Onset Date: 07/31/2020 11:54  
+- Historical Context: Onset on 07/31/2020. First seen on 07/31/2020 11:46 AM. Treated with Cipro.  
+
+ABNORMAL LFT'S  
+- Onset Date: 02/21/2005 12:28  
+- Historical Context: Onset on 02/21/2005. First seen on 02/21/2005 12:26 PM. LFT's remain normal 15 years later.  
+
+HEMATURIA  
+- Onset Date: 08/14/2011 15:04  
+- Historical Context: Onset on 08/14/2011. First seen on 08/14/2011 03:03 PM.  
+
+COLON POLYPS  
+- Onset Date: 09/25/2007 12:20  
+- Historical Context: Onset on 09/25/2007. First seen on 09/25/2007 12:10 PM.  
+
+BPH  
+- Onset Date: 12/21/2009 16:09  
+- Historical Context: Onset on 12/21/2009. First seen on 12/21/2009 03:14 PM.  
+
+=== ASSESSMENT AND PLAN ===
+
+ELEVATED PSA #2 (Working Diagnosis)  
+- Onset Date: 07/31/2020 11:53  
+- Current Status: Unchanged  
+- Assessment: ELEVATED PSA #2, Unchanged.  
+- Plan: Discontinue Ciprofloxacin 500 MG 1 TAB ORAL BID for 15 days.  
+
+CAD (Working Diagnosis)  
+- Onset Date: 12/11/2012 14:46  
+- Current Status: Under Evaluation  
+- Assessment: CAD, Under Evaluation. Low Plaque Burden. Needs better LDL control. Likely drifting into Syndrome X with Insulin resistance. Hgb A1c is good at 5.8.  
+- Plan: Increase Crestor to 40mg.  
+
+ELEVATED PSA (Working Diagnosis)  
+- Onset Date: 03/27/2013 19:55  
+- Current Status: Stable  
+- Assessment: ELEVATED PSA, Stable.  
+
+LOW VITAMIN D LEVEL (Working Diagnosis)  
+- Onset Date: 01/21/2011 14:27  
+- Current Status: Doing Well on Medication  
+- Assessment: LOW VITAMIN D LEVEL, Doing Well on Medication.  
+
+HYPOTHYROIDISM (Working Diagnosis)  
+- Onset Date: 08/03/2020 10:41  
+- Current Status:  
+- Assessment: HYPOTHYROIDISM.  
+
+ERECTILE PAIN (Working Diagnosis)  
+- Onset Date: 07/31/2020 11:54  
+- Current Status: Starting Treatment  
+- Assessment: ERECTILE PAIN, Starting Treatment. Improves with Quinalone Abx.  
+
+ABNORMAL LFT'S (Working Diagnosis)  
+- Onset Date: 02/21/2005 12:28  
+- Current Status: Doing Well  
+- Assessment: ABNORMAL LFT'S, Doing Well.  
+
+HEMATURIA (Working Diagnosis)  
+- Onset Date: 08/14/2011 15:04  
+- Current Status: No Recurrence  
+- Assessment: HEMATURIA, No Recurrence.  
+
+COLON POLYPS (Working Diagnosis)  
+- Onset Date: 09/25/2007 12:20  
+- Current Status: Up to Date on follow up  
+- Assessment: COLON POLYPS, Up to Date on follow up.  
+
+BPH (Working Diagnosis)  
+- Onset Date: 12/21/2009 16:09  
+- Current Status: Asymptomatic  
+- Assessment: BPH, Asymptomatic.  
+
+=== DISCONTINUED MEDICATIONS ===
+- CIPROFLOXACIN  
+  Prescription: CIPROFLOXACIN 500 MG 1 TAB ORAL BID for 15 days (Discontinue). May substitute. Quantity: #30 Ref. Quantity: #60 x1. This medication was started on 07/31/2020, was taken for 15 dayss.  
+  Start Date: 07/31/2020 12:00  
+
+=== ORDERS AND PLANS ===
+- PSA  
+  Status:  
+  Order Date: 07/09/2021 09:14  
+  Description: PSA  
+  Results/Findings: 4.6  
+  Adjudication Notes: HIGH 4.6. Adjudicated on 07/09/2021 by Kim Meyers.  
+
+- HEMOGLOBIN A1C  
+  Status:  
+  Order Date: 07/09/2021 09:16  
+  Description: HEMOGLOBIN A1C  
+  Results/Findings: 5.6  
+  Adjudication Notes: NORMAL 5.6. Adjudicated on 07/09/2021 by Kim Meyers.  
+
+=== ADDITIONAL CLINICAL NOTES ===
+The patient is a 70-year-old male.  
+
+=== END OF VISIT NOTE ===

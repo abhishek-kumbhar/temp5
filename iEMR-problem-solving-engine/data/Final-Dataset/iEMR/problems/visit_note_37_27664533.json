@@ -1,0 +1,18 @@
+{
+  "filename": "visit_note_37_27664533.txt",
+  "visitDate": "05-06-2009",
+  "problems": [
+    {
+      "problemName": "Muscle pain",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Muscle pain occurs while playing soccer. Motrin 800 mg prescribed for muscle pain.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "27664533",
+        "sourceDate": "2009-05-06",
+        "sourceSnippet": "MUSCLE PAIN (Working Diagnosis), Under Evaluation. Clinical Notes: Gets this playing soccer. Would like some Motrin 800 for this. Will order."
+      }
+    }
+  ]
+}

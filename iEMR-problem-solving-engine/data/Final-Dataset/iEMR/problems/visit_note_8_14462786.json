@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_8_14462786.txt",
+  "visitDate": "03-20-2003",
+  "problems": [
+    {
+      "problemName": "Elevated cholesterol and triglycerides",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Lipid panel shows elevated cholesterol (249) and triglycerides (511).",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "14462786",
+        "sourceDate": "2003-03-20",
+        "sourceSnippet": "Adjudication Notes: Chol. 249 Trigly. 511 HDL 31. Added to Test History. Adjudicated on 03/20/2003 by Kim Meyers (code: 37)."
+      }
+    },
+    {
+      "problemName": "Elevated SGPT",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Comprehensive metabolic panel shows elevated SGPT (45).",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "14462786",
+        "sourceDate": "2003-03-20",
+        "sourceSnippet": "Adjudication Notes: Result: NORMAL EXCEPT. Sgpt 45. Added to Test History. Adjudicated on 03/20/2003 by Kim Meyers (code: 37)."
+      }
+    }
+  ]
+}

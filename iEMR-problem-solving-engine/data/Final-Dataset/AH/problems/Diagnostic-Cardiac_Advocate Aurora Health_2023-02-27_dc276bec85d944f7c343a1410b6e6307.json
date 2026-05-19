@@ -1,0 +1,18 @@
+{
+  "filename": "Diagnostic-Cardiac_Advocate Aurora Health_2023-02-27_dc276bec85d944f7c343a1410b6e6307.txt",
+  "visitDate": "02-27-2023",
+  "problems": [
+    {
+      "problemName": "Chest pain",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient underwent a Bruce protocol exercise stress test on 02/27/2023 for evaluation of chest pain (CP); he achieved 10.10 METS and reached 91% of his age-predicted maximal heart rate.",
+      "reasoningSource": {
+        "sourceType": "other",
+        "sourceId": "",
+        "sourceDate": "2023-02-27",
+        "sourceSnippet": "Reason for Exercise Test: CP"
+      }
+    }
+  ]
+}

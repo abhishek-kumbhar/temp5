@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_6_14451884.txt",
+  "visitDate": "03-17-2003",
+  "problems": [
+    {
+      "problemName": "Back Pain",
+      "severity": "Yellow",
+      "status": "Improving",
+      "reasoning": "Back pain onset on 03/02/2001, currently much improved. Previously suspected to be related to a stone with trace urine blood.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "14451884",
+        "sourceDate": "2003-03-17",
+        "sourceSnippet": "BACK PAIN (Working Diagnosis), much improved."
+      }
+    },
+    {
+      "problemName": "Preventive Care",
+      "severity": "Green",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Preventive care measures include scheduling colonoscopy and obtaining PSA, CMP, Lipid Profile, UA, CBC, and Thyroid test.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "14451884",
+        "sourceDate": "2003-03-17",
+        "sourceSnippet": "Will schedule colonoscopy and get PSA today as well as CMP, Lipid Profile, UA, CBC, and Thyroid test."
+      }
+    }
+  ]
+}

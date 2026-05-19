@@ -1,0 +1,294 @@
+=== VISIT INFORMATION ===
+Visit Date: 12/21/2009 15:14  
+Visit Code: 28112467  
+Visit Type: Complete H&P  
+
+=== CHIEF COMPLAINT ===
+Preventive care and evaluation of abnormal LFTs  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 59-year-old male presenting for preventive care and evaluation of abnormal liver function tests (LFTs). He has a history of hypercholesterolemia and colon polyps. The patient reports drinking 2 glasses of wine every other day.  
+
+=== REVIEW OF SYSTEMS ===
+GENERAL - Negative for Night Sweats, Weight Loss > 5 lbs, Fatigue, Weight Gain >10 lbs, Chills, Fever.  
+HEAD AND NECK - Negative for Headache, Neck Pain, Dizziness.  
+EYES - Negative for Double Vision, Visual Changes, Blurry Vision.  
+ENT - Negative for Discharge, Vertigo, Sore Throat, Dry mouth, Hearing loss, Congestion.  
+CARDIOVASCULAR - Negative for Shortness of Breath, Orthopnea, Paroxysmal Nocturnal Dyspnea, Chest Pain, Edema, Palpitations.  
+RESPIRATORY - Negative for Wheezing, Cough, Hemoptysis, Shortness of breath.  
+GASTROINTESTINAL - Negative for Bloody stools, Nausea, Vomiting, Change in Bowel Habits, Constipation, Diarrhea, Abdominal Pain, Heartburn, Dysphagia, Bloating, Incontinence.  
+GENITOURINARY - Negative for Blood in the Urine, Nocturia, Dysuria, Frequency.  
+MUSCULOSKELETAL - Negative for Pain, Back Pain, Arthritis, Muscle Weakness.  
+NEUROLOGICAL - Negative for Ataxia, Slurred Speech, Numbness.  
+PSYCHIATRIC - Negative for Depression, Anxiety, Difficulty Sleeping.  
+SKIN - Negative for New Moles, Rash.  
+
+=== PHYSICAL EXAMINATION ===
+BP: 122/78 (Sitting, Left Arm, Medium Cuff) HR: 67 (Regular) Wt: 173 (Clothed Without Shoes)  
+General - Relaxed and well kempt.  
+Skin - There are no suspicious moles on exam, The skin is not pale.  
+HEENT - Ears are clear, TMs are normal bilaterally, Fundi - normal, Sclera Non Icteric, Throat is without erythema or exudate.  
+Neck - No carotid bruits, No JVD.  
+Lymph - Normal: nonpalpable.  
+Chest - Clear to Auscultation Bilaterally: CTA-B.  
+Heart - Normal: RRR, Normal S1, S2, No murmurs, rubs or gallops.  
+Abdomen - Soft and non-tender, There are no palpable masses, No organomegaly, There is no palpable aneurysm.  
+Rectal - No Masses, Prostate 3 Plus: Heme Negative.  
+Extremities - No cyanosis, clubbing or edema, Dorsalis Pedis and Posterior Tibial pulses are 2 Plus.  
+Neurological - A&O x 3, Non-focal.  
+
+=== PAST MEDICAL HISTORY ===
+CAUTERIZATION OF HEMORRHOIDS - 01/01/1962 - Hospitalized.  
+
+=== SOCIAL HISTORY ===
+Exercise - Starting 1 mile/day last few days  
+Alcohol - Wine 2-3 glasses per week for 4 years.  
+EMPLOYMENT - CEO of Intelligent Medical Objects Since 1994.  
+Married - Married with children -- Son is going to Dominican University next year, also to study computer science. Wife (Theresa) is a gynecologist.  
+Tobacco - Used to smoke tobacco occasionally in 1970's.  
+
+=== FAMILY HISTORY ===
+Brother (Brad) - [Alive] - Healthy.  
+Brother (Frydown) - [Alive] - Healthy, Peptic ulcer disease.  
+Brother (Shon) - [Alive] - Healthy.  
+Daughter (Ivana) - [Alive] - Healthy.  
+Father (Mahmood) - [Deceased] - Cause of Death: CVA. He also had ulcer in his intestines which predisposed him to having stroke. HTN with low pulse. Also had colonic fistulas.  
+Mother (Telat) - [Deceased] - Healthy. Memory problems most likely related to head trauma.  
+Sister (Faridh) - [Alive] - Healthy.  
+Son (Andrei) - [Alive] - Healthy.  
+
+=== ASSESSMENT AND PLAN ===
+
+PREVENTIVE CARE (Working Diagnosis)
+- Onset Date: 03/17/2003
+- Current Status: Working Diagnosis
+- Assessment: PREVENTIVE CARE (Working Diagnosis).
+- Historical Context: Onset on 03/17/2003. First seen by me for PREVENTIVE CARE on 03/17/2003 12:41 PM. Last seen by me for PREVENTIVE CARE on 12/21/2009 02:42 PM.
+- Plan: CBC (Pending), CMP (Pending), Lipid Panel (Pending), PSA (Pending), T4 (Pending), UA (Pending), Vitamin D, 25-Hydroxy (Pending)
+
+ABNORMAL LFT'S (Working Diagnosis)
+- Onset Date: 02/21/2005
+- Current Status: Under Evaluation
+- Assessment: ABNORMAL LFT'S (Working Diagnosis), Under Evaluation.
+- Clinical Notes: Rechecking values today. Currently drinks 2 glasses of wine every other day.
+- Historical Context: Onset on 02/21/2005. First seen by me for ABNORMAL LFT'S on 02/21/2005 12:26 PM. Last seen by me for ABNORMAL LFT'S on 09/25/2007 12:10 PM.
+
+HEADACHE (Established Diagnosis)
+- Onset Date: 09/20/2007
+- End Date: 12/21/2009
+- Current Status: Resolved
+- Assessment: HEADACHE (Established Diagnosis) (Status changed to Resolved), Doing Well.
+- Historical Context: Onset on 09/20/2007. First seen by me for HEADACHE on 09/25/2007 12:10 PM. Last seen by me for HEADACHE on 09/25/2007 12:10 PM.
+
+VISUAL LOSS, ONE EYE (Established Diagnosis)
+- Onset Date: 09/20/2007
+- End Date: 12/21/2009
+- Current Status: Resolved
+- Assessment: VISUAL LOSS, ONE EYE (Established Diagnosis) (Status changed to Resolved), No Recurrence.
+- Historical Context: Onset on 09/20/2007. First seen by me for VISUAL LOSS, ONE EYE on 09/25/2007 12:10 PM. Last seen by me for VISUAL LOSS, ONE EYE on 09/25/2007 12:10 PM.
+
+MUSCLE PAIN (Established Diagnosis)
+- Onset Date: 05/06/2009
+- End Date: 12/21/2009
+- Current Status: Resolved
+- Assessment: MUSCLE PAIN (Established Diagnosis) (Status changed to Resolved), Doing Well.
+- Historical Context: Onset on 05/06/2009. First seen by me for MUSCLE PAIN on 05/06/2009 10:31 AM. Last seen by me for MUSCLE PAIN on 05/06/2009 10:31 AM.
+- Plan: MOTRIN 800 MG 1 TAB ORAL BID PRN Pain
+
+HYPERCHOLESTEROLEMIA (Working Diagnosis)
+- Onset Date: 04/25/2003
+- Current Status: Under Evaluation
+- Assessment: HYPERCHOLESTEROLEMIA (Working Diagnosis), Under Evaluation.
+- Historical Context: Onset on 04/25/2003. First seen by me for HYPERCHOLESTEROLEMIA on 04/25/2003 11:46 AM. Last seen by me for HYPERCHOLESTEROLEMIA on 12/21/2009 02:42 PM.
+- Plan: Lipid Panel (Pending)
+
+COLON POLYPS (Working Diagnosis)
+- Onset Date: 09/25/2007
+- Current Status: Personal History of this
+- Assessment: COLON POLYPS (Working Diagnosis), Personal History of this.
+- Clinical Notes: called Dr. Tsang to send me the Colon Polyp info
+- Historical Context: Onset on 09/25/2007. First seen by me for COLON POLYPS on 09/25/2007 12:10 PM. Last seen by me for COLON POLYPS on 09/25/2007 12:10 PM.
+- Plan: COLONOSCOPY
+
+HEMORRHOIDS (Established Diagnosis)
+- Onset Date: 04/28/2005
+- End Date: 12/21/2009
+- Current Status: Stable
+- Assessment: HEMORRHOIDS (Established Diagnosis), Stable.
+- Historical Context: Onset on 04/28/2005. First seen by me for HEMORRHOIDS on 04/28/2005 06:57 PM. Last seen by me for HEMORRHOIDS on 09/25/2007 12:10 PM.
+
+XEROSIS (Working Diagnosis)
+- Onset Date: 12/21/2009
+- Current Status: Starting Treatment
+- Assessment: XEROSIS (Working Diagnosis), Starting Treatment.
+- Clinical Notes: The patient's skin is too dry. Given instructions.
+- Plan: Dry Skin Instructions, VASELINE INTENSIVE RESCUE HEAL & REPAIR BALM, Getting Vaseline Skin Products, VASELINE MOISTURE LOCKING CREAM
+
+BPH (Working Diagnosis)
+- Onset Date: 12/21/2009
+- Current Status: Asymptomatic
+- Assessment: BPH (Working Diagnosis), Asymptomatic.
+- Clinical Notes: 3 plus, no sx
+
+=== DISCONTINUED MEDICATIONS ===
+- MOTRIN  
+  Prescription: MOTRIN 800 MG 1 TAB ORAL BID PRN Pain (Discontinue). May substitute. This drug is also known as IBUPROFEN. Quantity: #30 Ref. Quantity: #30 x3. Warning: Take with food. Stop if stomach upset, black or bloody bowel movements.  
+  Start Date: 05/06/2009  
+
+=== ORDERS AND PLANS ===
+- CMP (plan)  
+  Status: Pending  
+  Order Date: 04/29/2009 11:51  
+  Description: CMP  
+  Instructions: CMP Pending  
+
+- CMP (plan)  
+  Status: Pending  
+  Order Date: 12/21/2009 14:43  
+  Description: CMP  
+  Instructions: CMP Pending  
+
+- COMPREHENSIVE METABOLIC PANEL (Tests)  
+  Status: Pending  
+  Order Date: 04/14/2008 14:12  
+  Description: COMPREHENSIVE METABOLIC PANEL  
+  Instructions: COMPREHENSIVE METABOLIC PANEL Pending  
+
+- LIPID PANEL (Tests)  
+  Status: Pending  
+  Order Date: 04/14/2008 14:12  
+  Description: Please scheduled a LIPID PANEL. The reason for this test is PREVENTIVE CARE.  
+  Instructions: LIPID PANEL Pending  
+
+- Lipid Panel (plan)  
+  Status: Pending  
+  Order Date: 04/29/2009 11:51  
+  Description: Lipid Panel  
+  Instructions: Lipid Panel Pending  
+
+- Lipid Panel (plan)  
+  Status: Pending  
+  Order Date: 12/21/2009 14:43  
+  Description: Lipid Panel  
+  Instructions: Lipid Panel Pending  
+
+- PSA (plan)  
+  Status: Pending  
+  Order Date: 04/14/2008 14:12  
+  Description: PSA  
+  Instructions: PSA Pending  
+
+- PSA (plan)  
+  Status: Pending  
+  Order Date: 04/29/2009 11:51  
+  Description: PSA  
+  Instructions: PSA Pending  
+
+- PSA (plan)  
+  Status: Pending  
+  Order Date: 12/21/2009 14:43  
+  Description: PSA  
+  Instructions: PSA Pending  
+
+- T4 (plan)  
+  Status: Pending  
+  Order Date: 04/14/2008 14:12  
+  Description: Instructions for T4. The reason for this instruction is PREVENTIVE CARE.  
+  Instructions: T4 Pending  
+
+- T4 (plan)  
+  Status: Pending  
+  Order Date: 04/29/2009 11:51  
+  Description: T4  
+  Instructions: T4 Pending  
+
+- T4 (plan)  
+  Status: Pending  
+  Order Date: 12/21/2009 14:43  
+  Description: T4  
+  Instructions: T4 Pending  
+
+- TSH (plan)  
+  Status: Pending  
+  Order Date: 04/14/2008 14:12  
+  Description: Instructions for TSH. The reason for this instruction is PREVENTITIVE HEALTH CARE.  
+  Instructions: TSH Pending  
+
+- UA (plan)  
+  Status: Pending  
+  Order Date: 04/29/2009 11:51  
+  Description: UA  
+  Instructions: UA Pending  
+
+- UA (plan)  
+  Status: Pending  
+  Order Date: 12/21/2009 14:43  
+  Description: UA  
+  Instructions: UA Pending  
+
+- URINALYSIS (Tests)  
+  Status: Pending  
+  Order Date: 04/14/2008 14:12  
+  Description: Please scheduled a URINALYSIS. The reason for this test is PNEUMONIA.  
+  Instructions: URINALYSIS Pending  
+
+- Vitamin D, 25-Hydroxy (plan)  
+  Status: Pending  
+  Order Date: 04/29/2009 11:51  
+  Description: Vitamin D, 25-Hydroxy  
+  Instructions: Vitamin D, 25-Hydroxy Pending  
+
+- Vitamin D, 25-Hydroxy (plan)  
+  Status: Pending  
+  Order Date: 12/21/2009 14:43  
+  Description: Vitamin D, 25-Hydroxy  
+  Instructions: Vitamin D, 25-Hydroxy Pending  
+
+- CBC with diff (Tests)  
+  Status: Pending  
+  Order Date: 04/14/2008 14:12  
+  Description: Please scheduled a CBC with diff. The reason for this test is PRE-OPERATIVE EXAMINATION.  
+  Instructions: CBC with diff Pending  
+
+- CBC (plan)  
+  Status: Pending  
+  Order Date: 12/21/2009 14:43  
+  Description: CBC  
+  Instructions: CBC Pending  
+
+- CBC (plan)  
+  Status: Pending  
+  Order Date: 04/29/2009 11:51  
+  Description: CBC  
+  Instructions: CBC Pending  
+
+- Dry Skin (General)  
+  Status: Pending  
+  Order Date: 12/21/2009 16:08  
+  Description: Dry Skin  
+  Instructions: Dry Skin Instructions on Dry Skin Pending  
+
+- VASELINE INTENSIVE RESCUE HEAL & REPAIR BALM (plan)  
+  Status: Pending  
+  Order Date: 12/21/2009 16:08  
+  Description: VASELINE INTENSIVE RESCUE HEAL & REPAIR BALM  
+  Instructions: VASELINE INTENSIVE RESCUE HEAL & REPAIR BALM Application instruction and general info Pending  
+
+- Getting Vaseline Skin Products (plan)  
+  Status: Pending  
+  Order Date: 12/21/2009 16:08  
+  Description: Getting Vaseline Skin Products  
+  Instructions: Getting Vaseline Skin Products Availability Pending  
+
+- VASELINE MOISTURE LOCKING CREAM (plan)  
+  Status: Pending  
+  Order Date: 12/21/2009 16:08  
+  Description: VASELINE MOISTURE LOCKING CREAM  
+  Instructions: VASELINE MOISTURE LOCKING CREAM Application Pending  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Immunization History:  
+2009 FLU SHOT (12/21/2009)  
+BOOSTRIX (12/21/2009)  
+
+=== END OF VISIT NOTE ===

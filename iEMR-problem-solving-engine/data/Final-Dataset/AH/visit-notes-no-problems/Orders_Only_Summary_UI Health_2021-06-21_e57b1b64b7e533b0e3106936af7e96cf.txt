@@ -1,0 +1,36 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 06/21/2021
+Encounter Type: Orders Only
+Organization: UI Health
+Location: Credit Union 1 Arena (UIC Pavilion)
+Location Type: Immunology
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-630-347-5653
+Address: 1310 Saint Williams Street, LIBERTYVILLE, IL 60048
+
+=== SOCIAL HISTORY ===
+Related person: Theresa Kepic (Spouse, Personal Relationship) | phone: +1-847-899-4809; Tobacco smoking status NHIS : Tobacco smoking consumption unknown at 01/22/2021; Sex : Male (finding) at 12/10/2020; Sex assigned at birth at 08/28/1950
+
+=== PROVIDERS ===
+Name: David Chestek DO
+Specialty: Emergency Medicine
+Address: 1740 W. Taylor Street UIH Room 1700 Chicago IL 60612
+Phone: +1-312-996-8177
+Date: 06/21/2021
+
+Name: Michelle Martinez RN
+Specialty: Nursing
+Date: 06/21/2021
+
+Name: Shirley Stephenson APRN-FPA
+Specialty: Family Medicine
+Address: 3240 W Division St. Chicago IL 60651
+Phone: +1-312-413-7425
+Date: 06/21/2021
+
+=== END OF VISIT NOTE ===

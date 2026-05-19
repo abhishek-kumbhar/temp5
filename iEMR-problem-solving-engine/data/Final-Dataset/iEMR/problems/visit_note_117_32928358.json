@@ -1,0 +1,42 @@
+{
+  "filename": "visit_note_117_32928358.txt",
+  "visitDate": "11-02-2022",
+  "problems": [
+    {
+      "problemName": "Vitamin D deficiency",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "The patient has a history of vitamin D deficiency. No recent test results provided in this visit note.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928358",
+        "sourceDate": "2022-11-02",
+        "sourceSnippet": "The patient has a history of vitamin D deficiency and elevated PSA levels."
+      }
+    },
+    {
+      "problemName": "Elevated PSA levels",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "The patient has a history of elevated PSA levels. No recent test results provided in this visit note.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928358",
+        "sourceDate": "2022-11-02",
+        "sourceSnippet": "The patient has a history of vitamin D deficiency and elevated PSA levels."
+      }
+    },
+    {
+      "problemName": "Allergy to PRAVACHOL",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "The patient has a history of allergies to PRAVACHOL, which caused myalgias.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928358",
+        "sourceDate": "2022-11-02",
+        "sourceSnippet": "The patient has a history of allergies to PRAVACHOL, which caused myalgias."
+      }
+    }
+  ]
+}

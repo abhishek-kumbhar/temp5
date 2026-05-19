@@ -1,0 +1,92 @@
+=== VISIT INFORMATION ===
+Visit Date: 03/17/2024 16:32  
+Visit Code: 32930513  
+Visit Type: Transcription  
+
+=== CHIEF COMPLAINT ===
+Preventive Care  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 73-year-old male.  
+
+**PREVENTIVE CARE**  
+- Onset Date: 03/17/2003  
+- Historical Context: First seen for PREVENTIVE CARE on 03/17/2003.  
+  - Tests:  
+    - CBC 03/27/2013 NORMAL  
+    - CBC 11/23/2011 NORMAL  
+    - CBC 08/03/2011 NORMAL  
+    - CBC 01/21/2011 NORMAL  
+    - CBC with diff 09/26/2007 NORMAL  
+    - CMP 11/23/2011 NORMAL  
+    - FAST CORONARY CT 11/24/2012 NORMAL (Total calcium score: 8, Minimal plaque burden, Low CVD risk)  
+    - Glycohemoglobin (GHb), Total 11/23/2011 NORMAL 6.6  
+    - LIPID PANEL 09/26/2007 HIGH (Cholesterol, Total: 229 mg/dL, Triglycerides: 327 mg/dL, HDL Cholesterol: 31 mg/dL, LDL Cholesterol Calc: 133 mg/dL)  
+    - Lipid Panel 11/23/2011 HIGH (Cholesterol, Total: 241 mg/dL, HDL Cholesterol: 37 mg/dL, LDL Cholesterol: 166 mg/dL)  
+    - PSA 02/14/2005 NORMAL 1.8  
+    - PSA 11/23/2011 NORMAL 2.7  
+    - PSA 09/26/2007 NORMAL 1.7  
+    - T4 09/26/2007 NORMAL 6.4  
+    - T4 03/27/2013 NORMAL 5.9  
+    - T4 11/23/2011 NORMAL 6.3  
+    - TSH 09/26/2007 NORMAL 2.33  
+    - UA 11/23/2011 NORMAL  
+    - URINALYSIS 09/26/2007 NORMAL  
+    - Vitamin D, 25-Hydroxy 11/23/2011 LOW 22.6 ng/mL  
+    - Vitamin D, 25-Hydroxy 01/21/2011 LOW 11.2 ng/mL  
+
+**HYPERCHOLESTEROLEMIA**  
+- Onset Date: 04/25/2003  
+- Historical Context: First seen for HYPERCHOLESTEROLEMIA on 04/25/2003.  
+  - Tests:  
+    - CHOL/HDL/LDL 02/23/2005 ABNORMAL 225/43/144  
+    - Comp. Metabolic Panel (14) 11/23/2013 NORMAL  
+    - Comp. Metabolic Panel (14) 10/27/2012 NORMAL  
+    - Comp. Metabolic Panel (14) 08/03/2011 NORMAL  
+    - LIPID PANEL 09/26/2007 HIGH (Cholesterol, Total: 229 mg/dL, Triglycerides: 327 mg/dL, HDL Cholesterol: 31 mg/dL, LDL Cholesterol Calc: 133 mg/dL)  
+    - Lipid Panel 06/12/2014 CLOSE TO GOAL (Cholesterol-180, HDL Cholesterol: 38 mg/dL, LDL Cholesterol -110 mg/dL)  
+    - Lipid Panel 11/23/2013 AT GOAL (Cholesterol - 203, HDL - 39, LDL - 99)  
+    - Lipid Panel 08/03/2011 CLOSE TO GOAL (Cholesterol - 184, Triglycerides: 189 mg/dL, HDL Cholesterol: 33 mg/dL, LDL Cholesterol - 113 mg/dL)  
+    - Lipid Panel 01/21/2011 HIGH (Cholesterol, Total: 273 mg/dL, Triglycerides: 243 mg/dL, HDL - 42, LDL Cholesterol -183 mg/dL)  
+    - STRESS ECHOCARDIOGRAM 11/29/2011 NORMAL (Non-ischemic echocardiographic response to exercise)  
+
+=== ASSESSMENT AND PLAN ===
+
+PREVENTIVE CARE (Working Diagnosis)  
+- Onset Date: 03/17/2003  
+- Current Status: Unchanged  
+- Assessment: PREVENTIVE CARE (Working Diagnosis), Unchanged.  
+
+HYPERCHOLESTEROLEMIA (Established Diagnosis)  
+- Onset Date: 04/25/2003  
+- End Date: 01/31/2024  
+- Current Status: Under Evaluation  
+- Assessment: HYPERCHOLESTEROLEMIA (Established Diagnosis).  
+- Clinical Notes: He has a small amount of underlying CAD and APO B levels are elevated at 164 11/23 and 1/2024. No specific Rx for that, but it seems reasonable that we rx his LDL Cholesterol. Triglycerides elevated in November 2023 at 480, but dropped to 130 in January 2024. No specific Rx for that. Considering LDL lowering agent such as Repatha due to his issues with Statins. I have asked Cardiology, Dr Murdoch, what he would recommend.  
+
+=== DISCONTINUED MEDICATIONS ===
+- Zostrix  
+  Prescription: Prevention of Shingles. One Dose, administer at Pharmacy  
+- ASPIRIN 325 MG  
+  Prescription: 1 TAB PO QD  
+- CRESTOR 10 MG  
+  Prescription: 1 TAB ORAL QD  
+- NIASPAN 500 MG  
+  Prescription: 1 TAB ER PO QD  
+- PRAVASTATIN 20 MG  
+  Prescription: 1 TAB ORAL QHS  
+
+=== ORDERS AND PLANS ===
+- Cardiometabolic Report  
+  Status: Adjudicated on 03/17/2024 by Kim Meyers  
+  Order Date: 03/17/2024 16:59  
+  Description: Cardiometabolic Report  
+  Results/Findings: Myeloperoxidase and high-sensitivity CRP are normal. The basic lipid panel shows all indices are abnormal with very high cholesterol, LDL cholesterol, and triglycerides. Protective HDL is very low. The fractionated lipid panel shows the same results as previous, with LDL particle number and small LDL particle number 2-3 times the upper limit of normal with paucity of large protective HDL particles and elevated VLDL parameters. Hemoglobin A1c is at the upper limit of normal with elevated fasting glucose. Vitamin D is normal. CMP shows normal electrolytes, liver functions, and kidney functions. Uric acid and TSH are normal. PSA has now increased from 4.65 in June 2021, to 5.46 in November 2022, and is now 7.08. CBC and differential are normal.  
+  Adjudication Notes: start Repatha  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies:  
+- CRESTOR - Developed myalgias.  
+- PRAVACHOL - Developed myalgias.  
+
+=== END OF VISIT NOTE ===

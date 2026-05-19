@@ -1,0 +1,75 @@
+=== VISIT INFORMATION ===
+Visit Date: 02/11/2005 10:48  
+Visit Code: 23477418  
+Visit Type: Office Visit  
+
+=== CHIEF COMPLAINT ===
+Back pain  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 54-year-old male who first experienced back pain on 01/20/2005. He was first seen for this issue on 01/20/2005 at 11:55 AM and last seen on 02/03/2005 at 05:47 PM. The patient has been attending all-day meetings, which have aggravated his back pain, described as above ox pain, likely due to a pinched nerve. He was advised to resume prednisone and avoid Motrin, with Tylenol as an alternative. Physical therapy was suggested as a possibility.
+
+The patient experienced an acute worsening of pain after an airplane trip to Minnesota, leading to sharp pain in the right buttocks area. Heat treatment was applied, resulting in bruising. Examination revealed bruising above the iliac crest, but no aneurysm or muscle tear was found on a CAT scan. The patient finds certain positions uncomfortable, especially lying on his back, and can sleep on his right side but wakes up after a few hours.
+
+=== PHYSICAL EXAMINATION ===
+General: Relaxed and well-kempt.  
+Abdomen: Soft and non-tender, no palpable aneurysm.  
+Back Inspection: Normal.  
+Back Palpation: Nontender.  
+Lumbar Spine: Back Arch - Negative, Straight Leg raising Negative.  
+Rectal: No Masses, Prostate 3 Plus: heme [-].  
+
+=== PAST MEDICAL HISTORY ===
+Cauterization of hemorrhoids - 01/01/1962 - Hospitalized.  
+
+=== SOCIAL HISTORY ===
+Exercise: Jogs 2 miles/day five days per week since 2000.  
+Alcohol: Wine 2-3 glasses per week for 4 years.  
+Employment: CEO of Intelligent Medical Objects since 1994.  
+Marital Status: Married with children. Daughter (Ivana) is 21, studying computer science at UCSF. Son (Andre) is 18, planning to study computer science at Dominican University. Wife (Theresa) is a gynecologist.  
+Tobacco: Used to smoke occasionally in the 1970s.  
+
+=== FAMILY HISTORY ===
+Brother (Brad): Alive, healthy.  
+Brother (Frydown): Alive, healthy, peptic ulcer disease.  
+Brother (Shon): Alive, healthy.  
+Father (Mahmood): Deceased, cause of death: CVA, had intestinal ulcer, HTN with low pulse, colonic fistulas.  
+Mother (Telat): Alive, healthy, memory problems likely related to head trauma.  
+Sister (Faridh): Alive, healthy.  
+
+=== ASSESSMENT AND PLAN ===
+
+BACK PAIN (Working Diagnosis)
+- Onset Date: 01/20/2005 12:02
+- Current Status: Working Diagnosis
+- Assessment: He is a bit tender in the right upper side above his box. It looks to me that he's got some type of ligamentous strain that we'll just together with time. At this point would not image further unless he worsens. Will continue the Vicodin and ibuprofen and Valium. Also get blood tests at this time.
+- Historical Context: Onset on 01/20/2005. First seen by me for BACK PAIN on 01/20/2005 11:55 AM. Last seen by me for BACK PAIN on 02/03/2005 05:47 PM. The patient has been going to all-day meetings and his back pain has been aggravated. He actually notices it more as above ox pain. I explained and this is likely a pinched nerve. At this point, I would like him to resume the prednisone at 10 mg a day 4 times a day for 2 days then 3 times a day for 4 days 2 times a day for 4 days and One-A-Day for a week. I advised him not to take the Motrin. I advised he could use Tylenol. He may need physical therapy.
+- Plan: Continue Vicodin, ibuprofen, and Valium. Discontinue prednisone. Get blood tests.
+
+=== ACTIVE MEDICATIONS ===
+- VALIUM
+  Prescription: VALIUM 5 MG TAB PO PRN. May not Substitute. Quantity: #10 Ref. Quantity: #10 x1. Reason: BACK PAIN. This medication was started on 01/20/2005.
+- VICODIN
+  Prescription: VICODIN 500;5 MG;MG 1-2 TAB PO QID PRN. May not Substitute. Quantity: #30 Ref. Quantity: #30 x3. Reason: BACK PAIN. This medication was started on 01/20/2005.
+- IBUPROFEN
+  Prescription: IBUPROFEN 800 MG 1 TAB COATED PO TID. May not Substitute. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. Reason: BACK PAIN. This medication was started on 02/11/2005.
+- PROTONIX
+  Prescription: PROTONIX 40 MG 1 TAB PO QD (Stomach Ulcer prevention.). May not Substitute. This drug is also known as PANTOPRAZOLE. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. Reason: BACK PAIN. This medication was started on 02/11/2005.
+
+=== DISCONTINUED MEDICATIONS ===
+- PREDNISONE
+  Prescription: PREDNISONE 10 MG TAB PO As dir (Prednisone instructions: 4 tablets for 4 days, 3 tablets for 4 days, 2 tablets for 4 days, then one a day for a week.). May not Substitute. Quantity: #43 Ref. None. Reason: BACK PAIN. This medication was started on 01/20/2005.
+  End Date: 02/11/2005 10:54
+
+=== ORDERS AND PLANS ===
+- CT ABDOMEN & PELVIS (CT Scan)
+  Status: Complete
+  Order Date: 02/11/2005 10:48
+  Description: CT ABDOMEN & PELVIS
+  Results/Findings: NON INFUSED
+  Adjudication Notes: NORMAL NON INFUSED. Adjudicated on 02/11/2005 by Kim Meyers.
+
+=== ADDITIONAL CLINICAL NOTES ===
+The patient has been compliant with medications, experiencing no side effects or allergic reactions. The use of Valium and Vicodin has been effective and helpful. The patient is advised to continue these medications.
+
+=== END OF VISIT NOTE ===

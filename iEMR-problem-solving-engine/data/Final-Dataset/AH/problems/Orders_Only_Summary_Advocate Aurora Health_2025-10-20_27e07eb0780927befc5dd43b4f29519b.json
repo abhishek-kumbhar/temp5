@@ -1,0 +1,18 @@
+{
+  "filename": "Orders_Only_Summary_Advocate Aurora Health_2025-10-20_27e07eb0780927befc5dd43b4f29519b.txt",
+  "visitDate": "10-20-2025",
+  "problems": [
+    {
+      "problemName": "Tobacco use",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Social history identifies the patient as a current smoker as of the 10/20/2025 encounter summary.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2025-10-20",
+        "sourceSnippet": "History of tobacco use : Current smoker"
+      }
+    }
+  ]
+}

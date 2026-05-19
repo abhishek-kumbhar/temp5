@@ -1,0 +1,25 @@
+=== VISIT INFORMATION ===
+Visit Date: 08/14/2011 16:04  
+Visit Code: 29268222  
+Visit Type: Lab Review  
+
+=== CHIEF COMPLAINT ===
+Low Normal Vitamin D level  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 60-year-old male with a history of low normal Vitamin D level. The onset of this condition was noted on 08/14/2011.  
+
+=== ASSESSMENT AND PLAN ===
+
+Low Normal Vitamin D level (Working Diagnosis)  
+- Onset Date: 08/14/2011 15:38  
+- Current Status: Starting Treatment.  
+- Assessment: Low Normal Vitamin D level (Working Diagnosis), Starting Treatment.  
+- Clinical Notes: The Vitamin D level is low. Will start treatment. Patient advised to repeat Vitamin D level in approximately 4 months.  
+- Historical Context: First seen by me for Low Normal Vitamin D level on 08/14/2011 03:03 PM. Last seen by me for Low Normal Vitamin D level on 08/14/2011 03:03 PM.  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies: No known allergies  
+Test History: REVIEWED  
+
+=== END OF VISIT NOTE ===

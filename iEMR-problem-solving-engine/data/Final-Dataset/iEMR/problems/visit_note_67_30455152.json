@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_67_30455152.txt",
+  "visitDate": "03-27-2013",
+  "problems": [
+    {
+      "problemName": "BORDERLINE PSA",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "PSA increased from 2.7 to 3.8 in 1.5 years, under evaluation with a recheck planned in 4 months.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30455152",
+        "sourceDate": "2013-03-27",
+        "sourceSnippet": "PSA went from 2.7 to 3.8 in 1.5 years. Will recheck in 4 months when he redoes his Vitamin D level."
+      }
+    },
+    {
+      "problemName": "CAD",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "CAD not at goal with high cholesterol levels; Crestor started as treatment.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30455152",
+        "sourceDate": "2013-03-27",
+        "sourceSnippet": "Assessment: CAD (Working Diagnosis), Not at Goal. Plan: Start Crestor."
+      }
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+=== VISIT INFORMATION ===
+Visit Date: 06/29/2022 15:21  
+Visit Code: 32927950  
+Visit Type: Office Visit  
+
+=== CHIEF COMPLAINT ===
+[Not explicitly stated in the provided data]
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 71-year-old male.  
+
+=== PAST MEDICAL HISTORY ===
+Allergies:  
+- PRAVACHOL - Developed myalgias.  
+
+=== ACTIVE MEDICATIONS ===
+- CRESTOR 5 MG 1 TAB ORAL QD  
+- VITAMIN D3 1000 int. units 3 TABLET PO QD  
+
+=== TEST HISTORY ===
+- Multi-cancer early detection test - 06/02/2022 12:00 AM - NORMAL Cancer signal not detected.  
+- HEMOGLOBIN A1C - 06/01/2021 12:00 AM - NORMAL 5.6.  
+- PSA - 06/01/2021 12:00 AM - HIGH 4.6.  
+- SEDIMENTATION RATE - 09/17/2015 12:00 AM - NORMAL 3.  
+- COMPREHENSIVE METABOLIC PANEL - 04/02/2015 06:10 AM - NORMAL  
+- LIPID PANEL - 04/02/2015 06:10 AM - HIGH Cholesterol, Total: 230 mg/dL, HDL - 34, LDL Cholesterol - 156 mg/dL.  
+- PSA - 04/02/2015 06:10 AM - HIGH 4.5 ng/mL.  
+- URINALYSIS - 04/02/2015 06:10 AM - NORMAL  
+- COMPREHENSIVE METABOLIC PANEL - 04/02/2015 03:06 AM - NORMAL  
+- LIPID PANEL - 04/02/2015 03:06 AM - HIGH Cholesterol, Total: 230 mg/dL, HDL - 34, LDL Cholesterol - 156 mg/dL.  
+- PSA - 04/02/2015 03:06 AM - HIGH 4.5 ng/mL.  
+- URINALYSIS - 04/02/2015 03:06 AM - NORMAL  
+- Restorative Medicine Consent Form - 04/01/2015 12:00 AM - OTHER  
+- Consult Letter - 07/02/2014 12:00 AM - CONSULT Dr. Blum: seen by Allan Chernoff who did an MRI/US fusion biopsy April 2014. Reassured. Follow-up 6 mo.  
+- Lipid Panel - 06/12/2014 07:12 AM - CLOSE TO GOAL Cholesterol-180, HDL Cholesterol: 38 mg/dL, LDL Cholesterol -110 mg/dL.  
+- PSA - 06/12/2014 07:12 AM - NORMAL 2.9.  
+- Consult Letter - 02/20/2014 12:00 AM - CONSULT Cataract Monocular functional status (due to trauma and probable amblyopia right eye): The importance of full-time use of protective eyewear and an annual full eye exam were discussed. Epiretinal membrane Optic nerve cupping. A glaucoma workup today revealed no other signs of active glaucoma.  
+- COLONOSCOPY - 12/20/2013 12:00 AM - ABNORMAL Impressions: - One 5 mm polyp in the ascending colon. Resected and retrieved. - One 4 mm polyp in the transverse colon.  
+- PATHOLOGY REPORT - 12/20/2013 12:00 AM - ABNORMAL Colon, ascending, hot polypectomy: Multiple fragments of tubular adenoma Colon, transverse, cold polypectomy: Tubular adenoma.  
+- PROSTATE BX - 12/12/2013 12:00 AM - CONSULT ALLEN M CHERNOFF, MD.  
+- STRESS ECHOCARDIOGRAM - 12/11/2013 12:00 AM - NORMAL  
+- Consult Letter - 12/06/2013 12:00 AM - CONSULT Dr. Chernoff: levofloxacin 500 mg tablet - Take 1 tablet(s) every 24 hours by oral route for 3 days NORTHSHORE LIBERTYVILLE PROSTATE BIOPSY AND ULTRASOUND: AFTER YOUR VISIT 2. MICROSCOPIC HEMATURIA (599.72) CYTOLOGY, URINE W/ FISH, UROVYSION Discussed fusion MRI guided bx and will plan MRI of prostate and pt scheduled for MRI fusion bx on Thursday.  
+- Comp. Metabolic Panel (14) - 11/23/2013 06:06 AM - NORMAL  
+- Lipid Panel - 11/23/2013 06:06 AM - AT GOAL Cholesterol - 203, HDL - 39, LDL - 99.  
+- PSA - 11/23/2013 06:06 AM - HIGH 5.8 ng/mL.  
+- Vitamin D, 25-Hydroxy - 11/23/2013 06:06 AM - NORMAL 36.3.  
+- CBC - 03/27/2013 07:09 AM - NORMAL  
+- COMPREHENSIVE METABOLIC PANEL - 03/27/2013 07:09 AM - NORMAL  
+- LIPID PANEL - 03/27/2013 07:09 AM - HIGH Cholesterol - 191, HDL - 38, LDL - 116 Triglycerides 183.  
+- PSA - 03/27/2013 07:09 AM - NORMAL 3.8.  
+- T4 - 03/27/2013 07:09 AM - NORMAL 5.9.  
+- URINALYSIS - 03/27/2013 07:09 AM - NORMAL  
+- Vitamin D, 25-Hydroxy - 03/27/2013 07:09 AM - LOW 27.0 ng/mL.  
+- EKG - 03/26/2013 12:00 AM - NORMAL  
+- FAST CORONARY CT - 11/24/2012 12:00 AM - NORMAL Your total calcium score is 8. Diagnosis: Minimal plaque burden Low CVD risk Left Anterior Descending (LAD) 1 Left Circumflex (LCX) 1 Posterior Descending Artery (PDA) 6 Total 8.  
+- Comp. Metabolic Panel (14) - 10/27/2012 07:08 AM - NORMAL  
+- Lipid Panel - 10/27/2012 07:08 AM - HIGH Cholesterol, Total: 231 mg/dL, HDL Cholesterol: 38 mg/dL, LDL Cholesterol Calc: 164 mg/dL.  
+- Vitamin D, 25-Hydroxy - 10/27/2012 07:08 AM - LOW 23.1 ng/mL.  
+- STRESS ECHOCARDIOGRAM - 11/29/2011 12:00 AM - NORMAL Non-ischemic echocardiographic response to exercise.  
+- CBC - 11/23/2011 10:14 AM - NORMAL  
+- CMP - 11/23/2011 10:14 AM - NORMAL  
+- Glycohemoglobin (GHb), Total - 11/23/2011 10:14 AM - NORMAL 6.6.  
+- Lipid Panel - 11/23/2011 10:14 AM - HIGH Cholesterol, Total: 241 mg/dL, HDL Cholesterol: 37 mg/dL, LDL Cholesterol - 166 mg/dL.  
+- PSA - 11/23/2011 10:14 AM - NORMAL 2.7.  
+- T4 - 11/23/2011 10:14 AM - NORMAL 6.3.  
+- UA - 11/23/2011 10:14 AM - NORMAL  
+- Vitamin D, 25-Hydroxy - 11/23/2011 10:14 AM - LOW 22.6 ng/mL.  
+- URINALYSIS - 08/24/2011 10:15 AM - NORMAL  
+- Urine Cytology - 08/24/2011 03:11 AM - NEGATIVE  
+- CT ABDOMEN & PELVIS - 08/19/2011 12:00 AM - NORMAL EXCEPT There is a tiny low-density focus left kidney posteriorly image 32 series 4 and this is too small for accurate CT density determination or characterization There is a tiny quantity of fluid in the pelvis image 65 series 4 of uncertain etiology. degenerative changes in the spine.  
+- CBC - 08/03/2011 10:14 AM - NORMAL  
+- Comp. Metabolic Panel (14) - 08/03/2011 10:14 AM - NORMAL  
+- Lipid Panel - 08/03/2011 10:14 AM - CLOSE TO GOAL Cholesterol - 184, Triglycerides: 189 mg/dL, HDL Cholesterol: 33 mg/dL, LDL Cholesterol - 113 mg/dL.  
+- PSA - 08/03/2011 10:14 AM - NORMAL 3.  
+- URINALYSIS (Pending) - 08/03/2011 10:14 AM - ABNORMAL Abnormal Results: Specific Gravity: >=1.030 Abnormal Results: RBC: 4-10 /hpf.  
+- Vitamin D, 25-Hydroxy - 08/03/2011 10:14 AM - NORMAL 36.  
+- CBC - 01/21/2011 10:13 AM - NORMAL  
+- COMPREHENSIVE METABOLIC PANEL - 01/21/2011 10:13 AM - NORMAL  
+- Lipid Panel - 01/21/2011 10:13 AM - HIGH Cholesterol, Total: 273 mg/dL, Triglycerides: 243 mg/dL, HDL - 42, LDL Cholesterol -183 mg/dL.  
+- PSA - 01/21/2011 10:13 AM - NORMAL 3.  
+- URINALYSIS (Pending) - 01/21/2011 10:13 AM - NORMAL  
+- URINE CULTURE (Pending) - 01/21/2011 10:13 AM - NO GROWTH  
+- Vitamin D, 25-Hydroxy - 01/21/2011 10:13 AM - LOW 11.2 ng/mL.  
+- CBC - 12/22/2009 10:10 AM - NORMAL  
+- CMP - 12/22/2009 10:10 AM - NORMAL  
+- Lipid Panel - 12/22/2009 10:10 AM - HIGH Total Cholesterol - 242, HDL - 28, LDL - 137.  
+- PSA - 12/22/2009 10:10 AM - NORMAL 2.2.  
+- T4 - 12/22/2009 10:10 AM - NORMAL 6.4.  
+- UA - 12/22/2009 10:10 AM - NORMAL  
+- Vitamin D, 25-Hydroxy - 12/22/2009 10:10 AM - LOW 16.9 ng/mL.  
+- EKG - 12/21/2009 12:00 AM - NORMAL WNL.  
+- CBC with diff (Pending) - 09/26/2007 10:21 AM - NORMAL  
+- COMPREHENSIVE METABOLIC PANEL - 09/26/2007 10:21 AM - NORMAL  
+- LIPID PANEL (Pending) - 09/26/2007 10:21 AM - HIGH Cholesterol, Total: 229 mg/dL, Triglycerides: 327 mg/dL, HDL Cholesterol: 31 mg/dL, LDL Cholesterol Calc: 133 mg/dL.  
+- PSA - 09/26/2007 10:21 AM - NORMAL 1.7.  
+- SEDIMENTATION RATE, ERYTHROCYTE - 09/26/2007 10:21 AM - NORMAL  
+- T4 (Pending) - 09/26/2007 10:21 AM - NORMAL 6.4.  
+- TSH (Pending) - 09/26/2007 10:21 AM - NORMAL 2.33.  
+- URINALYSIS (Pending) - 09/26/2007 10:21 AM - NORMAL  
+- PATHOLOGY REPORT - 04/03/2003 12:00 AM - NORMAL EXCEPT Large intestine, ascending colon, endoscopic biopsy: - Hyperplastic polyp. B) Large intestine, sigmoid colon, endoscopic biopsy: Tubular adenoma.  
+- EKG (Pending) - 03/17/2003 02:41 PM - Result: NORMAL. Added to Test History.  
+- LIPID PANEL (Pending) - 03/17/2003 01:25 PM - 6.6. Added to Test History.  
+- PSA (Pending) - 03/17/2003 01:25 PM - 1.4. Added to Test History.  
+- LIPID PANEL (Pending) - 03/17/2003 01:22 PM - Chol. 249 Trigly. 511 HDL 31. Added to Test History.  
+- URINALYSIS (Pending) - 03/17/2003 01:21 PM - Result: NORMAL. Added to Test History.  
+- COMPLETE BLOOD COUNT (Pending) - 03/17/2003 01:20 PM - Result: NORMAL. Added to Test History.  
+- COMPREHENSIVE METABOLIC PANEL (Pending) - 03/17/2003 01:20 PM - Result: NORMAL EXCEPT. Sgpt 45. Added to Test History.  
+- PSA (Pending) - 03/03/2001 02:12 PM - NORMAL 0.9.  
+- CT ABDOMEN (Pending) - 03/03/2001 12:00 AM  
+
+=== ORDERS AND PLANS ===
+- Multi-cancer early detection test (Complete)  
+  Status: Complete  
+  Order Date: 06/29/2022 15:22  
+  Description: Multi-cancer early detection test  
+  Results/Findings: Cancer signal not detected. Galleri multi-cancer early detection test was ordered by Dr. Candace Westgate in St. Helena, CA.  
+  Adjudication Notes: NORMAL Cancer signal not detected. Galleri multi-cancer early detection test was ordered by Dr. Candace Westgate in St. Helena, CA. Adjudicated on 06/29/2022 by Kim Meyers.  
+
+- ...NOT Sure (Complete)  
+  Status: Complete  
+  Order Date: 06/24/2022 09:21  
+  Description: ...NOT Sure  
+  Results/Findings: Galleri Multi-cancer early detection test report was ordered by Dr. Candace Westgate. Results: Cancer signal not detected.  
+  Adjudication Notes: NORMAL Galleri Multi-cancer early detection test report was ordered by Dr. Candace Westgate. Results: Cancer signal not detected. Adjudicated on 06/29/2022 by Kim Meyers.  
+
+=== END OF VISIT NOTE ===

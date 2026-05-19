@@ -1,0 +1,18 @@
+{
+  "filename": "Office_Visit_Summary_UI Health_2020-12-11_c0b56956c6232e2b8f7bd1e85ad231b1.txt",
+  "visitDate": "12-13-2020",
+  "problems": [
+    {
+      "problemName": "Exposure to SARS-CoV-2",
+      "severity": "Yellow",
+      "status": "Under Evaluation",
+      "reasoning": "Patient is asymptomatic and is here for COVID testing following a return from California. Coronavirus SARS-CoV-2 RT PCR: Not Detected on 12/13/2020.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2020-12-13",
+        "sourceSnippet": "Patient is asymptomatic and is here for COVID testing following a return from California, where he was also tested and was negative."
+      }
+    }
+  ]
+}

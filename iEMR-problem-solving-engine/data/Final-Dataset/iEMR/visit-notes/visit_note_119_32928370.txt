@@ -1,0 +1,27 @@
+=== VISIT INFORMATION ===
+Visit Date: 12/24/2019 12:20
+Visit Code: 32928370
+Visit Type: Laboratory Order
+
+=== CHIEF COMPLAINT ===
+Preventive Care
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 72-year-old male with a history of preventive care management. The onset of preventive care was on 03/17/2003. The patient has undergone various tests over the years, including CBC, CMP, lipid panels, PSA, T4, TSH, urinalysis, and vitamin D levels. Notably, lipid panels have shown high cholesterol levels on multiple occasions, and vitamin D levels have been low at times. The patient has been monitored for cardiovascular risk with a fast coronary CT showing minimal plaque burden and low CVD risk.
+
+=== ASSESSMENT AND PLAN ===
+
+PREVENTIVE CARE (Working Diagnosis)
+- Onset Date: 03/17/2003 00:00
+- Current Status: Working Diagnosis
+- Assessment: PREVENTIVE CARE (Working Diagnosis).
+  Note: Collected: 12/23/2019 00:00, Received: 12/24/2019 02:28, Reported: 12/25/2019 07:09
+  Performing Sites: CB Quest Diagnostics-Wood Dale, 1355 Mittel Blvd, Wood Dale, IL 60191-1024, Laboratory Director: Anthony V Thomas, M.D.
+  URINALYSIS, COMPLETE: Color Yellow, Appearance Clear, Specific Gravity 1.023, pH 5.5, Glucose Negative, Bilirubin Negative, Ketones Negative, Occult Blood 1+, Protein Negative, Nitrite Negative, Leukocyte Esterase Negative, WBC None Seen, RBC 0-2, Squamous Epithelial Cells None Seen, Bacteria None Seen, Calcium Oxalate Crystals Few, Uric Acid Crystals Few, Hyaline Cast None Seen
+  CULTURE, URINE, ROUTINE: Result: No Growth
+- Historical Context: First seen for preventive care on 03/17/2003. Various tests have been conducted over the years, including CBC, CMP, lipid panels, PSA, T4, TSH, urinalysis, and vitamin D levels. Lipid panels have shown high cholesterol levels, and vitamin D levels have been low at times. A fast coronary CT indicated minimal plaque burden and low CVD risk.
+
+=== ADDITIONAL CLINICAL NOTES ===
+The patient has a history of allergies to Pravachol, which caused myalgias. Active medications include Crestor 5 mg and Vitamin D3 1000 IU, taken daily. A multi-cancer early detection test conducted on 06/02/2022 was normal, with no cancer signal detected. The patient has had various other tests, including hemoglobin A1C, PSA, and COVID tests, with results indicating normal or negative findings.
+
+=== END OF VISIT NOTE ===

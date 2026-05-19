@@ -1,0 +1,54 @@
+{
+  "filename": "visit_note_125_32930471.txt",
+  "visitDate": "01-31-2024",
+  "problems": [
+    {
+      "problemName": "Elevated PSA",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "PSA levels have been stable with a recent test in November 2023 showing a level of 5.0. No further biopsies planned unless major PSA change occurs.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930471",
+        "sourceDate": "2024-01-31",
+        "sourceSnippet": "Repeat 11/2023 is Stable at 5.0! No further biopsies planned unless major PSA change occurs."
+      }
+    },
+    {
+      "problemName": "BPH",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "BPH confirmed during a full workup in 2020. No current complications or changes noted.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930471",
+        "sourceDate": "2024-01-31",
+        "sourceSnippet": "fully worked up in 2020, revealing BPH and likely prior prostatitis."
+      }
+    },
+    {
+      "problemName": "Allergy to Crestor",
+      "severity": "Yellow",
+      "status": "Resolved",
+      "reasoning": "Developed myalgias when taking Crestor, indicating an allergy.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "",
+        "sourceSnippet": "CRESTOR - Developed myalgias."
+      }
+    },
+    {
+      "problemName": "Allergy to Pravachol",
+      "severity": "Yellow",
+      "status": "Resolved",
+      "reasoning": "Developed myalgias when taking Pravachol, indicating an allergy.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "",
+        "sourceSnippet": "PRAVACHOL - Developed myalgias."
+      }
+    }
+  ]
+}

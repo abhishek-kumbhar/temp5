@@ -1,0 +1,38 @@
+=== VISIT INFORMATION ===
+Visit Date: 01/07/2025 16:53  
+Visit Code: 32931020  
+Visit Type: Phone Encounter  
+
+=== CHIEF COMPLAINT ===
+Left Flank Pain
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 74-year-old male presenting with a recurrent problem in his left upper flank area for the last two months. The sensation feels like he needs to scratch the area, but there is nothing to scratch. It is exacerbated by eating, especially sweets, and lying on his left side causes discomfort. The patient has a history of kidney stones but denies any fever or rash consistent with herpes zoster. A CAT scan performed a couple of years ago showed no notable conditions. The current working diagnosis is post-viral neuralgia, with shingles as a possibility. Further evaluation is needed to rule out issues with the kidney, pancreas, spleen, or possible enlarged lymph nodes or mass pressing on a nerve. If a CAT scan is negative, an MRI of the thoracic spine may be considered to check for a neuroma.
+
+=== ASSESSMENT AND PLAN ===
+
+Left Flank Pain (Working Diagnosis)
+- Onset Date: 01/07/2025 16:54
+- Current Status: Under Evaluation
+- Assessment: For the last two months, FRANK has noted a recurrent problem in his left upper flank area. It feels a bit like he has to scratch the area, but there is nothing to scratch. It seems to be exacerbated by eating, especially sweets. In addition, if he lays on his left side, he finds that very uncomfortable. He believes he's had some kidney stones in the past. He denies any fever, rash, consistent with herpes zoster. It is an unusual complaint. He had a CAT scan a couple of years back with fountain life, and there were no really notable conditions. In my experience with such matters, this usually turns out to be presumably a post-viral neuralgia. Shingles is included in that possibility. I will ask him if he had a shingles shot recently as well. However, because he's able to bring it on with things that are a bit unusual, and it bothers him at night, I believe we should rule out issues with the kidney, pancreas, and spleen. It is possible that he has some enlarged lymph nodes or mass that is pressing on a nerve. Lastly, if he gets a CAT scan and it is negative, I will give him a couple of weeks to see if this goes away. If it does not, I would do an MRI of his thoracic spine, looking for a neuroma.
+- Plan: CT SCAN, ABDOMEN W/O THEN W/ CONTRAST and CT SCAN, PELVIS; WITH AND W/O Contrast are pending.
+
+=== ORDERS AND PLANS ===
+
+CT SCAN, ABDOMEN W/O THEN W/ CONTRAST (Tests)
+- Status: Pending
+- Order Date: 01/07/2025 16:56
+- Description: CT SCAN, ABDOMEN W/O THEN W/ CONTRAST
+- Instructions: CT SCAN, ABDOMEN W/O THEN W/ CONTRAST Evanston Hospital CT Dept Pending
+
+CT SCAN, PELVIS; WITH AND W/O Contrast (Tests)
+- Status: Pending
+- Order Date: 01/07/2025 16:56
+- Description: CT SCAN, PELVIS; WITH AND W/O Contrast
+- Instructions: CT SCAN, PELVIS; WITH AND W/O Contrast Evanston Hospital CT Dept Pending
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies: CRESTOR - Developed myalgias. PRAVACHOL - Developed myalgias.  
+Active Medications: VITAMIN D3 1000 int. units 3 TABLET PO QD  
+
+=== END OF VISIT NOTE ===

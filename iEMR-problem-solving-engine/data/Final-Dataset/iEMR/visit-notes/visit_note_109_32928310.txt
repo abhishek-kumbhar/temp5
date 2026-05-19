@@ -1,0 +1,62 @@
+=== VISIT INFORMATION ===
+Visit Date: 10/06/2022 08:05  
+Visit Code: 32928310  
+Visit Type: Office Visit  
+
+=== CHIEF COMPLAINT ===
+Preventive care visit with issues of sinus congestion and nasal discharge.
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 72-year-old male presenting for preventive care. He reports persistent issues with left upper sinus congestion and nasal discharge, occasional postnasal drainage, and a minimally productive cough. Symptoms are typically worse in the morning and improve as the day progresses. He is using over-the-counter antihistamines and steroid nasal sprays but not decongestants. He stopped taking rosuvastatin 40 mg due to symptomatic knee pain. He continues to follow up at the Fountain of Life youth clinic and had a whole-body MRI and extensive labs drawn recently. He is also receiving platelet-rich plasma injections for hair loss and taking a proprietary vitamin for hair growth. He is traveling to Spain in 2 days for a 2-week trip. He has received 4 COVID vaccinations and had a COVID infection in May 2022. He also had an influenza vaccination on September 27, 2021. Significant bradycardia was noted on pulse oximetry, which is asymptomatic.
+
+=== REVIEW OF SYSTEMS ===
+CONSTITUTIONAL: Negative for chills, fatigue, fever, unintentional weight gain, and unintentional weight loss.  
+EYES: Negative for blurred vision, eye pain, and photophobia.  
+ENT: Positive for nasal congestion and frequent rhinorrhea. Negative for ear pain, diminished hearing, tinnitus, hoarseness, sore throat, sore tongue, thrush, or tooth pain.  
+CARDIOVASCULAR: Negative for chest pain, palpitations, tachycardia, orthopnea, and edema.  
+RESPIRATORY: Positive for recent cough (typically dry). Negative for dyspnea, hemoptysis, pleuritic chest pain, or frequent wheezing.  
+GASTROINTESTINAL: Negative for abdominal pain, heartburn, constipation, diarrhea, and stool changes.  
+GENITOURINARY: Positive for impotence, nocturia, polyuria, and change in urine stream. Negative for dysuria, hematuria, or urinary incontinence.  
+MUSCULOSKELETAL: Positive for arthralgias and joint stiffness.  
+INTEGUMENTARY: Negative  
+NEUROLOGICAL: Negative  
+HEMATOLOGIC/LYMPHATIC: Negative  
+ENDOCRINE: Negative  
+ALLERGIC/IMMUNOLOGIC: Negative  
+
+=== PHYSICAL EXAMINATION ===
+GENERAL: Well developed and nourished; appropriately groomed; in no apparent distress.  
+EYES: EOMI; PERRLA; normal lids, conjunctiva, and fundoscopic exam.  
+E/N/T: Normal EACs, TMs, nasal/oral mucosa, teeth, gingiva, and oropharynx.  
+NECK: Supple, full ROM; no thyromegaly; no carotid bruits.  
+RESPIRATORY: Lungs clear to auscultation and percussion; symmetric expansion; no dyspnea.  
+CARDIOVASCULAR: Rate is bradycardic; rhythm is irregular; no systolic murmur; no diastolic murmur; 2+ carotid, radial, femoral, and pedal pulses; no cyanosis; no edema.  
+LYMPHATICS: No adenopathy in cervical, supraclavicular, axillary, or inguinal regions.  
+SKIN: No significant rashes or lesions; no suspicious moles.  
+
+=== PAST MEDICAL HISTORY ===
+Hyperlipidemia: Hypercholesterolemia; Hypertriglyceridemia  
+Benign Prostatic Hypertrophy  
+
+=== SOCIAL HISTORY ===
+Previously a patient of Northwestern Memorial Hospital concierge service with Dr. Chang; also was a patient of Dr. Meyers of North Shore medical system. Owner of Intelligent Medical Objects EHR diagnostics company; was recently purchased and has a new CEO. He is slowly phasing to retirement and engaging in more philanthropy. He has a PhD in computer science from Illinois Institute of Technology. His wife Ivana is an OB/GYN and retired from the VA North Chicago/Rosalind Franklin medical school. Marital Status: Married. Children: 2 children.  
+Tobacco: He has never smoked.  
+Alcohol: Drinks alcohol on a social basis only.  
+
+=== FAMILY HISTORY ===
+Father died age 86. Was a general in the Iran Air Force and was a pilot. History of intestinal ulcers, peptic ulcers, anal fistula, and stroke. Mother died age 86 after a head trauma. Jewish ancestry. Brother Fred, 5 years older, CAD/MI with CABG. Brother Brad, 3½ years older, healthy. Brother Sean, 6 years younger, mild obesity. Sister Farrah, 7 years older with breast cancer. Daughter Ivana born in 1981, healthy. Son Andrei born in 1985, healthy.
+
+=== ASSESSMENT AND PLAN ===
+
+PREVENTIVE CARE (Working Diagnosis)
+- Onset Date: 03/17/2003
+- Current Status: Doing Well on Medication
+- Assessment: He presents for persistent issues with left upper sinus congestion and nasal discharge. He also has occasional postnasal drainage with a minimally productive cough. No fevers or chills, no shortness of breath or dyspnea. Typically symptoms are worse in the morning and get better as the day progresses. He is not using decongestants. He is using over-the-counter antihistamines and steroid nasal sprays.
+- Clinical Notes: He stopped statins because the rosuvastatin 40 mg caused symptomatic knee pain. He notes that his wife also stopped her statins at the same time because of myalgias. He continues to follow at the Fountain of Life youth clinic and had a whole-body MRI and extensive labs drawn recently. He had a right shoulder MRI and now continues to follow with Rush Orthopedics and physical therapy. He has been working out regularly on his Peloton bike and denies any cardiac or pulmonary symptoms. He is getting platelet-rich plasma injections into his scalp for hair loss. He is also taking a proprietary vitamin to try to preserve hair growth. He is traveling to Spain in 2 days and will spend 2 weeks out of the country. He had 4 COVID shots so far: January 26, 2021, February 16, 2021, September 27, 2021, and April 1, 2022. He then had a COVID infection in May 2022. He had an influenza vaccination on September 27, 2021. We noted that he has significant bradycardia on pulse oximetry. This is asymptomatic.
+- Historical Context: Onset on 03/17/2003. First seen by me for PREVENTIVE CARE on 03/17/2003 12:41 PM. Last seen by me for PREVENTIVE CARE on 12/29/2022 07:57 AM.
+- Plan: Encounter for other general examination. Patient advised to avoid alcohol, caffeine, and decongestants. 48-hour Holter monitor with referral to Dr. Kotis of cardiology. Follow-up if he develops any cardiac symptoms. CT scan of the sinuses. Treat prophylactically before his trip to Spain with Ceftin 500 mg twice daily x10 days. Continue over-the-counter plain antihistamine and steroid nasal spray. He has a follow-up physical scheduled in November. Consider chest x-ray if he continues to cough at that time. He is off of statins and may need to try reduced dose, alternate statin, or consider Repatha injections. Recommend COVID-19 booster shot at some point this fall.
+
+=== ADDITIONAL CLINICAL NOTES ===
+The patient had significant bradycardia noted on pulse oximetry, which is asymptomatic. He has been advised to avoid alcohol, caffeine, and decongestants. A 48-hour Holter monitor is planned with a referral to Dr. Kotis of cardiology. Follow-up is advised if any cardiac symptoms develop. A CT scan of the sinuses is planned, and prophylactic treatment with Ceftin 500 mg twice daily for 10 days is recommended before his trip to Spain. He is advised to continue over-the-counter plain antihistamine and steroid nasal spray. A follow-up physical is scheduled in November, and a chest x-ray may be considered if the cough persists. He is off statins and may need to try a reduced dose, alternate statin, or consider Repatha injections. A COVID-19 booster shot is recommended at some point this fall.
+
+=== END OF VISIT NOTE ===

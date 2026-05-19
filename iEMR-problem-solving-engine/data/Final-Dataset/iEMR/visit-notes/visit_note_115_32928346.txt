@@ -1,0 +1,66 @@
+=== VISIT INFORMATION ===
+Visit Date: 07/27/2020 15:14  
+Visit Code: 32928346  
+Visit Type: Office Visit  
+
+=== CHIEF COMPLAINT ===
+Follow-up for preventive care, elevated PSA, and related issues.
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 72-year-old male presenting for follow-up on preventive care. He has a history of elevated PSA and BPH, for which he underwent a prostate biopsy that was negative. Since the biopsy, he has experienced a decline in libido and erectile function. He has been started on levothyroxine 50 mcg daily and rosuvastatin 10 mg daily. The patient is fasting for lipids today.
+
+Historical Context:  
+- Onset of preventive care on 03/17/2003.  
+- Previous tests include multiple CBCs, CMPs, lipid panels, and PSA tests, with varying results.  
+- Notable tests: FAST CORONARY CT on 11/24/2012 showed minimal plaque burden and low CVD risk.  
+- Vitamin D levels have been low in past tests.  
+
+=== REVIEW OF SYSTEMS ===
+CONSTITUTIONAL: Negative for chills, fatigue, fever, and weight change.  
+EYES: Negative  
+E/N/T: Negative  
+CARDIOVASCULAR: Negative  
+RESPIRATORY: Negative  
+GASTROINTESTINAL: Negative  
+GENITOURINARY: Positive for impotence and change in urine stream. Negative for dysuria, lesions on external genitalia, hematuria, high-risk sexual behavior, unprotected intercourse, history of recurrent UTIs, nocturia, polyuria, or urinary incontinence.  
+MUSCULOSKELETAL: Negative for arthralgias, back pain, and myalgias.  
+INTEGUMENTARY: Negative for atypical moles, dry skin, pruritus, and rashes.  
+NEUROLOGICAL: Negative for dizziness, headaches, paresthesias, and weakness.  
+HEMATOLOGIC/LYMPHATIC: Negative for easy bruising, bleeding, and lymphadenopathy.  
+ENDOCRINE: Negative  
+ALLERGIC/IMMUNOLOGIC: Negative  
+PSYCHIATRIC: Negative  
+
+=== PHYSICAL EXAMINATION ===
+GENERAL: Well developed and nourished; appropriately groomed; in no apparent distress.  
+PSYCHIATRIC: Appropriate affect and demeanor; normal speech pattern; grossly normal memory.  
+
+=== PAST MEDICAL HISTORY ===
+- Hyperlipidemia  
+- Urethral condyloma/stricture  
+- Anal fistula  
+
+=== SOCIAL HISTORY ===
+- Exercises daily, follows a healthy diet, and does not smoke or use tobacco.  
+- Consumes an average of 6 glasses of wine per week.  
+
+=== FAMILY HISTORY ===
+- Father: Died at age 86, history of intestinal ulcers, peptic ulcers, anal fistula, and stroke.  
+- Mother: Died at age 86 after head trauma, Jewish ancestry.  
+- Brother Fred: CAD/MI with CABG.  
+- Brother Brad: Healthy.  
+
+=== ASSESSMENT AND PLAN ===
+
+PREVENTIVE CARE (Working Diagnosis)  
+- Onset Date: 03/17/2003  
+- Current Status: Under Evaluation  
+- Assessment: Follow-up for PSNBPH, hypothyroidism, hypercholesterolemia. The patient is frustrated with urologists and notes a decline in libido and erectile function post-prostate biopsy.  
+- Historical Context: Multiple normal and abnormal test results over the years, including lipid panels and PSA tests.  
+- Plan: Continue monitoring PSA levels, check serum testosterone, TSH, free T4, and NMR lipid profile. Follow-up with urologist scheduled for July 29.  
+
+=== ADDITIONAL CLINICAL NOTES ===
+- The patient has been given shots for Peyronie's plaques and tools to help with penile tissue stretching.  
+- He is still able to ejaculate despite erectile issues.  
+
+=== END OF VISIT NOTE ===

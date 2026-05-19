@@ -1,0 +1,42 @@
+{
+  "filename": "visit_note_152_32932095.txt",
+  "visitDate": "11-20-2025",
+  "problems": [
+    {
+      "problemName": "Abnormal PSMA PET Scan",
+      "severity": "Red",
+      "status": "Resolved",
+      "reasoning": "Impression: Compared to prior PSMA PET study on 5/20/2024: Few scattered foci of radiotracer uptake in the prostate, overall decreased from prior, indeterminate for prostate cancer. miTNM stage: T0N0M0.",
+      "reasoningSource": {
+        "sourceType": "imagingReport",
+        "sourceId": "",
+        "sourceDate": "2025-12-08",
+        "sourceSnippet": "Impression: Compared to prior PSMA PET study on 5/20/2024: Few scattered foci of radiotracer uptake in the prostate, overall decreased from prior, indeterminate for prostate cancer. miTNM stage: T0N0M0."
+      }
+    },
+    {
+      "problemName": "Allergy to CRESTOR",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient developed myalgias when taking CRESTOR.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32932095",
+        "sourceDate": "2025-11-20",
+        "sourceSnippet": "Allergies: CRESTOR - Developed myalgias."
+      }
+    },
+    {
+      "problemName": "Allergy to PRAVACHOL",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient developed myalgias when taking PRAVACHOL.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32932095",
+        "sourceDate": "2025-11-20",
+        "sourceSnippet": "Allergies: PRAVACHOL - Developed myalgias."
+      }
+    }
+  ]
+}

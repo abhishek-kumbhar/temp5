@@ -1,0 +1,66 @@
+{
+  "filename": "visit_note_127_32930513.txt",
+  "visitDate": "03-17-2024",
+  "problems": [
+    {
+      "problemName": "Hypercholesterolemia",
+      "severity": "Yellow",
+      "status": "Under Evaluation",
+      "reasoning": "Hypercholesterolemia is under evaluation due to elevated APO B levels and issues with statins. Considering LDL lowering agent such as Repatha.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930513",
+        "sourceDate": "2024-03-17",
+        "sourceSnippet": "HYPERCHOLESTEROLEMIA (Established Diagnosis). He has a small amount of underlying CAD and APO B levels are elevated at 164 11/23 and 1/2024. No specific Rx for that, but it seems reasonable that we rx his LDL Cholesterol."
+      }
+    },
+    {
+      "problemName": "Elevated PSA",
+      "severity": "Red",
+      "status": "Under Evaluation",
+      "reasoning": "PSA has increased from 4.65 in June 2021, to 5.46 in November 2022, and is now 7.08, indicating a potential concern.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930513",
+        "sourceDate": "2024-03-17",
+        "sourceSnippet": "PSA has now increased from 4.65 in June 2021, to 5.46 in November 2022, and is now 7.08."
+      }
+    },
+    {
+      "problemName": "Triglycerides",
+      "severity": "Yellow",
+      "status": "Improving",
+      "reasoning": "Triglycerides were elevated in November 2023 at 480, but dropped to 130 in January 2024.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930513",
+        "sourceDate": "2024-03-17",
+        "sourceSnippet": "Triglycerides elevated in November 2023 at 480, but dropped to 130 in January 2024."
+      }
+    },
+    {
+      "problemName": "Allergy to Crestor",
+      "severity": "Yellow",
+      "status": "Active",
+      "reasoning": "Patient developed myalgias due to Crestor, indicating an active allergy.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930513",
+        "sourceDate": "2024-03-17",
+        "sourceSnippet": "Allergies: CRESTOR - Developed myalgias."
+      }
+    },
+    {
+      "problemName": "Allergy to Pravachol",
+      "severity": "Yellow",
+      "status": "Active",
+      "reasoning": "Patient developed myalgias due to Pravachol, indicating an active allergy.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930513",
+        "sourceDate": "2024-03-17",
+        "sourceSnippet": "Allergies: PRAVACHOL - Developed myalgias."
+      }
+    }
+  ]
+}

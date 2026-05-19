@@ -1,0 +1,42 @@
+{
+  "filename": "visit_note_107_32928259.txt",
+  "visitDate": "12-20-2022",
+  "problems": [
+    {
+      "problemName": "High cholesterol",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "The patient has a history of high cholesterol readings. No specific medications or additional plans linked.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928259",
+        "sourceDate": "2022-12-20",
+        "sourceSnippet": "The patient has undergone various tests over the years, including CBC, CMP, lipid panels, PSA, and others, with results mostly normal except for some high cholesterol readings."
+      }
+    },
+    {
+      "problemName": "Low vitamin D levels",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "The patient has a history of low vitamin D levels. No specific medications or additional plans linked.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928259",
+        "sourceDate": "2022-12-20",
+        "sourceSnippet": "The patient has undergone various tests over the years, including CBC, CMP, lipid panels, PSA, and others, with results mostly normal except for some high cholesterol readings and low vitamin D levels."
+      }
+    },
+    {
+      "problemName": "Allergy to PRAVACHOL",
+      "severity": "Yellow",
+      "status": "Resolved",
+      "reasoning": "The patient has a history of allergies to PRAVACHOL, which caused myalgias.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928259",
+        "sourceDate": "2022-12-20",
+        "sourceSnippet": "The patient has a history of allergies to PRAVACHOL, which caused myalgias."
+      }
+    }
+  ]
+}

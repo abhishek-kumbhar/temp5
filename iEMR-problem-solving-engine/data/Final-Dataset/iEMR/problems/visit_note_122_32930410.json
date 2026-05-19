@@ -1,0 +1,42 @@
+{
+  "filename": "visit_note_122_32930410.txt",
+  "visitDate": "01-21-2024",
+  "problems": [
+    {
+      "problemName": "Elevated Hemoglobin A1c",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Hemoglobin A1c is 6.1, indicating prediabetes. Requires monitoring and potential lifestyle changes.",
+      "reasoningSource": {
+        "sourceType": "labReport",
+        "sourceId": "",
+        "sourceDate": "2024-01-09",
+        "sourceSnippet": "Hemoglobin A1c A, 01 6.1 High % 4.8-5.6Please Note: A, 01Prediabetes: 5.7 - 6.4Diabetes: &gt;6.4"
+      }
+    },
+    {
+      "problemName": "Elevated Apolipoprotein B",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Apolipoprotein B is 164, classified as very high, indicating increased cardiovascular risk.",
+      "reasoningSource": {
+        "sourceType": "labReport",
+        "sourceId": "",
+        "sourceDate": "2024-01-09",
+        "sourceSnippet": "Apolipoprotein B C, 02 164 High mg/dL &lt;90Desirable &lt; 90Borderline High 90 - 99High 100 - 130Very High &gt;130"
+      }
+    },
+    {
+      "problemName": "Allergy to Pravachol",
+      "severity": "Yellow",
+      "status": "Resolved",
+      "reasoning": "Patient developed myalgias with Pravachol, indicating an allergic reaction.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930410",
+        "sourceDate": "2024-01-21",
+        "sourceSnippet": "Allergies: - PRAVACHOL - Developed myalgias."
+      }
+    }
+  ]
+}

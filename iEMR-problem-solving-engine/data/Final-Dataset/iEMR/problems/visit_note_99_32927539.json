@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_99_32927539.txt",
+  "visitDate": "03-08-2022",
+  "problems": [
+    {
+      "problemName": "Preventive Care",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient was seen for a full body MRI and received Biologics IV for healing. Various tests conducted historically.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32927539",
+        "sourceDate": "2022-03-08",
+        "sourceSnippet": "Patient was seen at Fountain Life Center in Naples, FL for a full body MRI. Biologics IV was administered, which is a purified, placental-derived tissue product used to promote healing."
+      }
+    },
+    {
+      "problemName": "Shoulder Pain",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Shoulder pain noted with onset on 01/21/2022. No additional details provided.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32927539",
+        "sourceDate": "2022-03-08",
+        "sourceSnippet": "Shoulder pain noted with no additional readable text content provided."
+      }
+    }
+  ]
+}

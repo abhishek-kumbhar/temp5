@@ -1,0 +1,61 @@
+=== VISIT INFORMATION ===
+Visit Date: 08/16/2024 17:03  
+Visit Code: 32930678  
+Visit Type: Consultation  
+
+=== CHIEF COMPLAINT ===
+CAD and Elevated PSA  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 74-year-old male with a history of CAD and elevated PSA. The elevated PSA was initially presented as borderline PSA on 03/27/2013 and was replaced by elevated PSA on 11/24/2013. A PET scan on 05/20/2024 showed abnormal findings with a few punctate foci of radiotracer uptake in the prostate gland and one focus in the left seminal vesicle. There was no evidence of pelvic lymphadenopathy, extra-pelvic lymphadenopathy, osseous metastases, or soft tissue metastases. The mi-M-stage was T1a, N0 M0. The patient had a PSA level of 4.5 ng/mL on 04/02/2015, which was high, and normal levels of 2.9 on 06/12/2014, and 3 on 08/03/2011 and 01/21/2011. The last assessment noted elevated PSA under evaluation, with a rise in PSA levels leading to a PSMA PET scan that was positive for three punctate lesions. Further evaluation is planned with a parametric MRI and an ISO-PSA. A conference with Dr. Faouk at Cleveland Clinic is planned for an MRI plus ultrasound-guided biopsy under sedation via the perineal approach.  
+
+=== PAST MEDICAL HISTORY ===
+- Hemorrhoids #2 - 12/11/2012  
+- Colon Polyps - 09/25/2007 - Small Tubular adenoma in 2013 and 2003  
+- Cauterization of Hemorrhoids - 01/01/1962 - Hospitalized  
+
+=== SOCIAL HISTORY ===
+- Exercise: Starting 2 miles/day last few days, weight lifting  
+- Alcohol: Wine 1 glass a day  
+- Employment: CEO of Intelligent Medical Objects since 1994  
+- Married: Married with children -- Wife (Theresa) is a gynecologist  
+- Tobacco: Used to smoke tobacco occasionally in the 1970s  
+
+=== FAMILY HISTORY ===
+- Brother (Brad): [Deceased] - Cause of Death: ALS (Amyotrophic Lateral Sclerosis)  
+- Brother (Frydown): [Alive] - Healthy, Peptic ulcer disease  
+- Father (Mahmood): [Deceased] - Cause of Death: CVA. He also had an ulcer in his intestines which predisposed him to having a stroke. HTN with low pulse. Also had colonic fistulas.  
+- Mother (Telat): [Deceased] - Healthy. Memory problems most likely related to head trauma.  
+
+=== ASSESSMENT AND PLAN ===
+
+CAD (Working Diagnosis)
+- Onset Date: 08/16/2024 17:06
+- Current Status: CAD (Working Diagnosis).
+
+ELEVATED PSA (Working Diagnosis)
+- Onset Date: 03/27/2013 19:55
+- End Date: 01/30/2024 16:45
+- Current Status: Elevated PSA (Working Diagnosis).
+- Assessment: Elevated PSA (Working Diagnosis), Under Evaluation.
+- Historical Context: Presented as BORDERLINE PSA on 03/27/2013. BORDERLINE PSA replaced by ELEVATED PSA on 11/24/2013. PET scan on 05/20/2024 showed abnormal findings. Last seen for elevated PSA on 06/16/2024.
+- Plan: Further evaluation with parametric MRI and ISO-PSA. MRI plus ultrasound-guided biopsy planned under sedation via perineal approach.
+
+=== ORDERS AND PLANS ===
+
+- PSA (Tests)
+  Status: Pending
+  Order Date: 06/10/2014 11:55
+  Description: PSA
+  Instructions: PSA Pending
+
+- Dr. Allen Chernoff (plan)
+  Status: Pending
+  Order Date: 11/24/2013 15:50
+  Description: Dr. Allen Chernoff
+  Instructions: Dr. Allen Chernoff Address Pending
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies: CRESTOR - Developed myalgias. PRAVACHOL - Developed myalgias.  
+
+=== END OF VISIT NOTE ===

@@ -1,0 +1,42 @@
+{
+  "filename": "visit_note_85_31997676.txt",
+  "visitDate": "03-31-2015",
+  "problems": [
+    {
+      "problemName": "Back Pain #5",
+      "severity": "Red",
+      "status": "Under Evaluation",
+      "reasoning": "The patient's back pain has worsened in the last 3 days, and Motrin is not helping. It is very hard for him to get out of bed in the morning and out of a chair if seated for a long period.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "31997676",
+        "sourceDate": "2015-03-31",
+        "sourceSnippet": "In last 3 days he has had it much worse and Motrin not helping. Very hard to get out of bed in the morning. Also hard to get out of chair if there for a long period of time."
+      }
+    },
+    {
+      "problemName": "Colon Polyps",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "The patient is up to date on follow-up for colon polyps, with a history of tubular adenoma.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "31997676",
+        "sourceDate": "2015-03-31",
+        "sourceSnippet": "COLON POLYPS (Working Diagnosis), Up to Date on follow up."
+      }
+    },
+    {
+      "problemName": "Elevated PSA",
+      "severity": "Green",
+      "status": "Improving",
+      "reasoning": "The PSA level has dropped, with a previous normal result at 2.9.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "31997676",
+        "sourceDate": "2015-03-31",
+        "sourceSnippet": "PSA 6/12/2014 Normal at 2.9."
+      }
+    }
+  ]
+}

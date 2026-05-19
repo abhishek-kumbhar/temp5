@@ -1,0 +1,145 @@
+=== VISIT INFORMATION ===
+Visit Date: 01/19/2011 11:52  
+Visit Code: 28872612  
+Visit Type: Office Visit  
+
+=== CHIEF COMPLAINT ===
+Perineal pain  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 60-year-old male presenting with perineal pain. The onset was on 01/19/2011. The patient first noticed the pain after shoveling snow and experienced discomfort in the lower back, which led him to stop the activity. Later, after a prolonged, stressful business meeting, he noticed discomfort in the perineal area, described as extending from around the scrotum to the sacral area. He reports frequent urination but denies systemic symptoms and is not febrile.  
+
+History for Hypercholesterolemia:  
+Onset on 04/25/2003. The patient has been monitored for hypercholesterolemia with abnormal lipid panels noted on 02/23/2005 and 09/26/2007.  
+
+History for Colon Polyps:  
+Onset on 09/25/2007. The patient has a personal history of adenomatous polyps noted in a 2003 exam.  
+
+History for Xerosis:  
+Onset on 12/21/2009. The patient has been treated for dry skin.  
+
+History for Abnormal LFT's:  
+Onset on 02/21/2005. The patient has had abnormal liver function tests, with a comprehensive metabolic panel showing normal results except for elevated ALT and GGT on 02/14/2005.  
+
+History for BPH:  
+Onset on 12/21/2009. The patient is asymptomatic for benign prostatic hyperplasia.  
+
+=== REVIEW OF SYSTEMS ===
+Not documented in the visit text.  
+
+=== PHYSICAL EXAMINATION ===
+BP: 122/78 (Sitting, Left Arm, Medium Cuff)  
+HR: 67 (Regular)  
+Wt: 168 (Clothed Without Shoes)  
+
+General: Relaxed and well-kempt.  
+Skin: No suspicious moles, not pale.  
+HEENT: Ears clear, TMs normal bilaterally, fundi normal, sclera non-icteric, throat without erythema or exudate.  
+Neck: No carotid bruits, no JVD.  
+Lymph: Normal, nonpalpable.  
+Chest: Clear to auscultation bilaterally.  
+Heart: Regular rate and rhythm, normal S1, S2, no murmurs, rubs, or gallops.  
+Abdomen: Soft, non-tender, no palpable masses, no organomegaly, no palpable aneurysm.  
+Rectal: No masses, prostate 3 plus, heme negative.  
+Extremities: No cyanosis, clubbing, or edema, dorsalis pedis and posterior tibial pulses are 2 plus.  
+Neurological: Alert and oriented x3, non-focal.  
+
+=== PAST MEDICAL HISTORY ===
+Not documented in the visit text.  
+
+=== SOCIAL HISTORY ===
+Exercise: Starting 1 mile/day last few days.  
+Alcohol: Wine 2-3 glasses per week for 4 years.  
+Employment: CEO of Intelligent Medical Objects since 1994.  
+Marital Status: Married with children.  
+Tobacco: Used to smoke occasionally in the 1970s.  
+
+=== FAMILY HISTORY ===
+Brother (Brad): Alive, healthy.  
+Brother (Frydown): Alive, healthy, peptic ulcer disease.  
+Brother (Shon): Alive, healthy.  
+Father (Mahmood): Deceased, cause of death CVA, had ulcer in intestines, HTN with low pulse, colonic fistulas.  
+Mother (Telat): Deceased, healthy, memory problems likely related to head trauma.  
+Sister (Faridh): Alive, healthy, breast cancer at age 68.  
+
+=== ASSESSMENT AND PLAN ===
+
+PERINEAL PAIN (Working Diagnosis)
+- Onset Date: 01/19/2011 10:04
+- Current Status: Under Evaluation
+- Assessment: The patient shoveled snow yesterday. He did feel some discomfort in his low back and he stopped doing it. Later that day after prolonged, stressful business meeting where he was sitting he noticed a discomfort in the perineal area. He describes the discomfort that was basically from around the scrotum up to the sacral area. He found no alleviating or worsening physicians. He was able to sleep comfortably. He does note perhaps a little discomfort with urination but that does not have a major change there. Is not febrile. He denies systemic symptoms.
+- Historical Context: Onset on 01/19/2011. First seen by me for PERINEAL PAIN on 01/19/2011 09:59 AM. Last seen by me for PERINEAL PAIN on 01/19/2011 09:59 AM. Assessment at that time was: PERINEAL PAIN (Working Diagnosis), Under Evaluation. Note: Developed after snow shoveling. He more or less woke up with it the next am. Does find himself urinating frequently. ? Prostatitis or Musculoskeletal, will see, ck urine. Pt to come in for Urinalysis and Urine Culture.
+- Plan: Urinalysis (Pending), Urine Culture (Pending)
+
+HYPERCHOLESTEROLEMIA (Working Diagnosis)
+- Onset Date: 04/25/2003 12:17
+- Current Status: Under Evaluation
+- Assessment: I think he definitely needs meds here. Start Crestor. Given written info regarding Crestor potential side effects.
+- Historical Context: Onset on 04/25/2003. First seen by me for HYPERCHOLESTEROLEMIA on 04/25/2003 11:46 AM. Problem details: Tests: CHOL/HDL/LDL 02/23/2005 ABNORMAL 225/43/144 LIPID PANEL 09/26/2007 HIGH Cholesterol, Total: 229 mg/dL, Triglycerides: 327 mg/dL, HDL Cholesterol: 31 mg/dL, LDL Cholesterol Calc: 133 mg/dL Meds: ASPIRIN 325 MG 1 TAB PO QD NIASPAN 500 MG 1 TAB ER PO QD Last seen by me for HYPERCHOLESTEROLEMIA on 01/19/2011 09:59 AM. Assessment at that time was: HYPERCHOLESTEROLEMIA (Working Diagnosis). Note: Will need to draw lipid levels.
+- Plan: Lipid Panel
+
+COLON POLYPS (Working Diagnosis)
+- Onset Date: 09/25/2007 12:20
+- Current Status: Personal History of this
+- Assessment: COLON POLYPS (Working Diagnosis), Personal History of this.
+- Historical Context: Onset on 09/25/2007. First seen by me for COLON POLYPS on 09/25/2007 12:10 PM. Last seen by me for COLON POLYPS on 12/28/2009 05:22 PM. Assessment at that time was: COLON POLYPS (Working Diagnosis), Personal History of this. Note: has Adenomatous Polyp on 2003 exam. Tsang. Wants someone who takes his insurance. Needs a Colonoscope.
+- Plan: Colonoscopy
+
+XEROSIS (Working Diagnosis)
+- Onset Date: 12/21/2009 16:08
+- Current Status: Starting Treatment
+- Assessment: XEROSIS (Working Diagnosis).
+- Historical Context: Onset on 12/21/2009. First seen by me for XEROSIS on 12/21/2009 03:14 PM. Last seen by me for XEROSIS on 12/21/2009 03:14 PM. Assessment at that time was: XEROSIS (Working Diagnosis), Starting Treatment. Note: The patient's skin is too dry. Given instructions.
+- Plan: Dry Skin, Getting Vaseline Skin Products, VASELINE INTENSIVE RESCUE HEAL & REPAIR BALM, VASELINE MOISTURE LOCKING CREAM
+
+ABNORMAL LFT'S (Working Diagnosis)
+- Onset Date: 02/21/2005 12:28
+- Current Status: Under Evaluation
+- Assessment: ABNORMAL LFT'S (Working Diagnosis).
+- Historical Context: Onset on 02/21/2005. First seen by me for ABNORMAL LFT'S on 02/21/2005 12:26 PM. Problem details: Tests: CMP 02/14/2005 NORMAL EXCEPT ALT (SGPT) 41, GGT 67 COMPREHENSIVE METABOLIC PANEL 09/26/2007 NORMAL Last seen by me for ABNORMAL LFT'S on 01/19/2011 09:59 AM. Assessment at that time was: ABNORMAL LFT'S (Working Diagnosis), Under Evaluation. Note: Will check CMP and CBC.
+- Plan: Comprehensive Metabolic Panel
+
+BPH (Working Diagnosis)
+- Onset Date: 12/21/2009 16:09
+- Current Status: Asymptomatic
+- Assessment: BPH (Working Diagnosis).
+- Historical Context: Onset on 12/21/2009. First seen by me for BPH on 12/21/2009 03:14 PM. Last seen by me for BPH on 12/21/2009 03:14 PM. Assessment at that time was: BPH (Working Diagnosis), Asymptomatic.
+
+=== ACTIVE MEDICATIONS ===
+- CRESTOR  
+  Prescription: CRESTOR 10 MG 1 TAB ORAL QD. May not Substitute. This drug is also known as ROSUVASTATIN. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. Reason: HYPERCHOLESTEROLEMIA.  
+  Start Date: 01/19/2011 12:35  
+
+=== DISCONTINUED MEDICATIONS ===
+- NIASPAN  
+  Prescription: NIASPAN 500 MG 1 TAB ER PO QD (Discontinue). May substitute. This drug is also known as NIACIN. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. Warning: Take an aspirin with start of breakfast. Then take Niaspan 30 minutes later. Can cause flushing reaction which is greatly reduced if taken this way. Stop both aspirin and Niaspan if nausea or stomach upset.  
+  Start Date: 12/23/2009 17:46  
+
+- ASPIRIN  
+  Prescription: ASPIRIN 325 MG 1 TAB PO QD (Discontinue). May not Substitute. Quantity: #90 Ref. Quantity: #90 PRN x1 Year. Warning: Take with food. Stop if stomach upset, abnormal bleeding or black bowel movements.  
+  Start Date: 12/23/2009 17:48  
+
+=== ORDERS AND PLANS ===
+- PATHOLOGY REPORT  
+  Status: Complete  
+  Order Date: 01/19/2011 09:59  
+  Description: PATHOLOGY REPORT  
+  Results/Findings: Large intestine, ascending colon, endoscopic biopsy: - Hyperplastic polyp. B) Large intestine, sigmoid colon, endoscopic biopsy: Tubular adenoma.  
+  Adjudication Notes: NORMAL EXCEPT Large intestine, ascending colon, endoscopic biopsy: - Hyperplastic polyp. B) Large intestine, sigmoid colon, endoscopic biopsy: Tubular adenoma. Adjudicated on 01/19/2011 by Kim Meyers.  
+
+- COLONOSCOPY (Tests)  
+  Status: Pending  
+  Order Date: 01/19/2011 11:59  
+  Description: COLONOSCOPY  
+  Instructions: COLONOSCOPY Dr. Jonathan Williams Pending  
+
+- Statin Warnings (plan)  
+  Status: Pending  
+  Order Date: 01/19/2011 12:35  
+  Description: Statin Warnings  
+  Instructions: Statin Warnings Statin Warnings - Crestor Pending  
+
+=== ADDITIONAL CLINICAL NOTES ===
+The patient was given written information regarding Crestor and its potential side effects.  
+
+=== END OF VISIT NOTE ===

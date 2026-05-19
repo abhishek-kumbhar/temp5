@@ -1,0 +1,18 @@
+{
+  "filename": "Research_Encounter_Summary_Northwestern Memorial HealthCare_2013-12-11_c05de977194bf3b1a4958db499fc2b94.txt",
+  "visitDate": "12-11-2013",
+  "problems": [
+    {
+      "problemName": "Coronary artery disease",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "No clinical, electrocardiographic or echocardiographic evidence of exercise-induced myocardial ischemia. Stress test was normal.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2013-12-11",
+        "sourceSnippet": "In summary, there is no clinical, electrocardiographic or echocardiographic evidence of exercise-induced myocardial ischemia. The stress test was performed with the physician present in the echocardiography laboratory."
+      }
+    }
+  ]
+}

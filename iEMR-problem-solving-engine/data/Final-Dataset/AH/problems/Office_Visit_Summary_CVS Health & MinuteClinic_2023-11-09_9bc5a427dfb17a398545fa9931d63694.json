@@ -1,0 +1,18 @@
+{
+  "filename": "Office_Visit_Summary_CVS Health & MinuteClinic_2023-11-09_9bc5a427dfb17a398545fa9931d63694.txt",
+  "visitDate": "11-09-2023",
+  "problems": [
+    {
+      "problemName": "Suspected COVID-19 exposure",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Lab Interpretation: Normal on 11/09/2023. Patient tested negative for COVID-19 on 11/09/2023 following a suspected exposure documented in medical history.",
+      "reasoningSource": {
+        "sourceType": "labReport",
+        "sourceId": "",
+        "sourceDate": "2023-11-09",
+        "sourceSnippet": "BinaxNOW COVID-19 Ag: Negative on 11/09/2023"
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 05/07/2003
+Encounter Type: Hospital Encounter
+Organization: NorthShore University HealthSystem
+Location: AMBULATORY SURGERY GLENBROOK
+Location Type: Surgery
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-847-272-1242
+Address: 1310 ST. WILLIAM DR., LIBERTYVILLE, IL 60048
+
+=== CHIEF COMPLAINT / REASON FOR VISIT ===
+Pre-Procedure Diagnose(s): Inguinal hernia
+
+=== HISTORY OF PRESENT ILLNESS ===
+Frank Naeymi-Rad is a 52-year-old male. The patient was scheduled for a laparoscopic left inguinal hernia repair. The preoperative diagnosis was left inguinal hernia, and the postoperative diagnosis remained the same. The patient has a history of elevated cholesterol but no known respiratory, gastrointestinal, renal/endocrine, or neuro/musculoskeletal conditions. The patient denies any personal or significant family anesthetic difficulties.
+
+=== PHYSICAL EXAMINATION ===
+Vital Signs: BP 100/60, Pulse 56, Temp 97.1°F, Height 179.1 cm, Weight 76.204 kg, BMI 23.76 kg/m2. Cardiac examination was normal, and pulmonary examination was normal. Airway examination showed Mallampati I, normal teeth, and an unremarkable neck.
+
+=== VITAL SIGNS ===
+Height: 179.1 cm at 05/07/2003
+Weight: 76.204 kg at 05/07/2003
+BMI: 23.76 kg/m2 at 05/07/2003
+
+=== MEDICAL HISTORY ===
+Past Medical History: Cardiovascular: elevated cholesterol
+
+=== SOCIAL HISTORY ===
+Sex assigned at birth at 08/28/1950; Alcoholic beverage intake: Current drinker of alcohol (finding) at 04/02/2003; Related person: Theresa Kepic (Wife, Personal Relationship) | phone: +1-847-362-0079; Tobacco smoking status NHIS: Never smoked tobacco
+
+=== ASSESSMENT AND PLAN ===
+The patient underwent a laparoscopic left inguinal hernia repair. The operation was performed under general anesthesia. The abdomen and groin were prepped and draped in standard fashion. A polypropylene patch was placed over Hasselbach's triangle and secured with an endostapling device. The patient was awakened, extubated, and taken to recovery in stable condition. The scrotum was inspected after the repair to confirm normal anatomic positioning of the testicles. The patient met criteria for discharge.
+
+=== ACTIVE MEDICATIONS ===
+Metoclopramide SOLN 10 mg: 05/07/2003
+Vicodin TABS 1-2 Tab: 05/07/2003
+HYDROCODONE-APAP 5-500 MG PO TABS: 05/07/2003
+HYDROMORPHONE HCL 2 MG/ML IJ SOLN: 05/07/2003
+BUPIVACAINE-EPINEPHRINE 0.5-1:200000 % IJ SOLN: 05/07/2003
+CeFAZolin 1 G: 05/07/2003
+
+=== PROVIDERS ===
+Name: Cynthia Zzbrodell RN, Date: 05/07/2003
+Name: David Winchester MD, Specialty: Gastrointestinal and General Surgery, Address: 9532 Eagle Way Suite 1155 Chicago IL 60678-1095, Phone: +1-847-570-1700, Date: 05/07/2003
+Name: Howard Bennett MD, Specialty: Anesthesia, Address: 2100 Pfingsten Rd. Department of Anesthesia Glenview IL 60026-1301, Phone: +1-847-657-5812, Date: 05/07/2003
+Name: K.O. Reddington RN, Date: 05/07/2003
+Name: Kathleen Rich APN-CRNA, Specialty: Anesthesia, Date: 05/07/2003
+Name: Megan Zzcloud, Specialty: TER as of 9/14-ALS-9/15/04 PsID: 120824 & T003027; Physician Assistant;, Date: 05/07/2003
+Name: Roxane Relucio RN, Date: 05/07/2003
+
+=== DOCUMENT TEXT (FULL) ===
+PT. able to void approx. 150 cc w/o difficulty. pt. st. cathed for a 400cc result of clr dark yellow urine. iv bag #4 up. pt. denies nausea, denies increase in pain level, declines offers for pain meds. pt. continues to take p.o. fluids w/o problem. Surgery PA-student POST-OP REPORT PRE-OP DX: Left inguinal hernia POST-OP DX: same SURGEON: DJ Winchester ASSISTANTS: M. Cloud PAS PROCEDURE: laparoscopic left inguinal hernia repair FINDINGS: see op note SPECIMEN: none EBL: minimal OTHER: pt. feeling uncomfortable, unable to urinate-bladder scanned for a result of 384 cc. Pt. up and walking in hall, w/ assist.will monitor for void or possible st. cath. PT. c/o nausea after atempts to get up to void. Reglan given per MAR. unable to void. Pt. is resting w/ pillow under knees. Wife at bedside. unable to void thus far. POST ANESTHESIA NOTE: VSS. PT. MET CRITERIA FOR DISCHARGE. I have examined the patient. I have reviewed the patient's history. I have discussed anesthesia options, benefits and risks. I agree with the preanesthetic evaluation note as written. Plan to proceed with anesthetic management. PREANESTHETIC EVALUATION Frank Naeymi-Rad is a 52YO male Date: 5/7/2003 TIme: 8:53 AM Vital Signs:BP 100/60 | Pulse 56 | Temp 97.1 | Ht 5' 10.5" (1.791m) | Wt 168 lbs (76.204 kg) Proposed Procedure: laparoscopic left inguinal herniorraphy Any solids within 6 hours: No Significant family anesthetic difficulty: No History of personal anesthetic difficulty:No Additional Comment: Review of patient's allergies indicates no known allergies. No current outpatient prescriptions on file. Review of patient's past surgical history indicates: HEMORRHOIDECTOMY, EXTERNAL COLONOSCOPY & POLYPECTOMY 4/2/2003 Comment: Tobacco: No Alcohol: Less than two drinks per day Past Medical History: Cardiovascular:elevated cholesterol Respiratory:no known condition Gastrointestinal:no known condition Renal/Endocrine:no known condition Neuro/musculoskeletal:no known condition Miscellaneous:none Pregnancy: N/A Airway Examination: mallampati I normal teeth neck-unremarkable Cardiac Examination:normal Pulmonary: normal other: Laboratory: Hb:15 g/dl Electrocardiogram:sinus rhythm CXR: none Additional Information: ASA Class:2 Anesthetic Plan: General anesthesia with oraltracheal intubation Consent: General Anesthesia: Benefits and alternatives to the anesthetic plan were discussed with the patient. The common risks of general anesthesia were explained including but not limited to nausea/vomiting, oral trauma, sore throat, aspiration, and muscle aches. PREOPERATIVE ASSESSMENT The indications for surgery remain. Discussion of Risks, Benefits & Alternatives with patient completed. The History and Physical was completed within the last 30 days. Changes noted in the patient's History and Physical include:none. Surgeon signature is electronic. 5/6/2003 Surgical Preadmission Testing Update History & Physical Completed. On: 4/25/03 by Dr. Meyers. Laboratory Tests Completed on 4/25/03, cbc. Last EKG Completed0n 4/25/03. Last Xray Not ordered. Blood No blood ordered. Procedure(s): REPAIR ING HERNIA,5+Y/O,REDUCIBL Pre-Procedure Diagnose(s): Inguinal hernia Post-Procedure Diagnose(s): Inguinal hernia PREOPERATIVE DIAGNOSIS: left inguinal hernia. POSTOPERATIVE DIAGNOSIS: left direct inguinal hernia. OPERATION PERFORMED: Laparoscopic left inguinal herniorrhaphy. ANESTHESIA: General. TECHNIQUE: The patient was placed supine after induction of a general anesthetic. The abdomen and groin were prepped and draped in standard fashion. 0.50% Marcaine with epinephrine was used to anesthetize the skin around the umbilicus. A periumbilical incision was created. The laparoscope was introduced. Additional local anesthetic was delivered bilaterally and a left 12-mm trocars was placed along with a right 5mm trocar.. Visual exploration of the abdomen was performed. The peritoneum was incised within the left side of the lower abdomen after establishing direct visualization of a large indirect recurrence. Peritoneal flaps were created and the hernia sac was removed from the recurrence. A polypropylene patch was fashioned to size and placed over Hasselbach's triangle, deep to the epigastric vessels and spermatic cord and was attached to the pubic tubercle, iliopubic tract, and anterior abdominal wall with an endostapling device. The patch encircled the cord and inferior epigastric vessels. Care was taken to avoid stapling in the vacinity of the femoral vessels and nerve. The peritoneal flap was closed with an Endo-stitch using a 2-0 Polysorb suture. The left trocar incision were closed with a port closing device using 0 Vicryl suture and the skin incisions were closed with a 4-0 Vicryl subcuticular closure. Steri-Strips were applied. The patient was awakened, extubated, and taken to recovery in stable condition. The scrotum was inspected after the repair to confirm normal anatomic positioning of the testicles. At the end of the operation all sponge, instrument, and needle counts were correct.
+
+=== END OF VISIT NOTE ===

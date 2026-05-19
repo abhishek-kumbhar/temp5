@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_104_32928239.txt",
+  "visitDate": "08-11-2022",
+  "problems": [
+    {
+      "problemName": "Shoulder Pain",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "The patient has shoulder pain with a full thickness tear of the right supraspinatus tendon and degenerative changes. Impression: 1. Arthropathic right acromioclavicular joint. 2. Degenerative changes at the right humeral head. 3. Full thickness tear of the right supraspinatus tendon.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928239",
+        "sourceDate": "2022-08-11",
+        "sourceSnippet": "Impression: 1. Arthropathic right acromioclavicular joint. 2. Degenerative changes are seen at the right humeral head expressed by denuded articular cartilage with underlying cortical fibrillation and subchondral edema. 3. The right supraspinatus tendon shows full thickness tear measuring 25 x 24 x 19 mm in the largest dimensions in the 3 orthogonal planes."
+      }
+    },
+    {
+      "problemName": "Allergy to Pravachol",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "The patient developed myalgias as a reaction to Pravachol, indicating an allergy.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928239",
+        "sourceDate": "2022-08-11",
+        "sourceSnippet": "Allergies: Pravachol - Developed myalgias."
+      }
+    }
+  ]
+}

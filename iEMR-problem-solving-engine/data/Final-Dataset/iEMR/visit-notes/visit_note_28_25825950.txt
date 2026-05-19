@@ -1,0 +1,65 @@
+=== VISIT INFORMATION ===
+Visit Date: 10/06/2006 16:54  
+Visit Code: 25825950  
+Visit Type: Office Visit  
+
+=== CHIEF COMPLAINT ===
+Back pain, hemorrhoids, hypercholesterolemia, abnormal LFTs, and chest pain.
+
+=== HISTORY OF PRESENT ILLNESS ===
+- **Back Pain**: Onset on 01/20/2005. The patient was first seen for back pain on 01/20/2005 and last seen on 04/28/2005. The assessment at that time was back pain, much improved. Etiology was never clear, seemed musculoskeletal in origin. The condition is now resolved.
+  
+- **Hemorrhoids**: Onset on 04/28/2005. The patient was first seen for hemorrhoids on 04/28/2005. The assessment at that time was hemorrhoids, resolved. The patient had a palpable lump, and Anusol helped but worsened with exercise. The patient was advised to use Golytely once, do Sitz baths, and use Anusol daily.
+
+- **Hypercholesterolemia**: Onset on 04/25/2003. The patient was first seen for hypercholesterolemia on 04/25/2003 and last seen on 02/21/2005. The condition is under fair control.
+
+- **Abnormal LFTs**: Onset on 02/21/2005. The patient was first seen for abnormal LFTs on 02/21/2005. The condition is close to goal. The assessment at that time was likely fatty liver.
+
+- **Chest Pain**: Onset on 10/06/2006. The patient has noticed for the last 2 days a sharp area around his nipple, occurring after eating pizza 2 nights ago. The sharp discomfort comes and goes, does not last very long, and is a very circumscribed area. This sounds like some sort of esophageal irritation or neuralgia and does not sound cardiac at this point. The patient is advised to take Zantac twice a day and call with his response.
+
+=== SOCIAL HISTORY ===
+- Exercise: Jogs 2 miles/day five days per week since 2000.
+- Alcohol: Wine 2-3 glasses per week for 4 years.
+- Employment: CEO of Intelligent Medical Objects since 1994.
+- Marital Status: Married with children. Daughter (Ivana) is 21 and top of her class in computer science at UCSF. Son (Andre) is 18 and going to Dominican University next year to study computer science. Wife (Theresa) is a gynecologist.
+- Tobacco: Used to smoke tobacco occasionally in the 1970s.
+
+=== FAMILY HISTORY ===
+- Brother (Brad): Alive, healthy.
+- Brother (Frydown): Alive, healthy, peptic ulcer disease.
+- Brother (Shon): Alive, healthy.
+- Father (Mahmood): Deceased, cause of death CVA. Had ulcer in intestines, HTN with low pulse, and colonic fistulas.
+- Mother (Telat): Alive, healthy, memory problems likely related to head trauma.
+- Sister (Faridh): Alive, healthy.
+
+=== ASSESSMENT AND PLAN ===
+
+**BACK PAIN (Working Diagnosis)**
+- Onset Date: 01/20/2005
+- Current Status: Resolved
+- Assessment: Back pain, much improved. Etiology never clear, seemed musculoskeletal in origin.
+
+**HEMORRHOIDS (Working Diagnosis)**
+- Onset Date: 04/28/2005
+- Current Status: Resolved
+- Assessment: Hemorrhoids, resolved. The patient had a palpable lump, and Anusol helped but worsened with exercise. Advised to use Golytely once, do Sitz baths, and use Anusol daily.
+
+**HYPERCHOLESTEROLEMIA (Working Diagnosis)**
+- Onset Date: 04/25/2003
+- Current Status: Fair Control
+- Assessment: Hypercholesterolemia, fair control.
+
+**ABNORMAL LFT'S (Working Diagnosis)**
+- Onset Date: 02/21/2005
+- Current Status: Close to Goal
+- Assessment: Abnormal LFTs, likely fatty liver.
+
+**CHEST PAIN (Working Diagnosis)**
+- Onset Date: 10/06/2006
+- Current Status: Under Evaluation
+- Assessment: The patient has noticed a sharp area around his nipple for the last 2 days, occurring after eating pizza. The discomfort comes and goes, does not last long, and is a very circumscribed area. It sounds like esophageal irritation or neuralgia, not cardiac. Advised to take Zantac twice a day and report back.
+
+=== ADDITIONAL CLINICAL NOTES ===
+- The patient is compliant with medications and reports no side effects or allergic reactions. Medications are effective and will be continued as adjudicated by Dr. Kim Meyers.
+
+=== END OF VISIT NOTE ===

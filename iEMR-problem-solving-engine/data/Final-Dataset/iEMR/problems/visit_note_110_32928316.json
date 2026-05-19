@@ -1,0 +1,102 @@
+{
+  "filename": "visit_note_110_32928316.txt",
+  "visitDate": "11-02-2022",
+  "problems": [
+    {
+      "problemName": "Right rotator cuff tear",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient is following with orthopedics at Rush for right rotator cuff tear. Pain with range of motion in right shoulder noted.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928316",
+        "sourceDate": "2022-11-02",
+        "sourceSnippet": "He has a right rotator cuff tear and is following with orthopedics at Rush."
+      }
+    },
+    {
+      "problemName": "Elevated PSA",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient has issues with elevated PSA and is following with urologist. Prostate biopsy was negative.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928316",
+        "sourceDate": "2022-11-02",
+        "sourceSnippet": "He has been experiencing issues with elevated PSA, BPH, and Peyronie's plaques."
+      }
+    },
+    {
+      "problemName": "Benign Prostatic Hypertrophy (BPH)",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient is experiencing issues with BPH and is following with urologist.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928316",
+        "sourceDate": "2022-11-02",
+        "sourceSnippet": "He has been experiencing issues with elevated PSA, BPH, and Peyronie's plaques."
+      }
+    },
+    {
+      "problemName": "Peyronie's plaques",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient is receiving treatment for Peyronie's plaques with shots and tools to stretch penile tissue.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928316",
+        "sourceDate": "2022-11-02",
+        "sourceSnippet": "He saw Dr. Levine at Rush urology where he was given shots for Peyronie's plaques along with several different tools such as a vacuum pump and a weight band to help stretch the penile tissue."
+      }
+    },
+    {
+      "problemName": "Erectile Dysfunction",
+      "severity": "Yellow",
+      "status": "Worsening",
+      "reasoning": "Patient notes significant decline in libido and erectile function since prostate biopsy. Unhappy with sexual performance.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928316",
+        "sourceDate": "2022-11-02",
+        "sourceSnippet": "He notes a significant decline in libido and erectile function since his prostate biopsy, which was negative."
+      }
+    },
+    {
+      "problemName": "Hyperlipidemia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient is non-compliant with rosuvastatin due to symptomatic knee pain.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928316",
+        "sourceDate": "2022-11-02",
+        "sourceSnippet": "He stopped statins because the rosuvastatin 40 mg caused symptomatic knee pain."
+      }
+    },
+    {
+      "problemName": "Bradycardia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Significant bradycardia noted on pulse oximetry, but asymptomatic.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928316",
+        "sourceDate": "2022-11-02",
+        "sourceSnippet": "We noted that he has significant bradycardia on pulse oximetry. This is asymptomatic."
+      }
+    },
+    {
+      "problemName": "Varicose veins",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Patient has symptomatic varicose veins in the right lower extremity.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928316",
+        "sourceDate": "2022-11-02",
+        "sourceSnippet": "He also has some symptomatic varicose veins in the right lower extremity."
+      }
+    }
+  ]
+}

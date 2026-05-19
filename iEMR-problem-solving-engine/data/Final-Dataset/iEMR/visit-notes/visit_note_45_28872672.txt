@@ -1,0 +1,40 @@
+=== VISIT INFORMATION ===
+Visit Date: 01/19/2011 12:38  
+Visit Code: 28872672  
+Visit Type: Visit Addendum  
+
+=== CHIEF COMPLAINT ===
+Foreign travel preparation  
+
+=== HISTORY OF PRESENT ILLNESS ===
+FOREIGN TRAVEL (Working Diagnosis)  
+- Onset Date: 01/19/2011 12:38  
+- Assessment: Under Evaluation. Going to Argentina. Given sleeping medication for trip. Told the patient about the value of Medjet Assist. Recommend bringing Antibiotic for trip in case infection occurs.  
+
+=== ASSESSMENT AND PLAN ===
+FOREIGN TRAVEL (Working Diagnosis)  
+- Onset Date: 01/19/2011 12:38  
+- Current Status: Under Evaluation  
+- Assessment: FOREIGN TRAVEL (Working Diagnosis), Under Evaluation.  
+- Clinical Notes: Going to Argentina. Given sleeping medication for trip. Told the patient about the value of Medjet Assist. Recommend bringing Antibiotic for trip in case infection occurs.  
+- Plan: Linked to medications and plans for travel preparation  
+
+=== ACTIVE MEDICATIONS ===
+- AMBIEN  
+  Prescription: AMBIEN 10 MG 1 TAB ORAL QHS PRN. May substitute. This drug is also known as ZOLPIDEM. Quantity: #10 Ref. Quantity: #10 x1. Reason: FOREIGN TRAVEL. This medication was started on 01/19/2011.  
+  Start Date: 01/19/2011 12:38  
+  Reason: FOREIGN TRAVEL  
+
+- LEVAQUIN  
+  Prescription: LEVAQUIN 500 mg 1 Tab PO QD. Levaquin is a powerful, broad spectrum antibiotic. It can be used for Pneumonia, Urinary infections, Abdominal Infections, Skin Infections and Traveller's diarrhea. Side effects are uncommon. Dizziness is sometimes seen after the first few doses. The absorption of the medication is greatly decreased, making the antibiotic far less effective, if you take Iron supplements, Multivitamins with iron, or Antacids within 2 hours of the dosage of Levaquin. May substitute. This drug is also known as LEVOFLOXACIN. Quantity: #7 Ref. Quantity: #7 x1. Reason: FOREIGN TRAVEL. This medication was started on 01/19/2011.  
+  Start Date: 01/19/2011 12:39  
+  Reason: FOREIGN TRAVEL  
+
+=== ORDERS AND PLANS ===
+- Medjet Assist Instruction (plan)  
+  Status: Pending  
+  Order Date: 01/19/2011 12:39  
+  Description: Medjet Assist Instruction  
+  Instructions: Medjet Assist Instruction DETAIL Pending  
+
+=== END OF VISIT NOTE ===

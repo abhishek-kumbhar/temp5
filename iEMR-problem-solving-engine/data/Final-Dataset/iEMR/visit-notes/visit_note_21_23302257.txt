@@ -1,0 +1,121 @@
+=== VISIT INFORMATION ===
+Visit Date: 01/20/2005 11:55  
+Visit Code: 23302257  
+Visit Type: Phone Encounter  
+
+=== CHIEF COMPLAINT ===
+Back pain  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 54-year-old male who experienced an acute worsening of back pain after shoveling snow. The pain does not radiate down the leg but is severe enough to cause discomfort while working and sleeping. There is no fever, testicular radiation, or abdominal pain.  
+
+BACK PAIN  
+- Onset Date: 03/02/2001  
+- Historical Context: First seen for back pain on 03/02/2001. Last seen on 04/25/2003.  
+
+PRE-OPERATIVE EXAMINATION  
+- Onset Date: 04/25/2003  
+- Historical Context: First and last seen on 04/25/2003.  
+
+UPPER RESPIRATORY INFECTION  
+- Onset Date: 12/16/2004  
+- Historical Context: First seen on 12/16/2004 and last seen on 12/20/2004. The patient developed conjunctivitis and was advised to resume Biaxin.  
+
+TOOTH ABSCESS  
+- Onset Date: 12/16/2004  
+- Historical Context: First and last seen on 12/16/2004. The patient related the abscess to a bad root canal and was advised to see Canzona.  
+
+=== PAST MEDICAL HISTORY ===
+Cauterization of hemorrhoids - 01/01/1962 - Hospitalized.  
+
+=== SOCIAL HISTORY ===
+Exercise: Jogs 2 miles/day five days per week since 2000.  
+Alcohol: Wine 2-3 glasses per week for 4 years.  
+Employment: CEO of Intelligent Medical Objects since 1994.  
+Marital Status: Married with children. Daughter (Ivana) is 21 and top of her class in computer science at UCSF. Son (Andre) is 18 and will attend Dominican University to study computer science. Wife (Theresa) is a gynecologist.  
+Tobacco: Used to smoke occasionally in the 1970s.  
+
+=== FAMILY HISTORY ===
+Brother (Brad) - Alive, healthy.  
+Brother (Frydown) - Alive, healthy, peptic ulcer disease.  
+Brother (Shon) - Alive, healthy.  
+Father (Mahmood) - Deceased, cause of death: CVA. Had intestinal ulcers, HTN with low pulse, and colonic fistulas.  
+Mother (Telat) - Alive, healthy, memory problems likely related to head trauma.  
+Sister (Faridh) - Alive, healthy.  
+
+=== ASSESSMENT AND PLAN ===
+
+BACK PAIN (Working Diagnosis)  
+- Onset Date: 03/02/2001  
+- End Date: 01/20/2005 11:56  
+- Current Status: Resolved  
+- Assessment: BACK PAIN (Working Diagnosis) (Status changed to Resolved).  
+- Historical Context: First seen for back pain on 03/02/2001. Last seen on 04/25/2003.  
+
+PRE-OPERATIVE EXAMINATION (Working Diagnosis)  
+- Onset Date: 04/25/2003  
+- End Date: 01/20/2005 12:01  
+- Current Status: Deleted  
+- Assessment: PRE-OPERATIVE EXAMINATION (Working Diagnosis) (Status changed to Deleted).  
+- Historical Context: First and last seen on 04/25/2003.  
+
+UPPER RESPIRATORY INFECTION (Established Diagnosis)  
+- Onset Date: 12/16/2004  
+- End Date: 01/20/2005 12:01  
+- Current Status: Resolved  
+- Assessment: UPPER RESPIRATORY INFECTION (Established Diagnosis) (Status changed to Resolved).  
+- Historical Context: First seen on 12/16/2004 and last seen on 12/20/2004. Developed conjunctivitis and advised to resume Biaxin.  
+
+TOOTH ABSCESS (Established Diagnosis)  
+- Onset Date: 12/16/2004  
+- End Date: 01/20/2005 12:01  
+- Current Status: Resolved  
+- Assessment: TOOTH ABSCESS (Established Diagnosis) (Status changed to Resolved).  
+- Historical Context: First and last seen on 12/16/2004. Related to a bad root canal, advised to see Canzona.  
+
+BACK PAIN (Working Diagnosis)  
+- Onset Date: 01/20/2005 12:02  
+- Current Status: Active  
+- Assessment: BACK PAIN (Working Diagnosis).  
+- Clinical Notes: This sounds like he has a disc. For that reason, we will give him a prednisone dose pack, and some Vicodin and Valium for his pain. He's going to use ice and call with progress.  
+
+=== ACTIVE MEDICATIONS ===
+- PREDNISONE  
+  Prescription: PREDNISONE 10 MG TAB PO As dir (Prednisone instructions: 4 tablets for 4 days, 3 tablets for 4 days, 2 tablets for 4 days, then one a day for a week.)  
+  Start Date: 01/20/2005 12:03  
+  Reason: BACK PAIN  
+
+- VALIUM  
+  Prescription: VALIUM 5 MG TAB PO PRN  
+  Start Date: 01/20/2005 12:04  
+  Reason: BACK PAIN  
+
+- VICODIN  
+  Prescription: VICODIN 500;5 MG;MG 1-2 TAB PO QID PRN  
+  Start Date: 01/20/2005 12:04  
+  Reason: BACK PAIN  
+
+=== DISCONTINUED MEDICATIONS ===
+- HYCODAN  
+  Prescription: HYCODAN 1 Teaspoon Liquid PO QID PRN cough (Discontinue).  
+  Start Date: 12/20/2004 12:17  
+
+- GARAMYCIN  
+  Prescription: GARAMYCIN 0.3 % 1 drop SOLN,OPH OPHTH QID (Discontinue).  
+  Start Date: 12/20/2004 12:17  
+
+- BIAXIN  
+  Prescription: BIAXIN 500 mg Tab PO BID (Discontinue).  
+  Start Date: 12/20/2004 12:18  
+
+- ADVAIR DISKUS  
+  Prescription: ADVAIR DISKUS 1 Inhalation BID (Discontinue).  
+  Start Date: 12/20/2004 12:17  
+
+- Ultram  
+  Prescription: Ultram 50 mg Tab PO TID PRN (Discontinue).  
+
+=== ADDITIONAL CLINICAL NOTES ===
+The patient was advised to use ice for back pain and to call with progress.  
+
+=== END OF VISIT NOTE ===

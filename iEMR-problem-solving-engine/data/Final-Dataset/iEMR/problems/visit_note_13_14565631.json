@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_13_14565631.txt",
+  "visitDate": "05-02-2003",
+  "problems": [
+    {
+      "problemName": "Punctate calcification in right upper renal pole",
+      "severity": "Red",
+      "status": "Under Evaluation",
+      "reasoning": "Impression: Punctate calcification in right upper renal pole, which may be cortical in location. No other urinary tract calculi are identified. No hydronephrosis.",
+      "reasoningSource": {
+        "sourceType": "imagingReport",
+        "sourceId": "",
+        "sourceDate": "2001-03-03",
+        "sourceSnippet": "Impression: Punctate calcification in right upper renal pole, which may be cortical in location. No other urinary tract calculi are identified. No hydronephrosis."
+      }
+    },
+    {
+      "problemName": "Hyperlipidemia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "LIPID PANEL (Pending) - 03/17/2003 - Chol. 249 Trigly. 511 HDL 31.",
+      "reasoningSource": {
+        "sourceType": "labReport",
+        "sourceId": "",
+        "sourceDate": "2003-03-17",
+        "sourceSnippet": "LIPID PANEL (Pending) - 03/17/2003 - Chol. 249 Trigly. 511 HDL 31."
+      }
+    }
+  ]
+}

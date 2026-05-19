@@ -1,0 +1,1065 @@
+{
+  "success": true,
+  "data": [
+    {
+      "row_index": 14,
+      "admit_date": "05/20/2024",
+      "visit_index": 114,
+      "problem_name_header": "ABNORMAL PSMA PET SCAN",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Phone (M): X\nDOB: 08/28/1950\nGender: Male Age: 74\nPatient ID: X\nSource: X\nTime Reported: 05/20/2024 12:30 PM\nReceived: 03/15/2025 06:40 PM\nTest | In Range | Out Of Range | Reference Range | Lab\nPETCT PSMA | Collected: 05/20/2024 12:30 PM | Specimen Source: 17636008 | | PO1\nIMP | See note | | | PO1\n1.\tA few mildly increased foci of radiotracer uptake in the prostate, including the left seminal vesicle. These findings could reflect prostate cancer.\n2.\tNo evidence of metastases.\nReport dictated by: Robert R Flavell, MD PhD, signed by: Robert R Flavell, MD PhD\nDepartment of Radiology and Biomedical Imaging\nNAR | See note | | | PO1\nPSMA PET/CT (Vertex to thighs): 5/20/2024 9:20 AM\nCOMPARISON: None\nREASON FOR THE STUDY: biochemical recurrence/subsequent treatment\nCLINICAL HISTORY: 73 years old with elevated PSA.\nRADIOPHARMACEUTICAL: This study was performed using the indicated radiopharmaceutical, which targets the prostate specific membrane antigen (PSMA) protein found on most prostate cancers.\nCONTRAST MEDIA AND RADIOPHARMACEUTICALS:\n10.5 mCi 18F-DCFPYL.\nTECHNIQUE: Following intravenous administration of the indicated radiopharmaceutical, a low dose, non-contrast, nondiagnostic CT was acquired from the head to the thighs. This was followed by an emission PET scan acquired from vertex to thighs which started minutes after PSMA injection. PET images were corrected for attenuation using the CT transmission data. Acquired and fused PET/CT images were reviewed alongside the PET images.\nRADIATION DOSE INDICATORS:\nExposure Events: 3, CTDIvol Min: 0.1 mGy, CTDIvol Max: 2.9 mGy, DLP: 316.4 mGy·cm.\nFINDINGS:\nProstate bed: There are a few punctate foci of radiotracer uptake in the prostate gland, visualized on PET image 36, 39 and 41, with one focus in the left seminal vesicle.\nRegional lymph nodes: No evidence of pelvic lymphadenopathy.\nmi-N-stage: N0\nDistant sites of disease:\nExtrapelvic nodes: No evidence of extra-pelvic lymphadenopathy.\n\nBones: No evidence of osseous metastases.\nSoft tissue metastases: No evidence of soft tissue metastases.\nmi-M-stage: M0\nCT findings:\nHead and neck: Physiologic radiotracer uptake is noted in the salivary glands.\nChest: Lungs are clear. Coronary artery calcifications.\nAbdomen/Pelvis: Normal uptake is noted in the kidneys as with expected prominent urinary excretion of radiotracer.\nMusculoskeletal: Unremarkable.\nPXN | In Range | Out Of Range | Reference Range | Lab\nFlavell, Robert Richard, MD – 05/20/2024, Formatting of this note might be different from the original.\nPSMA PET/CT (Vertex to thighs): 5/20/2024 9:20 AM\nCOMPARISON: None\nREASON FOR THE STUDY: biochemical recurrence/subsequent treatment\nCLINICAL HISTORY: 73 years old with elevated PSA.\nRADIOPHARMACEUTICAL: This study was performed using the indicated radiopharmaceutical, which targets the prostate specific membrane antigen (PSMA) protein found on most prostate cancers.\nCONTRAST MEDIA AND RADIOPHARMACEUTICALS:\n10.5 mCi 18F-DCFPYL.\nTECHNIQUE: Following intravenous administration of the indicated radiopharmaceutical, a low dose, non-contrast, nondiagnostic CT was acquired from the head to the thighs. This was followed by an emission PET scan acquired from vertex to thighs which started minutes after PSMA injection. PET images were corrected for attenuation using the CT transmission data. Acquired and fused PET/CT images were reviewed alongside the PET images.\nRADIATION DOSE INDICATORS:\nExposure Events: 3, CTDIvol Min: 0.1 mGy, CTDIvol Max: 2.9 mGy, DLP: 316.4 mGy·cm.\nFINDINGS:\nProstate bed: There are a few punctate foci of radiotracer uptake in the prostate gland, visualized on PET image 36, 39 and 41, with one focus in the left seminal vesicle.\n\nRegional lymph nodes: No evidence of pelvic lymphadenopathy.\nmi-N-stage: N0\nDistant sites of disease:\nExtrapelvic nodes: No evidence of extra-pelvic lymphadenopathy.\nBones: No evidence of osseous metastases.\nSoft tissue metastases: No evidence of soft tissue metastases.\nmi-M-stage: M0\nCT findings:\nHead and neck: Physiologic radiotracer uptake is noted in the salivary glands.\nChest: Lungs are clear. Coronary artery calcifications.\nAbdomen/Pelvis: Normal uptake is noted in the kidneys as with expected prominent urinary excretion of radiotracer.\nMusculoskeletal: Unremarkable.\nIMPRESSION:\n1.\tA few mildly increased foci of radiotracer uptake in the prostate, including the left seminal vesicle. These findings could reflect prostate cancer.\n2.\tNo evidence of metastases.",
+      "file_name": "Frank Naeymi Rad UCSF Health Result 03_15_2025.pdf",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Abnormal PSMA PET scan",
+            "severity": "Red",
+            "status": "Under Evaluation",
+            "reasoning": "Impression: A few mildly increased foci of radiotracer uptake in the prostate, including the left seminal vesicle. These findings could reflect prostate cancer. No evidence of metastases. PSMA PET/CT (Vertex to thighs) 5/20/2024.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "PO1",
+              "sourceDate": "2024-05-20",
+              "sourceSnippet": "Impression: A few mildly increased foci of radiotracer uptake in the prostate, including the left seminal vesicle. These findings could reflect prostate cancer. No evidence of metastases."
+            }
+          },
+          {
+            "problemName": "Coronary artery calcifications",
+            "severity": "Yellow",
+            "status": "Stable",
+            "reasoning": "CT findings: Coronary artery calcifications. PSMA PET/CT (Vertex to thighs) 5/20/2024.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "PO1",
+              "sourceDate": "2024-05-20",
+              "sourceSnippet": "CT findings: Coronary artery calcifications."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 13,
+      "admit_date": "06/27/2024",
+      "visit_index": 113,
+      "problem_name_header": "ABNORMAL PSMA PET SCAN",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "X\nPhone (M): X\nDOB: 08/28/1950\nGender: Male Age: 74\nPatient ID: X\nSource: X\nCollected: 06/27/2024 02:11 PM\nTime: 06/27/2024 02:11 PM\nReported: 03/15/2025 06:40 PM\nReceived: 03/15/2025 06:40 PM\nTest | In Range | Out Of Range | Reference Range | Lab UroNav MRI Prostate with and without Contrast | | | | PO1 NAR | See note | | |\nDATE: 6/26/2024\nEXAM: MRI of the prostate without and with contrast\nHISTORY: Nodular prostate without urinary obstruction.\nCOMPARISON: None\nTECHNIQUE: Multiparametric MRI of the prostate was performed utilizing a pelvic coil, including multiplanar T1- and T2-weighted sequences, diffusion-weighted imaging with generation of ADC maps, and dynamic post-contrast T1-weighted imaging. Kinetic analysis was performed with commercial CAD software.\nINTRAVENOUS CONTRAST: 7.5 cc of Multihance gadolinium based intravenous contrast.\nFINDINGS:\nProstate dimensions: 5.9 x 5.1 x 5.2 cm for a total volume of 81.7 cc.\nImage quality: Satisfactory.\nHemorrhage: Focal preferential probable hemorrhagic and/or proteinaceous content localizing near the far anterior right apex confounding regional interpretation (around 6/36).\nPeripheral zone: Few linear and/or wedge-shaped T2 hyperintense foci with morphology indicating probable stigmata of prostatitis. Right peripheral zone is asymmetrically diminutive in relation to the left side.\nTransition zone: Encapsulated and/or mostly encapsulated transition zone nodules with variable signal and enhancement most consistent with BPH.\nLesion #1 (Index Lesion):\nLocation: Left apical posterior peripheral zone.\nSize: 0.8 x 0.6 cm.\nT2: Circumscribed, homogeneous moderate hypointense focus.\nDWI: Focal marked hypointensity on ADC with focal marked hyperintensity on high B value DWI.\nDCE: Present.\nProstate margin: Indeterminate. Capsular abutment (along its inferior margin) without overt extraprostatic extension, though local anatomic crowding at the apex limits assessment.\nPI-RADS Category: PI-RADS 4 (clinically significant cancer is likely to be present)\nLesion #2\nLocation: Right mid lateral peripheral zone.\nSize: 0.4 x 0.4 cm.\nT2: Mostly circumscribed, homogeneous moderate hypointense focus.\nDWI: Focal moderate hypointensity ADC with focal moderate hyperintensity on high B value DWI.\nDCE: Present.\n\nProstate margin: Subtle capsular abutment without overt extraprostatic extension.\nPI-RADS Category: PI-RADS 4 (clinically significant cancer is likely to be present); upgraded due to the presence of dynamic contrast enhancement.\nLesion #3\nLocation: Left mid anterior transition zone near the junction with the base.\nSize: 1.9 x 1.2 cm.\nT2: Mostly encapsulated nodule.\nDWI: Focal marked hypointensity on ADC with focal marked hyperintensity on high B value DWI.\nDCE: Present.\nProstate margin: Capsular abutment with subtle contour bulge, though perhaps sequelae of a partially protruding BPH nodule.\nPI-RADS Category: PI-RADS 3 (the presence of clinically significant cancer is equivocal).\nOther prostate findings: None\nNeurovascular bundle involvement: No definite involvement; acknowledging the index lesion approaches the rectal-prostate angle such that neurovascular bundle disease extension would be more at risk if representing a site of disease involvement.\nSeminal vesicle involvement: No definite involvement.\nPelvic lymphadenopathy: Few mildly prominent but not overtly enlarged lymph nodes with several of the larger examples also demonstrating varying preserved fatty hila. Few reference examples include 9–10 mm short axis left pelvic sidewall with partial fatty hilum (7/28) and 9 mm short axis distal right external iliac (7/29).\nSuspicious osseous lesions: No frank aggressive osseous lesion. Few small possible bone islands. Few interspersed areas of perhaps mild degenerative marrow change, including along the sacroiliac joints and in the lumbar spine.\nNon-prostate findings: There is wall thickening of the urinary bladder, though accentuated to some extent by partial underdistention. Presumed prior inguinal hernia repair. Small asymmetric fat left inguinal canal.\nIMPRESSION:\n1.\tIndex PI-RADS 4 lesion left peripheral zone. Smaller PI-RADS 4 lesion right peripheral zone upgraded due to dynamic contrast enhancement. Additional PI-RADS 3 lesion left transition zone.\n2.\tPlease see above discussion for further details.\nASSESSMENT: PI-RADS 4 (clinically significant cancer is likely to be present).\nNote: PI-RADS assessments are based on criteria described in the Prostate Imaging Reporting and Data System, version 2.1.\n\nPXN | In Range | Out Of Range | Reference Range | Lab\nX – 06/27/2024, Formatting of this note might be different from the original.\nDATE: 6/26/2024\nEXAM: MRI of the prostate without and with contrast\nHISTORY: Nodular prostate without urinary obstruction.\nCOMPARISON: None\nTECHNIQUE: Multiparametric MRI of the prostate was performed utilizing a pelvic coil, including multiplanar T1- and T2-weighted sequences, diffusion-weighted imaging with generation of ADC maps, and dynamic post-contrast T1-weighted imaging. Kinetic analysis was performed with commercial CAD software.\nINTRAVENOUS CONTRAST: 7.5 cc of Multihance gadolinium based intravenous contrast.\nFINDINGS:\nProstate dimensions: 5.9 x 5.1 x 5.2 cm for a total volume of 81.7 cc.\nImage quality: Satisfactory.\nHemorrhage: Focal preferential probable hemorrhagic and/or proteinaceous content localizing near the far anterior right apex confounding regional interpretation (around 6/36).\nPeripheral zone: Few linear and/or wedge-shaped T2 hyperintense foci with morphology indicating probable stigmata of prostatitis. Right peripheral zone is asymmetrically diminutive in relation to the left side.\nTransition zone: Encapsulated and/or mostly encapsulated transition zone nodules with variable signal and enhancement most consistent with BPH.\nLesion #1 (Index Lesion):\nLocation: Left apical posterior peripheral zone.\nSize: 0.8 x 0.6 cm.\nT2: Circumscribed, homogeneous moderate hypointense focus.\nDWI: Focal marked hypointensity on ADC with focal marked hyperintensity on high B value DWI.\nDCE: Present.\nProstate margin: Indeterminate. Capsular abutment (along its inferior margin) without overt extraprostatic extension, though local anatomic crowding at the apex limits assessment.\nPI-RADS Category: PI-RADS 4 (clinically significant cancer is likely to be present).\nLesion #2\nLocation: Right mid lateral peripheral zone.\nSize: 0.4 x 0.4 cm.\nT2: Mostly circumscribed, homogeneous moderate hypointense focus.\nDWI: Focal moderate hypointensity ADC with focal moderate hyperintensity on high B value DWI.\n\nDCE: Present.\nProstate margin: Subtle capsular abutment without overt extraprostatic extension.\nPI-RADS Category: PI-RADS 4 (clinically significant cancer is likely to be present); upgraded due to the presence of dynamic contrast enhancement.\nLesion #3\nLocation: Left mid anterior transition zone near the junction with the base.\nSize: 1.9 x 1.2 cm.\nT2: Mostly encapsulated nodule.\nDWI: Focal marked hypointensity on ADC with focal marked hyperintensity on high B value DWI.\nDCE: Present.\nProstate margin: Capsular abutment with subtle contour bulge, though perhaps sequelae of a partially protruding BPH nodule.\nPI-RADS Category: PI-RADS 3 (the presence of clinically significant cancer is equivocal).\nOther prostate findings: None\nNeurovascular bundle involvement: No definite involvement; acknowledging the index lesion approaches the rectal-prostate angle such that neurovascular bundle disease extension would be more at risk if representing a site of disease involvement.\nSeminal vesicle involvement: No definite involvement.\nPelvic lymphadenopathy: Few mildly prominent but not overtly enlarged, lymph nodes with several of the larger examples also demonstrating varying, preserved fatty hila. Few reference examples include 9–10 mm short axis, left pelvic sidewall with partial fatty hilum (7/28) and 9 mm short axis, distal right external iliac (7/29).\nSuspicious osseous lesions: No frank aggressive osseous lesion. Few small, possible bone islands. Few interspersed areas of perhaps mild, degenerative marrow change, including along the sacroiliac joints and in the lumbar spine.\nNon-prostate findings: There is wall thickening of the urinary bladder, though accentuated to some extent by partial underdistention. Presumed prior inguinal hernia repair. Small asymmetric fat left inguinal canal.\nIMPRESSION:\n1.\tIndex PI-RADS 4 lesion left peripheral zone. Smaller PI-RADS 4 lesion, right peripheral zone upgraded due to dynamic contrast enhancement. Additional PI-RADS 3 lesion left transition zone.\n2.\tPlease see above discussion for further details.\nASSESSMENT: PI-RADS 4 (clinically significant cancer is likely to be present).\nNote: PI-RADS assessments are based on criteria described in the Prostate Imaging Reporting and Data System, version 2.1.",
+      "file_name": "Frank Naeymi Rad Northwestern Memorial HealthCare Result 03_15_2025.pdf",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Abnormal PSMA PET scan",
+            "severity": "Red",
+            "status": "Under Evaluation",
+            "reasoning": "MRI shows multiple lesions with PI-RADS 4 and 3 findings, indicating clinically significant cancer is likely to be present.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "PO1 NAR",
+              "sourceDate": "2024-06-26",
+              "sourceSnippet": "1. Index PI-RADS 4 lesion left peripheral zone. Smaller PI-RADS 4 lesion, right peripheral zone upgraded due to dynamic contrast enhancement. Additional PI-RADS 3 lesion left transition zone."
+            }
+          },
+          {
+            "problemName": "Benign Prostatic Hyperplasia",
+            "severity": "Yellow",
+            "status": "Stable",
+            "reasoning": "MRI shows encapsulated and/or mostly encapsulated transition zone nodules most consistent with BPH.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "PO1 NAR",
+              "sourceDate": "2024-06-26",
+              "sourceSnippet": "Transition zone: Encapsulated and/or mostly encapsulated transition zone nodules with variable signal and enhancement most consistent with BPH."
+            }
+          },
+          {
+            "problemName": "Prostatitis",
+            "severity": "Yellow",
+            "status": "Stable",
+            "reasoning": "MRI shows few linear and/or wedge-shaped T2 hyperintense foci with morphology indicating probable stigmata of prostatitis.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "PO1 NAR",
+              "sourceDate": "2024-06-26",
+              "sourceSnippet": "Peripheral zone: Few linear and/or wedge-shaped T2 hyperintense foci with morphology indicating probable stigmata of prostatitis."
+            }
+          },
+          {
+            "problemName": "Abnormal bladder wall thickening",
+            "severity": "Red",
+            "status": "Under Evaluation",
+            "reasoning": "MRI shows wall thickening of the urinary bladder, though accentuated to some extent by partial underdistention.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "PO1 NAR",
+              "sourceDate": "2024-06-26",
+              "sourceSnippet": "Non-prostate findings: There is wall thickening of the urinary bladder, though accentuated to some extent by partial underdistention."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 12,
+      "admit_date": "05/20/2024",
+      "visit_index": 112,
+      "problem_name_header": "ABNORMAL PSMA PET SCAN",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "UCSF Radiology China Basin PET/CT\nUCSF Medical Center\nUCSF Benioff Children’s Hospital\nMRN: 96754469\nPatient Name: X\nDate of Birth: 8/28/1950\nDate of Exam: 5/20/2024\nRequesting Physician: X\nAccession Number: X\nExam Date: 05/20/2024\nExam(s): PSMA PET/CT\nExam Status: Final\nPSMA PET/CT (Vertex to thighs): 5/20/2024 9:20 AM\nCOMPARISON: None\nREASON FOR THE STUDY: biochemical recurrence/subsequent treatment\nCLINICAL HISTORY: 73 years old with elevated PSA.\nRADIOPHARMACEUTICAL: This study was performed using the indicated radiopharmaceutical, which targets the prostate specific membrane antigen (PSMA) protein found on most prostate cancers.\nCONTRAST MEDIA AND RADIOPHARMACEUTICALS:\n10.5 mCi 18F-DCFPYL.\nTECHNIQUE: Following intravenous administration of the indicated radiopharmaceutical, a low dose, non-contrast, nondiagnostic CT was acquired from the head to the thighs. This was followed by an emission PET scan acquired from vertex to thighs which started minutes after PSMA injection. PET images were corrected for attenuation using the CT transmission data. Acquired and fused PET/CT images were reviewed alongside the PET images.\nRADIATION DOSE INDICATORS:\nExposure Events: 3, CTDIvol Min: 0.1 mGy, CTDIvol Max: 2.9 mGy, DLP: 316.4 mGy·cm.\nFINDINGS:\nProstate bed: There are a few punctate foci of radiotracer uptake in the prostate gland, visualized on PET image 36, 39 and 41, with one focus in the left seminal vesicle.\nRegional lymph nodes: No evidence of pelvic lymphadenopathy.\nmi-N-stage: N0\nDistant sites of disease:\nExtrapelvic nodes: No evidence of extra-pelvic lymphadenopathy.\nBones: No evidence of osseous metastases.\nSoft tissue metastases: No evidence of soft tissue metastases.\nmi-M-stage: M0\n\nCT findings:\nHead and neck: Physiologic radiotracer uptake is noted in the salivary glands.\nChest: Lungs are clear. Coronary artery calcifications.\nAbdomen/Pelvis: Normal uptake is noted in the kidneys as with expected prominent urinary excretion of radiotracer.\nMusculoskeletal: Unremarkable.\nIMPRESSION:\n1.\tA few mildly increased foci of radiotracer uptake in the prostate, including the left seminal vesicle. These findings could reflect prostate cancer.\n2.\tNo evidence of metastases.",
+      "file_name": "F%20Naeymi%20Rad%20PET.pdf",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Abnormal PSMA PET scan",
+            "severity": "Red",
+            "status": "Under Evaluation",
+            "reasoning": "PSMA PET/CT shows a few mildly increased foci of radiotracer uptake in the prostate, including the left seminal vesicle. These findings could reflect prostate cancer.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "X",
+              "sourceDate": "2024-05-20",
+              "sourceSnippet": "1. A few mildly increased foci of radiotracer uptake in the prostate, including the left seminal vesicle. These findings could reflect prostate cancer."
+            }
+          },
+          {
+            "problemName": "Prostate Cancer",
+            "severity": "Red",
+            "status": "Under Evaluation",
+            "reasoning": "PSMA PET/CT shows a few mildly increased foci of radiotracer uptake in the prostate, including the left seminal vesicle. These findings could reflect prostate cancer.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "X",
+              "sourceDate": "2024-05-20",
+              "sourceSnippet": "1. A few mildly increased foci of radiotracer uptake in the prostate, including the left seminal vesicle. These findings could reflect prostate cancer."
+            }
+          },
+          {
+            "problemName": "No evidence of metastases",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "PSMA PET/CT shows no evidence of metastases.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "X",
+              "sourceDate": "2024-05-20",
+              "sourceSnippet": "2. No evidence of metastases."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 11,
+      "admit_date": "02/12/2025",
+      "visit_index": 111,
+      "problem_name_header": "HYPERLIPIDEMIA",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Patient Information\nX\nDOB: 08/28/1950\nAGE: 74\nGender: X\nFasting: Fasting\nPhone:\nPatient ID: X\nSpecimen Information\nOrder ID: X\nRequisition: 2504303431\nCollected: 02/12/2025, 3:11 PM\nReceived: 02/13/2025, 12:19 PM\nReported: 02/21/2025, 10:36 AM\nCardiometabolic Report\nTest Name\tCurrent Result & Relative Risk\tReference Range/Relative Risk Categories\tHistorical Result & Relative Risk\tUnits\nINFLAMMATION\nMyeloperoxidase | 415 | <470 Optimal, 470–539 Moderate, ≥540 High | // | pmol/L\nhs-CRP | 1.1 | <1.0 Optimal, 1.0–3.0 Moderate, >3.0 High | // | mg/L\nLIPIDS\nLipid Panel\nCholesterol, Total | 289 | <200 Optimal, ≥200 High | | mg/dL\nHDL Cholesterol | 37 | ≥40 Optimal, <40 Non-Optimal | | mg/dL\nTriglycerides | 321 | <150 Optimal, 150–199 Moderate, ≥200 High | | mg/dL\nLDL Cholesterol | 198 | <100 Optimal, 100–129 Moderate, ≥130 High | | mg/dL (calc)\nChol/HDL-C | 7.8 | <3.5 Optimal, 3.6–5.0 Moderate, >5.0 High | | calc\nNon-HDL Cholesterol | 252 | <130 Optimal, 130–189 Moderate, ≥190 High | | mg/dL (calc)\nTG/HDL-C | 8.7 | <2.0 Optimal, 2.0–3.0 Moderate, >3.0 High | | calc\nLipoprotein Fractionation, NMR\nLDL-P | >3283 | <935 Optimal, 935–1816 Moderate, >1816 High | | nmol/L\nSmall LDL-P | >1152 | <467 Optimal, 467–820 Moderate, >820 High | | nmol/L\nLDL Size | 20.0 | >20.5 Optimal, ≤20.5 Non-Optimal | | nm\nHDL-P | 33.6 | >32.8 Optimal, 29.2–32.8 Moderate, <29.2 Non-Optimal | | umol/L\nLarge HDL-P | <3.0 | >7.2 Optimal, 5.3–7.2 Moderate, <5.3 Non-Optimal | | umol/L\nHDL Size | 8.0 | >9.0 Optimal, 8.7–9.0 Moderate, <8.7 Non-Optimal | | nm\nLarge VLDL-P | 8.5 | <3.7 Optimal, 3.7–6.1 Moderate, >6.1 High | | nmol/L\n\n\nTest Name\tCurrent Result & Relative Risk\tReference Range/Relative Risk Categories\tHistorical Result & Relative Risk\tUnits\nVLDL Size | 51.2 | <47.1 Optimal, 47.1–49.0 Moderate, >49.0 High | // | nm\nMETABOLIC\nGlucose | 139 | 65–99 Optimal, 100–125 Moderate, <65 OR ≥126 High | | mg/dL\nHbA1c | 6.2 | <5.7 Optimal, 5.7–6.4 Moderate, >6.4 High | | %\nEstimated Average Glucose | 130 | <117 Optimal, 117–137 Moderate, >137 High | | mg/dL\nVITAMINS/SUPPLEMENTS\nVitamin D, 25-Hydroxy by LC-MS/MS | 27.2 | ≥30.0 Optimal, 20.0–29.9 Moderate, <20.0 OR >150.0 High | | ng/mL\nUND = UNDETECTABLE\nINC = INCOMPUTABLE\nMedical Information For Healthcare Providers: If you have any questions about any of the tests in our Cardiometabolic Report, please call Cleveland HeartLab Client Services at 866.358.9828, option 1 to arrange a consult with our clinical education team.\nResults (Non-Cardiometabolic)\nTest Name\tCurrent Result\tReference Range\tUnits\tLab\tHistorical Results\nROUTINE PANELS\nComprehensive Metabolic Panel\nGlucose | 139 H | 65–99 | mg/dL | Z4M | //\nFor someone without known diabetes, a fasting glucose value >125 mg/dL indicates that they may have diabetes and this should be confirmed with a follow-up test.\nCalcium, Total | 9.6 | 8.5–10.5 | mg/dL | Z4M |\nSodium | 135 L | 136–145 | mmol/L | Z4M |\nPotassium | 4.4 | 3.5–5.1 | mmol/L | Z4M |\nChloride | 98 | 95–108 | mmol/L | Z4M |\nCO₂ (Carbon Dioxide, Bicarbonate) | 25 | 21–33 | mmol/L | Z4M |\nBUN (Blood Urea Nitrogen) | 15 | 8–23 | mg/dL | Z4M |\nCreatinine | 0.89 | 0.70–1.28 | mg/dL | Z4M |\nBUN/Creatinine Ratio | Not Applicable | 6–22 | calc | Z4M |\n\n\nResults (Non-Cardiometabolic)\nTest Name\tCurrent Result\tReference Range\tUnits\tLab\tHistorical Results\nProtein, Total | 7.3 | 6.1–8.0 | g/dL | Z4M | //\nAlbumin | 4.7 | 3.5–5.5 | g/dL | Z4M |\nGlobulin | 2.6 | 1.8–3.8 | g/dL (calc) | Z4M |\nAlbumin/Globulin Ratio | 1.8 | 1.0–2.5 | calc | Z4M |\nALP (Alkaline Phosphatase) | 59 | <150 | U/L | Z4M |\nALT (Alanine Amino Transferase) | 36 | 9–46 | U/L | Z4M |\nAST (Aspartate Amino Transferase) | 21 | 10–35 | U/L | Z4M |\nBilirubin, Total | 0.5 | <1.3 | mg/dL | Z4M |\neGFR | 90 | ≥60 | mL/min/1.73 m² | Z4M |\nThe eGFR is based on the CKD-EPI 2021 equation. To calculate the new eGFR from a previous Creatinine or Cystatin C result, go to https://www.kidney.org/professionals/kdoqi/gfr%5Fcalculator.\nGENERAL CHEMISTRY\nUric Acid | 5.8 | 3.2–8.6 | mg/dL | Z4M |\nTHYROID FUNCTION\nThyroid Stimulating Hormone (TSH) | 2.38 | 0.40–4.50 | mIU/L | Z4M |\nTUMOR MARKER\nProstatic Specific Ag, Total | 4.570 H | ≤4.000 | ng/mL | Z4M |\nTotal PSA (TPSA) was performed by Roche ECLIA method. Values obtained from different assay methods cannot be used interchangeably. TPSA levels, regardless of value, should not be interpreted as absolute evidence of the presence or absence of disease.\nHEMATOLOGY\nCBC with Automated Differential\nWBC | 7.3 | 3.8–10.8 | K/uL | Z4M |\nRBC | 5.07 | 4.20–5.80 | M/uL | Z4M |\nHemoglobin | 15.4 | 13.2–17.1 | g/dL | Z4M |\nHematocrit | 45.3 | 38.5–50.0 | % | Z4M |\nMCV | 89.3 | 80.0–100.0 | fL | Z4M |\nMCH | 30.4 | 27.0–33.0 | pg | Z4M |\n\n\nResults (Non-Cardiometabolic)\nTest Name\tCurrent Result\tReference Range\tUnits\tLab\tHistorical Results\nMCHC | 34.0 | 32.0–36.0 | g/dL | Z4M | //\nFor adults, a slight decrease in the calculated MCHC value (in the range of 30 to 32 g/dL) is most likely not clinically significant; however, it should be interpreted with caution in correlation with other red cell parameters and the patient’s clinical condition.\nRed Cell Distribution Width | 13.4 | 11.0–15.0 | % | Z4M |\nPlatelet Count | 211 | 140–400 | K/uL | Z4M |\nMean Platelet Volume | 9.9 | 7.5–12.5 | fL | Z4M |\nNeutrophil % | 49.7 | 38.0–80.0 | % | Z4M |\nNeutrophil Absolute | 3.64 | 1.50–7.80 | K/uL | Z4M |\nLymphocyte % | 43.4 | 15.0–49.0 | % | Z4M |\nLymphocyte Absolute | 3.18 | 0.85–3.90 | K/uL | Z4M |\nMonocyte % | 5.6 | 0.0–13.0 | % | Z4M |\nMonocyte Absolute | 0.41 | 0.20–0.95 | K/uL | Z4M |\nEosinophil % | 0.8 | 0.0–8.0 | % | Z4M |\nEosinophil Absolute | 0.06 | 0.00–0.50 | K/uL | Z4M |\nBasophil % | 0.5 | 0.0–2.0 | % | Z4M |\nBasophil Absolute | 0.04 | 0.00–0.20 | K/uL | Z4M |\n\nInflammation Summary\nYour medical provider has gone beyond standard testing to examine your inflammation levels so you can Know Your Risk® for heart attack and stroke!\nLowering blood pressure, blood sugar and cholesterol reduces risk, but 50% of heart attack or stroke victims have normal cholesterol levels. Measuring inflammation levels can help identify hidden risk so your provider can catch the beginning or treat advanced stages of vascular disease. Always review your results and treatment considerations with your medical provider.\nRISK FOR DISEASE\nF₂-Isoprostanes\nOxidized LDL\nPRESENCE OF DISEASE\nADMA\nMicroalbumin\nhsCRP\nDISEASE ACTIVITY\nLp-PLA₂ Activity\nMyeloperoxidase\nDisclaimer: The information provided here is for educational purposes only, and the results provided should be reviewed and interpreted by the treating physician. This Inflammation Summary is generated when two or more of the inflammation tests listed below are ordered, or for repeat tests due to a sample problem.\nRisk for Disease\nTest\tResult\nF₂-Isoprostanes/Creatinine (ng/mg)\tTNO\nThis urine test was not ordered.\nYour body needs F₂-Isoprostanes for basic functions like making muscle. In excess, F₂-Isop’s caused by inactivity, smoking and processed foods increase oxidation and blood vessel damage.\nOxidized LDL (OxLDL) (U/L) | TNO\nThis blood test was not ordered.\nOxLDL measures oxidized damage to LDL cholesterol (bad cholesterol). High levels trigger inflammation, increasing your risk of developing metabolic syndrome and your future risk of plaque build-up.\nYour Lifestyle Considerations\n• Limit your intake of processed foods, exercise regularly and if you smoke, quit.\n• Eat foods rich in anti-oxidants and high in fiber, and consider a heart healthy Mediterranean-style diet.\n• Limit foods high in sugar and salt (sodium) to reduce the damage to your endothelium (vessel lining).\n• Your provider may order an imaging test to identify cardiovascular disease.\n• Strive for optimal oral health to reduce inflammation associated with periodontal disease.\nPresence of Disease\nTest\tResult\nADMA (ng/mL)\tTNO\nThis blood test was not ordered.\nADMA is a chemical in your blood that reduces nitric oxide, a molecule needed to keep a healthy endothelium (the cells that line your blood vessels). High levels of ADMA indicate unhealthy cells in the blood vessel and may identify risk of cardiovascular disease.\nMicroalbumin/Creatinine (mg/g) | TNO\nThis urine test was not ordered.\nMicroalbumin measures the health of the endothelium, the thin layer of cells lining blood vessels. Risk factors can damage that lining in the kidneys leading to abnormal release of albumin into the urine, which is linked to increased risk of cardiovascular or kidney disease.\nhsCRP (mg/L) | 1.1 M\nYou may have a moderate level of hsCRP suggesting that you may have increased vascular inflammation. Your provider may order a repeat test and/or consider the presence of cardiovascular disease.\nhsCRP measures inflammation in the body. Increases of hsCRP are seen with recent illness, injury, a virus, infection, periodontal (gum) disease and with cardiovascular disease.\nDisease Activity\nTest\tResult\nLp-PLA₂ Activity (nmol/min/mL)\tTNO\nThis blood test was not ordered.\nLp-PLA₂ Activity measures vascular-specific inflammation. When cholesterol enters and gets trapped in the vessel wall, inflammation occurs. Lp-PLA₂ Activity may identify active cholesterol build-up inside the vessel wall and the progression of cardiovascular disease.\nMyeloperoxidase (MPO) (pmol/L) | 415 L\nYour result is in the desirable range suggesting that you may have a low probability of plaque rupture if cardiovascular disease is present.\nMPO identifies vulnerable plaque due to the breakdown of cells lining the blood vessel. This breakdown leads to white blood cells attacking the vessel wall and marks the progression of cardiovascular disease.\n“L” or Low Relative Risk\n“M” or Moderate Relative Risk\n“H” or High Relative Risk\nTNO = Test Not Ordered\nTNP = Test Not Performed\nINC = Incomputable\n\n\nCardiometabolic Comment Report\nINFLAMMATION\nMyeloperoxidase\nLab: Z4M\nBased on a high risk sub-population (N=920) defined as ambulatory stable patients without acute coronary syndrome who underwent elective diagnostic coronary angiography (1) and a reference range study of apparently healthy donors, we have defined the following cut-offs for MPO: A cut-off of <470 pmol/L defines an ‘apparently healthy’ population at optimal relative risk for a cardiovascular event, 470-539 pmol/L defines a population at moderate relative risk for a cardiovascular event (>10% increased risk of MACE at 3 years), and >540 pmol/L defines a population with a high relative risk for a cardiovascular event. (Reference: 1. Tang et al. Am J Cardiol. 2013; 111:465-470 and personal communication with Tang et al.)\nhs-CRP\nLab: Z4M\nReference Range: Optimal <1.0 mg/L, according to Jellinger PS et al. Endocr Pract.2017;23(Suppl 2):1-87. The AHA/CDC Guidelines recommend hs-CRP ranges for identifying Relative Cardiovascular Risk in patients ages >17 years: <1.0 mg/L Lower Relative Cardiovascular Risk; 1.0-3.0 mg/L Average Relative Cardiovascular Risk; >3.1-10.0 mg/L Higher Relative Cardiovascular Risk. If result is between 3.1 and 10.0 mg/L, consider retesting in 1-2 weeks to exclude a benign transient elevation secondary to infection or inflammation from the baseline CRP value. Persistent elevations of >10.0 mg/L upon retesting may be associated with infection and inflammation. The AHA/CDC recommendations are based on Pearson TA, Mensah GA, Alexander RW, et al. Markers of inflammation and cardiovascular disease: application to clinical and public health practice: A statement for healthcare professionals from the Centers for Disease Control and Prevention and the American Heart Association. Circulation 2003; 107(3): 499-511.\nLIPIDS\nCholesterol, Total\nLab: Z4M\nHDL Cholesterol\nLab: Z4M\nTriglycerides\nLab: Z4M\nIf a non-fasting specimen was collected, consider repeat triglyceride testing on a fasting specimen if clinically indicated. Jacobson et al. J of Clin. Lipidol. 2015; 9:129-169.\nLDL Cholesterol\nLab: Z4M\nLDL-C levels > or = 190 mg/dL may indicate familial hypercholesterolemia (FH). Clinical assessment and measurement of blood lipid levels should be considered for all first degree relatives of patients with an FH diagnosis. LDL Cholesterol (LDL-C) levels > or = 300 mg/dL may indicate homozygous familial hypercholesterolemia (HoFH). Untreated, these extremely high LDL-C levels can result in premature CV events and mortality. Patients should be identified early and provided appropriate interventions to reduce the cumulative LDL-C burden from birth. For questions about testing for familial hypercholesterolemia, please call Quest Genomics Client Services at 1.866.GENE.INFO. Jacobson T, et al. National Lipid Association Recommendations for Patient-Centered Management of Dyslipidemia: Part 1 Journal of Clinical Lipidology 2015;9(2), 129-169. Cuchel, M. et al. (2014). Homozygous familial hypercholesterolemia: new insights and guidance for clinicians to improve detection and clinical management. European Heart Journal, 35(32), 2146-2157. Desirable range <100 mg/dL for primary prevention; <70 mg/dL for patients with CHD or diabetic patients with ≥2 CHD risk factors. LDL-C is now calculated using the Martin-Hopkins calculation, which is a validated novel method providing better accuracy than the Friedewald equation in the estimation of LDL-C. Martin SS et al. JAMA. 2013;310(19): 2061-2068 (http://education.QuestDiagnostics.com/faq/FAQ164)\nChol/HDL-C\nLab: Z4M\nNon-HDL Cholesterol\nLab: Z4M\nNon-HDL level >220 is very high and may indicate genetic familial hypercholesterolemia (FH). Clinical assessment and measurement of blood lipid levels should be considered for all first-degree relatives of patients with an FH diagnosis.\nLDL-P\nLab: Z4M\nRelative risk: Optimal <935; Moderate 935-1816; High >1816 nmol/L. Reference range is 592-2404 nmol/L.\nSmall LDL-P\nLab: Z4M\nRelative risk: Optimal <467; Moderate 467-820; High >820 nmol/L. Reference range is <1408 nmol/L.\nLDL Size\nLab: Z4M\nRelative risk: Optimal >20.5; High <20.6 nm. Reference range is 20.2-22.3 nm.\nHDL-P\nLab: Z4M\nRelative risk: Optimal >32.8; Moderate 29.2-32.8; High <29.2 umol/L. Reference range is 21.1-43.4 umol/L.\n\n\nCardiometabolic Comment Report\nLarge HDL-P\nLab: Z4M\nRelative risk: Optimal >7.2; Moderate 5.3-7.2; High <5.3 umol/L. Reference range is >3.5 umol/L.\nHDL Size\nLab: Z4M\nRelative risk: Optimal >9.0; Moderate 8.7-9.0; High <8.7 nm. Reference range is 8.3-10.5 nm.\nLarge VLDL-P\nLab: Z4M\nRelative risk: Optimal <3.7; Moderate 3.7-6.1; High >6.1 nmol/L. Reference range is <16.0 nmol/L.\nVLDL Size\nLab: Z4M\nRelative risk: Optimal <47.1; Moderate 47.1-49.0; High >49.0 nm. Reference range is 41.1-61.7 nm.\nMETABOLIC\nGlucose\nLab: Z4M\nFor someone without known diabetes, a fasting glucose value >125 mg/dL indicates that they may have diabetes and this should be confirmed with a follow-up test.\nHbA1c\nLab: Z4M\nFor someone without known diabetes, a hemoglobin A1c value between 5.7% and 6.4% is consistent with prediabetes and should be confirmed with a follow-up test. For someone with known diabetes, a value <7% indicates that their diabetes is well controlled. A1c targets should be individualized based on duration of diabetes, age, co-morbid conditions and other considerations. This assay result is consistent with an increased risk of diabetes. Currently, no consensus exists regarding the use of hemoglobin A1c for diagnosis of diabetes in children. This test was performed on the Roche cobas c503 platform. Effective 3/5/2024, a change in test platforms from the Abbott Architect to the Roche cobas c503 may have shifted HbA1c results compared to historical results. Based on laboratory validation testing conducted at Quest, the Roche platform relative to the Abbott platform had an average increase in HbA1c value of ~0.3%. This difference is within accepted variability established by the National Glycohemoglobin Standardization Program. Note that not all individuals will have had a shift in their results and direct comparisons between historical and current results for testing conducted on different platforms is not recommended.\nVITAMINS/SUPPLEMENTS\nVitamin D, 25-Hydroxy by LC-MS/MS\nLab: Z4M\nVitamin D, 25-Hydroxy reports concentrations of two common forms, 25-OHD2 and 25-OHD3. 25-OHD3 indicates both endogenous production and supplementation. 25-OHD2 is an indicator of exogenous sources, such as diet or supplementation. Therapy is based on measurement of Total 25-OHD, with levels <20 ng/mL indicative of Vitamin D deficiency, while levels between 20 ng/mL and 30 ng/mL suggest insufficiency. Optimal levels are >30 ng/mL. For additional information, please refer to http://education.questdiagnostics.com/faq/FAQ199(This link is being provided for information/educational purposes only.)\nFootnotes\n(1) This test was developed and its analytical performance characteristics have been determined by Quest Diagnostics Cardiometabolic Center of Excellence at Cleveland HeartLab. It has not been cleared or approved by the U.S. Food and Drug Administration. This assay has been validated pursuant to the CLIA regulations and is used for clinical purposes.\n(2) This test was developed and its analytical performance characteristics have been determined by Quest Diagnostics Cardiometabolic Center of Excellence at Cleveland HeartLab. It has not been cleared or approved by the U.S. Food and Drug Administration. This assay has been validated pursuant to the CLIA regulations and is used for clinical purposes.\n(3) This test was developed and its analytical performance characteristics have been determined by Quest Diagnostics Cardiometabolic Center of Excellence at Cleveland HeartLab. It has not been cleared or approved by the U.S. Food and Drug Administration. This assay has been validated pursuant to the CLIA regulations and is used for clinical purposes.",
+      "file_name": "F Naeymi Rad 2-2025.pdf",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Hyperlipidemia",
+            "severity": "Red",
+            "status": "Active",
+            "reasoning": "Multiple lipid parameters are high: Total Cholesterol 289 mg/dL (High), Triglycerides 321 mg/dL (High), LDL Cholesterol 198 mg/dL (High), Non-HDL Cholesterol 252 mg/dL (High), LDL-P >3283 nmol/L (High), Small LDL-P >1152 nmol/L (High).",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "Cardiometabolic Report",
+              "sourceDate": "2025-02-21",
+              "sourceSnippet": "Cholesterol, Total | 289 | <200 Optimal, ≥200 High; Triglycerides | 321 | <150 Optimal, 150–199 Moderate, ≥200 High; LDL Cholesterol | 198 | <100 Optimal, 100–129 Moderate, ≥130 High; Non-HDL Cholesterol | 252 | <130 Optimal, 130–189 Moderate, ≥190 High; LDL-P | >3283 | <935 Optimal, 935–1816 Moderate, >1816 High; Small LDL-P | >1152 | <467 Optimal, 467–820 Moderate, >820 High."
+            }
+          },
+          {
+            "problemName": "Abnormal glucose",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Fasting glucose 139 mg/dL (High) and HbA1c 6.2% (Moderate). Consistent with prediabetes.",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "Cardiometabolic Report",
+              "sourceDate": "2025-02-21",
+              "sourceSnippet": "Glucose | 139 | 65–99 Optimal, 100–125 Moderate, <65 OR ≥126 High; HbA1c | 6.2 | <5.7 Optimal, 5.7–6.4 Moderate, >6.4 High."
+            }
+          },
+          {
+            "problemName": "Low HDL Cholesterol",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "HDL Cholesterol 37 mg/dL (Non-Optimal).",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "Cardiometabolic Report",
+              "sourceDate": "2025-02-21",
+              "sourceSnippet": "HDL Cholesterol | 37 | ≥40 Optimal, <40 Non-Optimal."
+            }
+          },
+          {
+            "problemName": "Vitamin D Insufficiency",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Vitamin D, 25-Hydroxy 27.2 ng/mL (Moderate).",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "Cardiometabolic Report",
+              "sourceDate": "2025-02-21",
+              "sourceSnippet": "Vitamin D, 25-Hydroxy by LC-MS/MS | 27.2 | ≥30.0 Optimal, 20.0–29.9 Moderate, <20.0 OR >150.0 High."
+            }
+          },
+          {
+            "problemName": "Elevated PSA",
+            "severity": "Red",
+            "status": "Active",
+            "reasoning": "Prostatic Specific Ag, Total 4.570 ng/mL (High).",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "Cardiometabolic Report",
+              "sourceDate": "2025-02-21",
+              "sourceSnippet": "Prostatic Specific Ag, Total | 4.570 H | ≤4.000"
+            }
+          },
+          {
+            "problemName": "Mild Hyponatremia",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Sodium 135 mmol/L (Low).",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "Cardiometabolic Report",
+              "sourceDate": "2025-02-21",
+              "sourceSnippet": "Sodium | 135 L | 136–145"
+            }
+          },
+          {
+            "problemName": "Inflammation - Elevated hs-CRP",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "hs-CRP 1.1 mg/L (Moderate).",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "Cardiometabolic Report",
+              "sourceDate": "2025-02-21",
+              "sourceSnippet": "hs-CRP | 1.1 | <1.0 Optimal, 1.0–3.0 Moderate, >3.0 High"
+            }
+          },
+          {
+            "problemName": "Inflammation - Myeloperoxidase",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "Myeloperoxidase 415 pmol/L (Optimal).",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "Cardiometabolic Report",
+              "sourceDate": "2025-02-21",
+              "sourceSnippet": "Myeloperoxidase | 415 | <470 Optimal, 470–539 Moderate, ≥540 High"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 10,
+      "admit_date": "03/08/2022",
+      "visit_index": 110,
+      "problem_name_header": "ABNORMAL FULL BODY MRI",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Executive Summary - Scanned\nPatient Name: X\nDOB: 08-28-1950\nGender: Male\nProvider: X\nEncounter: 03/08/2022 23:59\nMRN: X\nVisit: X\nStatus: Scanned\nAdmit Date: 11/19/2021\n\nFull-Body MRI\n• The aim of preventative medicine is to prevent the occurrence or halting of disease and averting resulting complications.\n• The lack of ionizing radiation makes magnetic resonance imaging (MRI) attractive for whole-body screening, aiming at the detection of disease before its symptomatic manifestation.\n• Early detection of malignant diseases (such as brain malignancies, lung carcinoma, hepatic malignancies, renal cancer, colonic cancer, lymphoma, and bone and soft-tissue tumors) or cardiovascular diseases (such as brain aneurysms) may have a positive impact on the prognosis.\n• According to the most up to date literature, abnormal findings are expected in about 95% of screened individuals, about 30% of will require further investigations but less than 2% will be reported as suspicious for malignant cancers.\n• Your MRI results are listed below. The application of this information, and integration with other clinical traits and your medical history, should be done along with your physician to properly formulate a plan based on these findings.\nTable 2.1 FULL BODY MRI: BRAIN text summary\nBrain MRI:\nThere is no acute intracranial hemorrhage or infarction. No intraparenchymal masses, mass effect or shift of the midline structures. The brain volume is normal for age. There are mild nonspecific foci of increased T2 and FLAIR signal intensity within periventricular and deep cerebral white matter, likely representing microvascular ischemic disease. The gray-white matter differentiation is well maintained. Cortical sulci, cerebral ventricles and basal cisterns are symmetrical and patent. No extracerebral fluid collections. The sella and orbits are within normal limits. Hypoareation of the left frontal sinus. 1.7 cm polypoid mucosal lesion within the anterior, inferior right maxillary sinus, likely representing a mucous retention cyst. Otherwise, visualized paranasal sinuses and bilateral mastoid air cells are clear. No focal lesions of the bony calvarium or soft tissues of the scalp are identified.\nNumber of deep white matter lesions: 13\n\nTable 2.2 FULL BODY MRI: BODY text summary\nIMPRESSION:\n1.\tNeck: No abnormal masses. No acute findings.\n2.\tChest: No abnormal masses. No acute findings.\n3.\tAbdomen: Subcentimeter hepatic and left renal cortical cysts. A couple subcentimeter pancreatic cysts as described above, which may represent intraductal papillary mucinous neoplasms of side branch type. Recommend MRI pancreas with and without IV contrast for further evaluation. No acute findings.\n4.\tPelvis: No abnormal masses. No acute findings.\n5.\t6.7% liver fat. Normal is less than 4%.\n6.\tProstate volume of 84 cc (normal range is 15-30 cc). 0.8 x 0.8 x 0.6 cm nodule within left posteromedial/lateral peripheral zone at the apex as described above, which is moderately suspicious for prostate carcinoma. Suggest urology consultation and biopsy. Modified non contrast PIRADS 4.\n\nHeart Blood Vessel Plaque Score (i.e., Cardiac CT angiogram with artificial-intelligence (AI)-enhanced phenotypic mapping)\n• Coronary artery disease occurs when atherosclerosis (plaque) builds up in the blood vessel wall, and causes one or more coronary arteries to narrow, a typically silent process that occurs over decades.\n• Plaques that cause heart attacks are paradoxically associated with only MILD narrowing (i.e., stenosis) of the heart artery at the time of evaluation. The riskiest plaques are soft, filled with cholesterol, and are the most likely to rupture and cause a clot – which is the actual mechanism of a heart attack (or stroke!).\n• This artificial-intelligence (AI)-enhanced phenotypic mapping we have applied to your cardiac CT angiogram uses advanced deep learning frameworks to help quantify and characterize the riskiest SOFT, cholesterol-rich plaque in a way not possible before.\no The AI algorithm finds information in the pixels of the CT scan images not easily appreciated by the naked eye of even a trained radiologist or cardiologist.\no Then, the system evaluates each of the coronary arteries and their branches with sub-millimeter resolution with 360-degree precision.\no Lastly, the data is integrated and several scores are provided which depict the volume of each type of plaque in each coronary artery.\n• The most concerning type of plaque is the soft “non-calcified plaque,” depicted as yellow and red in the images below.\no The goal is to have less than a total of 200 cubic millimeters throughout your heart artery system.\n• The “remodeling index” (RMI) is a marker of how quickly plaque is accumulating in a particular spot.\no Our goal is to keep RMI less than 1.1.\nThe application of this information, and integration with other clinical traits and your medical history, should be done along with your physician to properly formulate a plan based on these findings.\n\nTable 3.1\nCardiac CT angiogram with AI Mapping: Comparison and CHART\nALL\nCompared\nCleerly ID: F9409E5A\n4/13/2021\nCurrent\nCleerly ID: 56285920\n3/8/2022\nTotal Plaque Volume (mm³)\n413.8 → 276.7 (-33.1%)\nTotal Non-Calcified Plaque Volume (mm³)\n343.2 → 182.2 (-46.9%)\nLow-Density - Non-Calcified Plaque Volume (mm³)\n2.7 → 0.1 (-96.3%)\nTotal Calcified Plaque Volume (mm³)\n70.6 → 94.5 (+33.9%)\nof Severe Stenosis\n0 → 0 (=)\nof Moderate Stenosis\n0 → 0 (=)\nHighest Remodeling Index\n1.4 → 1.4 (=)\nGreatest Diameter Stenosis (%)\n37 → 28 (-24.3%)\nGreatest Area Stenosis (%)\n63 → 48 (-23.8%)\nLength (mm)\n490.8 → 668.5 (+36.2%)\n\nAtherosclerosis\nTerritory | Total Plaque Volume (mm³) | Low-Density - Non-Calcified Plaque Volume (mm³) | Total Non-Calcified Plaque Volume (mm³) | Total Calcified Plaque Volume (mm³) | Percent Atheroma Volume (%)\nLM+LAD | 188.1 | 0.1 | 114.6 | 73.5 | 12.2\nRCA | 40 | 0 | 32 | 8 | 4.4\nCx | 48.6 | 0 | 35.6 | 13 | 10.8\nTotal | 276.7 | 0.1 | 182.2 | 94.5 | 9.5\nTotal Non-Calcified Plaque Volume (mm³) is the summation of Low-Density - Non-Calcified Plaque Volume (mm³) and Non-Calcified Plaque Volume (mm³).\nStenosis\n0 Severe (≥70%)\n0 Moderate Stenosis (50%-69%)\n7 Mild (≤49%)\n\nTable 3.2\nCardiac CT angiogram with AI Mapping: RCA\nRight Coronary Artery (RCA)\n40 mm³ 6% PAV Total Plaque Volume\n0 mm³ 0% PAV Total Low-Density-Non-Calcified Plaque Volume\n32 mm³ 4.8% PAV Total Non-Calcified Plaque Volume\n8 mm³ 1.2% PAV Total Calcified Plaque Volume\nStenosis Severity: 3% Greatest Diameter Stenosis\nVascular Remodeling: 1.4 Highest Remodeling Index\nTable 3.3\nCardiac CT angiogram with AI Mapping: LM + LAD\nLeft Main and Left Anterior Descending (LM+LAD)\n120.8 mm³ 13.8% PAV Total Plaque Volume\n0 mm³ 0% PAV Total Low-Density-Non-Calcified Plaque Volume\n68 mm³ 7.7% PAV Total Non-Calcified Plaque Volume\n52.8 mm³ 6% PAV Total Calcified Plaque Volume\nStenosis Severity: 28% Greatest Diameter Stenosis\nVascular Remodeling: 1.3 Highest Remodeling Index\nA lesion spans the LM, pLAD and RI with 20% in LM and 28% in pLAD and 22% in RI.\n\nTable 3.4\nCardiac CT angiogram with AI Mapping: CX\nCircumflex (Cx)\n40.3 mm³ 13.4% PAV Total Plaque Volume\n0 mm³ 0% PAV Total Low-Density-Non-Calcified Plaque Volume\n28.4 mm³ 9.4% PAV Total Non-Calcified Plaque Volume\n11.9 mm³ 4% PAV Total Calcified Plaque Volume\nStenosis Severity: 22% Greatest Diameter Stenosis\nVascular Remodeling: 1.3 Highest Remodeling Index\n\nBlood Lab Tests\n• Your full blood test results will be emailed separately to you via a PDF from the laboratory.\n• While all have utility, we have selected several biomarkers to highlight below.\n• These are the metrics we most frequently reference and use for health optimization.\n• We list these for you below, along with our reference ranges and goals, which may differ from that of a typical laboratory or doctor’s office.\nThe application of this information, and integration with other clinical traits and your medical history, should be done along with your physician to properly formulate a plan based on these findings.\nMetabolic Markers\nLab Name | Your Result | Goal Range | Notes\nHemoglobin A1C (HgA1C) | 5.8 | < 5.1 | HgA1C represents the amount of glucose bound to red blood cells (RBCs) during their lifespan of ~120 days. Your A1C levels depend on how long your RBCs live, and the amount of glucose in your blood during that period. It is a measure of a risk for diabetes and metabolic syndrome. Prediabetes is defined as a HgA1c between 5.7 and 6.4, and frank diabetes starts at 6.5 and above. However, we believe there may be health benefits to having a HgA1c well below the cutoff of 5.7.\nFasting Insulin | 6.2 | < 6 | Fasting insulin is a very sensitive biomarker for blood glucose control. In the setting of very early “metabolic syndrome,” elevated fasting insulin levels predate the onset of prediabetes and elevated HgA1c values by several months to years.\nApolipoprotein B (“Apo B”) | 161 | < 60-90 | There is a single Apo B protein located on the outer membrane of each LDL particle. This is the “truest” measurement of the total number of LDL particles in each sample of blood and has replaced the need for NMR spectroscopy-based lipid testing for most individuals.\nLipoprotein (a) (Lp “little a”) | 11 | < 70 | Lp(a) is a small additional protein attached to ApoB, and when it is elevated, portends an additional risk factor for developing coronary artery plaque.\nTriglycerides | 430 | < 100 | This is the amount of fat contained within all your LDL particles.\n\nHigh triglyceride levels carry an additional risk factor for developing coronary artery plaque, separate from LDL-cholesterol and Apo B.\nHigh Density Lipoprotein (HDL) | 35 | >40 |\nAlanine Aminotransferase (ALT) | 23 | <25 | ALT is a liver enzyme that, when elevated, may track closely with metabolic syndrome, and metabolic-associated fatty liver disease (MAFLD).\nHigh Sensitivity C-Reactive Protein (hs-CRP) | 1.1 | <1 | hsCRP measures inflammation in the body. Increases of hsCRP are seen with recent illness, tissue injury, if you are fighting a virus or infection, with periodontal (gum) disease as well as with cardiovascular disease.\nUric Acid | 5 | <5.5 | Uric acid is a natural byproduct of protein, sugar, and alcohol metabolism. When it is elevated, it can represent certain genetic variations and lifestyle factors. Increased levels of uric acid have been associated in some studies with stroke and heart disease, independent from other biomarkers such as hemoglobin A1C and LDL-cholesterol.\n\nHormones (goal metrics are based on sex and other clinical factors)\nLab Name | Your Result\nLuteinizing Hormone (LH) | 4.4\nFollicle Stimulating Hormone (FSH) | 10.3\nEstradiol (i.e., “Estrogen” or “E2”) | 37\nTotal Testosterone | 452\nFree Testosterone | 87.2\nPSA, TOTAL | 5.0\nPSA, % FREE | 16\nDihydrotestosterone (DHT) | 31\nProgesterone (P4) | <0.5\nSex Hormone Binding Globulin (SHBG) | 31\nDehydroepiandrosterone (DHEA) | 53\nThyroid Stimulating Hormone (TSH) | 2.32\nT3 (i.e., \"active thyroid hormone\") | 3.1\n\nVitamins and Related Biomarkers\nLab Name | Your Result | Goal Range | Notes\nVitamin B12 | 354 | 500-1000 | Vitamin B12 is an important cofactor for many cellular processes.\nHomocysteine | 9.1 | <8 | Homocysteine is a natural byproduct of cellular metabolism, and when it is elevated, it can represent certain genetic variations and vitamin deficiencies. Increased levels of homocysteine have been associated with dementia and heart disease, independent from other biomarkers such as hemoglobin A1C and LDL-cholesterol.\nVitamin D | 25 | 40-70 | Vitamin D is essential for bone strength via its effects on calcium regulation, as well as brain health via the synthesis of neurotrophic factors.\nFerritin (HEMOGLOBIN 14.9) | 155 | 40-150 | Ferritin is a marker of your liver’s iron stores. Very low levels of ferritin are a risk factor for anemia. However, even borderline low levels have been associated with non-anemia-related suboptimal and exercise capacity.\n\nGrail Galleri Blood Test for Cancer Detection\n• GRAIL's Galleri test is a qualitative, next-generation sequencing (NGS)-based screening test for the detection of DNA methylation signals using cell-free DNA isolated from peripheral whole blood.\n• This test is a screening test used to complement existing single cancer screening tests and cannot be used to confirm or completely rule out a cancer diagnosis.\n• The application of this information, and integration with other clinical traits and your medical history, should be done along with your physician to properly formulate a plan based on these findings.\nTable 5.1:\nGrail Galleri Blood Test\nMulti-cancer early detection test report\nPatient\nName: X\nPatient ID:\nDOB: 28-AUG-1950\nBio Sex: Male \nResults\nCancer Signal Not Detected\nThe Galleri test did not detect DNA methylation signals associated with cancer in the analyzed cell-free DNA obtained from the patient sample. This does not exclude the presence of cancer. Individuals should be advised to continue with all recommended cancer screening options at appropriate intervals. If signs or symptoms suggestive of cancer appear after a negative Galleri test result, timely clinical evaluation by a qualified health care professional is recommended.\n\n\nPlan\nItem\nCardiac & Metabolic Health\n2021 vs 2022 Plaque:\n■ Total Plaque Volume 413.8 → 276.7\n○ 33.1% reduction\n■ Total Non-Calcified Plaque Volume (mm³) 343.2 → 182.2\n○ 46.9% reduction\nGenetics:\n■ LPL: Susceptibility to Hyperlipidemia, familial combined\n■ PPARA: Susceptibility to Hyperapobetalipoproteinemia\n6.7% liver fat (Goal <4%)\nRemodeling Index: 1.4\nLab | Yours | Goal\nHgA1C | 5.8 | <5.1\nInsulin | 6.2 | <6\nApo B | 161 | <60-90\nLp(a) | 11 | <70\nTrigs | 430 | <100\nHDL | 35 | >40\nALT | 23 | <25\nhs-CRP | 1.1 | <1\nUrAcid | 5 | <5.5\nRecommendations\n1.\tFor optimal cardiac protection, we would like to keep the ApoB to <70, and Trigs <70 if possible.\n• We would recommend restarting the Rosuvastatin.\n• If you start a statin again, for mitigating effects of statins, we recommend:\n○ CoQmax™: Take two capsules daily, with food\n• Consider discussing with your PCP Repatha or Inclisiran (LEQVIO®), the first siRNA (small interfering RNA) therapy for LDL reduction that selectively targets the liver\n• We can run the Boston Heart Cholesterol Balance ® Test to measure production markers (lathosterol and desmosterol) and absorption markers (beta-sitosterol, campesterol and cholestanol) for circulating plasma cholesterol (ApoB). The levels of these markers are indicators response to treatments (e.g., statins or ezetimibe).\n2.\tIn addition to the statin, please discuss with your PCP for start a medication called Vascepa 4g/m daily to treat the high triglycerides and high plaque score.\n3.\tFor elevated HgA1C and high plaque score, consider the following:\n• Metformin 500mg XR once daily, then titrate slowly to 1000mg XR, then 1500mg XR if tolerated.\n• Semaglutide: is an injectable medication that acts like human glucagon-like peptide-1. It increases insulin sensitivity, decreases appetite, and results in weight reductions of 15% or more after more than one year in most individuals.\n4.\tCheck your blood pressure weekly. Try this blood pressure monitor, which will Bluetooth sync with your Apple Device and store your measurements automatically: OMRON Platinum Blood Pressure Monitor\n5.\tFor liver fat: reduce alcohol as much as possible.\n• L-Carnitine (Pure Encapsulations): take 2 capsules, 1-2 times daily, between meals\n• NR (Nicotinamide Riboside by Tru Niagen): 600mg daily (1 capsules twice daily)\n\nBrain Health:\n13 Deep white matter lesions on MRI\nOmega 3 supplement will be replaced by the Vascepa medication as above.\nConsider the following:\nMagnesium L-Threonate (Jarrow): 3 capsules 60 minutes before desired sleep onset, each night\nOmax Turmeric Curcumin Supplement: take one (1) softgel per day, preferably with a meal\n• Our goal is to decrease your hs-CRP and/or other inflammatory markers\nOther helpful lab markers:\n• Zinc\n• Copper\n• Pregnenolone\n• Heavy Metals testing\nVitamins & Related Biomarkers:\nLab Name | Yours | Goal\nVit. B12 | 354 | 500-1000\nHomocys. | 9.1 | <8\nVit D | 25 | 40-70\nFerritin | 155 | 40-150\nYour vitamin B12 is low and homocysteine is elevated. Consider taking:\n• Quicksilver Scientific Liposomal Methyl B-Complex: Take 2 pumps by mouth daily. Hold in mouth 30 seconds before swallowing.\n• Quicksilver Scientific Nanoemulsified D3K2 - Emulsified Liquid Vitamin D3 + K2. Take 1 pump by mouth 1-2 times daily. Hold in mouth 30 seconds before swallowing.\nFollow Up Scans and/or Labs\n■ subcentimeter pancreatic cysts, which may represent intraductal papillary mucinous neoplasms of side branch type.\n■ 0.8 X 0.8 X 0.6 cm nodule within left posteromedial/lateral peripheral zone at the apex, which is moderately suspicious for prostate carcinoma.\nRecommend MRI pancreas with and without IV contrast for further evaluation.\nSuggest urology consultation and biopsy. Modified non contrast PIRADS 4.\nFollow up Labs in ~3 months to assess positive effects on biomarkers\n• Hormone profile\n• Homocysteine\n• Omega 3 index\n• Fasting lipid profile\n• Lp(a)\n• ApoB\n• HgA1C\n• Fasting insulin\n• Vit B12\n• Vit D\n• Ferritin",
+      "file_name": "frank executive summary.pdf",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Abnormal Full Body MRI",
+            "severity": "Red",
+            "status": "Under Evaluation",
+            "reasoning": "MRI showed multiple abnormalities including 13 deep white matter lesions, 6.7% liver fat (goal <4%), prostate volume of 84 cc (normal 15-30 cc), and a 0.8 x 0.8 x 0.6 cm nodule within left posteromedial/lateral peripheral zone (PIRADS 4, suspicious for prostate carcinoma).",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "Full-Body MRI",
+              "sourceDate": "2022-03-08",
+              "sourceSnippet": "IMPRESSION: ... 6.7% liver fat. Normal is less than 4%. ... Prostate volume of 84 cc (normal range is 15-30 cc). 0.8 x 0.8 x 0.6 cm nodule within left posteromedial/lateral peripheral zone at the apex as described above, which is moderately suspicious for prostate carcinoma. Suggest urology consultation and biopsy. Modified non contrast PIRADS 4."
+            }
+          },
+          {
+            "problemName": "Prostate Nodule - Under Evaluation",
+            "severity": "Red",
+            "status": "Under Evaluation",
+            "reasoning": "MRI showed a 0.8 x 0.8 x 0.6 cm nodule within left posteromedial/lateral peripheral zone (PIRADS 4, suspicious for prostate carcinoma). Suggest urology consultation and biopsy.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "Full-Body MRI",
+              "sourceDate": "2022-03-08",
+              "sourceSnippet": "Prostate volume of 84 cc (normal range is 15-30 cc). 0.8 x 0.8 x 0.6 cm nodule within left posteromedial/lateral peripheral zone at the apex as described above, which is moderately suspicious for prostate carcinoma. Suggest urology consultation and biopsy. Modified non contrast PIRADS 4."
+            }
+          },
+          {
+            "problemName": "Abnormal Cardiac CT Angiogram",
+            "severity": "Red",
+            "status": "Active",
+            "reasoning": "Cardiac CT angiogram showed significant plaque burden with Total Plaque Volume 276.7 mm³, Total Non-Calcified Plaque Volume 182.2 mm³, and Remodeling Index 1.4.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "Cardiac CT angiogram with AI Mapping",
+              "sourceDate": "2022-03-08",
+              "sourceSnippet": "Total Plaque Volume (mm³) 413.8 → 276.7 (-33.1%). Total Non-Calcified Plaque Volume (mm³) 343.2 → 182.2 (-46.9%). Highest Remodeling Index 1.4 → 1.4 (=)."
+            }
+          },
+          {
+            "problemName": "Hyperlipidemia - Yellow",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Apo B 161 (goal <60-90), Triglycerides 430 (goal <100), HDL 35 (goal >40). Genetics positive for LPL and PPARA susceptibility.",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "Blood Lab Tests",
+              "sourceDate": "2022-03-08",
+              "sourceSnippet": "Apolipoprotein B (“Apo B”) | 161 | < 60-90. Triglycerides | 430 | < 100. High Density Lipoprotein (HDL) | 35 | >40."
+            }
+          },
+          {
+            "problemName": "Abnormal Glucose Metabolism - Yellow",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "HgA1C 5.8 (goal <5.1), Fasting Insulin 6.2 (goal <6).",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "Blood Lab Tests",
+              "sourceDate": "2022-03-08",
+              "sourceSnippet": "Hemoglobin A1C (HgA1C) | 5.8 | < 5.1. Fasting Insulin | 6.2 | < 6."
+            }
+          },
+          {
+            "problemName": "Elevated hs-CRP - Yellow",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "hs-CRP 1.1 (goal <1).",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "Blood Lab Tests",
+              "sourceDate": "2022-03-08",
+              "sourceSnippet": "High Sensitivity C-Reactive Protein (hs-CRP) | 1.1 | <1"
+            }
+          },
+          {
+            "problemName": "Abnormal Liver Function - Yellow",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Liver fat 6.7% (goal <4%). ALT 23 (goal <25).",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "Blood Lab Tests",
+              "sourceDate": "2022-03-08",
+              "sourceSnippet": "6.7% liver fat (Goal <4%). Alanine Aminotransferase (ALT) | 23 | <25"
+            }
+          },
+          {
+            "problemName": "Low Vitamin B12 - Yellow",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Vitamin B12 354 (goal 500-1000).",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "Blood Lab Tests",
+              "sourceDate": "2022-03-08",
+              "sourceSnippet": "Vitamin B12 | 354 | 500-1000"
+            }
+          },
+          {
+            "problemName": "Low Vitamin D - Yellow",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Vitamin D 25 (goal 40-70).",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "Blood Lab Tests",
+              "sourceDate": "2022-03-08",
+              "sourceSnippet": "Vitamin D | 25 | 40-70"
+            }
+          },
+          {
+            "problemName": "Elevated Homocysteine - Yellow",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Homocysteine 9.1 (goal <8).",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "Blood Lab Tests",
+              "sourceDate": "2022-03-08",
+              "sourceSnippet": "Homocysteine | 9.1 | <8"
+            }
+          },
+          {
+            "problemName": "Abnormal Pancreatic Cysts - Under Evaluation",
+            "severity": "Red",
+            "status": "Under Evaluation",
+            "reasoning": "MRI showed a couple subcentimeter pancreatic cysts, which may represent intraductal papillary mucinous neoplasms of side branch type. Recommend MRI pancreas with and without IV contrast for further evaluation.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "Full-Body MRI",
+              "sourceDate": "2022-03-08",
+              "sourceSnippet": "Abdomen: ... A couple subcentimeter pancreatic cysts as described above, which may represent intraductal papillary mucinous neoplasms of side branch type. Recommend MRI pancreas with and without IV contrast for further evaluation."
+            }
+          },
+          {
+            "problemName": "Abnormal Brain MRI",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "MRI showed mild nonspecific foci of increased T2 and FLAIR signal intensity within periventricular and deep cerebral white matter, likely representing microvascular ischemic disease. 13 deep white matter lesions.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "Full-Body MRI",
+              "sourceDate": "2022-03-08",
+              "sourceSnippet": "Brain MRI: ... mild nonspecific foci of increased T2 and FLAIR signal intensity within periventricular and deep cerebral white matter, likely representing microvascular ischemic disease. Number of deep white matter lesions: 13"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 9,
+      "admit_date": "03/07/2022",
+      "visit_index": 109,
+      "problem_name_header": "CEREBRAL ATROPHY",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "AI Neuro Report - Scanned\nPatient Name: X\nDOB: 08-28-1950\nGender: Male\nProvider: X\nEncounter: 03/07/2022 23:59\nMRN: X\nVisit: X\nStatus: Scanned\nAdmit Date: 11/19/2021\n\ncNeuro Atrophy and lesion report\nName: Frank Naeymi-Rad\nPatient ID: 101227094\nDate of Birth: 1950-08-28\nStudy date: 2022-03-08\nQC\nImage | Status | Notes\nT1 | Approved |\nFLAIR | Approved |\nImaging biomarker | Value | Percentile\nCerebral gray and white matter | 1089 ml | 88th\nCerebral white matter | 448 ml | 80th\nCerebral cortex | 599 ml | 91st\nThalamus proper | 15.7 ml | 49th\nCortical atrophy index | -0.8 | 21st\nAnterior vs. posterior index | 0.6 | 27th\nBrain tissue WMH | 0.9 ml | 7th\nHippocampal atrophy index\nLeft: -0.4 | Right: -1.1 | Left: 81th | Right: 73th\nHippocampus | 4.1 ml | 4.5 ml | 80th | 87th\nInferior lateral ventricle | 0.8 ml | 0.6 ml | 65th | 29th\nLateral ventricle | 23.9 ml | 15.2 ml | 76th | 38th\nImaging biomarker (FLAIR WMH) | White matter | Deep white matter | Periventricular | Juxtacortical | Infratentorial\nVolume [ml] | 0.9 ml | 0.5 ml | 0.0 ml | 0.4 ml | 0.0 ml\nRegion | Value | Percentile\nFrontal lobe | -0.3 | 39th\nTemporal lobe | -0.7 | 24th\nParietal lobe | -1.3 | 11th\nOccipital lobe | -1.4 | 9th\nPercentiles are normalized to age, sex and head size. Red / light red denotes that the value is outside of 5%-95% / 10%-90% confidence interval. Anterior vs. posterior (A/P) index measures the relative volume of anterior and posterior cortical regions. A/P is a z-score measuring how much the anterior or posterior parts of the healthy controls it differs of the standard deviation. More negative values point to stronger frontotemporally atrophy pattern. Hippocampal atrophy index (HAI) and Cortical atrophy index (CAI) are z-scores based on the volumes of the hippocampus and inferior lateral ventricles, and the concentration of the gray matter in the cortex, respectively. More positive values point to a stronger atrophy pattern.",
+      "file_name": "frank cneuro1.pdf",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Cerebral atrophy",
+            "severity": "Yellow",
+            "status": "Stable",
+            "reasoning": "Imaging biomarker analysis shows cerebral gray and white matter volume at the 88th percentile, cortical atrophy index at the 21st percentile, and hippocampal atrophy index (Right: 73rd percentile).",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "AI Neuro Report - Scanned",
+              "sourceDate": "2022-03-08",
+              "sourceSnippet": "Imaging biomarker | Value | Percentile Cerebral gray and white matter | 1089 ml | 88th Cortical atrophy index | -0.8 | 21st Hippocampal atrophy index Right: -1.1 | 73th"
+            }
+          },
+          {
+            "problemName": "White matter hyperintensities (WMH)",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "Imaging biomarker analysis shows brain tissue WMH volume of 0.9 ml (7th percentile).",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "AI Neuro Report - Scanned",
+              "sourceDate": "2022-03-08",
+              "sourceSnippet": "Imaging biomarker (FLAIR WMH) | White matter | Deep white matter | Periventricular | Juxtacortical | Infratentorial Volume [ml] | 0.9 ml | 0.5 ml | 0.0 ml | 0.4 ml | 0.0 ml Region | Value | Percentile White matter | 0.9 ml | 7th"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 8,
+      "admit_date": "03/08/2022",
+      "visit_index": 108,
+      "problem_name_header": "CORONARY ARTERY DISEASE",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Patient Name: X\nDOB: 08-28-1950\nGender: Male\nProvider: X\nEncounter: 03/08/2022 23:59\nMRN: X\nVisit: X\nStatus: Scanned\nAdmit Date: 11/19/2021\n\nCleerly Coronary Imaging Service\nPatient Name: X\nMRN: X\nCleerly ID: X\nStudy Date: 03/08/2022 09:17 AM\nProvider Name: X\nSummary\n1.\tThere is 276.7 mm³ (9.5% PAV) of atherosclerotic plaque: [94.5 mm³ (3.3% PAV) Calcified Plaque, 182.1 mm³ (6.3% PAV) Non-Calcified Plaque, and 0.1 mm³ (0% PAV) Low-Density-Non-Calcified Plaque].\n2.\tThere is no severe or moderate stenosis. There are 7 mild stenoses 1-49%: pRCA, LM, pLAD, D1, OM1, LCx and RI.\n3.\tDominance: right-dominant.\nAtherosclerosis\nTerritory | Total Plaque Volume (mm³) | Low-Density - Non-Calcified Plaque Volume (mm³) | Total Non-Calcified Plaque Volume (mm³) | Total Calcified Plaque Volume (mm³) | Percent Atheroma Volume (%)\nLM+LAD | 188.1 | 0.1 | 114.6 | 73.5 | 12.2\nRCA | 40 | 0 | 32 | 8 | 4.4\nCx | 48.6 | 0 | 35.6 | 13 | 10.8\nTotal | 276.7 | 0.1 | 182.2 | 94.5 | 9.5\nTotal Non-Calcified Plaque Volume (mm³) is the summation of Low-Density - Non-Calcified Plaque Volume (mm³) and Non-Calcified Plaque Volume (mm³).\nStenosis\n0 Severe (≥70%)\n0 Moderate Stenosis (50%-69%)\n7 Mild (≤49%)\nRight Coronary Artery (RCA)\n40 mm³ 6% PAV Total Plaque Volume\n0 mm³ 0% PAV Total Low-Density-Non-Calcified Plaque Volume\n32 mm³ 4.8% PAV Total Non-Calcified Plaque Volume\n8 mm³ 1.2% PAV Total Calcified Plaque Volume\nStenosis Severity: 3% Greatest Diameter Stenosis\nVascular Remodeling: 1.4 Highest Remodeling Index\nRight Posterior Descending Artery (R-PDA)\nPlaque: 0 mm³ 0% PAV Total Plaque Volume\n0 mm³ 0% PAV Total Low-Density-Non-Calcified Plaque Volume\n0 mm³ 0% PAV Total Non-Calcified Plaque Volume\n0 mm³ 0% PAV Total Calcified Plaque Volume\nStenosis: N/A Greatest Diameter Stenosis\nVascular Remodeling: 1 Highest Remodeling Index\nRight Posterior Lateral Branch (R-PLB)\nPlaque: 0 mm³ 0% PAV Total Plaque Volume\n0 mm³ 0% PAV Total Low-Density-Non-Calcified Plaque Volume\n0 mm³ 0% PAV Total Non-Calcified Plaque Volume\n0 mm³ 0% PAV Total Calcified Plaque Volume\nStenosis: N/A Greatest Diameter Stenosis\nVascular Remodeling: 1 Highest Remodeling Index\n\nLeft Main and Left Anterior Descending (LM+LAD)\n120.8 mm³ 13.8% PAV Total Plaque Volume\n0 mm³ 0% PAV Total Low-Density-Non-Calcified Plaque Volume\n68 mm³ 7.7% PAV Total Non-Calcified Plaque Volume\n52.8 mm³ 6% PAV Total Calcified Plaque Volume\nStenosis Severity: 28% Greatest Diameter Stenosis\nVascular Remodeling: 1.3 Highest Remodeling Index\nA lesion spans the LM, pLAD and RI with 20% in LM and 28% in pLAD and 22% in RI.\nFirst Diagonal Branch (D1)\nPlaque: 17.1 mm³ 10.9% PAV Total Plaque Volume\n0.1 mm³ 0.1% PAV Total Low-Density-Non-Calcified Plaque Volume\n15 mm³ 9.5% PAV Total Non-Calcified Plaque Volume\n2.1 mm³ 1.3% PAV Total Calcified Plaque Volume\nStenosis: 12% Greatest Diameter Stenosis\nVascular Remodeling: 1.3 Highest Remodeling Index\nSecond Diagonal Branch (D2)\nNormal Variant\nCircumflex (Cx)\n40.3 mm³ 13.4% PAV Total Plaque Volume\n0 mm³ 0% PAV Total Low-Density-Non-Calcified Plaque Volume\n28.4 mm³ 9.4% PAV Total Non-Calcified Plaque Volume\n11.9 mm³ 4% PAV Total Calcified Plaque Volume\nStenosis Severity: 22% Greatest Diameter Stenosis\nVascular Remodeling: 1.3 Highest Remodeling Index\nFirst Obtuse Marginal (OM1)\nPlaque: 8.3 mm³ 5.6% PAV Total Plaque Volume\n0 mm³ 0% PAV Total Low-Density-Non-Calcified Plaque Volume\n7.2 mm³ 4.8% PAV Total Non-Calcified Plaque Volume\n1.1 mm³ 0.7% PAV Total Calcified Plaque Volume\nStenosis: 5% Greatest Diameter Stenosis\nVascular Remodeling: 1.1 Highest Remodeling Index\nSecond Obtuse Marginal (OM2)\nNormal Variant\n\nLeft Posterior Lateral Branch (L-PLB)\nNormal Variant\nLeft Posterior Descending Artery (L-PDA)\nNormal Variant\nRamus Intermedius (RI)\n50.2 mm³ 9.9% PAV Total Plaque Volume\n0 mm³ 0% PAV Total Low-Density-Non-Calcified Plaque Volume\n31.6 mm³ 6.2% PAV Total Non-Calcified Plaque Volume\n18.6 mm³ 3.7% PAV Total Calcified Plaque Volume\nStenosis Severity: 22% Greatest Diameter Stenosis\nVascular Remodeling: 1.2 Highest Remodeling Index\nA lesion spans the LM, pLAD and RI with 20% in LM and 28% in pLAD and 22% in RI.",
+      "file_name": "frank cleerly2.pdf",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Coronary Artery Disease",
+            "severity": "Red",
+            "status": "Active",
+            "reasoning": "Significant atherosclerotic plaque burden (276.7 mm³, 9.5% PAV) detected on Cleerly coronary imaging. No severe or moderate stenosis, but 7 mild stenoses (1-49%) present.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "Cleerly Coronary Imaging Service",
+              "sourceDate": "2022-03-08",
+              "sourceSnippet": "There is 276.7 mm³ (9.5% PAV) of atherosclerotic plaque: [94.5 mm³ (3.3% PAV) Calcified Plaque, 182.1 mm³ (6.3% PAV) Non-Calcified Plaque, and 0.1 mm³ (0% PAV) Low-Density-Non-Calcified Plaque]. There is no severe or moderate stenosis. There are 7 mild stenoses 1-49%."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 7,
+      "admit_date": "03/08/2022",
+      "visit_index": 107,
+      "problem_name_header": "CORONARY ARTERY DISEASE",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "CTA with Cleerly - Scanned\nPatient Name: X\nDOB: 08-28-1950\nGender: Male\nProvider: X\nEncounter: 03/08/2022 23:59\nMRN: X\nVisit: X\nStatus: Scanned\nAdmit Date: 11/19/2021\n\n04 Know Your Heart: Detailed Cleerly Analysis\nRight Coronary Artery (RCA)\n40 mm³ 6% PAV Total Plaque Volume\n0 mm³ 0% PAV Total Low-Density Non-Calcified Plaque Volume\n32 mm³ 4.8% PAV Total Non-Calcified Plaque Volume\n8 mm³ 1.2% PAV Total Calcified Plaque Volume\nStenosis Severity: 3% Greatest Diameter Stenosis\nVascular Remodeling: 1.4 Highest Remodeling Index\nRight Posterior Descending Artery (R-PDA)\nPlaque: 0 mm³ 0% PAV Total Plaque Volume\n0 mm³ 0% PAV Total Low-Density Non-Calcified Plaque Volume\n0 mm³ 0% PAV Total Non-Calcified Plaque Volume\n0 mm³ 0% PAV Total Calcified Plaque Volume\nStenosis: N/A Greatest Diameter Stenosis\nVascular Remodeling: 1 Highest Remodeling Index\nRight Posterior Lateral Branch (R-PLB)\nPlaque: 0 mm³ 0% PAV Total Plaque Volume\n0 mm³ 0% PAV Total Low-Density Non-Calcified Plaque Volume\n0 mm³ 0% PAV Total Non-Calcified Plaque Volume\n0 mm³ 0% PAV Total Calcified Plaque Volume\nStenosis: N/A Greatest Diameter Stenosis\nVascular Remodeling: 1 Highest Remodeling Index\n\nLeft Main and Left Anterior Descending (LM+LAD)\n120.8 mm³ 13.8% PAV Total Plaque Volume\n0 mm³ 0% PAV Total Low-Density Non-Calcified Plaque Volume\n68 mm³ 7.7% PAV Total Non-Calcified Plaque Volume\n52.8 mm³ 6% PAV Total Calcified Plaque Volume\nStenosis Severity: 28% Greatest Diameter Stenosis\nVascular Remodeling: 1.3 Highest Remodeling Index\nA lesion spans the LM, pLAD and RI with 20% in LM and 28% in pLAD and 22% in RI.\nFirst Diagonal Branch (D1)\nPlaque: 17.1 mm³ 10.9% PAV Total Plaque Volume\n0.1 mm³ 0.1% PAV Total Low-Density Non-Calcified Plaque Volume\n15 mm³ 9.5% PAV Total Non-Calcified Plaque Volume\n2.1 mm³ 1.3% PAV Total Calcified Plaque Volume\nStenosis: 12% Greatest Diameter Stenosis\nVascular Remodeling: 1.3 Highest Remodeling Index\nSecond Diagonal Branch (D2)\nNormal Variant\n\nCircumflex (Cx)\n40.3 mm³ 13.4% PAV Total Plaque Volume\n0 mm³ 0% PAV Total Low-Density Non-Calcified Plaque Volume\n28.4 mm³ 9.4% PAV Total Non-Calcified Plaque Volume\n11.9 mm³ 4% PAV Total Calcified Plaque Volume\nStenosis Severity: 22% Greatest Diameter Stenosis\nVascular Remodeling: 1.3 Highest Remodeling Index\nFirst Obtuse Marginal (OM1)\nPlaque: 8.3 mm³ 5.6% PAV Total Plaque Volume\n0 mm³ 0% PAV Total Low-Density Non-Calcified Plaque Volume\n7.2 mm³ 4.8% PAV Total Non-Calcified Plaque Volume\n1.1 mm³ 0.7% PAV Total Calcified Plaque Volume\nStenosis: 5% Greatest Diameter Stenosis\nVascular Remodeling: 1.1 Highest Remodeling Index\nSecond Obtuse Marginal (OM2)\nNormal Variant\n\nLeft Posterior Lateral Branch (L-PLB)\nNormal Variant\nLeft Posterior Descending Artery (L-PDA)\nNormal Variant\nRamus Intermedius (RI)\n50.2 mm³ 9.9% PAV Total Plaque Volume\n0 mm³ 0% PAV Total Low-Density Non-Calcified Plaque Volume\n31.6 mm³ 6.2% PAV Total Non-Calcified Plaque Volume\n18.6 mm³ 3.7% PAV Total Calcified Plaque Volume\nStenosis Severity: 22% Greatest Diameter Stenosis\nVascular Remodeling: 1.2 Highest Remodeling Index\nA lesion spans the LM, pLAD and RI with 20% in LM and 28% in pLAD and 22% in RI.",
+      "file_name": "frank cleerly1.pdf",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Coronary Artery Disease",
+            "severity": "Red",
+            "status": "Active",
+            "reasoning": "CTA with Cleerly analysis shows significant plaque volume and stenosis in multiple coronary arteries. LM+LAD: 120.8 mm³ plaque volume, 28% stenosis. RCA: 40 mm³ plaque volume, 3% stenosis. Cx: 40.3 mm³ plaque volume, 22% stenosis. RI: 50.2 mm³ plaque volume, 22% stenosis.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "CTA with Cleerly",
+              "sourceDate": "2022-03-08",
+              "sourceSnippet": "LM+LAD: 120.8 mm³ plaque volume, 28% stenosis. RCA: 40 mm³ plaque volume, 3% stenosis. Cx: 40.3 mm³ plaque volume, 22% stenosis. RI: 50.2 mm³ plaque volume, 22% stenosis."
+            }
+          },
+          {
+            "problemName": "Abnormal Coronary Artery Plaque Volume",
+            "severity": "Red",
+            "status": "Active",
+            "reasoning": "CTA with Cleerly analysis shows significant plaque volume in multiple coronary arteries. LM+LAD: 120.8 mm³ (13.8% PAV). RCA: 40 mm³ (6% PAV). Cx: 40.3 mm³ (13.4% PAV). RI: 50.2 mm³ (9.9% PAV).",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "CTA with Cleerly",
+              "sourceDate": "2022-03-08",
+              "sourceSnippet": "LM+LAD: 120.8 mm³ plaque volume, 28% stenosis. RCA: 40 mm³ plaque volume, 3% stenosis. Cx: 40.3 mm³ plaque volume, 22% stenosis. RI: 50.2 mm³ plaque volume, 22% stenosis."
+            }
+          },
+          {
+            "problemName": "Coronary Artery Stenosis",
+            "severity": "Red",
+            "status": "Active",
+            "reasoning": "CTA with Cleerly analysis shows significant stenosis in multiple coronary arteries. LM+LAD: 28% stenosis. Cx: 22% stenosis. RI: 22% stenosis.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "CTA with Cleerly",
+              "sourceDate": "2022-03-08",
+              "sourceSnippet": "LM+LAD: 120.8 mm³ plaque volume, 28% stenosis. RCA: 40 mm³ plaque volume, 3% stenosis. Cx: 40.3 mm³ plaque volume, 22% stenosis. RI: 50.2 mm³ plaque volume, 22% stenosis."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 6,
+      "admit_date": "03/08/2022",
+      "visit_index": 106,
+      "problem_name_header": "CORONARY ARTERY DISEASE",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Patient Name: X\nDOB: 08-28-1950\nGender: Male\nProvider: X\nEncounter: 03/08/2022 23:59\nMRN: X\nVisit: X\nStatus: Scanned\nAdmit Date: 11/19/2021\nExam: CT Heart Score\nTechnique: Multi-slice helical CT images were obtained for evaluation of proximal 6.0 cm of the coronary arteries. The calcification score for each artery is proportional to the amount of calcium in the coronary vessel wall.\nFindings: Coronary artery calcification scores are as follows:\nLeft main coronary artery: 0\nLeft anterior descending coronary artery: 77\nLeft circumflex coronary artery: 33\nRight coronary artery: 4.0\nPosterior descending artery: 0\nTotal Coronary Artery Calcium Score - 114\nImpression:\n1.\tTotal coronary artery calcium score 114.\nScore 101 - 400: The score indicates moderate identifiable calcified plaque. The risk of a future coronary event is moderately high.\nA total score of 114 places the patient in the 44th percentile for plaque burden compared to age and sex matched controls according to the MESA calcium scoring database.\nNote: Coronary artery calcification is a specific marker for coronary atherosclerosis. The amount of calcification correlates with severity of coronary atherosclerosis. A high score indicates a significant plaque burden and relative risk for future coronary events.\nFinal Recommendation: It is highly recommended that the patient discuss the results of this examination with their primary care physician, regardless of the test result.\nEXAM: CT CORONARY ANGIOGRAM WITH CONTRAST\nPRE-PROCEDURE MEDICATION: Nitroglycerine 0.8 mg sublingually at 09:40 a.m. was administered. Vital signs were monitored and were stable.\n100 cc of Isovue 370 and 200 cc of saline were injected intravenously. Multiple helical slices were obtained with ECG synchronization. Images were transferred to a 3D TeraRecon workstation for further evaluation.\nAll CT scans are performed using radiation dose reduction techniques. Technical factors are evaluated and adjusted to ensure appropriate moderation of exposure. Automated dose management technology is applied to adjust the radiation dose to minimize exposure while achieving a diagnostic-quality image.\nKnown previous 0 CTs and 0 NM myocardial perfusion studies within the past 12 months.\nPATIENT DEMOGRAPHICS:\nHeight - 5 feet 8 inches\nWeight - 170 pounds\nAverage heart rate - 44 bpm\nBMI - 26\nINDICATION: Landmark Fountain Life screening\nCORONARY RISK FACTORS: Family history heart disease and high cholesterol\nFINDINGS:\nOverall image technical quality: Good.\nExtracardiac Findings: There is no focal consolidation.\nCoronary Artery Dominance: A right dominant system is noted.\nCoronary Artery Origins: Normal coronary artery origins are noted peer\nMiscellaneous Findings: Overall vessel caliber is moderate.\nLeft Main Coronary Artery: The left main coronary artery is a moderate caliber vessel. There is no evidence for plaque or stenosis.\nLeft Anterior Descending Coronary Artery: The left anterior descending coronary artery is a moderate-to-large caliber vessel. The LAD supplies the apex. There is calcified plaque at the ostium of the LAD causing a mild stenosis. There is calcified plaque of the mid LAD as well as noncalcified plaque causing a minimal stenosis. The mid to distal and distal LAD are patent. The LAD supplies the apex. There is a small first diagonal branch which is patent. There is a moderate caliber second diagonal branch which is patent.\nRamus intermediate branch: There is a moderate-to-large caliber ramus intermediate branch. There is mild nonobstructive calcified plaque involving the proximal ramus branch.\nLeft Circumflex Coronary Artery: The circumflex coronary artery is a moderate caliber vessel. The ostium is patent. There is minimal calcified plaque of the proximal to mid circumflex coronary artery. There is a small marginal branch which is patent.\nRight Coronary Artery: The right coronary artery is the dominant coronary. It is a moderate caliber vessel. There is mild noncalcified plaque of the mid right coronary without stenosis. The distal right coronary artery is patent giving off a small posterior descending artery is a moderate caliber acute marginal branch supplying the distal two thirds of the inferoseptum.\nLeft Atrium: There is no mass or thrombi. Intact.\nLeft Ventricle: There is no mass or thrombi.\nInteratrial Septum: Intact\nPulmonary: Normal-caliber.\nPulmonary veins: There are 2 right-sided and 2 left-sided pulmonary veins.\nPericardium: There is no effusion.\nMyocardium: There is no evidence of resting perfusion defect.\nMitral Valve: There is no evidence for calcification or thickening of the leaflets.\nAortic Valve: A three-leaflet aortic valve is noted. There is no evidence for calcification or thickening of the leaflets.\nThoracic Aorta: There is minimal plaque of the descending thoracic aorta. There is no evidence for aortic aneurysm or dissection.\nIMPRESSION:\n1.\tOverall, mild detectable coronary plaque burden.\n2.\tThere is mild nonobstructive calcified and mixed density plaque of the proximal left anterior descending coronary artery. The mid and distal LAD are patent.\n3.\tMild nonobstructive calcified plaque involving the ramus intermediate branch.\n4.\tMinimal nonobstructive calcified plaque of the mid circumflex artery.\n5.\tMinimal nonobstructive noncalcified plaque of the mid right coronary artery.",
+      "file_name": "04_frank ct angio.pdf",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Coronary Artery Disease",
+            "severity": "Yellow",
+            "status": "Stable",
+            "reasoning": "CT Coronary Angiogram shows mild nonobstructive calcified and mixed density plaque of the proximal left anterior descending coronary artery. Mild nonobstructive calcified plaque involving the ramus intermediate branch. Minimal nonobstructive calcified plaque of the mid circumflex artery. Minimal nonobstructive noncalcified plaque of the mid right coronary artery.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "CT CORONARY ANGIOGRAM WITH CONTRAST",
+              "sourceDate": "2022-03-08",
+              "sourceSnippet": "1. Overall, mild detectable coronary plaque burden. 2. There is mild nonobstructive calcified and mixed density plaque of the proximal left anterior descending coronary artery. 3. Mild nonobstructive calcified plaque involving the ramus intermediate branch. 4. Minimal nonobstructive calcified plaque of the mid circumflex artery. 5. Minimal nonobstructive noncalcified plaque of the mid right coronary artery."
+            }
+          },
+          {
+            "problemName": "Coronary Artery Calcification",
+            "severity": "Yellow",
+            "status": "Stable",
+            "reasoning": "CT Heart Score shows total coronary artery calcium score 114 (moderate identifiable calcified plaque).",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "CT Heart Score",
+              "sourceDate": "2022-03-08",
+              "sourceSnippet": "1. Total coronary artery calcium score 114. Score 101 - 400: The score indicates moderate identifiable calcified plaque."
+            }
+          },
+          {
+            "problemName": "Family history heart disease",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "Patient has family history heart disease.",
+            "reasoningSource": {
+              "sourceType": "other",
+              "sourceId": "CT CORONARY ANGIOGRAM WITH CONTRAST",
+              "sourceDate": "2022-03-08",
+              "sourceSnippet": "CORONARY RISK FACTORS: Family history heart disease"
+            }
+          },
+          {
+            "problemName": "High cholesterol",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "Patient has high cholesterol.",
+            "reasoningSource": {
+              "sourceType": "other",
+              "sourceId": "CT CORONARY ANGIOGRAM WITH CONTRAST",
+              "sourceDate": "2022-03-08",
+              "sourceSnippet": "CORONARY RISK FACTORS: Family history heart disease and high cholesterol"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 5,
+      "admit_date": "10/06/2021",
+      "visit_index": 105,
+      "problem_name_header": "INTERMEDIATE CYP2D6 METABOLIZER",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Genomic Insights Report  Patient Information  This report pertains to patient X, a 71-year-old male. The ordering provider is X, and the test was conducted at X. The encounter date for this assessment was October 6, 2021 at 23:59, with medical record number FLO000003037 and visit ID FLV000003060. The admit date was November 19, 2021. The genomic analysis was ordered by X as a Germline Exome Test using a saliva sample. The test was performed by X and was electronically signed by X, MD on November 28, 2021.     1. Introduction  New Amsterdam Genomics (N.A.G.) provides advanced DNA analysis using artificial-intelligence-driven technology to evaluate approximately 22,000 genes in the human genome. This comprehensive genomic insights report summarizes the patient’s major findings in pharmacogenomics, pathogenic variants, carrier status, and lifestyle-related genetic susceptibilities. The overarching purpose of this evaluation is to identify actionable genetic markers that can guide preventive strategies, therapeutic interventions, and long-term health optimization.     2. Pharmacogenomics Results  Pharmacogenomic evaluation revealed the following key observations.  The G6PD gene shows a wild-type normal status, indicating normal drug metabolism. The CYP2D6 gene is classified as an intermediate metabolizer and is heterozygous, suggesting altered metabolism for certain drugs; dosing adjustments may be required for medications such as antidepressants, opioids, and beta-blockers. The CYP1A2 gene exhibits extensive metabolizer status, reflecting a typical response to medications processed through this pathway. The CYP2C9 gene is also an extensive metabolizer, consistent with standard drug clearance capacity.  Overall, the patient demonstrates predominantly normal to intermediate drug metabolism. The CYP2D6 variant warrants closer review of drug regimens to ensure appropriate dosing and efficacy.     3. Summary of Important Risks and Genetic Findings  Cardiovascular Risk  Genetic analysis identified two notable variants associated with lipid metabolism and coronary risk. The LPL (318 Asn → Ser) variant indicates susceptibility to familial combined hyperlipidemia, a common hereditary lipid disorder characterized by elevated cholesterol and triglycerides. This condition is observed in roughly 10 to 20 percent of individuals with mixed dyslipidemia and involves increased VLDL and LDL levels. It follows an autosomal dominant inheritance pattern. The PPARA (162 Leu → Val) variant suggests a predisposition to hyperapoB lipoproteinemia, which may elevate ApoB concentrations and LDL particle counts, heightening the risk for premature coronary artery disease. These findings are clinically significant and correspond with the patient’s laboratory profile showing high LDL and triglycerides, confirming a genetic basis for atherogenic dyslipidemia.  Respiratory Risk  The HNMT (105 Thr → Ile) variant confers susceptibility to asthma and is linked to histamine-related airway hyperreactivity and bronchial inflammation. Lifestyle adjustments such as maintaining adequate vitamin D levels, avoiding sugar-sweetened beverages and high-fat margarine, and ensuring consistent sleep hygiene may help reduce respiratory flare-ups associated with this genetic tendency.  Ophthalmologic Findings  Analysis of the CFH (402 His → Tyr) variant indicates a predisposition to basal laminar drusen, an early manifestation of age-related macular degeneration. This variant is associated with subretinal deposits beneath the retinal pigment epithelium, which may gradually impair central vision as the patient ages. Regular ophthalmologic evaluations every six to twelve months are recommended, along with increased consumption of lutein-rich foods such as spinach, kale, and eggs to support retinal health.  Musculoskeletal and Immunologic Findings  The FRZB (200 Arg → Trp) variant signifies an increased risk of osteoarthritis, a degenerative joint disease marked by cartilage loss, stiffness, and limited mobility. Conversely, the IL4R (503 Ser → Pro) variant confers resistance to atopy, representing a protective factor that reduces allergic reactivity and asthma likelihood. Clinically, it is advisable for the patient to maintain joint flexibility through low-impact physical activity, adopt a Mediterranean-style diet enriched with curcumin, glucosamine, and omega-3 fatty acids, and limit excessive coffee intake that may aggravate inflammation.  Carrier Status  Two autosomal recessive carrier variants were observed. The PKD1L1 (541 Tyr → STOP) variant denotes carrier status for heterotaxy syndrome; the patient is asymptomatic and not expected to exhibit any clinical manifestations. The FCGR3A (66 Leu → His) variant represents carrier status for primary immunodeficiency associated with NK-cell dysfunction. The patient remains clinically unaffected but may transmit this variant to offspring.     4. Action Plan and Lifestyle Recommendations  From a preventive-care perspective, the patient’s genomic profile supports a multi-system lifestyle optimization plan.  For heart and lipid management, moderate alcohol consumption may help lower triglyceride levels, while omega-3 fatty acids can enhance insulin sensitivity and lipid ratios. Foods rich in lutein, alpha-lipoic acid, lycopene, and polyphenols—such as tomatoes, strawberries, green or black tea, and walnuts—are recommended to promote healthy LDL metabolism. Saturated fats, red or processed meats, and very low-carbohydrate high-protein diets should be avoided.  For joint and bone health, supplementation with chondroitin, curcumin, and glucosamine, combined with a Mediterranean dietary pattern that includes blueberries, olive oil, and tea, may mitigate degenerative changes. Limiting coffee intake is also advised to reduce joint inflammation risk.     5. Clinical Summary (for iEMR Pipeline Use)  Comprehensive genomic analysis reveals that the patient carries genetic predispositions for familial combined hyperlipidemia and hyperapoB lipoproteinemia, driven by LPL and PPARA variants respectively. An intermediate CYP2D6 metabolizer status may influence pharmacologic dosing requirements. Additional findings indicate mild genetic susceptibility to asthma and macular degeneration, as well as carrier status for heterotaxy (PKD1L1) and immunodeficiency (FCGR3A) without clinical disease expression. Overall, the genomic data support proactive management focused on lipid regulation, inflammation control, and lifestyle-based preventive strategies to enhance long-term cardiovascular and metabolic health.     6. Limitations and Disclaimers  This genomic analysis is based on DNA extracted from the patient’s saliva sample and is intended for informational and preventive purposes only. It does not replace standard clinical diagnostic testing. New Amsterdam Genomics continuously updates interpretation algorithms as scientific discoveries advance. Clinicians are encouraged to validate all findings within the context of the patient’s clinical presentation and family history. The assay is not FDA-cleared but meets established laboratory analytical performance standards. Physicians should exercise judgment before initiating any treatment changes based solely on genetic information. For clarification or further support, inquiries may be directed to the N.A.G. laboratory.",
+      "file_name": "frank NAG.pdf",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Intermediate CYP2D6 Metabolizer",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Pharmacogenomic evaluation revealed the CYP2D6 gene is classified as an intermediate metabolizer and is heterozygous, suggesting altered metabolism for certain drugs; dosing adjustments may be required for medications such as antidepressants, opioids, and beta-blockers.",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "Genomic Insights Report",
+              "sourceDate": "2021-11-28",
+              "sourceSnippet": "The CYP2D6 gene is classified as an intermediate metabolizer and is heterozygous, suggesting altered metabolism for certain drugs; dosing adjustments may be required for medications such as antidepressants, opioids, and beta-blockers."
+            }
+          },
+          {
+            "problemName": "Familial Combined Hyperlipidemia - Under Evaluation",
+            "severity": "Red",
+            "status": "Under Evaluation",
+            "reasoning": "Genetic analysis identified two notable variants associated with lipid metabolism and coronary risk. The LPL (318 Asn → Ser) variant indicates susceptibility to familial combined hyperlipidemia, a common hereditary lipid disorder characterized by elevated cholesterol and triglycerides. This condition is observed in roughly 10 to 20 percent of individuals with mixed dyslipidemia and involves increased VLDL and LDL levels.",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "Genomic Insights Report",
+              "sourceDate": "2021-11-28",
+              "sourceSnippet": "The LPL (318 Asn → Ser) variant indicates susceptibility to familial combined hyperlipidemia, a common hereditary lipid disorder characterized by elevated cholesterol and triglycerides."
+            }
+          },
+          {
+            "problemName": "HyperapoB Lipoproteinemia - Under Evaluation",
+            "severity": "Red",
+            "status": "Under Evaluation",
+            "reasoning": "Genetic analysis identified two notable variants associated with lipid metabolism and coronary risk. The PPARA (162 Leu → Val) variant suggests a predisposition to hyperapoB lipoproteinemia, which may elevate ApoB concentrations and LDL particle counts, heightening the risk for premature coronary artery disease.",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "Genomic Insights Report",
+              "sourceDate": "2021-11-28",
+              "sourceSnippet": "The PPARA (162 Leu → Val) variant suggests a predisposition to hyperapoB lipoproteinemia, which may elevate ApoB concentrations and LDL particle counts, heightening the risk for premature coronary artery disease."
+            }
+          },
+          {
+            "problemName": "Asthma - Under Evaluation",
+            "severity": "Yellow",
+            "status": "Under Evaluation",
+            "reasoning": "The HNMT (105 Thr → Ile) variant confers susceptibility to asthma and is linked to histamine-related airway hyperreactivity and bronchial inflammation.",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "Genomic Insights Report",
+              "sourceDate": "2021-11-28",
+              "sourceSnippet": "The HNMT (105 Thr → Ile) variant confers susceptibility to asthma and is linked to histamine-related airway hyperreactivity and bronchial inflammation."
+            }
+          },
+          {
+            "problemName": "Age-Related Macular Degeneration - Under Evaluation",
+            "severity": "Red",
+            "status": "Under Evaluation",
+            "reasoning": "Analysis of the CFH (402 His → Tyr) variant indicates a predisposition to basal laminar drusen, an early manifestation of age-related macular degeneration. This variant is associated with subretinal deposits beneath the retinal pigment epithelium, which may gradually impair central vision as the patient ages.",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "Genomic Insights Report",
+              "sourceDate": "2021-11-28",
+              "sourceSnippet": "Analysis of the CFH (402 His → Tyr) variant indicates a predisposition to basal laminar drusen, an early manifestation of age-related macular degeneration."
+            }
+          },
+          {
+            "problemName": "Osteoarthritis - Under Evaluation",
+            "severity": "Yellow",
+            "status": "Under Evaluation",
+            "reasoning": "The FRZB (200 Arg → Trp) variant signifies an increased risk of osteoarthritis, a degenerative joint disease marked by cartilage loss, stiffness, and limited mobility.",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "Genomic Insights Report",
+              "sourceDate": "2021-11-28",
+              "sourceSnippet": "The FRZB (200 Arg → Trp) variant signifies an increased risk of osteoarthritis, a degenerative joint disease marked by cartilage loss, stiffness, and limited mobility."
+            }
+          },
+          {
+            "problemName": "Carrier Status for Heterotaxy Syndrome",
+            "severity": "Green",
+            "status": "Resolved",
+            "reasoning": "The PKD1L1 (541 Tyr → STOP) variant denotes carrier status for heterotaxy syndrome; the patient is asymptomatic and not expected to exhibit any clinical manifestations.",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "Genomic Insights Report",
+              "sourceDate": "2021-11-28",
+              "sourceSnippet": "The PKD1L1 (541 Tyr → STOP) variant denotes carrier status for heterotaxy syndrome; the patient is asymptomatic and not expected to exhibit any clinical manifestations."
+            }
+          },
+          {
+            "problemName": "Carrier Status for Primary Immunodeficiency",
+            "severity": "Green",
+            "status": "Resolved",
+            "reasoning": "The FCGR3A (66 Leu → His) variant represents carrier status for primary immunodeficiency associated with NK-cell dysfunction. The patient remains clinically unaffected but may transmit this variant to offspring.",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "Genomic Insights Report",
+              "sourceDate": "2021-11-28",
+              "sourceSnippet": "The FCGR3A (66 Leu → His) variant represents carrier status for primary immunodeficiency associated with NK-cell dysfunction. The patient remains clinically unaffected but may transmit this variant to offspring."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 4,
+      "admit_date": "03/08/2022",
+      "visit_index": 104,
+      "problem_name_header": "FATTY LIVER INFILTRATION",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Full Body and Brain MRI  Patient Information  ●\tName: X    ●\tDOB: 08-28-1950    ●\tGender: Male    ●\tAge: 71    ●\tProvider: X    ●\tFacility: X    ●\tEncounter Date: 03/08/2022 23:59    ●\tMRN: FLO000003037    ●\tVisit ID: FLV000003060    ●\tAdmit Date: 11/19/2021    ●\tService Location: X    ●\tExam: MRI Whole Body and Brain (Non-Contrast)    ●\tDate of Service: 03/08/2022    ●\tStatus: Final Report       Indication  Precision health assessment including whole genome sequencing and advanced imaging biomarkers. Exam performed for early detection and research under IRB-approved protocol.     Technique  MRI performed on a 3T superconducting magnet.   Brain: Axial GRE/DWI, sagittal 3D FLAIR, and non-contrast 3D TOF MRA of the Circle of Willis were obtained.   Whole Body: MRI from brain to mid-thigh using axial T1-weighted Dixon, axial T2-weighted SSFSE, and diffusion-weighted pulse sequences. Dedicated liver imaging for fat and R2* quantification performed.     Findings  Brain MRI  ●\tNo acute intracranial hemorrhage, infarction, mass, or midline shift.    ●\tBrain volume normal for age.    ●\tMild nonspecific foci of increased T2/FLAIR signal in periventricular and deep white matter → microvascular ischemic changes likely age-related.    ●\tGray–white matter differentiation preserved.    ●\tVentricles and sulci symmetric and patent; no extra-axial collections.    ●\tOrbits and sella normal.    ●\tMild right maxillary sinus mucous retention cyst (benign).    ●\tParanasal sinuses and mastoid air cells clear.    ●\tNo focal calvarial lesions.    ●\tNumber of deep white matter lesions: 13.    ●\tHippocampal volumetrics:    ○\tLeft hippocampus: 4.1 cm³ (38th percentile)    ○\tRight hippocampus: 4.5 cm³ (13th percentile)    ○\tAtrophy index: L = -0.4 (38th percentile), R = -1.1 (13th percentile).    ○\tConsistent with mild temporal lobe atrophy within normal aging range.    Brain MRA  ●\tCarotid, vertebral, and Circle of Willis arteries normal in caliber and course.    ●\tNo stenosis, aneurysm, or other vascular abnormality.    ●\tLeft vertebral artery dominant.    ●\tNo abnormal venous signal.    ●\tNormal variant arterial anatomy noted.       Whole Body MRI Findings  Neck  ●\tOrbits and skull base: Normal.    ●\tNasopharynx, oropharynx, hypopharynx: Normal.    ●\tThyroid: Normal.    ●\tNo cervical lymphadenopathy or vascular abnormality.    Chest  ●\tLungs: Normal. No infiltrates or masses.    ●\tPleura: No effusion or thickening.    ●\tHeart and pericardium: Normal silhouette, no effusion.    ●\tMediastinum: Normal.    ●\tThoracic spine: Mild multilevel spondylosis.    ●\tMarrow: Normal.    Abdomen  ●\tLiver: Enlarged, measuring 18.4 cm (cranio-caudal). Diffuse fatty infiltration (6.7% fat fraction, R2* = 51.9, normal <80).    ●\tGallbladder/Biliary: Normal, no stones.    ●\tPancreas: Two small cysts up to 4 mm, no ductal dilation.    ●\tSpleen: Normal, 9.6 cm.    ●\tAdrenals: Normal.    ●\tKidneys: Small left renal cortical cysts (≤7 mm). Otherwise normal.    ●\tBowel/Peritoneum: No ascites, obstruction, or fluid.    ●\tVessels: Normal flow voids.    ●\tMarrow: Multilevel lumbar spondylosis with degenerative changes at L1–L2 and L3–L4.    Pelvis  ●\tReproductive organs: Normal.    ●\tBladder: Normal wall and contour.    ●\tBones: No suspicious lesions.    ●\tVessels: Normal.    ●\tMarrow: Normal.    Prostate  ●\tVisualized prostate size and signal within normal limits.    ●\tNo focal nodules, restricted diffusion, or capsular breach.    ●\tFindings correlate with PSA elevation history; no MRI evidence of malignancy.       Impression  1.\tNo acute intracranial abnormality.    2.\tMild chronic microvascular ischemic white matter changes.    3.\tMild hippocampal atrophy (R > L), consistent with age-related cerebral volume loss.    4.\tFatty liver infiltration (6.7%), consistent with mild hepatic steatosis.    5.\tSmall pancreatic and renal cysts, benign in appearance.    6.\tNo suspicious masses, adenopathy, or metastatic lesions detected.    7.\tDegenerative spine changes in thoracic and lumbar regions.       Limitations  Non-contrast MRI screening is not a substitute for colonoscopy, PSA, or CT chest cancer screening.   This test is research-based and intended as a complement to standard care.   Sensitivity for small or early-stage lesions is limited.",
+      "file_name": "frank mri report.pdf",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Fatty liver infiltration",
+            "severity": "Yellow",
+            "status": "Stable",
+            "reasoning": "Diffuse fatty infiltration (6.7%), consistent with mild hepatic steatosis.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "FLV000003060",
+              "sourceDate": "2022-03-08",
+              "sourceSnippet": "Diffuse fatty infiltration (6.7%), consistent with mild hepatic steatosis."
+            }
+          },
+          {
+            "problemName": "Mild chronic microvascular ischemic white matter changes",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "Mild nonspecific foci of increased T2/FLAIR signal in periventricular and deep white matter → microvascular ischemic changes likely age-related.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "FLV000003060",
+              "sourceDate": "2022-03-08",
+              "sourceSnippet": "Mild nonspecific foci of increased T2/FLAIR signal in periventricular and deep white matter → microvascular ischemic changes likely age-related."
+            }
+          },
+          {
+            "problemName": "Mild hippocampal atrophy",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "Mild hippocampal atrophy (R > L), consistent with age-related cerebral volume loss.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "FLV000003060",
+              "sourceDate": "2022-03-08",
+              "sourceSnippet": "Mild hippocampal atrophy (R > L), consistent with age-related cerebral volume loss."
+            }
+          },
+          {
+            "problemName": "Lumbar spondylosis",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "Multilevel lumbar spondylosis with degenerative changes at L1–L2 and L3–L4.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "FLV000003060",
+              "sourceDate": "2022-03-08",
+              "sourceSnippet": "Multilevel lumbar spondylosis with degenerative changes at L1–L2 and L3–L4."
+            }
+          },
+          {
+            "problemName": "Thoracic spondylosis",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "Mild multilevel spondylosis.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "FLV000003060",
+              "sourceDate": "2022-03-08",
+              "sourceSnippet": "Mild multilevel spondylosis."
+            }
+          },
+          {
+            "problemName": "Small pancreatic cysts",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "Two small cysts up to 4 mm, no ductal dilation.",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "FLV000003060",
+              "sourceDate": "2022-03-08",
+              "sourceSnippet": "Two small cysts up to 4 mm, no ductal dilation."
+            }
+          },
+          {
+            "problemName": "Small renal cortical cysts",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "Small left renal cortical cysts (≤7 mm).",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "FLV000003060",
+              "sourceDate": "2022-03-08",
+              "sourceSnippet": "Small left renal cortical cysts (≤7 mm)."
+            }
+          },
+          {
+            "problemName": "Benign maxillary sinus cyst",
+            "severity": "Green",
+            "status": "Stable",
+            "reasoning": "Mild right maxillary sinus mucous retention cyst (benign).",
+            "reasoningSource": {
+              "sourceType": "imagingReport",
+              "sourceId": "FLV000003060",
+              "sourceDate": "2022-03-08",
+              "sourceSnippet": "Mild right maxillary sinus mucous retention cyst (benign)."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 3,
+      "admit_date": "03/08/2022",
+      "visit_index": 103,
+      "problem_name_header": "ELEVATED PSA",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "PSA (Prostate Health Evaluation)  Patient Information  ●\tName: X   ●\tDOB: 08-28-1950    ●\tGender: Male    ●\tAge: 71    ●\tProvider: X    ●\tFacility: X ●\tEncounter Date: 03/08/2022 23:59    ●\tMRN: FLO000003037    ●\tVisit ID: FLV000003060    ●\tAdmit Date: 11/19/2021    ●\tSpecimen ID: MR271363G    ●\tCollection Date: 03/08/2022 08:00 EDT    ●\tReported Date: 03/09/2022 22:53 EDT    ●\tStatus: Final    ●\tLab: X       PSA (Prostate-Specific Antigen) Panel – Free and Total  Test\tResult\tReference Range\tFlag\tUnits\tInterpretation  PSA, Total\t5.0\t< 4.0 ng/mL\tHigh\tng/mL\tMild elevation above reference range.  PSA, Free\t0.8\t—\t—\tng/mL\tWithin normal analytical range.  % Free PSA (calculated)\t16 %\t> 25 %\tLow\t%\tSuggests higher probability of malignancy if persistent.     Interpretation Notes  ●\tThe patient’s total PSA is mildly elevated at 5.0 ng/mL, exceeding the reference threshold of < 4.0 ng/mL.    ●\tFree PSA percentage = 16 % (below 25 %), which may indicate a higher likelihood of prostate cancer in men with PSA 4–10 ng/mL.    ●\tBased on Catalona et al. studies (JAMA 1998, 2002):    ○\tPSA 4.1–10.0 ng/mL with % Free PSA < 25 % → Cancer probability ≈ 16–56 % (dependent on % Free PSA).    ●\tResults should be interpreted considering age (71 years), family history, and clinical findings.    ●\tSerial PSA monitoring and digital rectal examination (DRE) are recommended for risk stratification.       Clinical Impression  ●\tAbnormal PSA profile: Elevated total PSA with low % Free PSA (16 %).    ●\tPossible implications: Benign prostatic hyperplasia (BPH), prostatitis, or early prostate malignancy.    ●\tNext steps:    ○\tRepeat PSA in 6–8 weeks to confirm persistence of elevation.    ○\tConsider referral to urology for prostate imaging and clinical correlation.    ○\tEvaluate for urinary symptoms, inflammation, or infection that may elevate PSA.",
+      "file_name": "frank lab2.pdf",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Elevated PSA",
+            "severity": "Red",
+            "status": "Under Evaluation",
+            "reasoning": "Total PSA is 5.0 ng/mL (High, ref < 4.0 ng/mL) and % Free PSA is 16% (Low, >25%). This profile suggests a higher probability of malignancy.",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "FLV000003060",
+              "sourceDate": "2022-03-09",
+              "sourceSnippet": "Total PSA is mildly elevated at 5.0 ng/mL, exceeding the reference threshold of < 4.0 ng/mL. Free PSA percentage = 16 % (below 25 %), which may indicate a higher likelihood of prostate cancer in men with PSA 4–10 ng/mL."
+            }
+          },
+          {
+            "problemName": "Abnormal PSA profile",
+            "severity": "Red",
+            "status": "Under Evaluation",
+            "reasoning": "Elevated total PSA (5.0 ng/mL) with low % Free PSA (16%). Possible implications include BPH, prostatitis, or early prostate malignancy.",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "FLV000003060",
+              "sourceDate": "2022-03-09",
+              "sourceSnippet": "Clinical Impression ● Abnormal PSA profile: Elevated total PSA with low % Free PSA (16 %). ● Possible implications: Benign prostatic hyperplasia (BPH), prostatitis, or early prostate malignancy."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 2,
+      "admit_date": "03/08/2022",
+      "visit_index": 102,
+      "problem_name_header": "HYPERTRIGLYCERIDEMIA",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Comprehensive Laboratory Report  Patient Information  ●\tName:X    ●\tDOB: 08-28-1950    ●\tGender: Male    ●\tAge: 71    ●\tProvider: X    ●\tFacility: X ●\tEncounter Date: 03/08/2022 23:59    ●\tMRN: FLO000003037    ●\tVisit ID: FLV000003060    ●\tAdmit Date: 11/19/2021    ●\tStatus: Scanned    ●\tSpecimen ID: MR285727G    ●\tCollection Date: 03/08/2022 08:00 EDT    ●\tReported Date: 03/15/2022 00:38 EDT    ●\tLab: Quest Diagnostics       Lipid Panel (Fasting: Yes)  Test\tResult\tReference Range\tInterpretation  Cholesterol, Total\t258 mg/dL (H)\t<200 mg/dL\tElevated  HDL Cholesterol\t35 mg/dL (L)\t>40 mg/dL\tLow  Triglycerides\t430 mg/dL (H)\t<150 mg/dL\tHigh  LDL Cholesterol\tNot calculated\t—\tInvalid due to triglycerides >400  Chol/HDL Ratio\t7.4 (H)\t<5.0\tElevated ratio  Non-HDL Cholesterol\t223 mg/dL (H)\t<130 mg/dL\tHigh risk  Assessment: Pattern consistent with hypertriglyceridemia and possible familial combined hyperlipidemia.   Recommendation: Continue lipid-lowering therapy; consider secondary causes (dietary, metabolic, medication-related).     Inflammation Markers  Test\tResult\tReference Range  HS CRP\t1.1 mg/L\tOptimal <1.0  Mild systemic inflammation within normal limits for age.     Homocysteine  | Result | 9.1 µmol/L | Reference Range | <11.4 µmol/L |   Slightly elevated but within acceptable range; monitor for B12/folate deficiency.     Comprehensive Metabolic Panel  Test\tResult\tReference\tFlag  Glucose (Fasting)\t121 mg/dL (H)\t65–99 mg/dL\tPrediabetic range  BUN\t11 mg/dL\t7–25 mg/dL\tNormal  Creatinine\t0.88 mg/dL\t0.70–1.18 mg/dL\tNormal  eGFR (Non-African American)\t86 mL/min/1.73m²\t>60\tNormal renal function  Sodium\t139 mmol/L\t135–146\tNormal  Potassium\t3.4 mmol/L (L)\t3.5–5.3\tSlightly low  Chloride\t98 mmol/L\t98–110\tNormal  CO₂\t25 mmol/L\t20–32\tNormal  Calcium\t9.7 mg/dL\t8.6–10.3\tNormal  Protein, Total\t7.2 g/dL\t6.1–8.1\tNormal  Albumin\t4.2 g/dL\t3.6–5.1\tNormal  Bilirubin, Total\t0.4 mg/dL\t0.2–1.2\tNormal  ALP\t45 U/L\t35–144\tNormal  AST\t28 U/L\t10–35\tNormal     Hemoglobin A1c  | Result | 5.8% (H) | Reference Range | <5.7% |   Indicates prediabetes (borderline glycemic control).   Recommend follow-up with diet, exercise, and glycemic monitoring.     Liver and Lipid Enzymes  Test\tResult\tReference\tFlag  LD\t135 U/L\t120–250\tNormal  GGT\t73 U/L (H)\t3–70\tMild elevation  TSH\t3.8 µIU/mL (H)\t0.4–4.5\tUpper normal range  Free T3\t3.6 pg/mL (H)\t2.3–4.2\tHigh-normal     Hormones and Endocrine  Test\tResult\tReference\tFlag  IGF-1\t78 ng/mL\t34–245\tNormal  Z Score (Male)\t-0.6\t-2.0 to +2.0\tNormal  DHEA-Sulfate\t53 µg/dL\t3–225\tNormal  FSH\t10.3 mIU/mL (H)\t1.6–8.0\tSlightly elevated  LH\t4.6 mIU/mL\t1.6–15.2\tNormal  Prolactin\t4.0 ng/mL\t2.0–18.0\tNormal  Estradiol\t<5 pg/mL (L)\t11–44\tLow  Testosterone, Total (MS)\t452 ng/dL\t250–1100\tNormal  Testosterone, Free\t87.2 pg/mL\t30–135\tNormal  SHBG\t31 nmol/L\t22–77\tNormal  Interpretation: Mildly elevated FSH with normal testosterone → early compensated testicular insufficiency possible; no immediate intervention required.     Vitamins and Metabolites  Test\tResult\tReference\tFlag  Vitamin B12\t354 pg/mL\t200–1100\tNormal  Folate, Serum\t13.3 ng/mL\t>5.4\tNormal  Vitamin D, 25-OH, Total\t25 ng/mL (L)\t30–100\tDeficiency  Homocysteine\t9.1 µmol/L\t<11.4\tNormal  Interpretation: Mild vitamin D deficiency; recommend supplementation and sunlight exposure.     CBC (Complete Blood Count)  Test\tResult\tReference\tFlag  WBC\t6.0 ×10³/µL\t3.8–10.8\tNormal  RBC\t4.75 ×10⁶/µL\t4.2–5.8\tNormal  Hemoglobin\t14.9 g/dL\t13.2–17.1\tNormal  Hematocrit\t44%\t38.5–50%\tNormal  MCV\t92.6 fL\t80–100\tNormal  MCH\t31.4 pg\t27–33\tNormal  Platelet Count\t187 ×10³/µL\t140–400\tNormal  Neutrophils\t48%\t40–74%\tNormal  Lymphocytes\t43%\t14–46%\tNormal  Eosinophils\t1%\t0–5%\tNormal  Basophils\t1%\t0–2%\tNormal     Cardio IQ® Advanced Lipid Assessment  Test\tResult\tReference Range\tRisk Category  Apolipoprotein B\t161 mg/dL (H)\t<90 Optimal\tHigh Cardiovascular Risk  Interpretation: ApoB markedly elevated → indicates atherogenic dyslipidemia and increased ASCVD risk.   Recommendation: Optimize lipid therapy; consider statin intensification or fibrate combination if clinically indicated.     Overall Impression  ●\tPrimary Abnormalities: Severe hypertriglyceridemia, elevated ApoB, low HDL, borderline HbA1c (prediabetes), low vitamin D.    ●\tSecondary Findings: Normal renal, liver, and hematologic parameters; mild thyroid elevation within range.    ●\tClinical Impression: Likely Familial Combined Hyperlipidemia with metabolic risk overlap (prediabetes).    ●\tRecommendations:    ○\tLifestyle modification (diet, weight control, exercise).    ○\tLipid-lowering pharmacotherapy optimization.    ○\tVitamin D supplementation.    ○\tPeriodic monitoring of A1c, lipid panel, and ApoB every 3–6 months.",
+      "file_name": "frank lab1.pdf",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Hypertriglyceridemia",
+            "severity": "Red",
+            "status": "Active",
+            "reasoning": "Triglycerides 430 mg/dL (H) <150 mg/dL; severe hypertriglyceridemia.",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "FLV000003060",
+              "sourceDate": "2022-03-15",
+              "sourceSnippet": "Triglycerides 430 mg/dL (H) <150 mg/dL; severe hypertriglyceridemia."
+            }
+          },
+          {
+            "problemName": "Low HDL",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "HDL Cholesterol 35 mg/dL (L) >40 mg/dL.",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "FLV000003060",
+              "sourceDate": "2022-03-15",
+              "sourceSnippet": "HDL Cholesterol 35 mg/dL (L) >40 mg/dL."
+            }
+          },
+          {
+            "problemName": "Elevated ApoB",
+            "severity": "Red",
+            "status": "Active",
+            "reasoning": "Apolipoprotein B 161 mg/dL (H) <90 Optimal; indicates atherogenic dyslipidemia and increased ASCVD risk.",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "FLV000003060",
+              "sourceDate": "2022-03-15",
+              "sourceSnippet": "Apolipoprotein B 161 mg/dL (H) <90 Optimal; indicates atherogenic dyslipidemia and increased ASCVD risk."
+            }
+          },
+          {
+            "problemName": "Prediabetes",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Glucose (Fasting) 121 mg/dL (H) 65–99 mg/dL; borderline glycemic control.",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "FLV000003060",
+              "sourceDate": "2022-03-15",
+              "sourceSnippet": "Glucose (Fasting) 121 mg/dL (H) 65–99 mg/dL; borderline glycemic control."
+            }
+          },
+          {
+            "problemName": "Abnormal Hemoglobin A1c",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Hemoglobin A1c 5.8% (H) <5.7%; indicates prediabetes.",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "FLV000003060",
+              "sourceDate": "2022-03-15",
+              "sourceSnippet": "Hemoglobin A1c 5.8% (H) <5.7%; indicates prediabetes."
+            }
+          },
+          {
+            "problemName": "Vitamin D Deficiency",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Vitamin D, 25-OH, Total 25 ng/mL (L) 30–100; mild vitamin D deficiency.",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "FLV000003060",
+              "sourceDate": "2022-03-15",
+              "sourceSnippet": "Vitamin D, 25-OH, Total 25 ng/mL (L) 30–100; mild vitamin D deficiency."
+            }
+          },
+          {
+            "problemName": "Elevated GGT",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "GGT 73 U/L (H) 3–70; mild elevation.",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "FLV000003060",
+              "sourceDate": "2022-03-15",
+              "sourceSnippet": "GGT 73 U/L (H) 3–70; mild elevation."
+            }
+          },
+          {
+            "problemName": "Elevated FSH",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "FSH 10.3 mIU/mL (H) 1.6–8.0; slightly elevated.",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "FLV000003060",
+              "sourceDate": "2022-03-15",
+              "sourceSnippet": "FSH 10.3 mIU/mL (H) 1.6–8.0; slightly elevated."
+            }
+          },
+          {
+            "problemName": "Low Estradiol",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Estradiol <5 pg/mL (L) 11–44.",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "FLV000003060",
+              "sourceDate": "2022-03-15",
+              "sourceSnippet": "Estradiol <5 pg/mL (L) 11–44."
+            }
+          },
+          {
+            "problemName": "Hypercholesterolemia",
+            "severity": "Red",
+            "status": "Active",
+            "reasoning": "Cholesterol, Total 258 mg/dL (H) <200 mg/dL.",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "FLV000003060",
+              "sourceDate": "2022-03-15",
+              "sourceSnippet": "Cholesterol, Total 258 mg/dL (H) <200 mg/dL."
+            }
+          },
+          {
+            "problemName": "Low Potassium",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Potassium 3.4 mmol/L (L) 3.5–5.3; slightly low.",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "FLV000003060",
+              "sourceDate": "2022-03-15",
+              "sourceSnippet": "Potassium 3.4 mmol/L (L) 3.5–5.3; slightly low."
+            }
+          },
+          {
+            "problemName": "Elevated HS CRP",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "HS CRP 1.1 mg/L; Mild systemic inflammation within normal limits for age.",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "FLV000003060",
+              "sourceDate": "2022-03-15",
+              "sourceSnippet": "HS CRP 1.1 mg/L; Mild systemic inflammation within normal limits for age."
+            }
+          },
+          {
+            "problemName": "Elevated TSH",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "TSH 3.8 µIU/mL (H) 0.4–4.5; Upper normal range.",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "FLV000003060",
+              "sourceDate": "2022-03-15",
+              "sourceSnippet": "TSH 3.8 µIU/mL (H) 0.4–4.5; Upper normal range."
+            }
+          },
+          {
+            "problemName": "Elevated Free T3",
+            "severity": "Yellow",
+            "status": "Active",
+            "reasoning": "Free T3 3.6 pg/mL (H) 2.3–4.2; High-normal.",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "FLV000003060",
+              "sourceDate": "2022-03-15",
+              "sourceSnippet": "Free T3 3.6 pg/mL (H) 2.3–4.2; High-normal."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row_index": 1,
+      "admit_date": "03/08/2022",
+      "visit_index": 101,
+      "problem_name_header": "MULTI-CANCER EARLY DETECTION TEST (GALLERI)",
+      "problem_status": "",
+      "severity": "",
+      "visit_data": "Patient Information  ●\tName: X ●\tDOB: 08-28-1950    ●\tGender: Male    ●\tMRN: FLO000003037    ●\tVisit ID: FLV000003060    ●\tAdmit Date: 11/19/2021    ●\tEncounter Date: 03/08/2022 23:59    ●\tProvider: X    ●\tFacility:X       Report Type: Multi-Cancer Early Detection Test   Specimen: Blood sample (cell-free DNA methylation analysis)  Collection Date: 03/08/2022 08:00 ET   Report Date: 03/23/2022 12:51 PT   Ordering Provider: X     Results  Cancer Signal: Not Detected  The Galleri test did not detect DNA methylation signals associated with cancer in the analyzed cell-free DNA obtained from the patient sample.   This does not exclude the presence of cancer.   Recommendation: The patient should continue with all standard cancer screening procedures and follow-up evaluations as advised by their physician.   If signs or symptoms suggestive of cancer appear after a negative Galleri result, clinical evaluation by a qualified health is recommended.   Comments: No additional comment.     Method  The Galleri test is a qualitative, next-generation sequencing (NGS)-based screening method for detection of DNA methylation signals using cell-free DNA isolated from peripheral whole blood.   It is intended as a complementary screening test to existing single cancer screening methods and is designed for adults aged 50 years or older with elevated risk for cancer.   Validated studies include the Circulating Cell-Free Genome Atlas (CCGA) study and the PATHFINDER study.  When a cancer signal is detected, up to two cancer signal origins are reported. The top Cancer Signal Origin score ≥9.0 indicates primary source; scores <9.0 indicate secondary or uncertain origins.   Assessed Cancer Signal Origins include: anus, bladder, colon/rectum, esophagus, head and neck, liver/bile-duct, lung, lymphoma, ovary, pancreas, plasma cell neoplasm, stomach, and others.  Limit of Detection (LODD): 0.2     Performance Summary (CCGA Study)  Non-Cancer Participants (N): 1254   Specificity (95% CI): 99.5% (99.0-99.8%)   False Positive Rate (95% CI): 0.5% (0.2-1.0%)  Cancer Signal Detection Sensitivity (by Class)  Overall (all cancers): 76.3% (74.0-78.5%)  Solid Tumors (no common screening options):  ●\tOverall: 65.6% (63.0-68.1%)    ●\tAnus: 81.9% (62.6-91.7%)    ●\tBladder: 34.1% (18.5-54.1%)    ●\tEsophagus: 85.0% (70.6-94.8%)    ●\tGallbladder: 76.4% (60.6-86.7%)    ●\tHead & Neck: 85.7% (71.9-94.1%)    ●\tKidney: 84.4% (73.8-92.7%)    ●\tLiver/Bile Duct: 81.0% (73.0-87.9%)    ●\tLung: 74.8% (70.3-78.9%)    ●\tMelanoma: 68.0% (58.9-76.3%)    ●\tOvary: 83.1% (72.2-90.3%)    ●\tPancreas: 83.7% (72.6-91.0%)    ●\tSarcoma: 60.7% (42.6-76.7%)    ●\tStomach: 66.7% (48.0-82.8%)    ●\tThyroid: 0.0% (0.0-95.0%)    ●\tUrothelial Tract: 20.0% (3.5-56.3%)    ●\tUterus: 80.0% (35.4-96.3%)    ●\tOther: 60.8% (48.4-83.6%)    Solid Tumors (with screening options):  ●\tOverall: 33.7% (31.1-36.5%)    ●\tBreast: 30.6% (26.7-34.9%)    ●\tCervix: 80.6% (60.9-91.1%)    ●\tColon/Rectum: 82.0% (76.2-86.7%)    ●\tProstate: 11.2% (8.5-14.6%)    Hematologic Malignancies:  ●\tOverall: 55.1% (49.3-60.8%)    ○\tLymphoid Leukemia: 41.2% (28.3-54.1%)    ○\tLymphoma: 56.3% (48.9-63.5%)    ○\tMyeloid Neoplasm: 20.0% (7.5-41.0%)    ○\tPlasma Cell Neoplasm: 72.3% (58.2-83.1%)       PATHFINDER Study (Interim Analysis)  Participants: 6626 enrolled; 656 analyzable.   Positive Predictive Value (95% CI): 40.4% (27.6-54.7%)   Cancer Signal Origin Accuracy: 88.7% (1273/1435; 95% CI: 87.0-90.2%)   When two Cancer Signal Origins were returned, at least one was correct in 92.6% of cases.     Disclaimers  ●\tGalleri test performance may vary due to collection, storage, and handling.    ●\tNot intended for individuals <21 years, pregnant, or under active cancer treatment.    ●\tA “Cancer Signal Not Detected” result does not rule out cancer; continued routine screenings are advised.    ●\tThe Galleri test should be used as a complementary tool and interpreted within the patient’s clinical context.    ●\tTest not cleared/approved by the FDA; intended for clinical use only under CLIA certification.       References  1.\tLiu MC et al., Ann Oncol. 2020;31(6):745–759.    2.\tKlein EA et al., Ann Oncol. 2021;32(5):745–749.    3.\tBeer TM et al., J Clin Oncol. 2021; Abstract 307.    4.\tBeer TM et al., ASCO Annual Meeting. June 4–8, 2021; Abstract 3070.       Summary (for clinician prompt use)  ●\tReport Type: Galleri Multi-Cancer Early Detection Test    ●\tResult: Cancer Signal Not Detected    ●\tRecommendation: Continue all standard age-appropriate screenings; negative result does not exclude malignancy.    ●\tInterpretation: No methylation signals associated with cancer found in plasma cfDNA.",
+      "file_name": "frank grail.pdf",
+      "llm_outputs": {
+        "MedGemma": [
+          {
+            "problemName": "Multi-Cancer Early Detection Test (Galleri)",
+            "severity": "Red",
+            "status": "Under Evaluation",
+            "reasoning": "Cancer Signal Not Detected. This does not exclude the presence of cancer. The Galleri test is a screening method for detection of DNA methylation signals using cell-free DNA isolated from peripheral whole blood.",
+            "reasoningSource": {
+              "sourceType": "labReport",
+              "sourceId": "FLV000003060",
+              "sourceDate": "2022-03-23",
+              "sourceSnippet": "Cancer Signal: Not Detected. The Galleri test did not detect DNA methylation signals associated with cancer in the analyzed cell-free DNA obtained from the patient sample. This does not exclude the presence of cancer."
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Clinical Summary
+Document Date: 04/11/2022
+Organization: MEDICARE
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-630-347-5653
+Email: frankrad@gmail.com
+Address: 1310 Saint William Dr, Libertyville, IL 60048
+
+=== VITAL SIGNS ===
+SBP: 102 mm[Hg] at 04/11/2022
+DBP: 70 mm[Hg] at 04/11/2022
+HR: 76 /min at 04/11/2022
+Temp.: 36.83 Cel at 04/11/2022
+RR: 18 /min at 04/11/2022
+Height: 172.7 cm at 04/11/2022
+Weight: 77.111 kg at 04/11/2022
+BMI: 25.85 kg/m2 at 04/11/2022
+Sp02: 98 % at 04/11/2022
+
+=== SOCIAL HISTORY ===
+Tobacco smoking status NHIS : Tobacco smoking consumption unknown; Sex assigned at birth at 08/28/1950
+
+=== ACTIVE MEDICATIONS ===
+No known medications: 04/11/2022
+
+=== PROVIDERS ===
+Name: Monica Sokol RN
+Specialty: MinuteClinic
+Address: 20 E DUNDEE RD BUFFALO GROVE IL 60089
+Phone: +1-866-389-2727
+Date: 04/11/2022
+
+=== END OF VISIT NOTE ===

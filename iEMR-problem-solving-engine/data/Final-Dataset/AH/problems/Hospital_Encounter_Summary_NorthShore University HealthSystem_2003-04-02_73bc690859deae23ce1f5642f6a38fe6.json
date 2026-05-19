@@ -1,0 +1,54 @@
+{
+  "filename": "Hospital_Encounter_Summary_NorthShore University HealthSystem_2003-04-02_73bc690859deae23ce1f5642f6a38fe6.txt",
+  "visitDate": "04-02-2003",
+  "problems": [
+    {
+      "problemName": "Hemorrhage of rectum and anus",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Pre-procedure and post-procedure diagnosis remained as hemorrhage of rectum and anus. Colonoscopy was performed due to this diagnosis.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2003-04-02",
+        "sourceSnippet": "Pre-Procedure Diagnose(s): Hemorrhage of rectum and anus\n\nPost-Procedure Diagnose(s): Hemorrhage of rectum and anus"
+      }
+    },
+    {
+      "problemName": "Colon polyps",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Benign appearing colon polyps were removed during the procedure. Awaiting pathology results to determine if adenoma is present.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2003-04-02",
+        "sourceSnippet": "Impression:\n-Benign appearing colon polyps, removed as above.\n-Small internal hemorrhoids.\n-Small external hemorrhoids."
+      }
+    },
+    {
+      "problemName": "Small internal hemorrhoids",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Small internal hemorrhoids were noted during the procedure. No complications reported.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2003-04-02",
+        "sourceSnippet": "Impression:\n-Benign appearing colon polyps, removed as above.\n-Small internal hemorrhoids.\n-Small external hemorrhoids."
+      }
+    },
+    {
+      "problemName": "Small external hemorrhoids",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Small external hemorrhoids were noted during the procedure. No complications reported.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2003-04-02",
+        "sourceSnippet": "Impression:\n-Benign appearing colon polyps, removed as above.\n-Small internal hemorrhoids.\n-Small external hemorrhoids."
+      }
+    }
+  ]
+}

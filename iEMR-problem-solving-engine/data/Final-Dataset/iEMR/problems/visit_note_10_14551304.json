@@ -1,0 +1,42 @@
+{
+  "filename": "visit_note_10_14551304.txt",
+  "visitDate": "04-28-2003",
+  "problems": [
+    {
+      "problemName": "Symptomatic left inguinal hernia",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "The patient has a symptomatic left inguinal hernia and is inclined to proceed with a laparoscopic approach. Consultation with Dr. Winchester is pending.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "14551304",
+        "sourceDate": "2003-04-28",
+        "sourceSnippet": "symptomatic left inguinal hernia. Pt is inclined to proceed with a laparoscopic approach."
+      }
+    },
+    {
+      "problemName": "Abnormal lipid panel",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "The lipid panel shows elevated cholesterol and triglycerides with low HDL, indicating dyslipidemia.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "14551304",
+        "sourceDate": "2003-03-17",
+        "sourceSnippet": "LIPID PANEL (Pending) - 03/17/2003 - Chol. 249 Trigly. 511 HDL 31."
+      }
+    },
+    {
+      "problemName": "Punctate calcification in right upper renal pole",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "CT abdomen shows punctate calcification in the right upper renal pole, possibly cortical, with no other urinary tract calculi or hydronephrosis.",
+      "reasoningSource": {
+        "sourceType": "imagingReport",
+        "sourceId": "",
+        "sourceDate": "2001-03-03",
+        "sourceSnippet": "CT ABDOMEN (Pending) - 03/03/2001 - Impression; Punctate calcification in rt. upper renal pole, which may be cortical in location."
+      }
+    }
+  ]
+}

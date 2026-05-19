@@ -1,0 +1,98 @@
+=== VISIT INFORMATION ===
+Visit Date: 01/19/2011 09:59  
+Visit Code: 28871525  
+Visit Type: Phone Encounter  
+
+=== CHIEF COMPLAINT ===
+Perineal pain  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 60-year-old male who developed perineal pain after snow shoveling. He more or less woke up with it the next morning and finds himself urinating frequently. The differential diagnosis includes prostatitis or musculoskeletal issues.  
+
+=== ASSESSMENT AND PLAN ===
+
+PERINEAL PAIN (Working Diagnosis)
+- Onset Date: 01/19/2011 10:04
+- Current Status: Under Evaluation
+- Assessment: Developed after snow shoveling. He more or less woke up with it the next morning. Does find himself urinating frequently. ? Prostatitis or Musculoskeletal, will see, check urine. Patient to come in for Urinalysis and Urine Culture.
+- Plan: 
+  - URINALYSIS (Pending)
+  - URINE CULTURE (Pending)
+
+HYPERCHOLESTEROLEMIA (Working Diagnosis)
+- Onset Date: 04/25/2003 12:17
+- Current Status: Under Evaluation
+- Assessment: Will need to draw lipid levels.
+- Historical Context: Onset on 04/25/2003. First seen by me for HYPERCHOLESTEROLEMIA on 04/25/2003 11:46 AM. Last seen on 12/23/2009 05:42 PM. Previous tests showed high cholesterol levels.
+- Plan: 
+  - Lipid Panel (Pending)
+
+ABNORMAL LFT'S (Working Diagnosis)
+- Onset Date: 02/21/2005 12:28
+- Current Status: Under Evaluation
+- Assessment: Will check CMP and CBC.
+- Historical Context: Onset on 02/21/2005. First seen by me for ABNORMAL LFT'S on 02/21/2005 12:26 PM. Last seen on 12/21/2009 03:14 PM. Previous tests showed normal results except for elevated ALT and GGT.
+- Plan: 
+  - COMPREHENSIVE METABOLIC PANEL (Pending)
+
+PREVENTIVE CARE (Working Diagnosis)
+- Onset Date: 03/17/2003 00:00
+- Current Status: Ongoing
+- Assessment: I advised he wear seat belts. Reviewed all preventive tests and vaccinations.
+- Historical Context: Onset on 03/17/2003. First seen by me for PREVENTIVE CARE on 03/17/2003 12:41 PM. Last seen on 12/21/2009 03:14 PM. Previous tests included CBC, Lipid Panel, PSA, T4, TSH, and Urinalysis.
+- Plan: 
+  - PSA (Pending)
+  - CBC (Pending)
+  - Vitamin D, 25-Hydroxy (Pending)
+
+=== ORDERS AND PLANS ===
+- PATHOLOGY REPORT
+  Status: Complete
+  Order Date: 01/19/2011 09:59
+  Description: PATHOLOGY REPORT
+  Results/Findings: Large intestine, ascending colon, endoscopic biopsy: Hyperplastic polyp. Large intestine, sigmoid colon, endoscopic biopsy: Tubular adenoma.
+  Adjudication Notes: NORMAL EXCEPT Large intestine, ascending colon, endoscopic biopsy: Hyperplastic polyp. Large intestine, sigmoid colon, endoscopic biopsy: Tubular adenoma.
+
+- URINALYSIS (Tests)
+  Status: Pending
+  Order Date: 01/19/2011 10:05
+  Description: Please schedule a URINALYSIS. The reason for this test is URINARY TRACT INFECTION.
+  Instructions: URINALYSIS Pending
+
+- URINE CULTURE (Tests)
+  Status: Pending
+  Order Date: 01/19/2011 10:05
+  Description: Please schedule a URINE CULTURE. The reason for this test is URINARY TRACT INFECTION.
+  Instructions: URINE CULTURE Pending
+
+- Lipid Panel (plan)
+  Status: Pending
+  Order Date: 01/19/2011 10:06
+  Description: Lipid Panel
+  Instructions: Lipid Panel Pending
+
+- COMPREHENSIVE METABOLIC PANEL (Tests)
+  Status: Pending
+  Order Date: 01/19/2011 10:06
+  Description: COMPREHENSIVE METABOLIC PANEL
+  Instructions: COMPREHENSIVE METABOLIC PANEL Pending
+
+- PSA (plan)
+  Status: Pending
+  Order Date: 01/19/2011 10:06
+  Description: PSA
+  Instructions: PSA Pending
+
+- CBC (plan)
+  Status: Pending
+  Order Date: 01/19/2011 10:06
+  Description: CBC
+  Instructions: CBC Pending
+
+- Vitamin D, 25-Hydroxy (plan)
+  Status: Pending
+  Order Date: 01/19/2011 10:06
+  Description: Vitamin D, 25-Hydroxy
+  Instructions: Vitamin D, 25-Hydroxy Pending
+
+=== END OF VISIT NOTE ===

@@ -1,0 +1,30 @@
+{
+  "filename": "Continuity_of_Care_Document_UI Health_2025-10-16_1aebd0197c395c3c62c1fb953efaf95f.txt",
+  "visitDate": "",
+  "problems": [
+    {
+      "problemName": "Elevated PSA",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Elevated PSA noted since 2014-07-02. No recent updates or resolution mentioned.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "",
+        "sourceSnippet": "Elevated PSA [R97.20 ICD-10] started on 2014-07-02."
+      }
+    },
+    {
+      "problemName": "Pure hypercholesterolemia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Chronic condition managed with rosuvastatin. No recent updates or resolution mentioned.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "",
+        "sourceSnippet": "Pure hypercholesterolemia [E78.00 ICD-10] started on 2014-07-02."
+      }
+    }
+  ]
+}

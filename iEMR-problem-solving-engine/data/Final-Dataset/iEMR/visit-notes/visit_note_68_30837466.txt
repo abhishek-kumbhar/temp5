@@ -1,0 +1,39 @@
+=== VISIT INFORMATION ===
+Visit Date: 10/03/2013 15:53  
+Visit Code: 30837466  
+Visit Type: Visit Addendum  
+
+=== CHIEF COMPLAINT ===
+Personal history of colon polyps  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 63-year-old male with a personal history of colon polyps.  
+
+=== ASSESSMENT AND PLAN ===
+
+COLON POLYPS (Working Diagnosis)  
+- Onset Date: 09/25/2007 12:20  
+- Current Status: COLON POLYPS (Working Diagnosis), Personal History of this.  
+- Assessment: COLON POLYPS (Working Diagnosis), Personal History of this.  
+- Clinical Notes: Needs a Colonoscope.  
+- Historical Context: Onset on 09/25/2007. First seen by me for COLON POLYPS on 09/25/2007 12:10 PM.  
+  Problem details:  
+  Tests:  
+  PATHOLOGY REPORT 04/03/2003 NORMAL EXCEPT Large intestine, ascending colon, endoscopic biopsy:  
+  - Hyperplastic polyp.  
+  B) Large intestine, sigmoid colon, endoscopic biopsy:  
+  Tubular adenoma.  
+  Last seen by me for COLON POLYPS on 03/26/2013 11:18 AM.  
+  ASSESSMENT at that time was:  
+  COLON POLYPS (Working Diagnosis), Personal History of this.  
+- Plan: Needs a Colonoscope.  
+
+=== ORDERS AND PLANS ===
+
+COLONOSCOPY (Tests)  
+- Status: Pending  
+- Order Date: 10/03/2013 15:54  
+- Description: COLONOSCOPY  
+- Instructions: COLONOSCOPY Dr. Tat Tsang Pending  
+
+=== END OF VISIT NOTE ===

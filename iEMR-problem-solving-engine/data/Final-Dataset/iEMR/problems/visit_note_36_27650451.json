@@ -1,0 +1,18 @@
+{
+  "filename": "visit_note_36_27650451.txt",
+  "visitDate": "04-29-2009",
+  "problems": [
+    {
+      "problemName": "High Cholesterol",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Lipid Panel on 09/26/2007 showed high cholesterol with Total: 229 mg/dL, Triglycerides: 327 mg/dL, HDL: 31 mg/dL, LDL: 133 mg/dL. Lipid Panel pending as of 04/29/2009.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "27650451",
+        "sourceDate": "2009-04-29",
+        "sourceSnippet": "LIPID PANEL 09/26/2007 HIGH Cholesterol, Total: 229 mg/dL, Triglycerides: 327 mg/dL, HDL Cholesterol: 31 mg/dL, LDL Cholesterol Calc: 133 mg/dL"
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+=== VISIT INFORMATION ===
+Visit Date: 09/17/2025 15:43  
+Visit Code: 32931696  
+Visit Type: Visit on 09/17/2025  
+
+=== CHIEF COMPLAINT ===
+Left Flank Pain and Buttocks Pain - Left Sided  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 75-year-old male presenting with left flank pain and left-sided buttocks pain.  
+
+**Left Flank Pain:**  
+- Onset on 01/07/2025.  
+- First seen for this issue on 01/07/2025.  
+- Last seen for this issue on 03/14/2025.  
+- CT scan was normal except for an extra renal pelvis.  
+
+**Buttocks Pain - Left Sided:**  
+- Onset on 09/17/2025.  
+- Last few days, the patient has experienced left upper buttocks pain, noticeable when sitting or lying down, interfering with sleep.  
+- Motrin at night has not provided relief.  
+- No previous history of this specific pain, but past back pain during stress.  
+- CT scan of the abdomen months ago showed a duplicate renal pelvis.  
+- Prostate biopsy negative last summer.  
+- Likely MS in origin, possibly left lumbar disc.  
+- Consideration for a non-infused MRI of the lumbar spine and sacrum if pain persists.  
+
+=== REVIEW OF SYSTEMS ===
+GENERAL - Negative for weight gain, weight loss.  
+EDEMA OF EXTREMITIES - Negative for foot or ankle swelling.  
+Key Questions - Weakness in legs.  
+
+=== ASSESSMENT AND PLAN ===
+
+**Left Flank Pain (Working Diagnosis)**  
+- Onset Date: 01/07/2025 16:54  
+- Current Status: Under Evaluation  
+- Assessment: Left Flank Pain (Working Diagnosis).  
+- Historical Context: Onset on 01/07/2025. First seen on 01/07/2025. Last seen on 03/14/2025. CT was normal except for extra renal pelvis.  
+
+**BUTTOCKS PAIN - LEFT SIDED (Working Diagnosis)**  
+- Onset Date: 09/17/2025 15:56  
+- Current Status: Under Evaluation  
+- Assessment: BUTTOCKS PAIN - LEFT SIDED (Working Diagnosis), Under Evaluation.  
+- Clinical Notes: Last few days, left upper buttocks pain, more noticeable when sitting or lying down, interfering with sleep. Motrin at night has not helped. No previous history of this pain, but past back pain during stress. CT scan of abdomen showed duplicate renal pelvis. Prostate biopsy negative last summer. Likely MS in origin, possibly left lumbar disc. Consider non-infused MRI of lumbar spine and sacrum if pain persists.  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Discussed with the patient the possibility of a non-infused MRI of the lumbar spine and sacrum if pain continues at night into next week. To consider sooner if symptoms like fever, weakness, or bowel/bladder signs develop.  
+
+=== END OF VISIT NOTE ===

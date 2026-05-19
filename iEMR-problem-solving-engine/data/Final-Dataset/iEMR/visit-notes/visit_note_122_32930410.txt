@@ -1,0 +1,33 @@
+=== VISIT INFORMATION ===
+Visit Date: 01/21/2024 11:13  
+Visit Code: 32930410  
+Visit Type: Office Visit  
+
+=== CHIEF COMPLAINT ===
+[Not explicitly stated in the provided data]
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 73-year-old male.  
+
+=== PAST MEDICAL HISTORY ===
+Allergies:  
+- PRAVACHOL - Developed myalgias.  
+
+=== ACTIVE MEDICATIONS ===
+- CRESTOR 5 MG  
+  Prescription: 1 TAB ORAL QD  
+- VITAMIN D3 1000 int. units  
+  Prescription: 3 TABLET PO QD  
+
+=== ORDERS AND PLANS ===
+- LabCorp (LabCorp)  
+  Status: Complete  
+  Order Date: 01/21/2024 11:09  
+  Description: Naeymi-Rad, Frank F DOB: 08/28/1950 Patient ReportPatient ID: Age: 73 Account Number: 31218700Specimen ID: 005-305-6818-0 Sex: Male Ordering Physician: S AHLUWALIADate Collected: 01/05/2024 Date Received: 01/05/2024 Date Reported: 01/09/2024 Fasting: YesOrdered Items: Hemoglobin A1c; Uric Acid; Triglycerides; Insulin; Apolipoprotein B; VenipunctureDate Collected: 01/05/2024Hemoglobin A1cTest Current Result and Flag Previous Result and Date Units Reference IntervalHemoglobin A1c A, 01 6.1 High % 4.8-5.6Please Note: A, 01Prediabetes: 5.7 - 6.4Diabetes: &gt;6.4Glycemic control for adults with diabetes: &lt;7.0Uric AcidTest Current Result and Flag Previous Result and Date Units Reference IntervalUric Acid A, 01 5.8 mg/dL 3.8-8.4Therapeutic target for gout patients: &lt;6.0TriglyceridesTest Current Result and Flag Previous Result and Date Units Reference IntervalTriglycerides A, 01 138 mg/dL 0-149InsulinTest Current Result and Flag Previous Result and Date Units Reference IntervalInsulin B, 01 8.3 uIU/mL 2.6-24.9Apolipoprotein BTest Current Result and Flag Previous Result and Date Units Reference IntervalApolipoprotein B C, 02 164 High mg/dL &lt;90Desirable &lt; 90Borderline High 90 - 99High 100 - 130Very High &gt;130--------------------------------------------------ASCVD RISK THERAPEUTIC TARGETCATEGORY APO B (mg/dL)Very High Risk &lt;80 (if extreme risk &lt;70)High Risk &lt;90Moderate Risk &lt;90DisclaimerThe Previous Result is listed for the most recent test performed by Labcorp in the past 5 years where there is sufficient patient demographic data tomatch the result to the patient. Results from certain tests are excluded from the Previous Result display.Icon LegendOut of Reference Range Critical or AlertTest Report DateA: 01/06/2024B: 01/07/2024Date Created and Stored 01/09/24 0405 ET Final Report Page 1 of 2&#169;2024 Laboratory Corporation of America&#174; HoldingsAll Rights Reserved - Enterprise Report Version 2.00This document contains private and confidential health information protected by state and federal law.If you have received this document in error please call 800-282-7300Naeymi-Rad, Frank F DOB: 08/28/1950 Patient ReportPatient ID: Age: 73 Account Number: 31218700Specimen ID: 005-305-6818-0 Sex: Male Ordering Physician: S AHLUWALIATest Report Date (Cont.)C: 01/09/2024Performing Labs01: CB - Labcorp Dublin, 6370 Wilcox Road, Dublin, OH 43016-1269 Dir: Vincent Ricchiuti, PhD02: BN - Labcorp Burlington, 1447 York Court, Burlington, NC 27215-3361 Dir: Sanjai Nagendra, MDFor Inquiries, the physician may contact Branch: 800-631-5250 Lab: 800-282-7300Patient DetailsNaeymi-Rad, Frank F1310 SAINT WILLIAM DR, LIBERTYVILLE, IL,60048Phone: 847-344-0849Date of Birth: 08/28/1950Age: 73Sex: MalePatient ID:Alternate Patient ID:Physician DetailsS AHLUWALIALevels Health Inc228 PARK AVE S, New York, NY, 100031502Phone: 408-716-3771Account Number: 31218700Physician ID:NPI: 1023548229Specimen DetailsSpecimen ID: 005-305-6818-0Control ID: 42167061061Alternate Control Number:Date Collected: 01/05/2024 0923 LocalDate Received: 01/05/2024 0000 ETDate Entered: 01/05/2024 1335 ETDate Reported: 01/09/2024 0405 ETDate Created and Stored 01/09/24 0405 ET Final Report Page 2 of 2&#169;2024 Laboratory Corporation of America&#174; HoldingsAll Rights Reserved - Enterprise Report Version 2.00This document contains private and confidential health information protected by state and federal law.If you have received this document in error please call 800-282-7300  
+  Results/Findings: Hemoglobin A1c A, 01 6.1 High; Apolipoprotein B C, 02 164 High  
+  Adjudication Notes: NORMAL EXCEPT Hemoglobin A1c A, 01 6.1 High; Apolipoprotein B C, 02 164 High. Adjudicated on 01/21/2024 by Kim Meyers.  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Test History: REVIEWED  
+
+=== END OF VISIT NOTE ===

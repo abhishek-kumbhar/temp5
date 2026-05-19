@@ -1,0 +1,36 @@
+=== VISIT INFORMATION ===
+Visit Date: 11/04/2024 21:50  
+Visit Code: 32930855  
+Visit Type: Visit Addendum  
+
+=== CHIEF COMPLAINT ===
+Right shoulder pain  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 74-year-old male with a history of right shoulder pain. The onset of the problem was on 01/21/2022. The patient has a full thickness rotator cuff tear of the Supraspinatus. He worked with Dr. Glynn, a chiropractor, and was considering surgery. However, the pain lessened, and he no longer needs surgery due to personal training twice a week. An MRI from January 2022 showed the following:  
+1. Arthropathic right acromioclavicular joint (chronic).  
+2. Degenerative changes at the right humeral head with denuded articular cartilage, underlying cortical fibrillation, and subchondral edema (chronic).  
+3. Supraspinatus tendon full thickness tear measuring 25 x 24 x 19 mm in the largest dimensions in the 3 orthogonal planes, with mild myogenic atrophy of the right supraspinatus muscle.  
+4. Degenerative tear and fraying of the bicipital anchor of the superior glenoid labrum (subacute/chronic).  
+
+=== PAST MEDICAL HISTORY ===
+Allergies:  
+- CRESTOR: Developed myalgias.  
+- PRAVACHOL: Developed myalgias.  
+
+=== ASSESSMENT AND PLAN ===
+
+SHOULDER PAIN (Working Diagnosis)  
+- Onset Date: 01/21/2022 17:10  
+- Current Status: No Recurrence  
+- Assessment: Right SHOULDER PAIN (Working Diagnosis), No Recurrence.  
+- Historical Context: First seen for SHOULDER PAIN on 01/21/2022 05:09 PM. Last seen for SHOULDER PAIN on 11/04/2024 09:49 PM. Assessment at that time was: Right SHOULDER PAIN (Working Diagnosis), Doing Well.  
+
+=== ACTIVE MEDICATIONS ===
+- VITAMIN D3 1000 int. units  
+  Prescription: 3 TABLET PO QD  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Test History: REVIEWED  
+
+=== END OF VISIT NOTE ===

@@ -1,0 +1,61 @@
+=== VISIT INFORMATION ===
+Visit Date: 01/22/2020 15:08
+Visit Code: 32928340
+Visit Type: Office Visit
+
+=== CHIEF COMPLAINT ===
+Preventive care visit and pneumococcal immunization.
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 72-year-old male presenting for preventive care and pneumococcal immunization as part of the MDVIP Wellness Program. He reports being in his usual state of health without recent illness or hospitalization. He denies a personal or family history of skin cancer or abnormal skin lesions. The patient maintains a regular exercise routine, including cardiovascular and weight training, which he feels helps manage his intermittent and chronic low back pain. He follows a controlled diet, minimizing junk food, fast foods, and excessive salt, and maintains a close-to-normal weight range. He averages 6 glasses of wine per week and does not smoke or use tobacco products. He has a history of elevated PSA, BPH, and Peyronie's Plaque, for which he has been referred to Dr. Lawrence Levine at Rush. He also reports symptomatic varicose veins in the right lower extremity.
+
+=== REVIEW OF SYSTEMS ===
+CONSTITUTIONAL: Negative for chills, fatigue, fever, and weight change.
+EYES: Negative for blurred vision, eye pain, and photophobia.
+E/N/T: Negative for hearing problems, E/N/T pain, congestion, rhinorrhea, epistaxis, hoarseness, and dental problems.
+CARDIOVASCULAR: Negative for chest pain, palpitations, tachycardia, orthopnea, and edema.
+RESPIRATORY: Negative for cough, dyspnea, and hemoptysis.
+GASTROINTESTINAL: Negative for abdominal pain, heartburn, constipation, diarrhea, and stool changes.
+GENITOURINARY: Positive for nocturia and change in urine stream. Negative for dysuria, lesions on external genitalia, hematuria, history of recurrent UTIs, impotence, polyuria, or urinary incontinence.
+MUSCULOSKELETAL: Positive for back pain.
+INTEGUMENTARY: Negative for atypical moles, dry skin, pruritus, and rashes.
+NEUROLOGICAL: Negative for dizziness, headaches, paresthesias, and weakness.
+HEMATOLOGIC/LYMPHATIC: Negative for easy bruising, bleeding, and lymphadenopathy.
+ENDOCRINE: Negative for hair loss, heat/cold intolerance, polydipsia, and polyphagia.
+ALLERGIC/IMMUNOLOGIC: Negative for allergies, frequent illnesses, HIV exposure, and urticaria.
+PSYCHIATRIC: Negative for anxiety, depression, and sleep disturbances.
+
+=== PHYSICAL EXAMINATION ===
+NECK: Supple, full ROM; no thyromegaly; no carotid bruits.
+RESPIRATORY: Lungs clear to auscultation and percussion; symmetric expansion; no dyspnea.
+CARDIOVASCULAR: Regular rate and rhythm; normal S1, S2; no murmur, rub, or gallop; normal PMI; "spider veins" present on legs; bulging varicosities; right leg.
+GASTROINTESTINAL: Nontender, nondistended; no hepatosplenomegaly or masses; no bruits; rectal exam: done at previous visit.
+GENITOURINARY: Done at previous visit.
+LYMPHATICS: No adenopathy in cervical, supraclavicular, axillary, or inguinal regions.
+SKIN: No significant rashes or lesions; no suspicious moles.
+MUSCULOSKELETAL: Normal range of motion, strength, and tone.
+NEUROLOGICAL: Cranial nerves, motor and sensory function, reflexes, gait, and coordination are all intact.
+PSYCHIATRIC: Appropriate affect and demeanor; normal speech pattern; grossly normal memory.
+
+=== ASSESSMENT AND PLAN ===
+
+PREVENTIVE CARE (Working Diagnosis)
+- Onset Date: 03/17/2003
+- Current Status: Better
+- Assessment: The patient is here for his MDVIP Wellness Program visit and pneumococcal immunization. He maintains a healthy lifestyle with regular exercise and a controlled diet. He has a history of elevated PSA, BPH, and Peyronie's Plaque, and has been referred to a specialist for further evaluation.
+- Clinical Notes: The patient denies any significant changes in health status and continues to manage his health proactively.
+- Historical Context: The patient has been under preventive care since 03/17/2003, with regular follow-ups and tests indicating stable health status.
+- Plan: Continue with regular wellness visits and follow up with urology for PSA management.
+
+=== ACTIVE MEDICATIONS ===
+- CRESTOR 5 MG 1 TAB ORAL QD
+- VITAMIN D3 1000 int. units 3 TABLET PO QD
+
+=== DISCONTINUED MEDICATIONS ===
+- Zostrix
+  Prescription: Prevention of Shingles. One Dose, administer at Pharmacy (Discontinue)
+
+=== ADDITIONAL CLINICAL NOTES ===
+The patient has a history of elevated PSA and BPH, with a referral to Dr. Lawrence Levine for further evaluation. He also reports symptomatic varicose veins in the right lower extremity. The patient maintains a healthy lifestyle with regular exercise and a controlled diet, and he is proactive in managing his health.
+
+=== END OF VISIT NOTE ===

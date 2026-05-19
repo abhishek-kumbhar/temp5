@@ -1,0 +1,78 @@
+=== VISIT INFORMATION ===
+Visit Date: 11/04/2024 21:49  
+Visit Code: 32930846  
+Visit Type: Transcription  
+
+=== CHIEF COMPLAINT ===
+Current Visit History for CAD
+
+=== HISTORY OF PRESENT ILLNESS ===
+CAD:  
+- Onset on 08/16/2024.  
+- First seen by me for CAD on 08/16/2024 05:03 PM.  
+- Last seen by me for CAD on 08/16/2024 05:03 PM.  
+- Assessment at that time was: CAD (Working Diagnosis).
+
+COLON POLYPS:  
+- Onset on 09/25/2007.  
+- First seen by me for COLON POLYPS on 09/25/2007 12:10 PM.  
+- Problem details: Small Tubular adenoma in 2013 and 2003.  
+- Tests:  
+  - COLONOSCOPY 11/30/2023 ABNORMAL Small Colon Polyp. Benign on Pathology  
+  - COLONOSCOPY 12/20/2013 ABNORMAL Impressions:  
+    - One 5 mm polyp in the ascending colon. Resected and retrieved.  
+    - One 4 mm polyp in the transverse colon.  
+  - PATHOLOGY REPORT 12/20/2013 ABNORMAL Colon, ascending, hot polypectomy: Multiple fragments of tubular adenoma Colon, transverse, cold polypectomy: Tubular adenoma  
+  - PATHOLOGY REPORT 04/03/2003 NORMAL EXCEPT Large intestine, ascending colon, endoscopic biopsy:  
+    - Hyperplastic polyp.  
+    - Large intestine, sigmoid colon, endoscopic biopsy: Tubular adenoma.  
+- Last seen by me for COLON POLYPS on 01/31/2024 06:22 PM.  
+- Assessment at that time was: COLON POLYPS (Working Diagnosis), Observing.  
+- Note: Had a small polyp on Colonoscopy in November. Will follow up in 3 to 5 yrs.
+
+Right SHOULDER PAIN:  
+- Onset on 01/21/2022.  
+- First seen by me for SHOULDER PAIN on 01/21/2022 05:09 PM.  
+- Problem details:  
+  - Has a full thickness rotator cuff tear of the Supraspinatus.  
+  - Worked with Dr. Glynn (chiropractor).  
+  - Was considering surgery, but pain lessened and he doesn't need it with personal training twice a week.  
+- MRI 1-2022:  
+  1. Arthropathic right acromioclavicular joint. (Chronic)  
+  2. Degenerative changes are seen at the right humeral head expressed by denuded articular cartilage with underlying cortical fibrillation and subchondral edema. (Chronic)  
+  3. Supraspinatus tendon shows full thickness tear measuring 25 x 24 x 19 mm in the longest dimensions in the 3 orthogonal planes. Mild myogenic atrophy of the right supraspinatus muscle.  
+  4. The superior glenoid labrum shows degenerative tear and fraying of the bicipital anchor. (Subacute/chronic)  
+- Last seen by me for SHOULDER PAIN on 01/31/2024 06:22 PM.  
+- Assessment at that time was: Right SHOULDER PAIN (Working Diagnosis), Doing Well.
+
+=== PAST MEDICAL HISTORY ===
+Allergies:  
+- CRESTOR - Developed myalgias.  
+- PRAVACHOL - Developed myalgias.
+
+=== ASSESSMENT AND PLAN ===
+
+CAD (Working Diagnosis)  
+- Onset Date: 08/16/2024 17:06  
+- Current Status: CAD (Working Diagnosis).  
+- Historical Context: Onset on 08/16/2024. First seen by me for CAD on 08/16/2024 05:03 PM. Last seen by me for CAD on 08/16/2024 05:03 PM. Assessment at that time was: CAD (Working Diagnosis).
+
+COLON POLYPS (Working Diagnosis)  
+- Onset Date: 09/25/2007 12:20  
+- Current Status: COLON POLYPS (Working Diagnosis), Observing.  
+- Assessment: COLON POLYPS (Working Diagnosis), Observing.  
+- Historical Context: Onset on 09/25/2007. First seen by me for COLON POLYPS on 09/25/2007 12:10 PM. Problem details: Small Tubular adenoma in 2013 and 2003. Tests: COLONOSCOPY 11/30/2023 ABNORMAL Small Colon Polyp. Benign on Pathology. COLONOSCOPY 12/20/2013 ABNORMAL Impressions: One 5 mm polyp in the ascending colon. Resected and retrieved. One 4 mm polyp in the transverse colon. PATHOLOGY REPORT 12/20/2013 ABNORMAL Colon, ascending, hot polypectomy: Multiple fragments of tubular adenoma Colon, transverse, cold polypectomy: Tubular adenoma. PATHOLOGY REPORT 04/03/2003 NORMAL EXCEPT Large intestine, ascending colon, endoscopic biopsy: Hyperplastic polyp. Large intestine, sigmoid colon, endoscopic biopsy: Tubular adenoma. Last seen by me for COLON POLYPS on 01/31/2024 06:22 PM. Assessment at that time was: COLON POLYPS (Working Diagnosis), Observing. Note: Had a small polyp on Colonoscopy in November. Will follow up in 3 to 5 yrs.
+
+SHOULDER PAIN (Working Diagnosis)  
+- Onset Date: 01/21/2022 17:10  
+- Current Status: Right SHOULDER PAIN (Working Diagnosis), Doing Well.  
+- Assessment: Right SHOULDER PAIN (Working Diagnosis), Doing Well.  
+- Historical Context: Onset on 01/21/2022. First seen by me for SHOULDER PAIN on 01/21/2022 05:09 PM. Problem details: Has a full thickness rotator cuff tear of the Supraspinatus. Worked with Dr. Glynn (chiropractor). Was considering surgery, but pain lessened and he doesn't need it with personal training twice a week. MRI 1-2022: Arthropathic right acromioclavicular joint. (Chronic) Degenerative changes are seen at the right humeral head expressed by denuded articular cartilage with underlying cortical fibrillation and subchondral edema. (Chronic) Supraspinatus tendon shows full thickness tear measuring 25 x 24 x 19 mm in the longest dimensions in the 3 orthogonal planes. Mild myogenic atrophy of the right supraspinatus muscle. The superior glenoid labrum shows degenerative tear and fraying of the bicipital anchor. (Subacute/chronic) Last seen by me for SHOULDER PAIN on 01/31/2024 06:22 PM. Assessment at that time was: Right SHOULDER PAIN (Working Diagnosis), Doing Well.
+
+=== ADDITIONAL CLINICAL NOTES ===
+Active Medications:  
+- VITAMIN D3 1000 int. units 3 TABLET PO QD  
+
+Test History: REVIEWED  
+
+=== END OF VISIT NOTE ===

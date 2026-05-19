@@ -1,0 +1,66 @@
+{
+  "filename": "visit_note_69_30932789.txt",
+  "visitDate": "11-13-2013",
+  "problems": [
+    {
+      "problemName": "Coronary Artery Disease (CAD)",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "CAD is not at goal, and a Stress Echocardiogram is planned. Lipid panel showed high cholesterol, HDL, LDL, and triglycerides.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30932789",
+        "sourceDate": "2013-11-13",
+        "sourceSnippet": "Assessment: CAD (Working Diagnosis), Not at Goal. Clinical Notes: Will do a Stress Echocardiogram."
+      }
+    },
+    {
+      "problemName": "Borderline PSA",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "PSA increased from 2.7 to 3.8 over 1.5 years. PSA test is pending.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30932789",
+        "sourceDate": "2013-11-13",
+        "sourceSnippet": "Assessment: BORDERLINE PSA (Working Diagnosis), Under Evaluation."
+      }
+    },
+    {
+      "problemName": "Low Vitamin D Level",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Vitamin D levels were low on previous tests. Vitamin D, 25-Hydroxy test is pending.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30932789",
+        "sourceDate": "2013-11-13",
+        "sourceSnippet": "Assessment: LOW VITAMIN D LEVEL (Working Diagnosis)."
+      }
+    },
+    {
+      "problemName": "Hypercholesterolemia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Lipid levels need to be drawn. Previous tests showed abnormal CHOL/HDL/LDL.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30932789",
+        "sourceDate": "2013-11-13",
+        "sourceSnippet": "Assessment: HYPERCHOLESTEROLEMIA (Working Diagnosis), Under Evaluation."
+      }
+    },
+    {
+      "problemName": "Sinus Infection",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Sinus infection status changed to resolved.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30932789",
+        "sourceDate": "2013-11-13",
+        "sourceSnippet": "Assessment: SINUS INFECTION (Status changed to Resolved)."
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "filename": "Office_Visit_Summary_NorthShore University HealthSystem_2014-02-20_b60875bdea515f00d4c0dd9c02d36a52.txt",
+  "visitDate": "02-20-2014",
+  "problems": [
+    {
+      "problemName": "Cataract, moderate",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Moderate cataract noted, but no intervention is indicated at this time. Prescription for glasses update given.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2014-02-20",
+        "sourceSnippet": "Cataract, moderate: No intervention is indicated at this time. A prescription for a glasses update was given."
+      }
+    },
+    {
+      "problemName": "Monocular functional status",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Due to trauma and probable amblyopia in the right eye. Importance of protective eyewear and annual exams discussed.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2014-02-20",
+        "sourceSnippet": "Monocular functional status (due to trauma and probable amblyopia right eye): The importance of full-time use of protective eyewear and an annual full eye exam were discussed."
+      }
+    },
+    {
+      "problemName": "Epiretinal membrane right eye",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Mild epiretinal membrane in the right eye, no intervention is indicated.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2014-02-20",
+        "sourceSnippet": "Epiretinal membrane right eye: Mild, no intervention is indicated."
+      }
+    },
+    {
+      "problemName": "Optic nerve cupping",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Cupping of the optic nerves suspect for glaucoma. Follow-up is warranted to monitor for the development of glaucoma.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2014-02-20",
+        "sourceSnippet": "The OCT is adequately reliable each eye. The NFL is normal in both eyes, but there is cupping of the optic nerves suspect for glaucoma. Follow-up is warranted to monitor for the development of glaucoma."
+      }
+    },
+    {
+      "problemName": "Old Eye Trauma OD",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "No significant associated ocular or orbital damage. No angle recession on exam.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2014-02-20",
+        "sourceSnippet": "Old Eye Trauma OD: No significant associated ocular or orbital damage. No angle recession on exam."
+      }
+    }
+  ]
+}

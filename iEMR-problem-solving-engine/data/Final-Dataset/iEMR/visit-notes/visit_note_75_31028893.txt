@@ -1,0 +1,40 @@
+=== VISIT INFORMATION ===
+Visit Date: 12/23/2013 12:27  
+Visit Code: 31028893  
+Visit Type: Phone Encounter  
+
+=== CHIEF COMPLAINT ===
+Back pain
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 63-year-old male who hurt his back shoveling. The pain ranges from low to upper back. It usually resolves with Motrin, but the patient cannot take it due to a colon polyp procedure scheduled for Friday. The pain is being treated with Tramadol.
+
+=== ASSESSMENT AND PLAN ===
+
+BACK PAIN #3 (Working Diagnosis)
+- Onset Date: 12/23/2013 12:27
+- Current Status: Under Evaluation
+- Assessment: BACK PAIN #3 (Working Diagnosis), Under Evaluation.
+- Clinical Notes: Hurt his back shoveling. Low to upper back. Usually resolves with Motrin but he cannot take due to colon polyp on Friday. Treating pain with Tramadol.
+- Plan: Treating pain with Tramadol.
+
+=== ACTIVE MEDICATIONS ===
+- TRAMADOL  
+  Prescription: TRAMADOL 50 MG 1 TABLET PO TID PRN Pain. May substitute. Quantity: #30 Ref. Quantity: #30 x3. Reason: BACK PAIN #3. Warning: May Cause Constipation. This medication was started on 12/23/2013.  
+  Start Date: 12/23/2013
+
+=== ORDERS AND PLANS ===
+- STRESS ECHOCARDIOGRAM (STRESS ECHOCARDIOGRAM)  
+  Status: Complete  
+  Order Date: 12/23/2013 12:27  
+  Description: STRESS ECHOCARDIOGRAM  
+  Adjudication Notes: NORMAL 
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies: PRAVACHOL - Developed myalgias.  
+Active Medications: CRESTOR 5 MG 1 TAB ORAL QD, VITAMIN D3 1000 int. units 3 TABLET PO QD  
+Test History: REVIEWED  
+
+Electronically signed by Dr. Kim Meyers
+
+=== END OF VISIT NOTE ===

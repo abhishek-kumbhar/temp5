@@ -1,0 +1,66 @@
+{
+  "filename": "visit_note_77_31204784.txt",
+  "visitDate": "03-17-2014",
+  "problems": [
+    {
+      "problemName": "Cataract",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Cataract noted with monocular functional status due to trauma and probable amblyopia. Importance of protective eyewear discussed.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "31204784",
+        "sourceDate": "2014-03-17",
+        "sourceSnippet": "Cataract, Monocular functional status (due to trauma and probable amblyopia right eye): The importance of full-time use of protective eyewear and an annual full eye exam were discussed."
+      }
+    },
+    {
+      "problemName": "Epiretinal membrane",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Epiretinal membrane noted in the consult letter. No active glaucoma signs found.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "31204784",
+        "sourceDate": "2014-03-17",
+        "sourceSnippet": "Epiretinal membrane, Optic nerve cupping. A glaucoma workup today revealed no other signs of active glaucoma."
+      }
+    },
+    {
+      "problemName": "Optic nerve cupping",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Optic nerve cupping noted with no other signs of active glaucoma.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "31204784",
+        "sourceDate": "2014-03-17",
+        "sourceSnippet": "Epiretinal membrane, Optic nerve cupping. A glaucoma workup today revealed no other signs of active glaucoma."
+      }
+    },
+    {
+      "problemName": "Tubular adenoma",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Pathology report confirmed tubular adenoma in both ascending and transverse colon.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "31204784",
+        "sourceDate": "2014-03-17",
+        "sourceSnippet": "Colon, ascending, hot polypectomy: Multiple fragments of tubular adenoma Colon, transverse, cold polypectomy: Tubular adenoma."
+      }
+    },
+    {
+      "problemName": "Back pain",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Prednisone was discontinued for back pain, suggesting resolution.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "31204784",
+        "sourceDate": "2014-03-17",
+        "sourceSnippet": "Reason: BACK PAIN."
+      }
+    }
+  ]
+}

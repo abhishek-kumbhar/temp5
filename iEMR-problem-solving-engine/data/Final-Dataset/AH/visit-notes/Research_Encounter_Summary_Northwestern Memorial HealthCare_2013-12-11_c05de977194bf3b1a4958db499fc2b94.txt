@@ -1,0 +1,128 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 12/11/2013
+Encounter Type: Research Encounter
+Organization: NORTHWESTERN MEMORIAL HOSPITAL LAB
+Location: NM Cardiology
+Location Type: Cardiology
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-847-344-0849
+Email: frankrad@yahoo.com
+Address: 1310 Saint William Dr, Libertyville, IL 60048-1274
+
+=== CHIEF COMPLAINT / REASON FOR VISIT ===
+Indication: coronary artery disease
+
+=== HISTORY OF PRESENT ILLNESS ===
+Patient History: sob
+
+=== PHYSICAL EXAMINATION ===
+Ht (cm): 175 Wt (kg): 74 BSA: 1.9 m^2
+BP: 119 / 77 HR: 56
+Rhythm: Sinus
+
+=== SOCIAL HISTORY ===
+Tobacco smoking status NHIS : Tobacco smoking consumption unknown; Sex assigned at birth at 08/28/1950; Related person: Theresa Kepic (Spouse, emergency contact) | phone: +1-847-899-4809, phone: +1-847-362-0079
+
+=== ASSESSMENT AND PLAN ===
+In summary, there is no clinical, electrocardiographic or echocardiographic evidence of exercise-induced myocardial ischemia. The stress test was performed with the physician present in the echocardiography laboratory.
+
+=== LABORATORY RESULTS ===
+Radiology Study observation (narrative) on 12/11/2013
+
+=== PROCEDURES ===
+Echo Stress Exercise W Doppler Adult(final)
+
+=== PROVIDERS ===
+Name: Micah Eimer MD
+Specialty: Cardiology
+Address: 2701 Patriot Blvd Glenview IL 60026
+Phone: +1-847-534-3278
+Date: 12/11/2013
+
+=== DOCUMENT TEXT (FULL) ===
+Glenview Stress Echo Report
+Name: NAEYMIRAD, FRANK DOB: 1950-08-28
+Accession/Order Number:1EC130033466
+Exam Date: 12/11/2013 11:17
+Ordering Physician: EIMER, MICAH J. MD
+Attending Physician: EIMER, MICAH J. MD
+Technician: Jamie Motley, RDCS
+Procedure CPT:
+Stress Results
+Protocol: Bruce
+Exercise Duration (min:sec): 12:04
+METS: 13.40
+Resting HR: 56 Resting BP: 119 / 77
+Peak HR: 166 Peak BP: 160 / 77
+Max Predicted HR: 157
+106 % Max Predicted HR
+Target HR: 133
+Double Product: 26561
+Stress Summary: The patient's target heart rate was achieved
+BP Response: Normal Resting BP with Appropriate Response to Exercise
+Reason for Termination: Maximal effort/unable to continue
+Cardiac Symptoms: Test terminated after reaching maximum heart rate
+ECG Analysis
+Resting ECG: Normal Sinus Rhythm, LADB
+Stress ECG: No Evidence of Ischemia
+Arrhythmia: None
+BASIC MEASUREMENTS
+LV Size-end systole 3.0 cm 2.3-3.4 cm
+LV Size-end diastole 4.2 cm 3.5-5.1 cm 2.2 cm/m^2 2.1-2.7 cm/m^2
+LV ejection fraction 55 % >= 55%
+LV post wall thick-diastole 0.9 cm 0.65-1.1 cm
+IV septal wall thick-diastole 0.9 cm 0.5-1.0 cm
+Aortic Root Dia. 3.3 cm 2.0-3.7 cm 1.7 cm/m^2 <2.0 cm/m^2
+Aortic Cusp Separation 2.2 cm 1.5-2.6 cm
+LVOT Diameter 2.4 cm
+LA Diameter 3.5 cm 1.9-4.0 cm 1.8 cm/m^2 <=2.1 cm/m^2
+LA Volume 32.0 16.9 mL/m^2 22+- mL/m^2
+AV Mean Gradient 3 mmHg
+AV Velocity Time Integral 28.1 cm
+LVOT Peak Velocity 129 cm/s
+LVOT Peak Gradient 6.7 mmHg
+LVOT Velocity Time Integral 24 cm
+LVOT Cardiac Index 3.2 L/min/m^2
+AV Area Cont Eq vti 3.9 cm^2
+Mitral E to A Ratio 0.9
+Pulmonary Vein S/D Ratio 1.2
+TR Peak Velocity 250 cm/s
+TR Peak Gradient 25 mmHg
+Left Ventricle (LV)
+Left ventricular size, systolic function, wall thickness, and wall motion are all normal. Left ventricular diastolic function is normal.
+Right Ventricle (RV)
+Right ventricular size and systolic function are normal.
+Left Atrium (LA)
+The left atrium is normal in size.
+Right Atrium (RA)
+RAP is normal (0-5mmHg)
+Hemodynamics
+E/E' is 4.65LV filling pressures are normal. The pulmonary artery systolic pressure is normal.
+Aortic Valve
+The aortic valve is trileaflet. The aortic valve opens well. There is no evidence of aortic stenosis. There is no evidence of aortic regurgitation.
+Mitral Valve
+The mitral valve is structurally normal. There is no evidence of mitral stenosis. There is mild mitral regurgitation.
+Tricuspid Valve
+The tricuspid valve is structurally normal. Mild tricuspid regurgitation is present.
+Pulmonic Valve
+The pulmonic valve not well visualized but is grossly normal. Trace pulmonic regurgitation is present.
+Great Vessels
+The aortic root is normal in size. The aorta is normal in size in the visualized segments.
+Pericardium
+There is no pericardial effusion.
+Immediately post exercise, all images were obtained at heart rates at or above target. All segments of the left ventricle showed good augmentation and the cavity appropriately decreased in size to near obliteration. Therefore, this is a normal echocardiographic response and shows no evidence of exercise-induced myocardial ischemia
+CONCLUSIONS
+Two-dimensional, M-mode and Doppler (continuous, pulsed wave, spectral & color flow) transthoracic echocardiography was performed using standard views & projections.
+--------- CONCLUSIONS - BASELINE ECHO - NORMAL ---------
+In summary, there is no clinical, electrocardiographic or echocardiographic evidence of exercise-induced myocardial ischemia.
+The stress test was performed with the physician present in the echocardiography laboratory.
+Dr. Micah Eimer MD
+(Electronically Signed)
+Final Date: 11 December 2013 18:30
+
+=== END OF VISIT NOTE ===

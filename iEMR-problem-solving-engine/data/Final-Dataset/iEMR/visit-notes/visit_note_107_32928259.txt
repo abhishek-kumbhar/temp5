@@ -1,0 +1,45 @@
+=== VISIT INFORMATION ===
+Visit Date: 12/20/2022 14:56
+Visit Code: 32928259
+Visit Type: Transcription
+
+=== CHIEF COMPLAINT ===
+Preventive Care
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 72-year-old male with a history of preventive care. The onset of preventive care was on 03/17/2003. The patient has undergone various tests over the years, including CBC, CMP, lipid panels, PSA, and others, with results mostly normal except for some high cholesterol readings and low vitamin D levels.
+
+=== ASSESSMENT AND PLAN ===
+
+PREVENTIVE CARE (Working Diagnosis)
+- Onset Date: 03/17/2003 00:00
+- Current Status: PREVENTIVE CARE (Working Diagnosis).
+- Assessment: PREVENTIVE CARE (Working Diagnosis).
+- Historical Context: Onset on 03/17/2003. First seen for preventive care on 03/17/2003. Last seen for preventive care on 10/13/2022.
+- Plan: No specific medications or additional plans linked.
+
+=== ORDERS AND PLANS ===
+
+- COVID (COVID)
+  Status: Complete
+  Order Date: 12/20/2022 15:00
+  Description: COVID
+  Results/Findings: SARS-CoV-2 RT PCR collected on 12/11/2020, reported as Not Detected.
+  Adjudication Notes: Testing performed using the Abbott Qualitative RealTime SARS-CoV-2 assay. Results reported as "Not Detected" do not preclude SARS-CoV-2 infection. Adjudicated on 12/20/2022 by Kim Meyers.
+
+- COVID (COVID)
+  Status: Complete
+  Order Date: 12/20/2022 15:04
+  Description: COVID
+  Results/Findings: SARS-CoV-2 RT PCR collected on 01/22/2021, reported as Not Detected.
+  Adjudication Notes: Testing performed using the Abbott Qualitative RealTime SARS-CoV-2 assay. Results reported as "Not Detected" do not preclude SARS-CoV-2 infection. Adjudicated on 12/20/2022 by Kim Meyers.
+
+- COVID (COVID)
+  Status: Complete
+  Order Date: 12/20/2022 15:06
+  Description: COVID
+
+=== ADDITIONAL CLINICAL NOTES ===
+The patient has a history of allergies to PRAVACHOL, which caused myalgias. Discontinued medication includes Zostrix for the prevention of shingles.
+
+=== END OF VISIT NOTE ===

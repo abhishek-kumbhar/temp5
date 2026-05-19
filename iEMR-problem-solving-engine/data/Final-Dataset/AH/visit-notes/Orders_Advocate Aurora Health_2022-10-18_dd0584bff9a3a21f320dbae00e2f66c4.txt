@@ -1,0 +1,44 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Orders
+Document Date: 10/18/2022
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 8/28/1950
+Phone: 847-394-0849
+
+=== CHIEF COMPLAINT / REASON FOR VISIT ===
+Diagnosis required: bradycardia with PVC's, fatigue, persistent left simis pain with drainage.
+
+=== PROCEDURES ===
+- Bone Survey (CPT Code: 77075)
+- DEXA Scan (CPT Code: 77080)
+- LGI Colon (Air Contrast) (CPT Code: 74280)
+- LGI Colon (Barium, Gastrografin) (CPT Code: 74270)
+- Esophagus (CPT Code: 74220)
+- Voiding Cystogram (CPT Code: 74455)
+- Small Bowel (CPT Code: 74250)
+- UGI Stomach (Air Contrast) (CPT Code: 74246)
+- Stomach (Barium Gastrografin) (CPT Code: 74240)
+- Stomach with SM Bowel (CPT Code: 74245)
+- CT Arthrogram Shoulder: Right/Left/Bilateral (CPT Code: 73200)
+- MRI Arthrogram Shoulder: Right/Left/Bilateral (CPT Code: 73222)
+- MRI Arthrogram Wrist Right/Left/Bilateral (CPT Code: 73222)
+- CT Arthrogram Wrist Right/Left/Bilateral (CPT Code: 73200)
+- CT Lung Biopsy (CPT Code: 77012)
+- Ultrasound Kidney Biopsy (CPT Code: 76942)
+- Ultrasound Liver Biopsy (CPT Code: 76942)
+- Ultrasound Paracentesis (CPT Code: 49083)
+- Ultrasound Thoracentesis (CPT Code: 32555)
+- Ultrasound Thyroid Biopsy (CPT Code: 76942)
+
+=== PROVIDERS ===
+Mark J. Chyna M.D.
+- Address: 890 Garfield Ave #209 Libertyville, IL 60048
+- Phone: (847) 357-3343
+- Fax: (847) 367-3083
+
+=== DOCUMENT TEXT (FULL) ===
+Printed on 10/18/2022 2:27:03 PM Page 1 of 1 Naeymi-Rad, Frank F Scan on 10/6/2022 of MD HOLTER ORDER Illinois Internal Medicine. To Make an Appointment, call: 890 Garfield Ave #209 Libertyville, IL 60048. Central Scheduling P708.304.9393 F 847.573.4300. Email: cond-preaccess@advocatehealth.com. Diagnosis required: bradycardia with PVC's, fatigue, persistent left simis pain with drainage. Additional Tests; Instructions: Advocate Condell Medical Center RADIOLOGY AND LABORATORY PHYSICIAN ORDER FORM Patient Label 24-4154 08/15 ©2015 Advocate Health Care "POOR ORIGINAL"
+
+=== END OF VISIT NOTE ===

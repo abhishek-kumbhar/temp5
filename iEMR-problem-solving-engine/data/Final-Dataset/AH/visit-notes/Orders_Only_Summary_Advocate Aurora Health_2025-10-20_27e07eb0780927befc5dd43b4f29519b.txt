@@ -1,0 +1,34 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 10/20/2025
+Encounter Type: Orders Only
+Organization: Advocate Aurora Health
+Location: Advocate Internal Medicine
+Location Type: Internal Medicine
+
+=== PATIENT INFORMATION ===
+Name: Frank F Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-847-344-0849
+Email: frankrad@yahoo.com
+Address: 1240 woodfield lane, LIBERTYVILLE, IL 60048-1274
+
+=== SOCIAL HISTORY ===
+Related person: Theresa Kepic (Spouse, emergency contact) | phone: +1-847-899-4809; Sex assigned at birth at 08/28/1950; History of tobacco use : Current smoker; Tobacco smoking status NHIS : Ex-smoker at 04/22/2019; Sex at 10/03/2018; Tobacco use and exposure : Smokeless tobacco non-user at 04/22/2019
+
+=== PROVIDERS ===
+Name: Advocate (ADMG) Identity
+Date: 10/20/2025
+
+Name: Lynne Hembd RN
+Specialty: Registered Nurse
+Date: 10/20/2025
+
+Name: Mark Chyna MD
+Specialty: Internal Medicine
+Address: 890 GARFIELD AVE STE 209 LIBERTYVILLE IL 60048
+Phone: +1-847-367-3843
+Date: 10/20/2025
+
+=== END OF VISIT NOTE ===

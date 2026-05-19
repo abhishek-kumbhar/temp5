@@ -1,0 +1,78 @@
+{
+  "filename": "visit_note_150_32931819.txt",
+  "visitDate": "10-26-2025",
+  "problems": [
+    {
+      "problemName": "Abnormal PSMA PET Scan",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Radiotracer uptake in the prostate gland and left seminal vesicle. No pelvic lymphadenopathy.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931819",
+        "sourceDate": "2025-10-26",
+        "sourceSnippet": "Assessment: Radiotracer uptake in the prostate gland and left seminal vesicle. No pelvic lymphadenopathy."
+      }
+    },
+    {
+      "problemName": "CAD",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "On Repatha, awaiting repeat lipids.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931819",
+        "sourceDate": "2025-10-26",
+        "sourceSnippet": "Assessment: On Repatha, awaiting repeat lipids."
+      }
+    },
+    {
+      "problemName": "Lumbar Radiculopathy",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Pain resolved with medication. Advised to be mindful of body mechanics.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931819",
+        "sourceDate": "2025-10-26",
+        "sourceSnippet": "Assessment: Pain resolved with medication. Advised to be mindful of body mechanics."
+      }
+    },
+    {
+      "problemName": "Left Flank Pain",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Resolved without diagnosis aside from mesenteric panniculitis.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931819",
+        "sourceDate": "2025-10-26",
+        "sourceSnippet": "Assessment: Resolved without diagnosis aside from mesenteric panniculitis."
+      }
+    },
+    {
+      "problemName": "Hematuria",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Initially found in one urinalysis, subsequent tests negative until March 2025.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931819",
+        "sourceDate": "2025-10-26",
+        "sourceSnippet": "Assessment: Initially found in one urinalysis, subsequent tests negative until March 2025."
+      }
+    },
+    {
+      "problemName": "Right Shoulder Pain",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Full-thickness rotator cuff tear, pain lessened with personal training.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931819",
+        "sourceDate": "2025-10-26",
+        "sourceSnippet": "Assessment: Full-thickness rotator cuff tear, pain lessened with personal training."
+      }
+    }
+  ]
+}

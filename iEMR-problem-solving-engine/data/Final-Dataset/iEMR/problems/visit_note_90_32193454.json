@@ -1,0 +1,42 @@
+{
+  "filename": "visit_note_90_32193454.txt",
+  "visitDate": "06-30-2015",
+  "problems": [
+    {
+      "problemName": "Travel preparation and vaccination inquiry",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient is preparing for travel to South Africa and inquiring about necessary vaccinations. Oral Typhoid vaccine prescribed for the trip.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32193454",
+        "sourceDate": "2015-06-30",
+        "sourceSnippet": "Will give Oral Typhoid for trip."
+      }
+    },
+    {
+      "problemName": "Allergy to Pravachol",
+      "severity": "Yellow",
+      "status": "Resolved",
+      "reasoning": "Patient developed myalgias from Pravachol, indicating an allergy.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32193454",
+        "sourceDate": "2015-06-30",
+        "sourceSnippet": "Allergies: PRAVACHOL - Developed myalgias."
+      }
+    },
+    {
+      "problemName": "Back Pain",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient has an active prescription for physical therapy to evaluate and treat back pain.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32193454",
+        "sourceDate": "2015-06-30",
+        "sourceSnippet": "Rx for Physical Therapy Evaluate and Treat: Back Pain."
+      }
+    }
+  ]
+}

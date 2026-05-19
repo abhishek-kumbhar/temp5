@@ -1,0 +1,40 @@
+=== VISIT INFORMATION ===
+Visit Date: 03/08/2022 17:16  
+Visit Code: 32927539  
+Visit Type: Office Visit  
+
+=== CHIEF COMPLAINT ===
+Preventive care and shoulder pain
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 71-year-old male.  
+
+**Preventive Care**  
+- Onset Date: 03/17/2003  
+- First seen for preventive care on 03/17/2003.  
+- Historical Context: Various tests conducted over the years, including CBC, CMP, Lipid Panel, PSA, T4, TSH, and Vitamin D levels. Notable findings include high cholesterol levels and low Vitamin D levels in some instances.  
+- Last seen for preventive care on 04/01/2015.  
+
+**Shoulder Pain**  
+- Onset Date: 01/21/2022  
+- First seen for shoulder pain on 01/21/2022.  
+- Last seen for shoulder pain on 01/21/2022.  
+
+=== ASSESSMENT AND PLAN ===
+
+**PREVENTIVE CARE (Working Diagnosis)**  
+- Onset Date: 03/17/2003  
+- Current Status: Under Evaluation  
+- Assessment: Patient was seen at Fountain Life Center in Naples, FL for a full body MRI. Biologics IV was administered, which is a purified, placental-derived tissue product used to promote healing. Specific Biologics used is called Organicell.  
+- Clinical Notes: Organicell Gold is an allogenic amniotic fluid product containing naturally-occurring proteins and other components. It is used for covering wounds and as an injectable for connective tissues.  
+- Historical Context: Various tests conducted, including CBC, CMP, Lipid Panel, PSA, T4, TSH, and Vitamin D levels.  
+
+**SHOULDER PAIN (Working Diagnosis)**  
+- Onset Date: 01/21/2022  
+- Current Status: Working Diagnosis  
+- Assessment: Shoulder pain noted with no additional readable text content provided.  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Patient was seen at Fountain Life Center in Naples, FL for a full body MRI. Biologics IV was administered, which is a purified, placental-derived tissue product used to promote healing. Specific Biologics used is called Organicell.  
+
+=== END OF VISIT NOTE ===

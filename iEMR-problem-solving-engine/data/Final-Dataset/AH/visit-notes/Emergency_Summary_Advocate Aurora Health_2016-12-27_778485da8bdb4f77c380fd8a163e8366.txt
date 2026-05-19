@@ -1,0 +1,63 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 12/27/2016
+Encounter Type: Emergency
+Organization: HISTORICAL DATA MIGRATION
+Location: ADVOCATE CERNER CONVERSION
+
+=== PATIENT INFORMATION ===
+Name: Frank F Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-847-344-0849
+Email: frankrad@yahoo.com
+Address: 1240 woodfield lane, LIBERTYVILLE, IL 60048-1274
+
+=== CHIEF COMPLAINT / REASON FOR VISIT ===
+Fell last night with pain and swelling primarily involving the right 5th finger.
+
+=== PHYSICAL EXAMINATION ===
+EXAM: XR HAND RT MIN 3V
+FINDINGS: The right hand is viewed in three projections. There is no evidence of radiopaque foreign body. There is an oblique nondisplaced fracture of the mid aspect of the proximal phalanx of the right 5th finger. Mild degenerative changes are noted most pronounced about the DIP joints.
+
+=== SOCIAL HISTORY ===
+Related person: Theresa Kepic (Spouse, emergency contact) | phone: +1-847-899-4809; Sex at 10/03/2018; Tobacco smoking status NHIS : Tobacco smoking consumption unknown; Sex assigned at birth at 08/28/1950
+
+=== ASSESSMENT AND PLAN ===
+IMPRESSION:
+1. Oblique nondisplaced fracture of the mid aspect of the proximal phalanx of the right 5th finger with overlying soft tissue swelling.
+
+=== LABORATORY RESULTS ===
+Radiology Study observation (narrative) at 12/27/2016
+
+=== PROCEDURES ===
+XR HISTORICAL PROCEDURE(final) at 12/27/2016
+
+=== PROVIDERS ===
+Name: Admg Provider
+Specialty: General Practice Physician, NO KNOWN ADDRESS ON FILE
+Date: 12/27/2016
+
+Name: Advocate (ADMG) Identity
+Date: 12/27/2016
+
+Name: Lynne Hembd RN
+Specialty: Registered Nurse
+Date: 12/27/2016
+
+Name: Scott French
+Specialty: 801 S MILWAUKEE AVE EMERGENCY DEPARTMENT LIBERTYVILLE IL 60048
+Phone: +1-847-990-5300
+Date: 12/27/2016
+
+=== DOCUMENT TEXT (FULL) ===
+1. Oblique nondisplaced fracture of the mid aspect of the proximal phalanx of the right 5th finger with overlying soft tissue swelling.
+**** F I N A L ****
+Transcribed By: TP
+12/27/16 10:16 am
+Dictated By: FOOSANER-MD, DAVID E MD
+Electronically Reviewed and Approved By: FOOSANER-MD, DAVID E MD 12/27/16 10:18 am
+EXAM: XR HAND RT MIN 3V
+CLINICAL INDICATION: Fell last night with pain and swelling primarily involving the right 5th finger.
+COMPARISON: None available.
+FINDINGS: The right hand is viewed in three projections. There is no evidence of radiopaque foreign body. There is an oblique nondisplaced fracture of the mid aspect of the proximal phalanx of the right 5th finger. Mild degenerative changes are noted most pronounced about the DIP joints.

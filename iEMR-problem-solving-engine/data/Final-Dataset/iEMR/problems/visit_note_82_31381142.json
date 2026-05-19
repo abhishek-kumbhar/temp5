@@ -1,0 +1,54 @@
+{
+  "filename": "visit_note_82_31381142.txt",
+  "visitDate": "06-12-2014",
+  "problems": [
+    {
+      "problemName": "Elevated PSA",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "PSA level is normal at 2.9, indicating stability. Assessment notes the patient is doing well.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "31381142",
+        "sourceDate": "2014-06-12",
+        "sourceSnippet": "ELEVATED PSA (Working Diagnosis), Doing Well."
+      }
+    },
+    {
+      "problemName": "Hypercholesterolemia",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Status changed to Resolved, under evaluation. Lipid panel results close to goal.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "31381142",
+        "sourceDate": "2014-06-12",
+        "sourceSnippet": "HYPERCHOLESTEROLEMIA (Established Diagnosis) (Status changed to Resolved), Under Evaluation."
+      }
+    },
+    {
+      "problemName": "CAD",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Patient is close to goal on Zetia, indicating stable control.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "31381142",
+        "sourceDate": "2014-06-12",
+        "sourceSnippet": "CAD (Working Diagnosis), Close to Goal."
+      }
+    },
+    {
+      "problemName": "Back Pain #3",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Status changed to Resolved as per assessment.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "31381142",
+        "sourceDate": "2014-06-12",
+        "sourceSnippet": "BACK PAIN #3 (Established Diagnosis) (Status changed to Resolved)."
+      }
+    }
+  ]
+}

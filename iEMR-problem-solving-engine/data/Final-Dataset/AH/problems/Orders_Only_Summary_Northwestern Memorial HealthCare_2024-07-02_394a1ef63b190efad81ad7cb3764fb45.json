@@ -1,0 +1,18 @@
+{
+  "filename": "Orders_Only_Summary_Northwestern Memorial HealthCare_2024-07-02_394a1ef63b190efad81ad7cb3764fb45.txt",
+  "visitDate": "07-10-2024",
+  "problems": [
+    {
+      "problemName": "Elevated prostate specific antigen (PSA)",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Elevated PSA noted in medical history, indicating ongoing evaluation. No resolution or treatment details provided.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2024-07-10",
+        "sourceSnippet": "Elevated prostate specific antigen (PSA) [R97.20 ICD-10]"
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "filename": "visit_note_2_10613370.txt",
+  "visitDate": "03-02-2001",
+  "problems": [
+    {
+      "problemName": "Back pain",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Back pain is the chief complaint and is being evaluated as a working diagnosis.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "10613370",
+        "sourceDate": "2001-03-02",
+        "sourceSnippet": "BACK PAIN (Working Diagnosis) - Onset Date: 03/02/2001 13:20"
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+=== VISIT INFORMATION ===
+Visit Date: 06/01/2022 17:22  
+Visit Code: 32927546  
+Visit Type: Transcription  
+
+=== CHIEF COMPLAINT ===
+Preventive care and shoulder pain  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 71-year-old male.  
+
+**Preventive Care**  
+- Onset Date: 03/17/2003  
+- Historical Context: First seen for preventive care on 03/17/2003. Last seen on 03/08/2022. The patient was seen at Fountain Life Center in Naples, FL for a full body MRI. Biologics IV was administered to promote healing.  
+
+**Shoulder Pain**  
+- Onset Date: 01/21/2022  
+- Historical Context: First seen for shoulder pain on 01/21/2022. Last seen on 03/08/2022. Dr. McDonagh saw Frank for arthritic symptoms of his index and middle finger, especially his joints which jammed early every morning. Joints and nerves injected.  
+
+=== ASSESSMENT AND PLAN ===
+
+PREVENTIVE CARE (Working Diagnosis)  
+- Onset Date: 03/17/2003  
+- Current Status: Under Evaluation  
+- Assessment: PREVENTIVE CARE (Working Diagnosis).  
+- Historical Context: First seen for preventive care on 03/17/2003. Last seen on 03/08/2022. The patient was seen at Fountain Life Center in Naples, FL for a full body MRI. Biologics IV was administered to promote healing.  
+
+SHOULDER PAIN (Working Diagnosis)  
+- Onset Date: 01/21/2022  
+- Current Status: Under Evaluation  
+- Assessment: SHOULDER PAIN (Working Diagnosis), Under Evaluation.  
+- Clinical Notes: Dr. McDonagh saw Frank for arthritic symptoms of his index and middle finger, especially his joints which jammed early every morning. Joints and nerves injected.  
+- Historical Context: First seen for shoulder pain on 01/21/2022. Last seen on 03/08/2022.  
+
+=== ADDITIONAL CLINICAL NOTES ===
+- Allergies: PRAVACHOL - Developed myalgias.  
+- Discontinued Medications: Rx for Zostrix for prevention of shingles.  
+
+=== END OF VISIT NOTE ===

@@ -1,0 +1,134 @@
+=== VISIT INFORMATION ===
+Visit Date: 03/27/2013 17:02  
+Visit Code: 30455102  
+Visit Type: Patient Letter  
+
+=== CHIEF COMPLAINT ===
+Preventive care and CAD management  
+
+=== HISTORY OF PRESENT ILLNESS ===
+PREVENTIVE CARE  
+- Onset Date: 03/17/2003  
+- PSA went from 2.7 to 3.8 in 1.5 years. Will recheck when he does Cholesterol.  
+- Historical Context:  
+  - First seen for PREVENTIVE CARE on 03/17/2003.  
+  - Tests:  
+    - CBC: Normal on multiple dates  
+    - CMP: Normal on 11/23/2011  
+    - Glycohemoglobin: Normal 6.6 on 11/23/2011  
+    - Lipid Panel: High Cholesterol on multiple dates  
+    - PSA: Normal on multiple dates  
+    - T4: Normal on multiple dates  
+    - TSH: Normal on 09/26/2007  
+    - Urinalysis: Normal on multiple dates  
+    - Vitamin D: Low on multiple dates  
+  - Last seen for PREVENTIVE CARE on 03/25/2013.  
+
+CAD  
+- Onset Date: 12/11/2012  
+- Not at Goal.  
+- Historical Context:  
+  - First seen for CAD on 12/11/2012.  
+  - Tests:  
+    - FAST CORONARY CT on 11/24/2012: Normal, total calcium score is 8.  
+    - Lipid Panel on 10/27/2012: High Cholesterol  
+
+=== FAMILY HISTORY ===
+Reviewed  
+
+=== ASSESSMENT AND PLAN ===
+
+PREVENTIVE CARE (Working Diagnosis)  
+- Onset Date: 03/17/2003  
+- Current Status: PSA went from 2.7 to 3.8 in 1.5 years. Will recheck when he does Cholesterol.  
+- Assessment: PSA went from 2.7 to 3.8 in 1.5 years. Will recheck when he does Cholesterol.  
+- Historical Context: First seen for PREVENTIVE CARE on 03/17/2003.  
+- Plan:  
+  - CBC (Pending)  
+  - T4 (Pending)  
+  - PSA (Pending)  
+
+CAD (Working Diagnosis)  
+- Onset Date: 12/11/2012  
+- Current Status: Not at Goal.  
+- Assessment: Start Crestor. Given written info regarding Crestor potential side effects. Will start at QOD.  
+- Historical Context: First seen for CAD on 12/11/2012.  
+- Plan:  
+  - Start Crestor  
+  - Statin Warnings  
+
+=== ACTIVE MEDICATIONS ===
+- CRESTOR  
+  Prescription: CRESTOR 5 MG 1 TAB ORAL QOD (Refill). May substitute. This drug is also known as ROSUVASTATIN. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. Reason: CAD. This medication was started on 03/27/2013.  
+  Start Date: 03/27/2013 17:09  
+
+=== ORDERS AND PLANS ===
+- Vitamin D, 25-Hydroxy (plan)  
+  Status: Pending  
+  Order Date: 03/25/2013 15:49  
+  Description: Vitamin D, 25-Hydroxy  
+  Instructions: Vitamin D, 25-Hydroxy Pending  
+  Results/Findings: 27.0 ng/mL  
+  Adjudication Notes: LOW 27.0 ng/mL.  
+
+- COMPREHENSIVE METABOLIC PANEL (Tests)  
+  Status: Pending  
+  Order Date: 03/25/2013 15:49  
+  Description: COMPREHENSIVE METABOLIC PANEL  
+  Instructions: COMPREHENSIVE METABOLIC PANEL Pending  
+  Adjudication Notes: NORMAL  
+
+- CBC (plan)  
+  Status: Pending  
+  Order Date: 03/25/2013 15:49  
+  Description: CBC  
+  Instructions: CBC Pending  
+  Adjudication Notes: NORMAL  
+
+- T4 (plan)  
+  Status: Pending  
+  Order Date: 03/25/2013 15:49  
+  Description: T4  
+  Instructions: T4 Pending  
+  Results/Findings: 5.9  
+  Adjudication Notes: NORMAL 5.9.  
+
+- URINALYSIS (Tests)  
+  Status: Pending  
+  Order Date: 03/25/2013 15:49  
+  Description: URINALYSIS  
+  Instructions: URINALYSIS Pending  
+  Adjudication Notes: NORMAL  
+
+- PSA (plan)  
+  Status: Pending  
+  Order Date: 03/25/2013 15:49  
+  Description: PSA  
+  Instructions: PSA Pending  
+  Results/Findings: 3.8  
+  Adjudication Notes: NORMAL 3.8.  
+
+- LIPID PANEL (Tests)  
+  Status: Pending  
+  Order Date: 03/25/2013 15:49  
+  Description: LIPID PANEL  
+  Instructions: LIPID PANEL Pending  
+  Results/Findings: Cholesterol - 191, HDL - 38, LDL - 116 Triglycerides 183  
+  Adjudication Notes: HIGH Cholesterol - 191, HDL - 38, LDL - 116 Triglycerides 183.  
+
+- EKG  
+  Status: Complete  
+  Order Date: 03/27/2013 17:02  
+  Description: EKG  
+  Adjudication Notes: NORMAL  
+
+- Statin Warnings (plan)  
+  Status: Pending  
+  Order Date: 03/27/2013 17:09  
+  Description: Statin Warnings  
+  Instructions: Statin Warnings Statin Warnings - Crestor Pending  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Electronically signed by Dr. Kim Meyers  
+
+=== END OF VISIT NOTE ===

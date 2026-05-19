@@ -1,0 +1,29 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 08/06/2024
+Encounter Type: Dental Interim Note
+Organization: OCHIN
+Location: CommuniCare OLE Release of Info
+Location Type: ROI
+Reason for Visit: Office Visit: Converted
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-847-244-8049
+Email: frankrad@yahoo.com
+Address: 1240 Rockland Dr, St Helena, CA 94574
+
+=== SOCIAL HISTORY ===
+Gender identity : Identifies as male gender (finding); Sexual orientation : Heterosexual (finding); Sex : Male (finding) at 04/23/2024; Tobacco smoking status NHIS : Tobacco smoking consumption unknown; Sex assigned at birth at 08/28/1950
+
+=== PROVIDERS ===
+Name: Ccole Default
+Specialty: 1141 PEAR TREE LANE NAPA CA 94558
+Date: 08/06/2024
+
+Name: Paul Matthews
+Date: 08/06/2024
+
+=== END OF VISIT NOTE ===

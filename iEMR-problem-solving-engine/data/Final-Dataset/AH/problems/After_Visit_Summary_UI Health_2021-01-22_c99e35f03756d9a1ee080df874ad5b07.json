@@ -1,0 +1,54 @@
+{
+  "filename": "After_Visit_Summary_UI Health_2021-01-22_c99e35f03756d9a1ee080df874ad5b07.txt",
+  "visitDate": "01-22-2021",
+  "problems": [
+    {
+      "problemName": "Worsening chest discomfort",
+      "severity": "Red",
+      "status": "Under Evaluation",
+      "reasoning": "Patient advised to seek emergency treatment if experiencing worsening chest discomfort. This indicates a potential acute issue requiring immediate attention.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2021-01-22",
+        "sourceSnippet": "Seek emergency treatment if needed, especially for worsening chest discomfort, shortness of breath, or other life-threatening issues."
+      }
+    },
+    {
+      "problemName": "Worsening shortness of breath",
+      "severity": "Red",
+      "status": "Under Evaluation",
+      "reasoning": "Patient advised to seek emergency treatment if experiencing worsening shortness of breath. This indicates a potential acute issue requiring immediate attention.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2021-01-22",
+        "sourceSnippet": "Seek emergency treatment if needed, especially for worsening chest discomfort, shortness of breath, or other life-threatening issues."
+      }
+    },
+    {
+      "problemName": "Hyperlipidemia",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Patient is on Simvastatin 10 MG tablet, indicating ongoing management of hyperlipidemia.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2021-01-22",
+        "sourceSnippet": "Simvastatin 10 MG tablet (Commonly known as: ZOCOR) - Take 10 mg by mouth every night."
+      }
+    },
+    {
+      "problemName": "Gastroesophageal reflux disease (GERD)",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Patient is on Esomeprazole 40 MG DR capsule, indicating ongoing management of GERD.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2021-01-22",
+        "sourceSnippet": "Esomeprazole 40 MG DR capsule (Commonly known as: NexIUM)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 11/29/2011
+Encounter Type: Procedure Visit
+Organization: CARDIOVASCULAR ASSOCIATES OF GLENBROOK AND EVANSTON
+Location: Card Associates of GB and EV
+Reason for Visit: Stress Echocardiogram
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-847-272-1242
+Address: 1310 ST. WILLIAM DR., LIBERTYVILLE, IL 60048
+
+=== CHIEF COMPLAINT / REASON FOR VISIT ===
+Stress Echocardiogram
+
+=== HISTORY OF PRESENT ILLNESS ===
+A limited history and physical was performed. There were no contraindications to stress testing. The patient underwent graded treadmill exercise with echo imaging using the Bruce to minute 2 of stage 4 and stopped due to fatigue. METs achieved: 10. The baseline rhythm was normal sinus with a ventricular rate of 70 which rose to a maximum of 166. This represents 100% of the age predicted maximum and is therefore an adequate response to exercise for diagnostic purposes. Blood pressure was 120/80 at rest and rose to 160/80 at peak exercise, a response which is normal. The patient experienced no symptoms. ECG response to stress: normal. Rare PVC were observed during stress. No arrhythmias were noted in recovery.
+
+=== PHYSICAL EXAMINATION ===
+Baseline ECG: normal sinus rhythm
+
+=== VITAL SIGNS ===
+Height: 175.3 cm at 11/29/2011
+Weight: 75.751 kg at 11/29/2011
+BMI: 24.66 kg/m2 at 11/29/2011
+
+=== MEDICAL HISTORY ===
+Chest pain [R07.9 ICD-10]
+
+=== SOCIAL HISTORY ===
+Alcoholic beverage intake at 04/02/2003; Sex assigned at birth at 08/28/1950; Alcoholic beverage intake: Current drinker of alcohol (finding) at 04/02/2003; Tobacco smoking status NHIS: Never smoked tobacco; Related person: Theresa Kepic (Wife, Personal Relationship) | phone: +1-847-362-0079
+
+=== ASSESSMENT AND PLAN ===
+Non-ischemic echocardiographic response to exercise. Normal exercise tolerance. Normal ST segment response to exercise. No arrhythmias. Normal symptom response to exercise. Normal blood pressure response to exercise.
+
+=== PROCEDURES ===
+ORDER STRESS ECHO [93350.01](final)
+
+=== PROVIDERS ===
+Name: Irwin Silverman MD
+Specialty: Cardiology
+Date: 11/29/2011
+
+Name: Kim Zzmeyers MD
+Specialty: Internal Medicine
+Date: 11/29/2011
+
+Name: Mary Bothos
+Date: 11/29/2011
+
+=== DOCUMENT TEXT (FULL) ===
+EXERCISE STRESS ECHOCARDIOGRAM
+Cardiovascular Associates of Glenbrook and Evanston
+
+Patient Name: Frank Naeymi-Rad
+DOB: 8/28/1950
+Referring MD: Meyers, Kim Charles
+Indication:
+1. Chest pain (786.50F)
+
+Date: 11/29/2011
+Location: Evanston
+Performing MD: Silverman, Irwin MD
+Medications: .
+Baseline ECG: normal sinus rhythm
+
+A limited history and physical was performed. There were no contraindications to stress testing.
+
+The patient underwent graded treadmill exercise with echo imaging using the Bruce to minute 2 of stage 4 and stopped due to fatigue. METs achieved: 10.
+· The baseline rhythm was normal sinus with a ventricular rate of 70 which rose to a maximum of 166. This represents 100% of the age predicted maximum and is therefore an adequate response to exercise for diagnostic purposes.
+· Blood pressure was 120/80 at rest and rose to 160/80 at peak exercise, a response which is normal.
+· The patient experienced no symptoms.
+· ECG response to stress: normal.
+· Rare PVC were observed during stress. No arrhythmias were noted in recovery.
+
+ECHOCARDIOGRAM:
+Baseline images demonstrated normal left ventricular size, systolic function, and regional wall motion.
+Post-exercise images demonstrated appropriate augmentation of contractility in all myocardial regions.
+Post-exercise images demonstrated appropriate cavity size reduction and increase in global systolic function
+
+IMPRESSION:
+Non-ischemic echocardiographic response to exercise.
+
+Normal exercise tolerance. Normal ST segment response to exercise. No arrhythmias. Normal symptom response to exercise. Normal blood pressure response to exercise.
+
+Electronically signed by Silverman, Irwin M., MD at 11/29/2011 3:42 PM CST
+
+=== END OF VISIT NOTE ===

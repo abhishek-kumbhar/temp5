@@ -1,0 +1,42 @@
+{
+  "filename": "Office_Visit_Summary_NorthShore University HealthSystem_2014-07-02_6a5559ee86d7ce6f26d287a84ee164a7.txt",
+  "visitDate": "07-02-2014",
+  "problems": [
+    {
+      "problemName": "Elevated PSA",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "History of elevated PSA, resolved. Follow-up PSA has dropped to 2.5-2.8 per patient.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2014-07-02",
+        "sourceSnippet": "History of elevated PSA, resolved"
+      }
+    },
+    {
+      "problemName": "Condyloma",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "History of external and urethral Condyloma, resolved. Follow-up endoscopy was negative.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2014-07-02",
+        "sourceSnippet": "History of external and urethral Condyloma, resolved"
+      }
+    },
+    {
+      "problemName": "Hyperlipidemia",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Patient is on Rosuvastatin (CRESTOR) 5 MG PO TABS for hyperlipidemia.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2014-07-02",
+        "sourceSnippet": "Rosuvastatin (CRESTOR) 5 MG PO TABS: Take 5 mg by mouth every night at bedtime."
+      }
+    }
+  ]
+}

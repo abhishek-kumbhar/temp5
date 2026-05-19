@@ -1,0 +1,25 @@
+=== VISIT INFORMATION ===
+Visit Date: 11/02/2022 11:57
+Visit Code: 32928352
+Visit Type: Laboratory Order
+
+=== CHIEF COMPLAINT ===
+Preventive Care
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 72-year-old male with a history of preventive care management. The onset of preventive care was on 03/17/2003. Historical tests include multiple CBCs, CMPs, lipid panels, and PSA tests, with varying results over the years. Notably, a lipid panel on 11/02/2022 showed elevated cholesterol levels, and a PSA test indicated a high level of 5.46 ng/mL. The patient has been under evaluation for preventive care, with a focus on managing hypercholesterolemia and elevated PSA levels.
+
+=== ASSESSMENT AND PLAN ===
+
+PREVENTIVE CARE (Working Diagnosis)
+- Onset Date: 03/17/2003
+- Current Status: Under Evaluation
+- Assessment: Lab results with Dr. Mark Chyna on 11/02/2022 indicated elevated cholesterol and PSA levels. The lipid panel showed total cholesterol at 247 mg/dL, HDL cholesterol at 36 mg/dL, triglycerides at 261 mg/dL, and LDL cholesterol at 168 mg/dL. The comprehensive metabolic panel showed glucose at 119 mg/dL, indicating prediabetes. The PSA level was 5.46 ng/mL.
+- Clinical Notes: The patient has been managing hypercholesterolemia and elevated PSA levels. Historical context includes multiple normal CBCs and CMPs, with some lipid panels showing high cholesterol levels. The patient has experienced a decline in libido and erectile function following a prostate biopsy.
+- Historical Context: First seen for preventive care on 03/17/2003. Last seen on 07/27/2020 for follow-up on elevated PSA and hypercholesterolemia. The patient has been on levothyroxine and rosuvastatin.
+- Plan: Continue monitoring lipid levels and PSA. Consider repeat triglyceride testing on a fasting specimen if clinically indicated. Follow-up with urologist and consider further evaluation for erectile dysfunction.
+
+=== ADDITIONAL CLINICAL NOTES ===
+The patient has a history of hyperlipidemia and elevated PSA. Previous assessments included hypothyroidism and decreased libido. The patient has been on medications such as levothyroxine and rosuvastatin. Family history includes cardiovascular disease in a sibling and a history of ulcers and stroke in the father. The patient has undergone various tests, including MRI scans and prostate biopsies, with ongoing management of preventive care.
+
+=== END OF VISIT NOTE ===

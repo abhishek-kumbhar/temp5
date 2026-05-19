@@ -1,0 +1,93 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 06/12/2024
+Encounter Type: Ancillary Orders
+Organization: RADIOLOGY
+Location: NM Central Scheduling
+Location Type: Central Scheduling
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-847-344-0849
+Email: frankrad@yahoo.com
+Address: 1310 Saint William Dr, Libertyville, IL 60048-1274
+
+=== HISTORY OF PRESENT ILLNESS ===
+HISTORY: Nodular prostate without urinary obstruction.
+
+=== MEDICAL HISTORY ===
+- Elevated prostate specific antigen (PSA) [R97.20 ICD-10]
+- Nodular prostate without urinary obstruction [N40.2 ICD-10]
+
+=== SOCIAL HISTORY ===
+Sex: Male (finding) at 05/12/2016; Sex assigned at birth at 08/28/1950; Related person: Theresa Kepic (Spouse, emergency contact) | phone: +1-847-899-4809, phone: +1-847-362-0079; Tobacco smoking status NHIS: Never smoked tobacco; Alcoholic beverage intake: Current drinker of alcohol (finding) at 04/12/2017
+
+=== ASSESSMENT AND PLAN ===
+ASSESSMENT: PI-RADS 4 (clinically significant cancer is likely to be present)
+Note: PI-RADS assessments are based on criteria described in the Prostate Imaging Reporting and Data System, version 2.1.
+
+=== LABORATORY RESULTS ===
+- Radiology Study observation (narrative) of Pelvis at 06/12/2024
+
+=== PROCEDURES ===
+- UroNav MRI Prostate with and without Contrast(final) at 06/27/2024
+
+=== ORDERS ===
+- Patient referral (status: unknown)
+
+=== PROVIDERS ===
+- Abby Renteria, Date: 06/12/2024
+- Kim Meyers MD, Specialty: Internal Medicine, Address: 1713 CENTRAL ST EVANSTON IL 60201, Phone: +1-847-869-5050, Date: 06/12/2024
+
+=== DOCUMENT TEXT (FULL) ===
+DATE: 6/26/2024
+EXAM: MRI of the prostate without and with contrast
+HISTORY: Nodular prostate without urinary obstruction.
+COMPARISON: None
+TECHNIQUE: Multiparametric MRI of the prostate was performed utilizing a pelvic coil, including multiplanar T1- and T2-weighted sequences, diffusion-weighted imaging with generation of ADC maps, and dynamic post-contrast T1-weighted imaging. Kinetic analysis was performed with commercial CAD software.
+INTRAVENOUS CONTRAST: 7.5 cc of Multihance gadolinium based intravenous contrast.
+Prostate dimensions: 5.9 x 5.1 x 5.2 cm for a total volume of 81.7 cc.
+Image quality: Satisfactory.
+Hemorrhage: Focal preferential probable hemorrhagic and/or proteinaceous content localizing near the far anterior right apex confounding regional interpretation (around 6/36).
+Peripheral zone: Few linear and/or wedge-shaped T2 hyperintense foci with morphology indicating probable stigmata of prostatitis. Right peripheral zone is asymmetrically diminutive in relation to the left side.
+Transition zone: Encapsulated and/or mostly encapsulated transition zone nodules with variable signal and enhancement most consistent with BPH.
+Lesion #1 (Index Lesion):
+Location: Left apical posterior peripheral zone.
+Size: 0.8 x 0.6 cm.
+T2: Circumscribed, homogeneous moderate hypointense focus.
+DWI: Focal marked hypointensity on ADC with focal marked hyperintensity on high B value DWI.
+DCE: Present.
+Prostate margin: Indeterminate. Capsular abutment (along its inferior margin) without overt extraprostatic extension, though local anatomic crowding at the apex limits assessment.
+PI-RADS Category: PI-RADS 4 (clinically significant cancer is likely to be present)
+Location: Right mid lateral peripheral zone.
+Size: 0.4 x 0.4 cm.
+T2: Mostly circumscribed, homogeneous moderate hypointense focus.
+DWI: Focal moderate hypointensity ADC with focal moderate hyperintensity on high B value DWI.
+DCE: Present.
+Prostate margin: Subtle capsular abutment without overt extraprostatic extension.
+PI-RADS Category: PI-RADS 4 (clinically significant cancer is likely to be present); upgraded due to the presence of dynamic contrast enhancement.
+Location: Left mid anterior transition zone near the junction with the base.
+Size: 1.9 x 1.2 cm.
+T2: Mostly encapsulated nodule.
+DWI: Focal marked hypointensity on ADC with focal marked hyperintensity on high B value DWI.
+DCE: Present.
+Prostate margin: Capsular abutment with subtle contour bulge, though perhaps sequelae of a partially protruding BPH nodule.
+PI-RADS Category: PI-RADS 3 (the presence of clinically significant cancer is equivocal)
+Other prostate findings: None
+Neurovascular bundle involvement: No definite involvement; acknowledging the index lesion approaches the rectal-prostate angle such that neurovascular bundle disease extension would be more at risk if representing a site of disease involvement.
+Seminal vesicle involvement: No definite involvement.
+Pelvic lymphadenopathy: Few mildly prominent but not overtly enlarged lymph nodes with several of the larger examples also demonstrating varying preserved fatty hila. Few reference examples include 9-10 mm short axis left pelvic sidewall with partial fatty hilum (7/28) and 9 mm short axis distal right external iliac (7/29).
+Suspicious osseus lesions: No frank aggressive osseous lesion. Few small possible bone islands. Few interspersed areas of perhaps mild degenerative marrow change, including along the sacroiliac joints and in the lumbar spine.
+Non-prostate findings: There is wall thickening of the urinary bladder, though accentuated to some extent by partial underdistention. Presumed prior inguinal hernia repair. Small asymmetric fat left inguinal canal.
+IMPRESSION:
+1. Index PI-RADS 4 lesion left peripheral zone. Smaller PI-RADS 4 lesion right peripheral zone upgraded due to dynamic contrast enhancement. Additional PI-RADS 3 lesion left transition zone.
+2. Please see above discussion for further details.
+ASSESSMENT: PI-RADS 4 (clinically significant cancer is likely to be present)
+Note: PI-RADS assessments are based on criteria described in the Prostate Imaging Reporting and Data System, version 2.1.
+FINAL REPORT
+Attending Radiologist: Foley, Ryan MD
+Date Signed Off: 06/27/2024 15:26
+
+=== END OF VISIT NOTE ===

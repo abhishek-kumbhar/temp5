@@ -1,0 +1,45 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Clinical Summary
+Document Date: 07/02/2014
+Organization: NorthShore University HealthSystem
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-847-272-1242
+Address: 1310 ST. WILLIAM DR., LIBERTYVILLE, IL 60048
+
+=== VITAL SIGNS ===
+Weight: 75.751 kg on 11/29/2011
+BMI: 24.66 kg/m2 on 11/29/2011
+Height: 175.3 cm on 07/02/2014
+
+=== MEDICAL HISTORY ===
+Elevated PSA [R97.20 ICD-10] started on 2014-07-02.
+Pure hypercholesterolemia [E78.00 ICD-10] started on 2014-07-02.
+
+=== SOCIAL HISTORY ===
+Alcoholic beverage intake at 07/02/2014; Sex assigned at birth at 08/28/1950; Tobacco smoking status NHIS: Never smoked tobacco at 02/20/2014; Related person: Theresa Kepic (Wife, Personal Relationship) | phone: +1-847-362-0079; Alcoholic beverage intake: Current drinker of alcohol (finding) at 07/02/2014; Tobacco use and exposure: Smokeless tobacco non-user at 02/20/2014
+
+=== FAMILY HISTORY ===
+Unknown family member: Genitourinary (GU)
+
+=== ACTIVE MEDICATIONS ===
+Rosuvastatin (CRESTOR) 5 MG PO TABS: 07/02/2014
+
+=== PROVIDERS ===
+Name: Elise Zzteichman RN
+Date: 07/02/2014
+
+Name: Erika Zzstrzelecki
+Date: 07/02/2014
+
+Name: Kelley Zzkinnucan
+Date: 07/02/2014
+
+Name: Michael Zzblum MD
+Specialty: Urology
+Date: 07/02/2014
+
+=== END OF VISIT NOTE ===

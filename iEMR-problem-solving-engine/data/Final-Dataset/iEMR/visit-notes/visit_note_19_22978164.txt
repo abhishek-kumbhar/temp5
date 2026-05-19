@@ -1,0 +1,63 @@
+=== VISIT INFORMATION ===
+Visit Date: 12/16/2004 13:19  
+Visit Code: 22978164  
+Visit Type: Office Visit  
+
+=== CHIEF COMPLAINT ===
+Congestion and left-sided headache with yellow sputum for the last 3 days.
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 54-year-old male presenting with symptoms of congestion and left-sided headache with yellow sputum for the last 3 days. There is no fever or chills reported.
+
+=== PHYSICAL EXAMINATION ===
+General: Relaxed and well kempt.  
+Ears: Normal, TM's clear.  
+Nose: Bilateral nasal congestion.  
+Throat: Posterior pharynx clear.  
+Neck Nodes: Normal.  
+Chest: Normal, CTA-B bilaterally.  
+Heart: Normal, RRR, Normal S1, S2, No murmurs, rubs or gallops.  
+
+=== PAST MEDICAL HISTORY ===
+Cauterization of hemorrhoids - 01/01/1962 - Hospitalized.
+
+=== SOCIAL HISTORY ===
+Exercise: Jogs 2 miles/day five days per week since 2000.  
+Alcohol: Wine 2-3 glasses per week for 4 years.  
+Employment: CEO of Intelligent Medical Objects since 1994.  
+Marital Status: Married with children. Daughter (Ivana) is 21 and son (Andre) is 18.  
+Tobacco: Used to smoke tobacco occasionally in the 1970s.
+
+=== FAMILY HISTORY ===
+Brother (Brad): Alive, healthy.  
+Brother (Frydown): Alive, healthy, peptic ulcer disease.  
+Brother (Shon): Alive, healthy.  
+Father (Mahmood): Deceased, cause of death: CVA, had ulcer in intestines, HTN with low pulse, colonic fistulas.  
+Mother (Telat): Alive, healthy, memory problems likely related to head trauma.  
+Sister (Faridh): Alive, healthy.
+
+=== ASSESSMENT AND PLAN ===
+
+UPPER RESPIRATORY INFECTION (Working Diagnosis)
+- Onset Date: 12/16/2004 13:19
+- Current Status: Working Diagnosis
+- Assessment: In this case, a bacterial upper respiratory infection has a reasonable chance of being the cause of symptoms. Will treat with Biaxin. Patient denies history of allergy to Biaxin. To call with progress in 2-3 days, immediately if worsening.
+
+TOOTH ABSCESS (Working Diagnosis)
+- Onset Date: 12/16/2004 13:21
+- Current Status: Working Diagnosis
+- Assessment: He also relates a possible tooth abscess to bad root canal. Will have him see Canzona.
+
+=== ADDITIONAL CLINICAL NOTES ===
+Test History:  
+- CT SMART SCORE (Pending) - 09/14/2004 - Essentially normal evaluation of the coronary arteries with respect to any calcified plaque. Adjudicated on 09/20/2004 by Kim Meyers.  
+- EKG (Pending) - 03/17/2003 - Result: NORMAL. Adjudicated on 03/17/2003 by Kim Meyers.  
+- Lipid Panel (Pending) - 03/17/2003 - Chol. 249 Trigly. 511 HDL 31. Adjudicated on 03/20/2003 by Kim Meyers.  
+- PSA (Pending) - 03/17/2003 - 1.4. Adjudicated on 03/20/2003 by Kim Meyers.  
+- Urinalysis (Pending) - 03/17/2003 - Result: NORMAL. Adjudicated on 03/20/2003 by Kim Meyers.  
+- Complete Blood Count (Pending) - 03/17/2003 - Result: NORMAL. Adjudicated on 03/20/2003 by Kim Meyers.  
+- Comprehensive Metabolic Panel (Pending) - 03/17/2003 - Result: NORMAL EXCEPT. Sgpt 45. Adjudicated on 03/20/2003 by Kim Meyers.  
+- PSA (Pending) - 03/03/2001 - 1.2. Adjudicated on 03/06/2001 by Kim Meyers.  
+- CT Abdomen (Pending) - 03/03/2001 - Impression: Punctate calcification in rt. upper renal pole, which may be cortical in location. No other urinary tract calculi are identified. No hydronephrosis. Adjudicated on 03/22/2001 by Kim Meyers.
+
+=== END OF VISIT NOTE ===

@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_100_32927546.txt",
+  "visitDate": "06-01-2022",
+  "problems": [
+    {
+      "problemName": "Shoulder Pain",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Shoulder pain under evaluation since 01/21/2022. Joints and nerves injected for arthritic symptoms.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32927546",
+        "sourceDate": "2022-06-01",
+        "sourceSnippet": "SHOULDER PAIN (Working Diagnosis), Under Evaluation. Clinical Notes: Dr. McDonagh saw Frank for arthritic symptoms of his index and middle finger, especially his joints which jammed early every morning. Joints and nerves injected."
+      }
+    },
+    {
+      "problemName": "Allergy to PRAVACHOL",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient developed myalgias due to PRAVACHOL.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32927546",
+        "sourceDate": "2022-06-01",
+        "sourceSnippet": "Allergies: PRAVACHOL - Developed myalgias."
+      }
+    }
+  ]
+}

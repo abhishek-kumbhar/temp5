@@ -1,0 +1,33 @@
+=== VISIT INFORMATION ===
+Visit Date: 06/30/2015 16:37  
+Visit Code: 32193454  
+Visit Type: Email  
+
+=== CHIEF COMPLAINT ===
+Travel preparation and vaccination inquiry for upcoming trip to South Africa.
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 65-year-old male preparing for travel to South Africa in the last week of July. The patient is inquiring about necessary vaccinations for the trip. The CDC recommendations for travel to South Africa were reviewed.
+
+=== ASSESSMENT AND PLAN ===
+
+TRAVEL #2 (Working Diagnosis)
+- Onset Date: 06/30/2015 16:38
+- Current Status: Under Evaluation
+- Assessment: TRAVEL #2 (Working Diagnosis), Under Evaluation.
+- Clinical Notes: Hi Kim, Frank will be traveling to South Africa the last week of July. I wanted to check with you to see if he needed any vaccines or if there are any that you recommend that he get before his trip. Below is what the CDC recommends: http://wwwnc.cdc.gov/travel/destinations/traveler/none/south-africa Thanks! Will give Oral Typhoid for trip.
+
+=== ACTIVE MEDICATIONS ===
+- ORAL TYPHOID VACCINE  
+  Prescription: ORAL TYPHOID VACCINE 1 PO QOD (The TYPHOID VACCINE capsules should be kept refrigerated and taken with cool liquid. Protection is achieved seven days after the last dose. Side-effects are uncommon and may include abdominal discomfort, nausea, and rash or hives. Oral typhoid vaccine sho).  Comment: FOR 4 DOSES.  May not Substitute.  This drug is also known as TYPHOID VACCINE.  Quantity: #4 Ref. None.  
+  Start Date: 06/30/2015 16:38  
+  Reason: TRAVEL #2  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies: PRAVACHOL - Developed myalgias.  
+Active Medications: CRESTOR 5 MG 1 TAB ORAL QD, MOTRIN 200 MG 1 - 2 TAB PO BID, OMEPRAZOLE 40 MG 1 CAP ENTERIC COATED ORAL QD, VITAMIN D3 1000 int. units 3 TABLET PO QD.  
+Rx for Physical Therapy Evaluate and Treat: Back Pain.  
+Test History: REVIEWED  
+Immunization History: REVIEWED  
+
+=== END OF VISIT NOTE ===

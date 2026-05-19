@@ -1,0 +1,30 @@
+{
+  "filename": "Emergency_Summary_Advocate Aurora Health_2015-09-07_e49166350d7012511a0d5dd8c6e55fc3.txt",
+  "visitDate": "09-07-2015",
+  "problems": [
+    {
+      "problemName": "Abnormal lab results",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Lab interpretation indicates abnormal results. Further evaluation may be needed to determine clinical significance.",
+      "reasoningSource": {
+        "sourceType": "labReport",
+        "sourceId": "",
+        "sourceDate": "2015-09-07",
+        "sourceSnippet": "Lab Interpretation: Abnormal at 09/07/2015"
+      }
+    },
+    {
+      "problemName": "Constipation",
+      "severity": "Green",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Moderate stool in the cecum noted on imaging, suggesting constipation. Clinical correlation recommended.",
+      "reasoningSource": {
+        "sourceType": "imagingReport",
+        "sourceId": "",
+        "sourceDate": "2015-09-07",
+        "sourceSnippet": "Moderate stool in the cecum is noted, correlate for constipation."
+      }
+    }
+  ]
+}

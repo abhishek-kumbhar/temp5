@@ -1,0 +1,24 @@
+=== VISIT INFORMATION ===
+Visit Date: 09/22/2025 12:39  
+Visit Code: 32931706  
+Visit Type: Phone Encounter  
+
+=== CHIEF COMPLAINT ===
+Buttocks pain - left sided
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 75-year-old male presenting with left-sided buttocks pain. The onset of the pain was on 09/17/2025. Initially, the pain was located in the left upper buttocks, approximately where a horizontal zipper would be on jeans. It was more noticeable with sitting and lying down, interfering with sleep. Motrin taken at night has not provided relief. The patient has not experienced this particular pain before, although he has had back pain in the past during stressful periods. A CT scan of the abdomen months ago showed a duplicate renal pelvis, and a prostate biopsy last summer was negative. The current assessment suggests the pain may be musculoskeletal in origin, possibly due to a left lumbar disc issue. The patient now reports the pain extending to his left knee and calf, with difficulty falling asleep due to the pain. There is no fever, and Motrin is not helping. Dr. Chyna has ordered Medrol, but no imaging has been done. Due to nocturnal pain, imaging is indicated as there is a higher risk of cancer or intrathecal lesion. No cauda equina symptoms are present. A non-infused MRI of the spine is planned at a cash-paying facility to expedite the workup.
+
+=== ASSESSMENT AND PLAN ===
+
+BUTTOCKS PAIN - LEFT SIDED (Working Diagnosis)
+- Onset Date: 09/17/2025 15:56
+- Current Status: Worse
+- Assessment: The patient is experiencing worsening left-sided buttocks pain, now extending to the left knee and calf. There is difficulty falling asleep due to the pain. No fever is present. Motrin is not effective, and Medrol has been ordered by Dr. Chyna. Imaging is indicated due to nocturnal symptoms, with a suspicion of a disc issue or higher risk of cancer or intrathecal lesion. No cauda equina symptoms are noted.
+- Clinical Notes: The patient needs MJ products. Imaging is definitely indicated due to nocturnal symptoms. A non-infused MRI of the spine will be obtained at a cash-paying facility.
+- Historical Context: The pain began on 09/17/2025 and was first evaluated on the same day. Initially, it was thought to be musculoskeletal in origin, likely a left lumbar disc issue. The patient was advised to take Motrin and consider seeing Dr. Glynn upon return for further evaluation. A non-infused MRI of the lumbar spine and sacrum was considered if pain continued at night.
+
+=== ADDITIONAL CLINICAL NOTES ===
+The patient has a history of back pain during stressful periods, but this particular pain is new. Previous imaging showed a duplicate renal pelvis, and a prostate biopsy was negative. The patient was concerned about prostate cancer, but it was explained that a new PET scan was not indicated.
+
+=== END OF VISIT NOTE ===

@@ -1,0 +1,71 @@
+=== VISIT INFORMATION ===
+Visit Date: 01/30/2024 16:49  
+Visit Code: 32930457  
+Visit Type: Lab Review  
+
+=== CHIEF COMPLAINT ===
+Lab Review  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 73-year-old male with a history of colon polyps. The onset of colon polyps was on 09/25/2007. The patient has had small tubular adenomas identified in 2013 and 2003. A colonoscopy performed on 12/20/2013 revealed a 5 mm polyp in the ascending colon and a 4 mm polyp in the transverse colon. Pathology reports from 12/20/2013 indicated multiple fragments of tubular adenoma in the ascending colon and tubular adenoma in the transverse colon. A previous pathology report from 04/03/2003 showed a hyperplastic polyp in the ascending colon and a tubular adenoma in the sigmoid colon.  
+
+=== PAST MEDICAL HISTORY ===
+Allergies:  
+- CRESTOR - Developed myalgias.  
+- PRAVACHOL - Developed myalgias.  
+
+=== ASSESSMENT AND PLAN ===
+
+COLON POLYPS (Working Diagnosis)  
+- Onset Date: 09/25/2007 12:20  
+- Current Status: Under Evaluation  
+- Assessment: COLON POLYPS (Working Diagnosis).  
+- Historical Context: First seen for colon polyps on 09/25/2007. Last seen on 01/30/2024. Small tubular adenomas noted in 2013 and 2003.  
+- Plan:  
+  - COLONOSCOPY (Tests)  
+    Status: Pending  
+    Order Date: 10/03/2013 15:54  
+    Description: COLONOSCOPY  
+    Instructions: COLONOSCOPY Dr. Tat Tsang Pending  
+
+  - COLONOSCOPY (Tests)  
+    Status: Pending  
+    Order Date: 11/22/2011 15:55  
+    Description: COLONOSCOPY  
+    Instructions: COLONOSCOPY Dr. Manoj Mehta Pending  
+
+  - COLONOSCOPY (Tests)  
+    Status: Pending  
+    Order Date: 01/19/2011 11:59  
+    Description: COLONOSCOPY  
+    Instructions: COLONOSCOPY Dr. Jonathan Williams Pending  
+
+  - COLONOSCOPY (Tests)  
+    Status: Pending  
+    Order Date: 12/28/2009 17:23  
+    Description: COLONOSCOPY  
+    Instructions: COLONOSCOPY Dr. Laura Bianchi Pending  
+
+  - COLONOSCOPY (Tests)  
+    Status: Pending  
+    Order Date: 09/25/2007 12:22  
+    Description: COLONOSCOPY  
+    Instructions: COLONOSCOPY Details Dr Michael Goldberg Pending  
+
+  - COLONOSCOPY  
+    Order Date: 01/30/2024 16:50  
+    Description: COLONOSCOPY  
+    Results/Findings: Small Colon Polyp. Benign on Pathology  
+    Adjudication Notes: ABNORMAL Small Colon Polyp. Benign on Pathology. Adjudicated on 01/30/2024 by Kim Meyers.  
+
+  - CT ABDOMEN (Laboratory)  
+    Status: Complete  
+    Order Date: 03/22/2001 16:05  
+    Description: CT ABDOMEN  
+    Adjudication Notes: NORMAL Adjudicated on 01/30/2024 by Kim Meyers.  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Active Medications:  
+- VITAMIN D3 1000 int. units 3 TABLET PO QD  
+
+=== END OF VISIT NOTE ===

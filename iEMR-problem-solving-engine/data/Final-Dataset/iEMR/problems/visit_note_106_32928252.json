@@ -1,0 +1,66 @@
+{
+  "filename": "visit_note_106_32928252.txt",
+  "visitDate": "10-13-2022",
+  "problems": [
+    {
+      "problemName": "Ventricular ectopy",
+      "severity": "Red",
+      "status": "Under Evaluation",
+      "reasoning": "Significant burden of ventricular ectopy at 26.4% noted with frequent bigeminy and trigeminy. Further investigation may be warranted.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928252",
+        "sourceDate": "2022-10-13",
+        "sourceSnippet": "Significant burden of ventricular ectopy at 26.4% was noted, with frequent bigeminy and trigeminy."
+      }
+    },
+    {
+      "problemName": "Bradycardia",
+      "severity": "Yellow",
+      "status": "Under Evaluation",
+      "reasoning": "Reports of bradycardia likely pseudobradycardia due to PVCs not captured in pulse count. No pathologic bradycardia observed.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928252",
+        "sourceDate": "2022-10-13",
+        "sourceSnippet": "Reports of bradycardia are likely pseudobradycardia due to PVCs not being captured in a pulse count."
+      }
+    },
+    {
+      "problemName": "High cholesterol",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Various tests conducted with mostly normal results, except for some high cholesterol.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928252",
+        "sourceDate": "2022-10-13",
+        "sourceSnippet": "Most results were normal, except for some high cholesterol and low vitamin D levels."
+      }
+    },
+    {
+      "problemName": "Low vitamin D levels",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Various tests conducted with mostly normal results, except for low vitamin D levels.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928252",
+        "sourceDate": "2022-10-13",
+        "sourceSnippet": "Most results were normal, except for some high cholesterol and low vitamin D levels."
+      }
+    },
+    {
+      "problemName": "Allergy to Pravachol",
+      "severity": "Yellow",
+      "status": "Active",
+      "reasoning": "Allergy to PRAVACHOL noted, developed myalgias.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928252",
+        "sourceDate": "2022-10-13",
+        "sourceSnippet": "Allergies: PRAVACHOL - Developed myalgias."
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "filename": "visit_note_132_32930846.txt",
+  "visitDate": "11-04-2024",
+  "problems": [
+    {
+      "problemName": "Coronary Artery Disease (CAD)",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "CAD is a working diagnosis since 08/16/2024, with ongoing evaluation. No new treatment or resolution noted.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930846",
+        "sourceDate": "2024-11-04",
+        "sourceSnippet": "CAD (Working Diagnosis) - Onset Date: 08/16/2024 17:06 - Current Status: CAD (Working Diagnosis)."
+      }
+    },
+    {
+      "problemName": "Colon Polyps",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Recent colonoscopy on 11/30/2023 showed a small benign polyp. Follow-up planned in 3 to 5 years.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930846",
+        "sourceDate": "2024-11-04",
+        "sourceSnippet": "Note: Had a small polyp on Colonoscopy in November. Will follow up in 3 to 5 yrs."
+      }
+    },
+    {
+      "problemName": "Right Shoulder Pain",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Patient has a full thickness rotator cuff tear but is doing well with personal training, no surgery needed.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930846",
+        "sourceDate": "2024-11-04",
+        "sourceSnippet": "Right SHOULDER PAIN (Working Diagnosis), Doing Well."
+      }
+    }
+  ]
+}

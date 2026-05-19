@@ -1,0 +1,62 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 10/06/2022
+Encounter Type: Hospital Encounter
+Organization: Advocate Aurora Health
+Location: CONDELL MED CTR CARDIO VASCULAR
+Location Type: Cardiology
+
+=== PATIENT INFORMATION ===
+Name: Frank F Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-847-344-0849
+Email: frankrad@yahoo.com
+Address: 1240 woodfield lane, LIBERTYVILLE, IL 60048-1274
+
+=== HISTORY OF PRESENT ILLNESS ===
+This is a report of approximately 48 hours of ambulatory rhythm monitoring performed to evaluate bradycardia. The patient used an ePatch. Baseline rhythm is normal sinus with narrow QRS and normal AV conduction. There was no pathologic bradycardia--minimum heart rate was 55 bpm. There was no atrial fibrillation or flutter. There was a low burden of mostly isolated atrial ectopy with one 10 beat run of a regular SVT--probably a PAT and this was asymptomatic. There was a significant burden of ventricular ectopy at 26.4%--all of these single PVCs but frequently in bigeminy at about the 15% of monitoring interval and another 6% in trigeminy. The patient marked 2 events on the device with concern about bradycardia. On 1 occasion he believed his heart rate to be 40 but the event captured normal sinus rhythm at 74 bpm with a single PVC. The other event captured normal sinus rhythm at 78 bpm also with a single PVC. Given that he is frequently in bigeminy or trigeminy, it is likely that the reports of bradycardia for this patient are in fact pseudobradycardia--this occurs when PVCs are not captured in a pulse count. His burden of ventricular ectopy may warrant further investigation if clinically appropriate.
+
+=== MEDICAL HISTORY ===
+Bradycardia, unspecified [R00.1 ICD-10]
+Fatigue, unspecified type [R53.83 ICD-10]
+
+=== SOCIAL HISTORY ===
+Related person: Theresa Kepic (Spouse, emergency contact) | phone: +1-847-899-4809; Tobacco smoking status NHIS : Ex-smoker at 04/22/2019; Tobacco use and exposure : Smokeless tobacco non-user at 04/22/2019; History of tobacco use : Current smoker; Sex assigned at birth at 08/28/1950; Sex at 10/03/2018
+
+=== ASSESSMENT AND PLAN ===
+His burden of ventricular ectopy may warrant further investigation if clinically appropriate.
+
+=== ACTIVE MEDICATIONS ===
+miconazole (MITRAZOLE) 2 % cream: 10/06/2022
+
+=== PROCEDURES ===
+Cardiac holter monitor(final)
+
+=== ORDERS ===
+Patient referral (status: unknown)
+
+=== PROVIDERS ===
+Name: Advocate (ADMG) Identity
+Date: 10/06/2022
+
+Name: Andrew Kotis DO
+Specialty: Cardiovascular Disease
+Address: 825 S MILWAUKEE AVE LIBERTYVILLE IL 60048
+Phone: +1-847-573-2802
+Date: 10/06/2022
+
+Name: Lynne Hembd RN
+Specialty: Registered Nurse
+Date: 10/06/2022
+
+Name: Robert Johnson MD
+Specialty: Cardiovascular Disease
+Address: 825 S MILWAUKEE AVE LIBERTYVILLE IL 60048
+Phone: +1-847-573-2802
+Date: 10/06/2022
+
+=== DOCUMENT TEXT (FULL) ===
+This is a report of approximately 48 hours of ambulatory rhythm monitoring performed to evaluate bradycardia. The patient used an ePatch. Baseline rhythm is normal sinus with narrow QRS and normal AV conduction. There was no pathologic bradycardia--minimum heart rate was 55 bpm. There was no atrial fibrillation or flutter. There was a low burden of mostly isolated atrial ectopy with one 10 beat run of a regular SVT--probably a PAT and this was asymptomatic. There was a significant burden of ventricular ectopy at 26.4%--all of these single PVCs but frequently in bigeminy at about the 15% of monitoring interval and another 6% in trigeminy. The patient marked 2 events on the device with concern about bradycardia. On 1 occasion he believed his heart rate to be 40 but the event captured normal sinus rhythm at 74 bpm with a single PVC. The other event captured normal sinus rhythm at 78 bpm also with a single PVC. Given that he is frequently in bigeminy or trigeminy, it is likely that the reports of bradycardia for this patient are in fact pseudobradycardia--this occurs when PVCs are not captured in a pulse count. His burden of ventricular ectopy may warrant further investigation if clinically appropriate.
+
+=== END OF VISIT NOTE ===

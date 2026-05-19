@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_128_32930642.txt",
+  "visitDate": "06-09-2024",
+  "problems": [
+    {
+      "problemName": "Elevated PSA",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Impression: There are a few punctate foci of radiotracer uptake in the prostate gland. The PET scan was performed due to biochemical recurrence.",
+      "reasoningSource": {
+        "sourceType": "imagingReport",
+        "sourceId": "",
+        "sourceDate": "2024-06-09",
+        "sourceSnippet": "FINDINGS: - Prostate bed: There are a few punctate foci of radiotracer uptake in the prostate gland, visualized on PET image 36, 39, and 41, with one focus in the left seminal vesicle."
+      }
+    },
+    {
+      "problemName": "Myalgias due to Crestor and Pravachol",
+      "severity": "Yellow",
+      "status": "Resolved",
+      "reasoning": "Patient developed myalgias from Crestor and Pravachol, indicating resolved adverse reactions.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930642",
+        "sourceDate": "2024-06-09",
+        "sourceSnippet": "Allergies: - CRESTOR - Developed myalgias. - PRAVACHOL - Developed myalgias."
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "filename": "Office_Visit_Summary_UI Health_2021-01-22_b40157d09980653b65256591250be605.txt",
+  "visitDate": "01-23-2021",
+  "problems": [
+    {
+      "problemName": "Encounter for laboratory testing for COVID-19 virus",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Coronavirus SARS-CoV-2 RT PCR: Not Detected on 01/23/2021. Patient was asymptomatic and tested negative for COVID-19 on 01/23/2021 during an encounter for travel screening.",
+      "reasoningSource": {
+        "sourceType": "labReport",
+        "sourceId": "",
+        "sourceDate": "2021-01-23",
+        "sourceSnippet": "Coronavirus SARS-CoV-2 RT PCR: Not Detected on 01/23/2021"
+      }
+    }
+  ]
+}

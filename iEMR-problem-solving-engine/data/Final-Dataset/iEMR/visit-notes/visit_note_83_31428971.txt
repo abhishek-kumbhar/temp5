@@ -1,0 +1,50 @@
+=== VISIT INFORMATION ===
+Visit Date: 07/03/2014 17:22  
+Visit Code: 31428971  
+Visit Type: Office Visit  
+
+=== CHIEF COMPLAINT ===
+Elevated PSA
+
+=== HISTORY OF PRESENT ILLNESS ===
+Presented as BORDERLINE PSA on 03/27/2013.  
+First seen by me for BORDERLINE PSA on 03/27/2013 05:10 PM.  
+BORDERLINE PSA replaced by ELEVATED PSA on 11/24/2013.  
+Tests:  
+PROSTATE BX 12/12/2013 CONSULT ALLEN M CHERNOFF, MD  
+PSA 06/12/2014 NORMAL 2.9  
+PSA 11/23/2013 HIGH 5.8 ng/mL  
+Last seen by me for ELEVATED PSA on 06/12/2014 03:58 PM.  
+
+=== ASSESSMENT AND PLAN ===
+
+ELEVATED PSA (Working Diagnosis)  
+- Onset Date: 03/27/2013 19:55  
+- Current Status: Doing Well.  
+- Assessment: ELEVATED PSA (Working Diagnosis), Doing Well.  
+- Clinical Notes: For Dr Michael Blum  
+  PSA 6/12/2014 Normal at 2.9  
+  Earlier PSA's  
+  11/22/13 - 5.8  
+  3/27/13 3.8  
+  2 yrs earlier  
+  1/2011 2.7  
+  2 yrs earlier  
+  12/2009 2.2  
+  2 yrs earlier  
+  9/2007 1.7  
+  2 yrs earlier  
+  2/2005 1.8  
+- Historical Context: Presented as BORDERLINE PSA on 03/27/2013.  
+  First seen by me for BORDERLINE PSA on 03/27/2013 05:10 PM.  
+  BORDERLINE PSA replaced by ELEVATED PSA on 11/24/2013.  
+  Tests:  
+  PROSTATE BX 12/12/2013 CONSULT ALLEN M CHERNOFF, MD  
+  PSA 06/12/2014 NORMAL 2.9  
+  PSA 11/23/2013 HIGH 5.8 ng/mL  
+  Last seen by me for ELEVATED PSA on 06/12/2014 03:58 PM.  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Electronically signed by Dr. Kim Meyers
+
+=== END OF VISIT NOTE ===

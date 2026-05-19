@@ -1,0 +1,33 @@
+=== VISIT INFORMATION ===
+Visit Date: 03/17/2025 13:56  
+Visit Code: 32931603  
+Visit Type: Transcription  
+
+=== CHIEF COMPLAINT ===
+Hematuria  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 74-year-old male presenting with hematuria. The onset of hematuria was on 08/14/2011. Initially found in 2011 on one urinalysis as microscopic, it was suspected to be workout or prostate-related. Subsequent CT and three urinalyses were negative, and the condition did not recur until a urinalysis in March 2025. The patient reports vague left flank pain, described as a tingling sensation that worsens with eating. Ibuprofen initially alleviated the pain, but as of 03/14/2025, the patient believes it persists. A CT in January 2025 showed an extra renal pelvis. An MRI mentioned panniculitis, and further reports are pending. Differential diagnosis includes a small kidney stone, BPH (80 gram prostate), bladder cancer, polyp, or other pathology. A urine culture was negative two days ago, and urinalysis showed 10-20 RBCs.
+
+=== PAST MEDICAL HISTORY ===
+Allergies:  
+- CRESTOR - Developed myalgias.  
+- PRAVACHOL - Developed myalgias.  
+
+=== ASSESSMENT AND PLAN ===
+
+HEMATURIA (Working Diagnosis)  
+- Onset Date: 08/14/2011 15:04  
+- Current Status: Under Evaluation  
+- Assessment: HEMATURIA (Working Diagnosis).  
+- Clinical Notes: The patient has vague left flank pain, described as tingling, worsening with eating. Ibuprofen initially helped, but the pain persists. CT showed an extra renal pelvis in January 2025. MRI mentioned panniculitis. Differential diagnosis includes small kidney stone, BPH, bladder cancer, polyp, or other pathology. Urine culture was negative, and urinalysis showed 10-20 RBCs.  
+- Historical Context: First seen for hematuria on 08/14/2011. Last seen on 03/14/2025.  
+
+=== ACTIVE MEDICATIONS ===
+- VITAMIN D3 1000 int. units  
+  Prescription: 3 TABLET PO QD  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Test History: Reviewed  
+
+=== END OF VISIT NOTE ===

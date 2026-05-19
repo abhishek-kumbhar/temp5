@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_76_31041622.txt",
+  "visitDate": "01-05-2014",
+  "problems": [
+    {
+      "problemName": "Elevated PSA",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "PSA levels have increased from 3.8 on 03/27/2013 to 5.8 on 11/22/2013. Biopsy was negative, but further evaluation is planned.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "31041622",
+        "sourceDate": "2014-01-05",
+        "sourceSnippet": "Assessment: ELEVATED PSA (Working Diagnosis), Biopsy Negative."
+      }
+    },
+    {
+      "problemName": "CAD",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "CAD is stable with a negative stress test and normal comprehensive metabolic panel.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "31041622",
+        "sourceDate": "2014-01-05",
+        "sourceSnippet": "Assessment: CAD (Working Diagnosis), Stress Test Negative."
+      }
+    }
+  ]
+}

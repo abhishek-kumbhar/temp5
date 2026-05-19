@@ -1,0 +1,80 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 01/09/2025
+Encounter Type: Ancillary Orders
+Organization: RADIOLOGY
+Location: NM Northwestern Memorial Hospital
+Location Type: Central Scheduling
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-847-344-0849
+Email: frankrad@yahoo.com
+Address: 1310 Saint William Dr, Libertyville, IL 60048-1274
+
+=== CHIEF COMPLAINT / REASON FOR VISIT ===
+Left upper quadrant/left flank pain.
+
+=== HISTORY OF PRESENT ILLNESS ===
+CT abdomen and pelvis with and without administration of 85 mL of Omnipaque 350 intravenous contrast and oral contrast. Coronal and sagittal reformats were obtained. No comparison available.
+
+=== PHYSICAL EXAMINATION ===
+Minimal dependent atelectasis. The heart is normal in size. There is a too small to characterize hypodense right hepatic lesion. The gallbladder is present without calcified gallstones. No bile duct dilatation. No splenomegaly. The pancreas and adrenal glands are unremarkable. No renal or proximal ureteral stones on initial precontrast imaging. No perinephric fat stranding. Mild prominent right renal pelvis could be an extrarenal pelvis. The kidneys are symmetrically enhancing. A subcentimeter hypodense left renal lesion is too small to characterize, but may represent a Bosniak II lesion with probable thin internal septation. Moderate stool retention of the included colon. The appendix is unremarkable. No dilated bowel loops, ascites, or free air. The stomach is unremarkable. Mild misty mesentery with subcentimeter mesenteric lymph nodes suggests mesenteric panniculitis. No enlarged upper abdominal or retroperitoneal lymph nodes. Mild calcific atherosclerosis. Small left lateral chest wall skin nodule can be correlated with physical exam. Multilevel degenerative changes of the spine.
+
+=== MEDICAL HISTORY ===
+Left flank pain [R10.A2 ICD-10]
+Left upper quadrant pain [R10.12 ICD-10]
+
+=== SOCIAL HISTORY ===
+Sex: Male (finding) at 05/12/2016; Sex assigned at birth at 08/28/1950; Related person: Theresa Kepic (Spouse, emergency contact) | phone: +1-847-899-4809, phone: +1-847-362-0079; Alcoholic beverage intake: Current drinker of alcohol (finding) at 04/12/2017; Tobacco smoking status NHIS: Never smoked tobacco
+
+=== ASSESSMENT AND PLAN ===
+1. Mild mesenteric panniculitis, otherwise no acute intra-abdominal pathology.
+2. A subcentimeter left renal lesion is probably benign Bosniak II lesion.
+
+=== LABORATORY RESULTS ===
+Radiology Study observation (narrative) of Abdomen at 01/09/2025
+
+=== PROCEDURES ===
+CT Abdomen with and without Contrast Oral & IV(final) at 01/21/2025
+
+=== ORDERS ===
+Patient referral (status: unknown)
+
+=== PROVIDERS ===
+Name: Brandt Ward
+Date: 01/09/2025
+
+Name: Kim Meyers MD
+Specialty: Internal Medicine
+Address: 1713 CENTRAL ST EVANSTON IL 60201
+Phone: +1-847-869-5050
+Date: 01/09/2025
+
+=== DOCUMENT TEXT (FULL) ===
+CT ABDOMEN W WO CONTRAST
+CLINICAL INDICATION: left upper quadrant/left flank pain.
+TECHNIQUE: CT abdomen and pelvis with and without administration of 85 mL of Omnipaque 350 intravenous contrast and oral contrast. Coronal and sagittal reformats were obtained.
+COMPARISON: None.
+FINDINGS:
+Minimal dependent atelectasis. The heart is normal in size.
+There is a too small to characterize hypodense right hepatic lesion. The gallbladder is present without calcified gallstones. No bile duct dilatation.
+No splenomegaly. The pancreas and adrenal glands are unremarkable.
+No renal or proximal ureteral stones on initial precontrast imaging. No perinephric fat stranding. Mild prominent right renal pelvis could be an extrarenal pelvis. The kidneys are symmetrically enhancing. A subcentimeter hypodense left renal lesion is too small to characterize, but may represent a Bosniak II lesion with probable thin internal septation.
+Moderate stool retention of the included colon. The appendix is unremarkable. No dilated bowel loops, ascites, or free air. The stomach is unremarkable.
+Mild misty mesentery with subcentimeter mesenteric lymph nodes suggests mesenteric panniculitis.
+No enlarged upper abdominal or retroperitoneal lymph nodes.
+Mild calcific atherosclerosis.
+Small left lateral chest wall skin nodule can be correlated with physical exam.
+Multilevel degenerative changes of the spine.
+Key: (series/image number)
+IMPRESSION:
+1. Mild mesenteric panniculitis, otherwise no acute intra-abdominal pathology.
+2. A subcentimeter left renal lesion is probably benign Bosniak II lesion.
+FINAL REPORT
+Attending Radiologist: Kwak, Stephen DO
+Date Signed Off: 01/20/2025 21:31
+
+=== END OF VISIT NOTE ===

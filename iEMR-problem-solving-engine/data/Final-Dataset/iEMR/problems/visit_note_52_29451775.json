@@ -1,0 +1,42 @@
+{
+  "filename": "visit_note_52_29451775.txt",
+  "visitDate": "11-22-2011",
+  "problems": [
+    {
+      "problemName": "Hematuria",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Hematuria is under evaluation with pending urinalysis and urine cytology. CT was negative, but labs are being checked.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "29451775",
+        "sourceDate": "2011-11-22",
+        "sourceSnippet": "HEMATURIA (Working Diagnosis), Under Evaluation. Note: CT neg. Will check the patient's labs."
+      }
+    },
+    {
+      "problemName": "High Cholesterol",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Lipid panel from 09/26/2007 showed high cholesterol, total: 229 mg/dL, triglycerides: 327 mg/dL.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "29451775",
+        "sourceDate": "2011-11-22",
+        "sourceSnippet": "LIPID PANEL 09/26/2007 HIGH Cholesterol, Total: 229 mg/dL, Triglycerides: 327 mg/dL, HDL Cholesterol: 31 mg/dL, LDL Cholesterol Calc: 133 mg/dL"
+      }
+    },
+    {
+      "problemName": "Low Vitamin D",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Vitamin D, 25-Hydroxy level was low at 11.2 ng/mL on 01/21/2011.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "29451775",
+        "sourceDate": "2011-11-22",
+        "sourceSnippet": "Vitamin D, 25-Hydroxy 01/21/2011 LOW 11.2 ng/mL"
+      }
+    }
+  ]
+}

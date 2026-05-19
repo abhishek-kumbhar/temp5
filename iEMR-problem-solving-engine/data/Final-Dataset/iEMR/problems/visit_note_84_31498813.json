@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_84_31498813.txt",
+  "visitDate": "08-06-2014",
+  "problems": [
+    {
+      "problemName": "Back Pain",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient has left-sided back pain for 4 days, relieved by rest. Treated with oral anti-inflammatory and stomach acid suppressant.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "31498813",
+        "sourceDate": "2014-08-06",
+        "sourceSnippet": "The patient has had a left-sided back pain for 4 days. He feels it's related to lifting with bad shoes. This has been exacerbated by air travel."
+      }
+    },
+    {
+      "problemName": "CAD",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Patient is using Crestor with no side effects. Last assessment close to goal.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "31498813",
+        "sourceDate": "2014-08-06",
+        "sourceSnippet": "He is now using the Crestor samples. We will need to get a lipid panel reasonably soon. Good news is he is not having side effects."
+      }
+    }
+  ]
+}

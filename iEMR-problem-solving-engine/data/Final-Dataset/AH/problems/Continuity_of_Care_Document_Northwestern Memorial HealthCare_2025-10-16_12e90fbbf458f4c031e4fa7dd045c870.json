@@ -1,0 +1,66 @@
+{
+  "filename": "Continuity_of_Care_Document_Northwestern Memorial HealthCare_2025-10-16_12e90fbbf458f4c031e4fa7dd045c870.txt",
+  "visitDate": "04-12-2017",
+  "problems": [
+    {
+      "problemName": "Abnormal radiological findings in skin and subcutaneous tissue",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Listed in Assessment and Plan without resolution. Requires further evaluation.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2017-04-12",
+        "sourceSnippet": "Abnormal radiological findings in skin and subcutaneous tissue [R93.89 ICD-10]"
+      }
+    },
+    {
+      "problemName": "Elevated PSA",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Persisting since 2016-03-07, listed in Assessment and Plan.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2017-04-12",
+        "sourceSnippet": "Elevated PSA [R97.20 ICD-10]"
+      }
+    },
+    {
+      "problemName": "Elevated fasting glucose",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Persisting since 2016-04-14, listed in Assessment and Plan.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2017-04-12",
+        "sourceSnippet": "Elevated fasting glucose [R73.01 ICD-10]"
+      }
+    },
+    {
+      "problemName": "Pure hypercholesterolemia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Persisting since 2016-04-14, listed in Assessment and Plan. LDL Cholesterol: 137 mg/dL.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2017-04-12",
+        "sourceSnippet": "Pure hypercholesterolemia [E78.00 ICD-10]"
+      }
+    },
+    {
+      "problemName": "Stress",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Persisting since 2016-10-12, listed in Assessment and Plan.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2017-04-12",
+        "sourceSnippet": "Stress [F43.9 ICD-10]"
+      }
+    }
+  ]
+}

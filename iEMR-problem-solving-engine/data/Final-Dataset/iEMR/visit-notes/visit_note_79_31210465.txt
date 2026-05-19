@@ -1,0 +1,42 @@
+=== VISIT INFORMATION ===
+Visit Date: 03/27/2014 10:46  
+Visit Code: 31210465  
+Visit Type: Email  
+
+=== CHIEF COMPLAINT ===
+Hypercholesterolemia
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 63-year-old male with a history of hypercholesterolemia. The condition was first noted on 04/25/2003. The patient has undergone various tests to monitor cholesterol levels, including lipid panels and comprehensive metabolic panels. Notable test results include:
+
+- CHOL/HDL/LDL on 02/23/2005: Abnormal (225/43/144)
+- Lipid Panel on 09/26/2007: High cholesterol, total 229 mg/dL, triglycerides 327 mg/dL, HDL cholesterol 31 mg/dL, LDL cholesterol calc 133 mg/dL
+- Lipid Panel on 11/23/2013: At goal cholesterol 203, HDL 39, LDL 99
+- Stress Echocardiogram on 11/29/2011: Normal non-ischemic echocardiographic response to exercise
+
+The patient was last seen for hypercholesterolemia on 11/24/2013.
+
+=== ASSESSMENT AND PLAN ===
+
+HYPERCHOLESTEROLEMIA (Working Diagnosis)
+- Onset Date: 04/25/2003 12:17
+- Current Status: Working Diagnosis
+- Assessment: HYPERCHOLESTEROLEMIA (Working Diagnosis).
+- Historical Context: First seen for hypercholesterolemia on 04/25/2003. Various tests have been conducted to monitor the condition, with the last assessment on 11/24/2013.
+- Plan: Continue monitoring with comprehensive metabolic panels and lipid panels.
+
+=== ACTIVE MEDICATIONS ===
+- ZETIA
+  Prescription: ZETIA 10 MG 1 TABLET PO QD. May substitute. This drug is also known as EZETIMIBE. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. Reason: HYPERCHOLESTEROLEMIA. This medication was started on 03/27/2014.
+
+=== DISCONTINUED MEDICATIONS ===
+- CRESTOR
+  Prescription: CRESTOR 5 MG 1 TAB ORAL QD (Discontinue). May substitute. This drug is also known as ROSUVASTATIN. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. This medication was started on 03/27/2013.
+- ASPIRIN 325 MG 1 TAB PO QD (Discontinue)
+- NIASPAN 500 MG 1 TAB ER PO QD (Discontinue)
+- PRAVASTATIN 20 MG 1 TAB ORAL QHS (Discontinue)
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies: PRAVACHOL - Developed myalgias.
+
+=== END OF VISIT NOTE ===

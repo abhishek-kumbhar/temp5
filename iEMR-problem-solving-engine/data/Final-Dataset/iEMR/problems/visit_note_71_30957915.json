@@ -1,0 +1,66 @@
+{
+  "filename": "visit_note_71_30957915.txt",
+  "visitDate": "11-24-2013",
+  "problems": [
+    {
+      "problemName": "Elevated PSA",
+      "severity": "Red",
+      "status": "Under Evaluation",
+      "reasoning": "PSA level increased by 2 points in the last 6 months and is now abnormal. Uro eval and Mi Prostate urine test considered.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30957915",
+        "sourceDate": "2013-11-24",
+        "sourceSnippet": "Elevated PSA: Went up another 2 points in the last 6 months and now abnormal. Will consider U of Michigan Mi Prostate urine test."
+      }
+    },
+    {
+      "problemName": "Hypercholesterolemia",
+      "severity": "Yellow",
+      "status": "Under Evaluation",
+      "reasoning": "Working diagnosis with ongoing evaluation. Comp. Metabolic Panel and Lipid Panel planned.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30957915",
+        "sourceDate": "2013-11-24",
+        "sourceSnippet": "HYPERCHOLESTEROLEMIA (Working Diagnosis), Under Evaluation."
+      }
+    },
+    {
+      "problemName": "CAD",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "CAD is close to goal with LDL at 99. Patient on CRESTOR and ZETIA.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30957915",
+        "sourceDate": "2013-11-24",
+        "sourceSnippet": "CAD (Working Diagnosis), Close to Goal. LDL -99. Had low amount of plaque on Fast CT and trouble with statins."
+      }
+    },
+    {
+      "problemName": "Low Vitamin D Level",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Doing well on medication. Vitamin D, 25-Hydroxy level normal.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30957915",
+        "sourceDate": "2013-11-24",
+        "sourceSnippet": "LOW VITAMIN D LEVEL (Working Diagnosis), Doing Well on Medication."
+      }
+    },
+    {
+      "problemName": "BPH",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Asymptomatic and prostate did not feel suspicious.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30957915",
+        "sourceDate": "2013-11-24",
+        "sourceSnippet": "BPH (Working Diagnosis), Asymptomatic."
+      }
+    }
+  ]
+}

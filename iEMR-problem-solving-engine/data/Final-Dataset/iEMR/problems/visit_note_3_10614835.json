@@ -1,0 +1,18 @@
+{
+  "filename": "visit_note_3_10614835.txt",
+  "visitDate": "03-02-2001",
+  "problems": [
+    {
+      "problemName": "Back pain",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient presents with left flank pain and trace urine blood, suggesting a possible stone. Plan includes urine straining and imaging.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "10614835",
+        "sourceDate": "2001-03-02",
+        "sourceSnippet": "Assessment: On exam no findings. With trace urine blood and symptoms, this is most likely a stone. Will strain urine, get IVP vs fast CT."
+      }
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "filename": "visit_note_39_28112467.txt",
+  "visitDate": "12-21-2009",
+  "problems": [
+    {
+      "problemName": "Abnormal LFTs",
+      "severity": "Red",
+      "status": "Under Evaluation",
+      "reasoning": "Abnormal liver function tests are being rechecked. Patient drinks 2 glasses of wine every other day.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "28112467",
+        "sourceDate": "2009-12-21",
+        "sourceSnippet": "Assessment: ABNORMAL LFT'S (Working Diagnosis), Under Evaluation. Clinical Notes: Rechecking values today. Currently drinks 2 glasses of wine every other day."
+      }
+    },
+    {
+      "problemName": "Hypercholesterolemia",
+      "severity": "Yellow",
+      "status": "Under Evaluation",
+      "reasoning": "Hypercholesterolemia is under evaluation with a pending lipid panel.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "28112467",
+        "sourceDate": "2009-12-21",
+        "sourceSnippet": "Assessment: HYPERCHOLESTEROLEMIA (Working Diagnosis), Under Evaluation. Plan: Lipid Panel (Pending)"
+      }
+    },
+    {
+      "problemName": "Xerosis",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "The patient's skin is too dry. Treatment with Vaseline products initiated.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "28112467",
+        "sourceDate": "2009-12-21",
+        "sourceSnippet": "Assessment: XEROSIS (Working Diagnosis), Starting Treatment. Clinical Notes: The patient's skin is too dry. Given instructions."
+      }
+    },
+    {
+      "problemName": "BPH",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "BPH is asymptomatic with no current symptoms.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "28112467",
+        "sourceDate": "2009-12-21",
+        "sourceSnippet": "Assessment: BPH (Working Diagnosis), Asymptomatic. Clinical Notes: 3 plus, no sx"
+      }
+    },
+    {
+      "problemName": "Hemorrhoids",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Hemorrhoids are stable with no current symptoms.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "28112467",
+        "sourceDate": "2009-12-21",
+        "sourceSnippet": "Assessment: HEMORRHOIDS (Established Diagnosis), Stable."
+      }
+    },
+    {
+      "problemName": "Headache",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Headache resolved with no current symptoms.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "28112467",
+        "sourceDate": "2009-12-21",
+        "sourceSnippet": "Assessment: HEADACHE (Established Diagnosis) (Status changed to Resolved), Doing Well."
+      }
+    },
+    {
+      "problemName": "Visual Loss, One Eye",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Visual loss in one eye resolved with no recurrence.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "28112467",
+        "sourceDate": "2009-12-21",
+        "sourceSnippet": "Assessment: VISUAL LOSS, ONE EYE (Established Diagnosis) (Status changed to Resolved), No Recurrence."
+      }
+    },
+    {
+      "problemName": "Muscle Pain",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Muscle pain resolved with no current symptoms.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "28112467",
+        "sourceDate": "2009-12-21",
+        "sourceSnippet": "Assessment: MUSCLE PAIN (Established Diagnosis) (Status changed to Resolved), Doing Well."
+      }
+    }
+  ]
+}

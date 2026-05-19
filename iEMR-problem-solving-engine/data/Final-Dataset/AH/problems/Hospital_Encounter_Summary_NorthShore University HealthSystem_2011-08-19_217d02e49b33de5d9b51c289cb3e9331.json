@@ -1,0 +1,30 @@
+{
+  "filename": "Hospital_Encounter_Summary_NorthShore University HealthSystem_2011-08-19_217d02e49b33de5d9b51c289cb3e9331.txt",
+  "visitDate": "08-19-2011",
+  "problems": [
+    {
+      "problemName": "Hematuria",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "CT urogram performed to evaluate hematuria. No renal stones or hydronephrosis found. Further evaluation needed for hematuria cause.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2011-08-19",
+        "sourceSnippet": "HISTORY Hematuria. CT urogram CT images obtained from the diaphragm to the symphysis pubis."
+      }
+    },
+    {
+      "problemName": "Degenerative changes in the spine",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Degenerative changes noted in the spine on imaging, no acute findings.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2011-08-19",
+        "sourceSnippet": "There are degenerative changes in the spine."
+      }
+    }
+  ]
+}

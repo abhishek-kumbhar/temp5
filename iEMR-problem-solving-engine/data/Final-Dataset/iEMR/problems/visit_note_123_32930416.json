@@ -1,0 +1,126 @@
+{
+  "filename": "visit_note_123_32930416.txt",
+  "visitDate": "01-30-2024",
+  "problems": [
+    {
+      "problemName": "Abnormal LFT's",
+      "severity": "Red",
+      "status": "Under Evaluation",
+      "reasoning": "Abnormal liver function tests with fluctuating results since 2005. Currently under evaluation.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930416",
+        "sourceDate": "2024-01-30",
+        "sourceSnippet": "ABNORMAL LFT'S (Working Diagnosis), Under Evaluation. Clinical Notes: Up and down."
+      }
+    },
+    {
+      "problemName": "Colon Polyps",
+      "severity": "Red",
+      "status": "Under Evaluation",
+      "reasoning": "History of colon polyps with recent benign findings. Currently under evaluation.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930416",
+        "sourceDate": "2024-01-30",
+        "sourceSnippet": "COLON POLYPS (Working Diagnosis), Under Evaluation. Clinical Notes: Colonoscope - 2023 Benign small polyps"
+      }
+    },
+    {
+      "problemName": "Elevated PSA #2",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Elevated PSA levels since 2013, stable after full workup in 2020.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930416",
+        "sourceDate": "2024-01-30",
+        "sourceSnippet": "ELEVATED PSA #2 (Working Diagnosis), Stable. Clinical Notes: Present since 2013. Worked up fully in 2020."
+      }
+    },
+    {
+      "problemName": "Low Vitamin D Level",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Low vitamin D levels managed with supplementation, currently doing well.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930416",
+        "sourceDate": "2024-01-30",
+        "sourceSnippet": "LOW VITAMIN D LEVEL (Working Diagnosis), Doing Well. Clinical Notes: Occasionally takes Vitamin D"
+      }
+    },
+    {
+      "problemName": "BPH",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Benign prostatic hyperplasia, asymptomatic and stable.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930416",
+        "sourceDate": "2024-01-30",
+        "sourceSnippet": "BPH (Working Diagnosis), Asymptomatic."
+      }
+    },
+    {
+      "problemName": "CAD",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Coronary artery disease with minimal disease, intolerant of statins.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930416",
+        "sourceDate": "2024-01-30",
+        "sourceSnippet": "CAD (Working Diagnosis), Minimal Disease. Clinical Notes: Not much on coronary calcium CT."
+      }
+    },
+    {
+      "problemName": "Erectile Pain",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Erectile pain resolved with antibiotic treatment.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930416",
+        "sourceDate": "2024-01-30",
+        "sourceSnippet": "ERECTILE PAIN (Established Diagnosis) (Status changed to Resolved). Improved with Quinalone antibiotics."
+      }
+    },
+    {
+      "problemName": "Sinus Pain",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Sinus pain resolved after treatment.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930416",
+        "sourceDate": "2024-01-30",
+        "sourceSnippet": "SINUS PAIN (Established Diagnosis) (Status changed to Resolved)."
+      }
+    },
+    {
+      "problemName": "Hypothyroidism",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Hypothyroidism resolved with treatment.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930416",
+        "sourceDate": "2024-01-30",
+        "sourceSnippet": "HYPOTHYROIDISM (Established Diagnosis) (Status changed to Resolved), Doing Well."
+      }
+    },
+    {
+      "problemName": "Bradycardia",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Bradycardia resolved after evaluation.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930416",
+        "sourceDate": "2024-01-30",
+        "sourceSnippet": "BRADYCARDIA (Established Diagnosis) (Status changed to Resolved), Under Evaluation. Clinical Notes: Resolved"
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "filename": "visit_note_133_32930855.txt",
+  "visitDate": "11-04-2024",
+  "problems": [
+    {
+      "problemName": "Right shoulder pain",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "The patient has a history of right shoulder pain with a full thickness rotator cuff tear. Current status: No Recurrence.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930855",
+        "sourceDate": "2024-11-04",
+        "sourceSnippet": "Assessment: Right SHOULDER PAIN (Working Diagnosis), No Recurrence."
+      }
+    },
+    {
+      "problemName": "Full thickness rotator cuff tear of the Supraspinatus",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "The patient has a full thickness rotator cuff tear of the Supraspinatus. Pain lessened, no longer needs surgery due to personal training.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930855",
+        "sourceDate": "2024-11-04",
+        "sourceSnippet": "The patient has a full thickness rotator cuff tear of the Supraspinatus. He worked with Dr. Glynn, a chiropractor, and was considering surgery. However, the pain lessened, and he no longer needs surgery due to personal training twice a week."
+      }
+    },
+    {
+      "problemName": "Allergy to Crestor",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "The patient developed myalgias from Crestor.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930855",
+        "sourceDate": "2024-11-04",
+        "sourceSnippet": "Allergies: CRESTOR: Developed myalgias."
+      }
+    },
+    {
+      "problemName": "Allergy to Pravachol",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "The patient developed myalgias from Pravachol.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930855",
+        "sourceDate": "2024-11-04",
+        "sourceSnippet": "Allergies: PRAVACHOL: Developed myalgias."
+      }
+    }
+  ]
+}

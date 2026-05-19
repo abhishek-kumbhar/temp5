@@ -1,0 +1,18 @@
+{
+  "filename": "visit_note_45_28872672.txt",
+  "visitDate": "01-19-2011",
+  "problems": [
+    {
+      "problemName": "Foreign travel preparation",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient is preparing for foreign travel to Argentina. Prescribed Ambien and Levaquin for travel-related needs.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "28872672",
+        "sourceDate": "2011-01-19",
+        "sourceSnippet": "FOREIGN TRAVEL (Working Diagnosis), Under Evaluation. Going to Argentina. Given sleeping medication for trip. Recommend bringing Antibiotic for trip in case infection occurs."
+      }
+    }
+  ]
+}

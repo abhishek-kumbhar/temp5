@@ -1,0 +1,42 @@
+{
+  "filename": "visit_note_137_32931014.txt",
+  "visitDate": "11-14-2024",
+  "problems": [
+    {
+      "problemName": "Painful Wound",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "The wound was assessed and the status was changed to Resolved on 11/14/2024.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931014",
+        "sourceDate": "2024-11-14",
+        "sourceSnippet": "Assessment: Painful Wound (Established Diagnosis) (Status changed to Resolved)."
+      }
+    },
+    {
+      "problemName": "Myalgias due to Crestor",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient developed myalgias from Crestor, indicating an active allergy.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931014",
+        "sourceDate": "2024-11-14",
+        "sourceSnippet": "Allergies: CRESTOR - Developed myalgias."
+      }
+    },
+    {
+      "problemName": "Myalgias due to Pravachol",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient developed myalgias from Pravachol, indicating an active allergy.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931014",
+        "sourceDate": "2024-11-14",
+        "sourceSnippet": "Allergies: PRAVACHOL - Developed myalgias."
+      }
+    }
+  ]
+}

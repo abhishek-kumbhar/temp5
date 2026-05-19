@@ -1,0 +1,33 @@
+=== VISIT INFORMATION ===
+Visit Date: 11/28/2025 10:15  
+Visit Code: 32932089  
+Visit Type: Phone Encounter  
+
+=== CHIEF COMPLAINT ===
+Abnormal PSMA PET Scan  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 75-year-old male with a history of an abnormal PSMA PET scan. The onset of the issue was on 10/26/2025.  
+
+=== ASSESSMENT AND PLAN ===
+
+Abnormal PSMA PET Scan (Working Diagnosis)  
+- Onset Date: 10/26/2025 18:05  
+- Current Status: Resolved  
+- Assessment: Abnormal PSMA PET Scan (Working Diagnosis), Resolved.  
+- Clinical Notes: Prior lesions on PET scan have all regressed and his scan officially read as T0N0M0!! No more need to follow up on this.  
+- Historical Context: Onset on 10/26/2025. First seen by me for Abnormal PSMA PET Scan on 10/26/2025 05:59 PM. Last seen by me for Abnormal PSMA PET Scan on 10/26/2025 05:59 PM. ASSESSMENT at that time was: Abnormal PSMA PET Scan (Working Diagnosis), Under Evaluation. Note: 5/2024: There are a few punctate foci of radiotracer uptake in the prostate gland, visualized on PET image 36, 39 and 41, with one focus in the left seminal vesicle. Regional lymph nodes: No evidence of pelvic lymphadenopathy. ml-N-stage: NO  
+
+=== ACTIVE MEDICATIONS ===
+- NEURONTIN 300 MG 1 CAP ORAL QHS  
+- Repatha 140mg Sure Clik subq - Sure Click.  
+- VITAMIN D3 1000 int. units 3 TABLET PO QD  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies:  
+CRESTOR - Developed myalgias.  
+PRAVACHOL - Developed myalgias.  
+
+Test History: REVIEWED  
+
+=== END OF VISIT NOTE ===

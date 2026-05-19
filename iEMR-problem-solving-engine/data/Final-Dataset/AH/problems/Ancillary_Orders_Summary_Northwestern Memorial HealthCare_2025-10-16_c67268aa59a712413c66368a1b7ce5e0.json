@@ -1,0 +1,30 @@
+{
+  "filename": "Ancillary_Orders_Summary_Northwestern Memorial HealthCare_2025-10-16_c67268aa59a712413c66368a1b7ce5e0.txt",
+  "visitDate": "10-16-2025",
+  "problems": [
+    {
+      "problemName": "Abnormal radiological findings in skin and subcutaneous tissue",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Listed as a medical history problem. Further evaluation likely needed.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2025-10-16",
+        "sourceSnippet": "- Abnormal radiological findings in skin and subcutaneous tissue [R93.89 ICD-10]"
+      }
+    },
+    {
+      "problemName": "Elevated PSA",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Listed as a medical history problem. Requires monitoring or further testing.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2025-10-16",
+        "sourceSnippet": "- Elevated PSA [R97.20 ICD-10]"
+      }
+    }
+  ]
+}

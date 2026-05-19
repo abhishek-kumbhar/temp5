@@ -1,0 +1,66 @@
+{
+  "filename": "visit_note_114_32928340.txt",
+  "visitDate": "01-22-2020",
+  "problems": [
+    {
+      "problemName": "Elevated PSA",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "The patient has a history of elevated PSA and has been referred to a specialist for further evaluation. He continues to manage his health proactively.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928340",
+        "sourceDate": "2020-01-22",
+        "sourceSnippet": "He has a history of elevated PSA, BPH, and Peyronie's Plaque, and has been referred to a specialist for further evaluation."
+      }
+    },
+    {
+      "problemName": "BPH",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "The patient has a history of BPH and has been referred to a specialist for further evaluation. He reports nocturia and change in urine stream.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928340",
+        "sourceDate": "2020-01-22",
+        "sourceSnippet": "He has a history of elevated PSA, BPH, and Peyronie's Plaque, and has been referred to a specialist for further evaluation."
+      }
+    },
+    {
+      "problemName": "Peyronie's Plaque",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "The patient has a history of Peyronie's Plaque and has been referred to a specialist for further evaluation.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928340",
+        "sourceDate": "2020-01-22",
+        "sourceSnippet": "He has a history of elevated PSA, BPH, and Peyronie's Plaque, and has been referred to a specialist for further evaluation."
+      }
+    },
+    {
+      "problemName": "Varicose veins",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "The patient reports symptomatic varicose veins in the right lower extremity. Physical exam notes bulging varicosities in the right leg.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928340",
+        "sourceDate": "2020-01-22",
+        "sourceSnippet": "He also reports symptomatic varicose veins in the right lower extremity."
+      }
+    },
+    {
+      "problemName": "Chronic low back pain",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "The patient manages his intermittent and chronic low back pain with regular exercise, which he feels helps.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928340",
+        "sourceDate": "2020-01-22",
+        "sourceSnippet": "He maintains a regular exercise routine, including cardiovascular and weight training, which he feels helps manage his intermittent and chronic low back pain."
+      }
+    }
+  ]
+}

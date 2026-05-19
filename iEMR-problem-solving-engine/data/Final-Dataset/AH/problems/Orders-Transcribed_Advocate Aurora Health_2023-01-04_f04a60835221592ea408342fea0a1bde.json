@@ -1,0 +1,30 @@
+{
+  "filename": "Orders-Transcribed_Advocate Aurora Health_2023-01-04_f04a60835221592ea408342fea0a1bde.txt",
+  "visitDate": "01-04-2023",
+  "problems": [
+    {
+      "problemName": "Lower chest pain",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient presents with lower chest pain and fullness/pressure. This is a new symptom requiring evaluation.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2023-01-04",
+        "sourceSnippet": "CHIEF COMPLAINT / REASON FOR VISIT ===\nLower chest pain, fullness/pressure."
+      }
+    },
+    {
+      "problemName": "Hypertriglyceridemia",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Patient has a history of hypertriglyceridemia. No indication of current complications or changes.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2023-01-04",
+        "sourceSnippet": "MEDICAL HISTORY ===\nHistory of hypertriglyceridemia."
+      }
+    }
+  ]
+}

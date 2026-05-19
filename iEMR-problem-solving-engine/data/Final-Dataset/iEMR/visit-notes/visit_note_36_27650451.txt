@@ -1,0 +1,69 @@
+=== VISIT INFORMATION ===
+Visit Date: 04/29/2009 11:49  
+Visit Code: 27650451  
+Visit Type: Lab Review  
+
+=== CHIEF COMPLAINT ===
+Lab Review  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 58-year-old male. Current visit history for preventive care began on 03/17/2003.  
+
+=== ASSESSMENT AND PLAN ===
+
+PREVENTIVE CARE (Working Diagnosis)
+- Onset Date: 03/17/2003 00:00
+- Current Status: PREVENTIVE CARE (Working Diagnosis).
+- Assessment: PREVENTIVE CARE (Working Diagnosis).
+- Clinical Notes: I advised he wear seat belts. Reviewed all preventive tests and vaccinations.
+- Historical Context: Onset on 03/17/2003. First seen by me for PREVENTIVE CARE on 03/17/2003 12:41 PM. Problem details: Tests: CBC with diff 09/26/2007 NORMAL, LIPID PANEL 09/26/2007 HIGH Cholesterol, Total: 229 mg/dL, Triglycerides: 327 mg/dL, HDL Cholesterol: 31 mg/dL, LDL Cholesterol Calc: 133 mg/dL, PSA 02/14/2005 NORMAL 1.8, PSA 09/26/2007 NORMAL 1.7, T4 09/26/2007 NORMAL 6.4, TSH 09/26/2007 NORMAL 2.33, URINALYSIS 09/26/2007 NORMAL. Last seen by me for PREVENTIVE CARE on 09/26/2007 07:50 PM. ASSESSMENT at that time was: PREVENTIVE CARE (Working Diagnosis). Plans at that time: PSA (Pending), T4 (Pending), TSH (Pending), COMPREHENSIVE METABOLIC PANEL (Pending), CBC with diff (Pending), LIPID PANEL (Pending), URINALYSIS (Pending). Encounter Transcription by Kathy McCarville RN on 01/18/2008 02:47 pm. ASSESSMENT at that time was: PREVENTIVE CARE (Working Diagnosis). Encounter Laboratory Order by Kathy McCarville RN on 04/14/2008 02:11 pm. ASSESSMENT at that time was: PREVENTIVE CARE (Working Diagnosis). Plans at that time: PSA (Pending), T4 (Pending), TSH (Pending), COMPREHENSIVE METABOLIC PANEL (Pending), CBC with diff (Pending), LIPID PANEL (Pending), URINALYSIS (Pending).
+- Plan: CBC (Pending), CMP (Pending), Lipid Panel (Pending), UA (Pending), Vitamin D, 25-Hydroxy (Pending), T4 (Pending), PSA (Pending)
+
+=== ORDERS AND PLANS ===
+- CBC (plan)
+  Status: Pending
+  Order Date: 04/29/2009 11:51
+  Description: CBC
+  Instructions: CBC Pending
+
+- CMP (plan)
+  Status: Pending
+  Order Date: 04/29/2009 11:51
+  Description: CMP
+  Instructions: CMP Pending
+
+- Lipid Panel (plan)
+  Status: Pending
+  Order Date: 04/29/2009 11:51
+  Description: Lipid Panel
+  Instructions: Lipid Panel Pending
+
+- UA (plan)
+  Status: Pending
+  Order Date: 04/29/2009 11:51
+  Description: UA
+  Instructions: UA Pending
+
+- Vitamin D, 25-Hydroxy (plan)
+  Status: Pending
+  Order Date: 04/29/2009 11:51
+  Description: Vitamin D, 25-Hydroxy
+  Instructions: Vitamin D, 25-Hydroxy Pending
+
+- T4 (plan)
+  Status: Pending
+  Order Date: 04/29/2009 11:51
+  Description: T4
+  Instructions: T4 Pending
+
+- PSA (plan)
+  Status: Pending
+  Order Date: 04/29/2009 11:51
+  Description: PSA
+  Instructions: PSA Pending
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies: No known allergies  
+Test History: REVIEWED  
+
+=== END OF VISIT NOTE ===

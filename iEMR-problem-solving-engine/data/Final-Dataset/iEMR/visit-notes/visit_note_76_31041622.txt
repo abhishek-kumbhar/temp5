@@ -1,0 +1,37 @@
+=== VISIT INFORMATION ===
+Visit Date: 01/05/2014 15:57  
+Visit Code: 31041622  
+Visit Type: Visit Addendum  
+
+=== CHIEF COMPLAINT ===
+Elevated PSA, Biopsy Negative  
+
+=== HISTORY OF PRESENT ILLNESS ===
+- Elevated PSA: Presented as BORDERLINE PSA on 03/27/2013. First seen for BORDERLINE PSA on 03/27/2013. BORDERLINE PSA replaced by ELEVATED PSA on 11/24/2013. PSA levels: 11/22/13 - 5.8, 3/27/13 - 3.8, 1/2011 - 2.7, 12/2009 - 2.2, 9/2007 - 1.7, 2/2005 - 1.8. Last seen for ELEVATED PSA on 11/24/2013.
+- CAD: Onset on 12/11/2012. First seen for CAD on 12/11/2012. Tests include a comprehensive metabolic panel on 03/27/2013 (normal), fast coronary CT on 11/24/2012 (normal, total calcium score 8), and lipid panels on various dates. Last seen for CAD on 12/04/2013.
+
+=== ASSESSMENT AND PLAN ===
+
+ELEVATED PSA (Working Diagnosis)
+- Onset Date: 03/27/2013 19:55
+- Current Status: Elevated PSA, Biopsy Negative
+- Assessment: ELEVATED PSA (Working Diagnosis), Biopsy Negative.
+- Clinical Notes: There is no readable text content in the provided RTF text.
+- Historical Context: Presented as BORDERLINE PSA on 03/27/2013. BORDERLINE PSA replaced by ELEVATED PSA on 11/24/2013. PSA levels: 11/22/13 - 5.8, 3/27/13 - 3.8, 1/2011 - 2.7, 12/2009 - 2.2, 9/2007 - 1.7, 2/2005 - 1.8.
+- Plan: Consult Allen M Chernoff, MD for prostate biopsy.
+
+CAD (Working Diagnosis)
+- Onset Date: 12/11/2012 14:46
+- Current Status: CAD, Stress Test Negative
+- Assessment: CAD (Working Diagnosis), Stress Test Negative.
+- Historical Context: Onset on 12/11/2012. Tests include comprehensive metabolic panel (normal), fast coronary CT (normal, total calcium score 8), and lipid panels. Last seen for CAD on 12/04/2013.
+
+=== ORDERS AND PLANS ===
+- PROSTATE BX (Procedure)
+  Status: Complete
+  Order Date: 12/16/2013 11:14
+  Description: PROSTATE BX
+  Results/Findings: ALLEN M CHERNOFF, MD
+  Adjudication Notes: CONSULT ALLEN M CHERNOFF, MD. Adjudicated on 01/05/2014 by Kim Meyers.
+
+=== END OF VISIT NOTE ===

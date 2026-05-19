@@ -1,0 +1,42 @@
+{
+  "filename": "visit_note_9_14546963.txt",
+  "visitDate": "04-25-2003",
+  "problems": [
+    {
+      "problemName": "Back Pain",
+      "severity": "Yellow",
+      "status": "Improving",
+      "reasoning": "Back pain onset on 03/02/2001, much improved by last office visit on 03/17/2003. Assessment: Back pain (working diagnosis), much improved.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "14546963",
+        "sourceDate": "2003-04-25",
+        "sourceSnippet": "Assessment: Back pain (working diagnosis), much improved."
+      }
+    },
+    {
+      "problemName": "Hypercholesterolemia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Lipid panel shows Chol. 249, Trigly. 511, HDL 31. Assessment: Hypercholesterolemia (working diagnosis).",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "14546963",
+        "sourceDate": "2003-04-25",
+        "sourceSnippet": "Assessment: Hypercholesterolemia (working diagnosis)."
+      }
+    },
+    {
+      "problemName": "Punctate calcification in right upper renal pole",
+      "severity": "Red",
+      "status": "Under Evaluation",
+      "reasoning": "Impression: Punctate calcification in right upper renal pole, which may be cortical in location.",
+      "reasoningSource": {
+        "sourceType": "imagingReport",
+        "sourceId": "",
+        "sourceDate": "",
+        "sourceSnippet": "Impression: Punctate calcification in right upper renal pole, which may be cortical in location."
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "filename": "Office_Visit_Summary_CVS Health & MinuteClinic_2022-04-11_f7889d190a8aadd1b9414b5a3cb52b3d.txt",
+  "visitDate": "04-11-2022",
+  "problems": [
+    {
+      "problemName": "Contact with and (suspected) exposure to covid-19",
+      "severity": "Yellow",
+      "status": "Resolved",
+      "reasoning": "Negative COVID-19 test result indicates no current infection. Lab Interpretation: Normal at 04/11/2022.",
+      "reasoningSource": {
+        "sourceType": "labReport",
+        "sourceId": "",
+        "sourceDate": "2022-04-11",
+        "sourceSnippet": "LumiraDX SARS-COV-2 Rapid Result Antigen Test: Negative at 04/11/2022"
+      }
+    }
+  ]
+}

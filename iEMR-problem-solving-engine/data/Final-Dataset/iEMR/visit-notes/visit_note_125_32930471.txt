@@ -1,0 +1,37 @@
+=== VISIT INFORMATION ===
+Visit Date: 01/31/2024 17:56  
+Visit Code: 32930471  
+Visit Type: Lab Review  
+
+=== CHIEF COMPLAINT ===
+Elevated PSA
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 73-year-old male with a history of elevated PSA. The onset of the problem was on 07/31/2020. The patient has been biopsied twice, most recently under MRI guidance in August 2020, with benign results. He also has BPH. A PSA test on 06/01/2021 showed a high level of 4.6. The patient was last seen for elevated PSA on 01/30/2024, with an assessment of stability. The condition has been present since 2013 and was fully worked up in 2020, revealing BPH and likely prior prostatitis. The patient experienced pain following the biopsies, and no further biopsies are planned unless there is a major change in PSA levels.
+
+=== PAST MEDICAL HISTORY ===
+Allergies:  
+- CRESTOR - Developed myalgias.  
+- PRAVACHOL - Developed myalgias.  
+
+=== ASSESSMENT AND PLAN ===
+
+ELEVATED PSA #2 (Working Diagnosis)
+- Onset Date: 07/31/2020 11:53
+- Current Status: Doing Well
+- Assessment: ELEVATED PSA #2 (Working Diagnosis), Doing Well.
+- Clinical Notes: Repeat 11/2023 is Stable at 5.0!
+- Historical Context: Onset on 07/31/2020. First seen by me for ELEVATED PSA #2 on 07/31/2020 11:46 AM. Has been biopsied twice, most recently under MRI guidance in August 2020, with benign results. He has BPH as well. PSA test on 06/01/2021 was high at 4.6. Last seen on 01/30/2024 with a stable assessment. Present since 2013, fully worked up in 2020, revealing BPH and likely prior prostatitis. No further biopsies planned unless major PSA change occurs.
+
+=== ACTIVE MEDICATIONS ===
+- VITAMIN D3 1000 int. units
+  Prescription: 3 TABLET PO QD
+
+=== DISCONTINUED MEDICATIONS ===
+- CIPROFLOXACIN 500 MG
+  Prescription: 1 TAB ORAL BID for 15 days
+
+=== ADDITIONAL CLINICAL NOTES ===
+Repeat PSA in November 2023 is stable at 5.0.
+
+=== END OF VISIT NOTE ===

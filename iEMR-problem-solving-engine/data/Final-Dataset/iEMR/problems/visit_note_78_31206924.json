@@ -1,0 +1,18 @@
+{
+  "filename": "visit_note_78_31206924.txt",
+  "visitDate": "03-26-2014",
+  "problems": [
+    {
+      "problemName": "Myalgias",
+      "severity": "Yellow",
+      "status": "Resolved",
+      "reasoning": "Patient developed myalgias from PRAVACHOL, which is no longer listed as an active medication.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "31206924",
+        "sourceDate": "2014-03-26",
+        "sourceSnippet": "Allergies: - PRAVACHOL - Developed myalgias."
+      }
+    }
+  ]
+}

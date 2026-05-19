@@ -1,0 +1,84 @@
+=== VISIT INFORMATION ===
+Visit Date: 04/28/2005 18:57  
+Visit Code: 24226344  
+Visit Type: Phone Encounter  
+
+=== CHIEF COMPLAINT ===
+Back pain and hemorrhoids
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 54-year-old male presenting with back pain and hemorrhoids. 
+
+**Back Pain:**  
+- Onset on 01/20/2005.  
+- First seen for back pain on 01/20/2005 at 11:55 AM.  
+- Last seen for back pain on 02/21/2005 at 12:26 PM.  
+- The pain is located off to the right side near the iliac crest and is improving. It bothers him after a full meal and can wake him up at night. The condition is much improved, and a musculoskeletal component is suspected. Further workup may include a CAT scan with infusion or an upper GI with small bowel follow-through if the condition does not improve.
+
+**Hemorrhoids:**  
+- Onset on 04/28/2005.  
+- The patient has a palpable lump that worsens with exercise and is associated with constipation. Anusol provides some relief. The patient plans to use Golytely to purge once, and Sitz baths and daily Anusol are recommended. Follow-up is advised if symptoms persist.
+
+=== PAST MEDICAL HISTORY ===
+- Cauterization of hemorrhoids on 01/01/1962, hospitalized.
+
+=== SOCIAL HISTORY ===
+- Exercise: Jogs 2 miles/day five days per week since 2000.
+- Alcohol: Consumes wine 2-3 glasses per week for 4 years.
+- Employment: CEO of Intelligent Medical Objects since 1994.
+- Family: Married with children. Daughter Ivana, 21, studying computer science at UCSF. Son Andre, 18, will attend Dominican University for computer science. Wife Theresa is a gynecologist.
+- Tobacco: Occasionally smoked in the 1970s.
+
+=== FAMILY HISTORY ===
+- Brother (Brad): Alive, healthy.
+- Brother (Frydown): Alive, healthy, peptic ulcer disease.
+- Brother (Shon): Alive, healthy.
+- Father (Mahmood): Deceased, cause of death CVA, had intestinal ulcers, hypertension with low pulse, and colonic fistulas.
+- Mother (Telat): Alive, healthy, memory problems likely due to head trauma.
+- Sister (Faridh): Alive, healthy.
+
+=== ASSESSMENT AND PLAN ===
+
+**HEMORRHOIDS (Working Diagnosis)**
+- Onset Date: 04/28/2005 19:10
+- Current Status: Working Diagnosis
+- Assessment: The patient has a hemorrhoid for the last few weeks. It is a palpable lump. Anusol helps but worsens with exercise, and the patient is a bit constipated. Golytely will be used once for purging. Sitz baths and daily Anusol are recommended. Follow-up if symptoms persist.
+- Plan: Use of NULYTELY for hemorrhoids.
+
+**BACK PAIN (Working Diagnosis)**
+- Onset Date: 01/20/2005 12:02
+- Current Status: Much improved
+- Assessment: Etiology never clear, seemed musculoskeletal in origin. The condition is dying down.
+- Historical Context: First seen on 01/20/2005, last seen on 02/21/2005. The pain is off to the right side near the iliac crest, improving but can be bothersome after meals and at night. Further workup may include a CAT scan or upper GI if no improvement.
+
+=== ACTIVE MEDICATIONS ===
+- NULYTELY  
+  Prescription: As directed. May not substitute. Known as POLYETHYLENE GLYCOL 3350-POTASSIUM-SODIUM BICARBONATE-SODIUM. Quantity: #1 gallon.  
+  Start Date: 04/28/2005 19:17  
+  Reason: Hemorrhoids  
+
+=== ORDERS AND PLANS ===
+- URINALYSIS (Complete)  
+  Status: Complete  
+  Order Date: 04/28/2005 18:57  
+  Description: URINALYSIS  
+  Results/Findings: NORMAL  
+  Adjudication Notes: NORMAL Adjudicated on 04/28/2005 by Kim Meyers.  
+
+- CHOL/HDL/LDL (Complete)  
+  Status: Complete  
+  Order Date: 04/28/2005 18:57  
+  Description: CHOL/HDL/LDL  
+  Results/Findings: 225/43/144  
+  Adjudication Notes: ABNORMAL 225/43/144. Adjudicated on 04/28/2005 by Kim Meyers.  
+
+- CMP (Complete)  
+  Status: Complete  
+  Order Date: 04/28/2005 18:57  
+  Description: CMP  
+  Adjudication Notes: NORMAL Adjudicated on 04/28/2005 by Kim Meyers.  
+
+=== ADDITIONAL CLINICAL NOTES ===
+- The patient is compliant with medications such as Valium and Vicodin, with no side effects or allergic reactions. These medications are effective and will be continued as adjudicated on 02/11/2005 by Kim Meyers.
+
+=== END OF VISIT NOTE ===

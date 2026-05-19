@@ -1,0 +1,67 @@
+=== VISIT INFORMATION ===
+Visit Date: 11/27/2012 16:59  
+Visit Code: 30203106  
+Visit Type: Email  
+
+=== CHIEF COMPLAINT ===
+Hypercholesterolemia under evaluation
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 62-year-old male.  
+
+HYPERCHOLESTEROLEMIA:  
+- Onset on 04/25/2003.  
+- First seen for hypercholesterolemia on 04/25/2003 11:46 AM.  
+- Tests:  
+  - CHOL/HDL/LDL 02/23/2005 ABNORMAL 225/43/144  
+  - Comp. Metabolic Panel (14) 08/03/2011 NORMAL  
+  - LIPID PANEL 09/26/2007 HIGH Cholesterol, Total: 229 mg/dL, Triglycerides: 327 mg/dL, HDL Cholesterol: 31 mg/dL, LDL Cholesterol Calc: 133 mg/dL  
+  - Lipid Panel 10/27/2012 HIGH Cholesterol, Total: 231 mg/dL, HDL Cholesterol: 38 mg/dL, LDL Cholesterol Calc: 164 mg/dL  
+  - Lipid Panel 08/03/2011 CLOSE TO GOAL Cholesterol - 184, Triglycerides: 189 mg/dL, HDL Cholesterol: 33 mg/dL, LDL Cholesterol - 113 mg/dL  
+  - Lipid Panel 01/21/2011 HIGH Cholesterol, Total: 273 mg/dL, Triglycerides: 243 mg/dL, HDL - 42, LDL Cholesterol -183 mg/dL  
+- Last seen for hypercholesterolemia on 10/30/2012 01:32 PM.  
+- Assessment at that time: Could not get along with Statins. Will have him try Zetia.  
+
+PERINEAL PAIN:  
+- Onset on 01/19/2011.  
+- First seen for perineal pain on 01/19/2011 09:59 AM.  
+- Tests:  
+  - URINALYSIS 08/03/2011 ABNORMAL Abnormal Results: Specific Gravity: >=1.030, RBC: 4-10 /hpf  
+  - URINALYSIS 01/21/2011 NORMAL  
+  - URINE CULTURE 01/21/2011 NO GROWTH  
+- Last seen for perineal pain on 11/22/2011 03:51 PM.  
+- Assessment at that time: Doing well with OTC medication. Uses Motrin on occasion.  
+
+=== ASSESSMENT AND PLAN ===
+
+HYPERCHOLESTEROLEMIA (Working Diagnosis)  
+- Onset Date: 04/25/2003 12:17  
+- Current Status: Under Evaluation  
+- Assessment: Coronary Calcium score is very low, so will prescribe Zetia if he can tolerate that.  
+- Clinical Notes: Coronary Calcium score is very low, so will prescribe Zetia if he can tolerate that.  
+- Historical Context: Onset on 04/25/2003. First seen by me for hypercholesterolemia on 04/25/2003 11:46 AM.  
+- Plan: Zetia 10 MG 1 TABLET PO QD  
+
+PERINEAL PAIN (Established Diagnosis)  
+- Onset Date: 01/19/2011 10:04  
+- End Date: 11/27/2012 17:01  
+- Current Status: Resolved  
+- Assessment: Doing Well  
+
+=== ACTIVE MEDICATIONS ===
+- ZETIA  
+  Prescription: ZETIA 10 MG 1 TABLET PO QD. May substitute. This drug is also known as EZETIMIBE. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. Reason: HYPERCHOLESTEROLEMIA. This medication was started on 10/30/2012.  
+  Start Date: 10/30/2012 15:37  
+
+=== ORDERS AND PLANS ===
+- Comp. Metabolic Panel (14) (plan)  
+  Status: Pending  
+  Order Date: 10/22/2012 17:08  
+  Description: Comp. Metabolic Panel (14)  
+  Instructions: Comp. Metabolic Panel (14) Pending  
+  Results/Findings: NORMAL  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Electronically signed by Dr. Kim Meyers  
+
+=== END OF VISIT NOTE ===

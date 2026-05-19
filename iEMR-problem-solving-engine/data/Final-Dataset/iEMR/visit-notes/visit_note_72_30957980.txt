@@ -1,0 +1,38 @@
+=== VISIT INFORMATION ===
+Visit Date: 11/24/2013 16:47  
+Visit Code: 30957980  
+Visit Type: Email  
+
+=== CHIEF COMPLAINT ===
+Elevated PSA under evaluation
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 63-year-old male. Presented as BORDERLINE PSA on 03/27/2013. First seen for BORDERLINE PSA on 03/27/2013 at 05:10 PM. BORDERLINE PSA was replaced by ELEVATED PSA on 11/24/2013. The PSA levels over time are as follows:  
+- 11/22/13: 5.8  
+- 3/27/13: 3.8  
+- 1/2011: 2.7  
+- 12/2009: 2.2  
+- 9/2007: 1.7  
+- 2/2005: 1.8  
+
+The PSA went up another 2 points in the last 6 months and is now abnormal. The prostate did not feel suspicious. Consideration for the University of Michigan Mi Prostate urine test and urological evaluation. Inquiry if PSA was done after recent sexual activity within a day.
+
+=== ASSESSMENT AND PLAN ===
+
+ELEVATED PSA (Working Diagnosis)
+- Onset Date: 03/27/2013 19:55
+- Current Status: Under Evaluation
+- Assessment: ELEVATED PSA (Working Diagnosis), Under Evaluation.
+- Clinical Notes: He will want your Prior PSA's which are as follows:  
+  - 11/22/13: 5.8  
+  - 3/27/13: 3.8  
+  - 1/2011: 2.7  
+  - 12/2009: 2.2  
+  - 9/2007: 1.7  
+  - 2/2005: 1.8
+- Historical Context: Last seen for ELEVATED PSA on 11/24/2013 at 03:34 PM. The assessment at that time was ELEVATED PSA (Working Diagnosis), Under Evaluation. The PSA went up another 2 points in the last 6 months and is now abnormal. The prostate did not feel suspicious. Consideration for the University of Michigan Mi Prostate urine test and urological evaluation. Inquiry if PSA was done after recent sexual activity within a day.
+
+=== ADDITIONAL CLINICAL NOTES ===
+Electronically signed by Dr. Kim Meyers
+
+=== END OF VISIT NOTE ===

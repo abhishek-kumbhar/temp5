@@ -1,0 +1,64 @@
+=== VISIT INFORMATION ===
+Visit Date: 12/11/2012 14:45  
+Visit Code: 30240346  
+Visit Type: Office Visit  
+
+=== CHIEF COMPLAINT ===
+Hemorrhoids
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 62-year-old male presenting with hemorrhoids. The condition was first seen by Dr. Kim Meyers on 12/11/2012 at 12:52 PM. The patient reports a recurrence and is concerned about a possible infection after thinking he popped a hole in it.
+
+=== PHYSICAL EXAMINATION ===
+General - Relaxed and well kempt.  
+Rectal - No masses, Prostate 2 Plus.  
+Rectum - Abnormal: external hemorrhoids, tender to palpation, no rectal masses, heme negative.  
+
+=== ASSESSMENT AND PLAN ===
+
+HEMORRHOIDS #2 (Working Diagnosis)
+- Onset Date: 12/11/2012 12:52
+- Current Status: Under Evaluation
+- Assessment: HEMORRHOIDS #2 (Working Diagnosis).
+- Clinical Notes: Treat with Rectal Suppository.
+- Historical Context: Onset on 12/11/2012. First seen by Dr. Kim Meyers for HEMORRHOIDS #2 on 12/11/2012 12:52 PM. Has a recurrence. He thinks he popped a hole in it. Worried about infection.
+- Plan: ANUSOL HC 25 MG 1 SUPP PR QD
+
+CAD (Working Diagnosis)
+- Onset Date: 12/11/2012 14:46
+- Current Status: Working Diagnosis
+- Assessment: CAD (Working Diagnosis).
+
+PREVENTIVE CARE (Working Diagnosis)
+- Onset Date: 03/17/2003 00:00
+- Current Status: Working Diagnosis
+- Assessment: PREVENTIVE CARE (Working Diagnosis).
+- Clinical Notes: Needs a Colonoscope.
+- Historical Context: Onset on 03/17/2003. First seen by Dr. Kim Meyers for PREVENTIVE CARE on 03/17/2003 12:41 PM. Last seen on 10/22/2012 05:06 PM. Various tests conducted with normal results except for high cholesterol levels noted in lipid panels.
+- Plan: COLONOSCOPY
+
+=== ACTIVE MEDICATIONS ===
+- ANUSOL HC  
+  Prescription: ANUSOL HC 25 MG 1 SUPP PR QD. May substitute. This drug is also known as HYDROCORTISONE. Quantity: #7 Ref. x1. Reason: HEMORRHOIDS #2. This medication was started on 12/11/2012.
+
+- ZETIA  
+  Prescription: ZETIA 10 MG 1 TABLET PO QD. May substitute. This drug is also known as EZETIMIBE. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. Reason: HYPERCHOLESTEROLEMIA. This medication was started on 10/30/2012.
+
+=== ORDERS AND PLANS ===
+- FAST CORONARY CT (Tests)  
+  Status: Complete  
+  Order Date: 12/11/2012 12:52  
+  Description: FAST CORONARY CT  
+  Results/Findings: Your total calcium score is 8. Diagnosis: Minimal plaque burden Low CVD risk. Left Anterior Descending (LAD) 1, Left Circumflex (LCX) 1, Posterior Descending Artery (PDA) 6, Total 8.  
+  Adjudication Notes: NORMAL Your total calcium score is 8. Diagnosis: Minimal plaque burden Low CVD risk. Left Anterior Descending (LAD) 1, Left Circumflex (LCX) 1, Posterior Descending Artery (PDA) 6, Total 8. Adjudicated on 12/11/2012 by Kim Meyers.
+
+- COLONOSCOPY (Tests)  
+  Status: Pending  
+  Order Date: 12/11/2012 14:48  
+  Description: COLONOSCOPY  
+  Instructions: COLONOSCOPY Dr. Manoj Mehta Pending
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies: PRAVACHOL - Developed myalgias.  
+
+=== END OF VISIT NOTE ===

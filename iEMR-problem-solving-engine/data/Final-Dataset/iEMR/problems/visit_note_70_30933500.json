@@ -1,0 +1,42 @@
+{
+  "filename": "visit_note_70_30933500.txt",
+  "visitDate": "11-14-2013",
+  "problems": [
+    {
+      "problemName": "Coronary Artery Disease (CAD)",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "CAD not at goal, plan includes Stress Echocardiogram. Last assessment on 11/13/2013 indicated CAD (Working Diagnosis), not at goal.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30933500",
+        "sourceDate": "2013-11-14",
+        "sourceSnippet": "Assessment: CAD (Working Diagnosis), Not at Goal. Plan: Will do a Stress Echocardiogram."
+      }
+    },
+    {
+      "problemName": "Sinus Infection",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Nasonex prescribed for sinus infection, indicating active treatment.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30933500",
+        "sourceDate": "2013-11-14",
+        "sourceSnippet": "Prescription: NASONEX 2 puffs into each Nostril twice a day for a week, then once a day BID. Reason: SINUS INFECTION."
+      }
+    },
+    {
+      "problemName": "Allergy to Pravachol",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient developed myalgias from Pravachol, indicating an active allergy.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30933500",
+        "sourceDate": "2013-11-14",
+        "sourceSnippet": "Allergies: PRAVACHOL - Developed myalgias."
+      }
+    }
+  ]
+}

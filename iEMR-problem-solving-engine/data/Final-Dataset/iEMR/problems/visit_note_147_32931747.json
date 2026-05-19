@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_147_32931747.txt",
+  "visitDate": "10-02-2025",
+  "problems": [
+    {
+      "problemName": "Lumbar Radiculopathy",
+      "severity": "Red",
+      "status": "Worsening",
+      "reasoning": "Symptoms increased with extension from buttocks to groin and thigh, suggesting L5 - S1 radiculopathy. MRI showed diffuse DJD and disc foraminal encroachment.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931747",
+        "sourceDate": "2025-10-02",
+        "sourceSnippet": "Symptoms increased with extension from buttocks to groin and thigh, suggesting L5 - S1 radiculopathy. Temporary improvement with Medrol dose pack. Nocturnal symptoms interfere with sleep. MRI showed diffuse DJD and disc foraminal encroachment."
+      }
+    },
+    {
+      "problemName": "Buttocks Pain - Left Sided",
+      "severity": "Yellow",
+      "status": "Worsening",
+      "reasoning": "Replaced by lumbar radiculopathy. Imaging indicated due to nocturnal pain. Suspected disc issue, but nocturnal symptoms raise concern for cancer or intrathecal lesion.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931747",
+        "sourceDate": "2025-10-02",
+        "sourceSnippet": "Replaced by lumbar radiculopathy. Imaging indicated due to nocturnal pain. Suspected disc issue, but nocturnal symptoms raise concern for cancer or intrathecal lesion."
+      }
+    }
+  ]
+}

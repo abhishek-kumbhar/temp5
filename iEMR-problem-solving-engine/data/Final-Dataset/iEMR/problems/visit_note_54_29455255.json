@@ -1,0 +1,42 @@
+{
+  "filename": "visit_note_54_29455255.txt",
+  "visitDate": "11-23-2011",
+  "problems": [
+    {
+      "problemName": "Hypercholesterolemia",
+      "severity": "Yellow",
+      "status": "Worsening",
+      "reasoning": "Hypercholesterolemia is worsening, and Pravastatin was started. Lipid Panel shows high cholesterol levels.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "29455255",
+        "sourceDate": "2011-11-23",
+        "sourceSnippet": "Assessment: HYPERCHOLESTEROLEMIA (Working Diagnosis), Worse."
+      }
+    },
+    {
+      "problemName": "Low Vitamin D Level",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Low Vitamin D level is under evaluation, and Vitamin D3 was started. Vitamin D level is low at 22.6 ng/mL.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "29455255",
+        "sourceDate": "2011-11-23",
+        "sourceSnippet": "Assessment: LOW VITAMIN D LEVEL (Working Diagnosis), Under Evaluation."
+      }
+    },
+    {
+      "problemName": "Hematuria",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Hematuria has no recurrence with negative CT scan, cytology, and repeat urine.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "29455255",
+        "sourceDate": "2011-11-23",
+        "sourceSnippet": "Assessment: HEMATURIA (Working Diagnosis), No Recurrence."
+      }
+    }
+  ]
+}

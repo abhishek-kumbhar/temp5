@@ -1,0 +1,30 @@
+{
+  "filename": "Hospital_Encounter_Summary_Advocate Aurora Health_2023-02-24_914013bb21ec0500ff67272f1080f054.txt",
+  "visitDate": "02-24-2023",
+  "problems": [
+    {
+      "problemName": "Chest pain",
+      "severity": "Yellow",
+      "status": "Under Evaluation",
+      "reasoning": "The patient underwent a myocardial perfusion study due to chest pain. No suspicious fixed or reversible perfusion abnormality was appreciated.",
+      "reasoningSource": {
+        "sourceType": "imagingReport",
+        "sourceId": "",
+        "sourceDate": "2023-02-24",
+        "sourceSnippet": "EXAM: NM MYOCARDIAL PERFUSION SPECT MULTI\nDATE: 02/24/2023\nCLINICAL INDICATION: 72-year-old male, with chest pain\nCOMPARISON: No previous.\nPROCEDURE: A one day rest-stress myocardial perfusion study is obtained."
+      }
+    },
+    {
+      "problemName": "Use of miconazole cream",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Miconazole cream is prescribed, indicating an active dermatological condition requiring treatment.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2023-02-24",
+        "sourceSnippet": "ACTIVE MEDICATIONS\nmiconazole (MITRAZOLE) 2 % cream: 02/24/2023"
+      }
+    }
+  ]
+}

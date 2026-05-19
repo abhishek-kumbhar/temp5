@@ -1,0 +1,114 @@
+=== VISIT INFORMATION ===
+Visit Date: 11/23/2011 13:11  
+Visit Code: 29455255  
+Visit Type: Lab Review  
+
+=== CHIEF COMPLAINT ===
+Lab Review  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 61-year-old male.  
+
+=== ASSESSMENT AND PLAN ===
+
+HYPERCHOLESTEROLEMIA (Working Diagnosis)
+- Onset Date: 04/25/2003 12:17
+- Current Status: Worse
+- Assessment: HYPERCHOLESTEROLEMIA (Working Diagnosis), Worse.
+- Clinical Notes: Will start Pravastatin. Given written information regarding side effects.
+- Historical Context: Onset on 04/25/2003. First seen by me for HYPERCHOLESTEROLEMIA on 04/25/2003 11:46 AM. Last seen by me for HYPERCHOLESTEROLEMIA on 11/22/2011 03:51 PM. ASSESSMENT at that time was: HYPERCHOLESTEROLEMIA (Working Diagnosis), Diet Controlled.
+- Plan: Start Pravastatin. Statin Warnings provided.
+
+LOW VITAMIN D LEVEL (Working Diagnosis)
+- Onset Date: 01/21/2011 14:27
+- Current Status: Under Evaluation
+- Assessment: LOW VITAMIN D LEVEL (Working Diagnosis), Under Evaluation.
+- Clinical Notes: Has been noncompliant. Will get him on Vit D. The Vitamin D level is low. Will start treatment. Patient advised to repeat Vitamin D level in approximately 4 months.
+- Historical Context: Onset on 01/21/2011. First seen by me for LOW VITAMIN D LEVEL on 01/21/2011 02:27 PM. Last seen by me for LOW VITAMIN D LEVEL on 11/22/2011 03:51 PM. ASSESSMENT at that time was: LOW VITAMIN D LEVEL (Working Diagnosis), Under Evaluation.
+- Plan: Start Vitamin D3.
+
+HEMATURIA (Working Diagnosis)
+- Onset Date: 08/14/2011 15:04
+- Current Status: No Recurrence
+- Assessment: HEMATURIA (Working Diagnosis), No Recurrence.
+- Clinical Notes: Neg CT scan, neg cytology and repeat urine.
+- Historical Context: Onset on 08/14/2011. First seen by me for HEMATURIA on 08/14/2011 03:03 PM. Last seen by me for HEMATURIA on 11/22/2011 03:51 PM. ASSESSMENT at that time was: HEMATURIA (Working Diagnosis), Under Evaluation.
+
+=== ACTIVE MEDICATIONS ===
+- PRAVASTATIN  
+  Prescription: PRAVASTATIN 20 MG 1 TAB ORAL QHS. May substitute. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. Reason: HYPERCHOLESTEROLEMIA. This medication was started on 11/23/2011.  
+  Start Date: 11/23/2011 14:19
+
+- VITAMIN D3  
+  Prescription: VITAMIN D3 1000 int. units 1 TABLET PO QD. May not Substitute. This drug is also known as CHOLECALCIFEROL. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. Reason: LOW VITAMIN D LEVEL. This medication was started on 11/23/2011.  
+  Start Date: 11/23/2011 14:22
+
+=== ORDERS AND PLANS ===
+- Glycohemoglobin (GHb),Total (plan)  
+  Status: Pending  
+  Order Date: 11/22/2011 13:46  
+  Description: Glycohemoglobin (GHb),Total  
+  Instructions: Glycohemoglobin (GHb),Total Pending  
+  Results/Findings: 6.6  
+  Adjudication Notes: NORMAL 6.6. 
+
+- CMP (plan)  
+  Status: Pending  
+  Order Date: 11/22/2011 13:45  
+  Description: CMP  
+  Instructions: CMP Pending  
+  Adjudication Notes: NORMAL 
+
+- Vitamin D, 25-Hydroxy (plan)  
+  Status: Pending  
+  Order Date: 11/22/2011 13:45  
+  Description: Vitamin D, 25-Hydroxy  
+  Instructions: Vitamin D, 25-Hydroxy Pending  
+  Results/Findings: 22.6 ng/mL  
+  Adjudication Notes: LOW 22.6 ng/mL. 
+
+- T4 (plan)  
+  Status: Pending  
+  Order Date: 11/22/2011 13:45  
+  Description: T4  
+  Instructions: T4 Pending  
+  Results/Findings: 6.3  
+  Adjudication Notes: NORMAL 6.3. 
+
+- UA (plan)  
+  Status: Pending  
+  Order Date: 11/22/2011 13:45  
+  Description: UA  
+  Instructions: UA Pending  
+  Adjudication Notes: NORMAL 
+
+- PSA (plan)  
+  Status: Pending  
+  Order Date: 11/22/2011 13:45  
+  Description: PSA  
+  Instructions: PSA Pending  
+  Results/Findings: 2.7  
+  Adjudication Notes: NORMAL 2.7. 
+
+- Lipid Panel (plan)  
+  Status: Pending  
+  Order Date: 11/22/2011 13:45  
+  Description: Lipid Panel  
+  Instructions: Lipid Panel Pending  
+  Results/Findings: Cholesterol, Total: 241 mg/dL, HDL Cholesterol: 37 mg/dL, LDL Cholesterol - 166 mg/dL  
+  Adjudication Notes: HIGH Cholesterol, Total: 241 mg/dL, HDL Cholesterol: 37 mg/dL, LDL Cholesterol - 166 mg/dL. 
+
+- CBC (plan)  
+  Status: Pending  
+  Order Date: 11/22/2011 13:45  
+  Description: CBC  
+  Instructions: CBC Pending  
+  Adjudication Notes: NORMAL 
+
+- Statin Warnings (plan)  
+  Status: Pending  
+  Order Date: 11/23/2011 14:19  
+  Description: Statin Warnings  
+  Instructions: Statin Warnings Statin Warnings - Pravastatin Pending
+
+=== END OF VISIT NOTE ===

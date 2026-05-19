@@ -1,0 +1,18 @@
+{
+  "filename": "visit_note_11_14552240.txt",
+  "visitDate": "04-29-2003",
+  "problems": [
+    {
+      "problemName": "Hypercholesterolemia",
+      "severity": "Yellow",
+      "status": "Improving",
+      "reasoning": "Recheck is improved. Will work on diet and check again in 3 months.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "14552240",
+        "sourceDate": "2003-04-29",
+        "sourceSnippet": "Recheck is improved. Will work on diet and check again in 3 months."
+      }
+    }
+  ]
+}

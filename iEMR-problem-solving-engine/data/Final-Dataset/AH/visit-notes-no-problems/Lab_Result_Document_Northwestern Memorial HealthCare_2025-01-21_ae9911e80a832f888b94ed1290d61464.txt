@@ -1,0 +1,30 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Lab_Result_Document
+Document Date: 01/21/2025
+Organization: Northwestern Memorial HealthCare
+Location: NM Grayslake Outpatient Center, 1475 E BELVIDERE RD, GRAYSLAKE IL 60030
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 8/28/1950
+Gender: Male
+Phone: M: 847-344-0849 H: 847-362-0079 W: 847-272-1242
+Address: 1310 Saint William Dr, Libertyville, IL 60048-12*
+
+=== LABORATORY RESULTS ===
+Creatinine: 1.00 mg/dL (Range: 0.60 - 1.30)
+eGFRcr (CKD-EPI 2021): 79 mL/min/1.73 m² (Range: >=60)
+Collected: 1/20/2025 1929
+Type/Src: Blood/Venous
+Authorized by: Meyers, Kim Charles, MD
+Verified On: 1/20/2025 1930
+
+=== PROVIDERS ===
+Name: Meyers, Kim Charles, MD
+
+=== ADDITIONAL SECTIONS ===
+Resulting Lab Contact Information: GLPOC NM GRAYSLAKE OUTPATIENT CENTER POINT OF CARE TESTING, 1475 E. Belvidere Rd., Grayslake IL 60030
+Director: John Lee, MD
+Printed: 01/20/25 19:30
+
+=== END OF VISIT NOTE ===

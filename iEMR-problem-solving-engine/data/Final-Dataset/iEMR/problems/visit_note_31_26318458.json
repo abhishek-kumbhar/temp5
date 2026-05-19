@@ -1,0 +1,102 @@
+{
+  "filename": "visit_note_31_26318458.txt",
+  "visitDate": "09-25-2007",
+  "problems": [
+    {
+      "problemName": "Visual Loss, One Eye",
+      "severity": "Red",
+      "status": "Under Evaluation",
+      "reasoning": "Recent onset with normal MRI and MRA, under evaluation with ESR pending. Appears related to sleep position.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "26318458",
+        "sourceDate": "2007-09-25",
+        "sourceSnippet": "VISUAL LOSS, ONE EYE (Working Diagnosis), Under Evaluation. MRI and MRA normal. Getting ESR. Appears to be just a lack of sleep and sleeping on eye."
+      }
+    },
+    {
+      "problemName": "Headache",
+      "severity": "Red",
+      "status": "Under Evaluation",
+      "reasoning": "Recent onset with normal MRI and MRA, under evaluation with ESR pending. Appears related to lack of sleep.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "26318458",
+        "sourceDate": "2007-09-25",
+        "sourceSnippet": "HEADACHE (Working Diagnosis), Under Evaluation. MRI and MRA normal. Getting ESR. Appears to be just a lack of sleep."
+      }
+    },
+    {
+      "problemName": "Abnormal LFTs",
+      "severity": "Yellow",
+      "status": "Under Evaluation",
+      "reasoning": "Persisting abnormal liver function tests, under evaluation.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "26318458",
+        "sourceDate": "2007-09-25",
+        "sourceSnippet": "ABNORMAL LFT'S (Working Diagnosis), Under Evaluation."
+      }
+    },
+    {
+      "problemName": "Hypercholesterolemia",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Cholesterol levels close to goal, ongoing management.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "26318458",
+        "sourceDate": "2007-09-25",
+        "sourceSnippet": "HYPERCHOLESTEROLEMIA (Working Diagnosis), Close to Goal."
+      }
+    },
+    {
+      "problemName": "Hemorrhoids",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Stable condition, no active treatment required.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "26318458",
+        "sourceDate": "2007-09-25",
+        "sourceSnippet": "HEMORRHOIDS (Working Diagnosis), Stable."
+      }
+    },
+    {
+      "problemName": "Back Pain",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Previously stable, now resolved.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "26318458",
+        "sourceDate": "2007-09-25",
+        "sourceSnippet": "BACK PAIN (Established Diagnosis) (Status changed to Resolved), Stable."
+      }
+    },
+    {
+      "problemName": "Chest Pain",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Resolved with no recurrence.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "26318458",
+        "sourceDate": "2007-09-25",
+        "sourceSnippet": "CHEST PAIN (Established Diagnosis) (Status changed to Resolved), No Recurrence."
+      }
+    },
+    {
+      "problemName": "Colon Polyps",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Personal history, pending follow-up colonoscopy.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "26318458",
+        "sourceDate": "2007-09-25",
+        "sourceSnippet": "COLON POLYPS (Working Diagnosis), Personal History of this."
+      }
+    }
+  ]
+}

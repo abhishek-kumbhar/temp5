@@ -1,0 +1,98 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary  
+Document Date: 02/24/2023  
+Encounter Type: Hospital Encounter  
+Organization: AURORA HEALTH CARE RADIOLOGY  
+Location: CONDELL MED CTR CARDIO VASCULAR  
+Location Type: Cardiology  
+
+=== PATIENT INFORMATION ===
+Name: Frank F Naeymi-Rad  
+Date of Birth: 1950-08-28  
+Gender: male  
+Phone: +1-847-344-0849  
+Email: frankrad@yahoo.com  
+Address: 1240 woodfield lane, LIBERTYVILLE, IL 60048-1274  
+
+=== CHIEF COMPLAINT / REASON FOR VISIT ===
+72-year-old male, with chest pain  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient underwent a stress electrocardiography using the Bruce protocol. The stress ECG was normal, and the baseline ECG showed normal sinus rhythm. The patient exercised for 8 minutes to protocol stage 3, achieving a maximal work rate of 10.1 METs. Exercise was terminated due to the achievement of target heart rate. The maximal heart rate during stress was 136 bpm (92% of maximal predicted heart rate), with a maximal predicted heart rate of 148 bpm. The target heart rate was 126 bpm, which was not achieved. The rate-pressure product for the peak heart rate and blood pressure was 21760 mmHg/min.  
+
+=== PHYSICAL EXAMINATION ===
+Baseline ECG: Normal sinus rhythm.  
+
+=== SOCIAL HISTORY ===
+Sex assigned at birth at 08/28/1950; Sex at 10/03/2018; History of tobacco use: Current smoker; Related person: Theresa Kepic (Spouse, emergency contact) | phone: +1-847-899-4809; Tobacco smoking status NHIS: Ex-smoker at 04/22/2019; Tobacco use and exposure: Smokeless tobacco non-user at 04/22/2019  
+
+=== ASSESSMENT AND PLAN ===
+The stress ECG is normal. No scintigraphic finding of a suspicious focal reversible perfusion abnormality. The estimated left ventricular ejection fraction is normal at 64%. No gross wall motion akinesis. Normal wall thickening.  
+
+=== ACTIVE MEDICATIONS ===
+miconazole (MITRAZOLE) 2 % cream: 02/24/2023  
+
+=== LABORATORY RESULTS ===
+Radiology Study observation (narrative) of Chest/Thorax, Date: 02/24/2023  
+Predicted HR Max, Date: 02/24/2023  
+
+=== PROCEDURES ===
+NUC MED MYOCARDIAL PERFUSION SPECT MULTI(final), Date: 02/24/2023  
+Stress test only(final), Date: 02/24/2023  
+
+=== PROVIDERS ===
+Name: Advocate (ADMG) Identity, Date: 02/24/2023  
+Name: Lynne Hembd RN, Specialty: Registered Nurse, Date: 02/24/2023  
+Name: Mark Chyna MD, Specialty: Internal Medicine, Address: 890 GARFIELD AVE STE 209 LIBERTYVILLE IL 60048, Phone: +1-847-367-3843, Date: 02/24/2023  
+
+=== DOCUMENT TEXT (FULL) ===
+*Advocate Condell Medical Center*  
+*Cardiodiagnostics*  
+801 S. Milwaukee Avenue  
+Libertyville, IL 60048  
+(847) 362-2900  
+Stress Electrocardiography  
+Bruce protocol  
+Patient: Naeymi-Rad, Frank F Study Date/Time: Feb 24 2023 9:40AM  
+MRN: 6621447 FIN#: 10389870397  
+DOB: 08/28/1950 Ht/Wt: 177.8cm 79.8kg  
+Age: 72 BSA/BMI: 1.99m^2 25.2kg/m^2  
+Gender: M Baseline BP:  
+Ordering Physician: Chyna, Mark J  
+Referring Physician: Chyna, Mark J  
+Attending Physician: Chyna, Mark J  
+Diagnostic Physician: Fahd Jajeh, MD  
+Nurse: Wennerstrom, Lynne  
+NUCLEAR IMAGING RESULTS REPORTED SEPARATELY.  
+Study Conclusions:  
+1. Stress ECG conclusions: The stress ECG is normal.  
+2. Baseline ECG: Normal sinus rhythm.  
+3. Myoview report will follow separately please correlate.  
+Study data: Nuclear components: SPECT. Consent: The risks, benefits, and alternatives to the procedure were explained to the patient. Study completion: The patient tolerated the procedure well.  
+Procedure data: The patient arrived at the laboratory. A baseline ECG was recorded. Intravenous access was obtained. Surface ECG leads and blood pressure measurements were monitored. Treadmill exercise testing was performed using the Bruce protocol. The patient exercised for 8 min, to protocol stage 3, to a maximal work rate of 10.1mets. Exercise was terminated due to achievement of target heart rate.  
+Cardiac stress table:  
+PRETEST SUPINE: HR 71, BP 122/67 (85)  
+PRETEST WARM-UP: HR 70  
+EXERCISE STAGE 1: HR 103, BP 158/90 (113)  
+EXERCISE STAGE 2: HR 117, BP 160/80 (107), No symptoms.  
+EXERCISE STAGE 3: HR 136, BP 160/80 (107)  
+RECOVERY: HR 82, BP 152/79 (103)  
+Baseline: No symptoms.  
+Recovery; 1 min: HR 74, BP 180/91 (121), No symptoms.  
+Recovery; 2 min: HR 86, BP 157/95 (116)  
+Stress results: Maximal heart rate during stress was 136bpm (92% of maximal predicted heart rate). The maximal predicted heart rate was 148bpm. The target heart rate was 126bpm. The target heart rate was not achieved. The rate-pressure product for the peak heart rate and blood pressure was 21760mmHg/min.  
+ECG: Normal sinus rhythm.  
+Stress ECG: The stress ECG is normal. Duke scoring: exercise time of 8 min.  
+Prepared and electronically signed by: Fahd Jajeh, MD, 02/24/2023 12:10  
+No scintigraphic finding of a suspicious focal reversible perfusion abnormality.  
+Electronically Signed by: STEVEN REICH, M.D.  
+Signed on: 2/24/2023 11:36 AM  
+EXAM: NM MYOCARDIAL PERFUSION SPECT MULTI  
+DATE: 02/24/2023  
+CLINICAL INDICATION: 72-year-old male, with chest pain  
+COMPARISON: No previous.  
+PROCEDURE: A one day rest-stress myocardial perfusion study is obtained. Rest images obtained with IV administration 10.6 mCi technetium 99m Myoview. Exercise stress is supervised by cardiology. 32.8 mCi technetium 99m Myoview administered intravenously. The heart rate at time of injection 126 beats per minute, optimal for age.  
+On the SPECT dataset no suspicious fixed or reversible perfusion abnormality is appreciated. There is fixed decrease in radiotracer intensity involving the basal to mid inferior wall which is likely artifactual given normal wall motion and contractility in this region on the gated images.  
+The estimated left ventricular ejection fraction is normal at 64%. No gross wall motion akinesis. Normal wall thickening.  
+
+=== END OF VISIT NOTE ===

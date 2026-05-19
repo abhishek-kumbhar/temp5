@@ -1,0 +1,40 @@
+=== VISIT INFORMATION ===
+Visit Date: 04/01/2015 10:04  
+Visit Code: 31999704  
+Visit Type: Visit Addendum  
+
+=== CHIEF COMPLAINT ===
+Lumbar radiculopathy under evaluation.
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 64-year-old male presenting with lumbar radiculopathy. The pain extends from the right mid back to the low back and is felt with movements towards the ground when picking things up. Motrin 2 tabs helped last night, and the patient was taking Motrin daily. The pain can be reproduced with straight leg raise (SLR) on both the right and left sides. After activation, the patient experiences pain when turning over and sitting up repeatedly. The condition implies a pinched nerve, and a caudal injection and MRI will be considered if there is no improvement. The history and physical exam are consistent with musculoskeletal back pain, with no evidence of muscle weakness, fever, nocturnal pain, shingles, or lumbar compression fracture. The patient will need to be seen by a physical therapist for further evaluation and treatment of the lower back pain. The patient has read and signed the consent for Steroid Dextrose Caudal.
+
+=== PHYSICAL EXAMINATION ===
+Able to reproduce pain with SLR right and left. No evidence of muscle weakness.
+
+=== ASSESSMENT AND PLAN ===
+
+LUMBAR RADICULOPATHY (Working Diagnosis)
+- Onset Date: 03/27/2015 12:48
+- Current Status: Under Evaluation
+- Assessment: Right mid back to low back pain, felt with movements towards the ground when picking things up. Motrin 2 tabs helps. Pain reproduced with SLR right and left. Implies pinched nerve, will do caudal and MRI if not better. No evidence of muscle weakness, fever, nocturnal pain, shingles, or lumbar compression fracture.
+- Clinical Notes: The patient will need to be seen by a physical therapist for further evaluation and treatment of the lower back pain. The patient has read and signed the consent for Steroid Dextrose Caudal. During the procedure, the patient developed tingling in the penis and testicles on the left side, leading to the procedure being aborted.
+- Historical Context: Presented as BACK PAIN #5 on 03/27/2015. First seen for BACK PAIN #5 on 03/31/2015. BACK PAIN #5 replaced by LUMBAR RADICULOPATHY on 04/01/2015. Previous tests include CT ABDOMEN and PELVIS, and pathology reports. Last seen for LUMBAR RADICULOPATHY on 04/01/2015 08:45 AM.
+
+=== ACTIVE MEDICATIONS ===
+- CRESTOR  
+  Prescription: CRESTOR 5 MG 1 TAB ORAL QD. May substitute. This drug is also known as ROSUVASTATIN. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. Reason: CAD. This medication was started on 08/06/2014.
+  Start Date: 08/06/2014 17:09
+
+- MOTRIN  
+  Prescription: MOTRIN 200 MG 1 - 2 TAB PO BID. May not Substitute. This drug is also known as IBUPROFEN. Reason: BACK PAIN #4. This medication was started on 08/06/2014.
+  Start Date: 08/06/2014 17:18
+
+- OMEPRAZOLE  
+  Prescription: OMEPRAZOLE 40 MG 1 CAP ENTERIC COATED ORAL QD. May substitute. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. Reason: BACK PAIN #4. This medication was started on 08/06/2014.
+  Start Date: 08/06/2014 17:18
+
+=== ADDITIONAL CLINICAL NOTES ===
+The patient was uncomfortable with the injection of even anesthetic during the caudal procedure. As more was administered, the patient experienced a feeling of distension after just 5 cc D5. An additional 4 cc lido was given prior to this. The procedure was aborted due to tingling in the penis and testicles on the left side, possibly due to lido affecting S2-4.
+
+=== END OF VISIT NOTE ===

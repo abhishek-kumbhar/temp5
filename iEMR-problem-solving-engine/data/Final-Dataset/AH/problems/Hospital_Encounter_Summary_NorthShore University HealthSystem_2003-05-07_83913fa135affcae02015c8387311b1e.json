@@ -1,0 +1,30 @@
+{
+  "filename": "Hospital_Encounter_Summary_NorthShore University HealthSystem_2003-05-07_83913fa135affcae02015c8387311b1e.txt",
+  "visitDate": "05-07-2003",
+  "problems": [
+    {
+      "problemName": "Left inguinal hernia",
+      "severity": "Yellow",
+      "status": "Resolved",
+      "reasoning": "The patient underwent a laparoscopic left inguinal hernia repair. Postoperative diagnosis confirmed resolution.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2003-05-07",
+        "sourceSnippet": "The patient underwent a laparoscopic left inguinal hernia repair. The operation was performed under general anesthesia."
+      }
+    },
+    {
+      "problemName": "Elevated cholesterol",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "The patient has a history of elevated cholesterol with no current complications or treatment changes noted.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2003-05-07",
+        "sourceSnippet": "Past Medical History: Cardiovascular: elevated cholesterol"
+      }
+    }
+  ]
+}

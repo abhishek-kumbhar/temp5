@@ -1,0 +1,85 @@
+=== VISIT INFORMATION ===
+Visit Date: 10/30/2012 13:32  
+Visit Code: 30139048  
+Visit Type: Lab Review  
+
+=== CHIEF COMPLAINT ===
+Lab Review  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 62-year-old male.  
+
+HYPERCHOLESTEROLEMIA  
+- Onset Date: 04/25/2003  
+- Historical Context: Onset on 04/25/2003. First seen by me for HYPERCHOLESTEROLEMIA on 04/25/2003 11:46 AM.  
+  - Tests:  
+    - CHOL/HDL/LDL 02/23/2005 ABNORMAL 225/43/144  
+    - Comp. Metabolic Panel (14) 08/03/2011 NORMAL  
+    - LIPID PANEL 09/26/2007 HIGH Cholesterol, Total: 229 mg/dL, Triglycerides: 327 mg/dL, HDL Cholesterol: 31 mg/dL, LDL Cholesterol Calc: 133 mg/dL  
+    - Lipid Panel 08/03/2011 CLOSE TO GOAL Cholesterol - 184, Triglycerides: 189 mg/dL, HDL Cholesterol: 33 mg/dL, LDL Cholesterol - 113 mg/dL  
+    - Lipid Panel 01/21/2011 HIGH Cholesterol, Total: 273 mg/dL, Triglycerides: 243 mg/dL, HDL - 42, LDL Cholesterol -183 mg/dL  
+  - Last seen by me for HYPERCHOLESTEROLEMIA on 10/22/2012 05:06 PM.  
+  - Assessment at that time was: HYPERCHOLESTEROLEMIA (Working Diagnosis), Under Evaluation.  
+  - Note: Will recheck fasting blood tests. Was unable to take Pravastatin as it gave him muscle aches a few weeks into it.  
+
+LOW VITAMIN D LEVEL  
+- Onset Date: 01/21/2011  
+- Historical Context: Onset on 01/21/2011. First seen by me for LOW VITAMIN D LEVEL on 01/21/2011 02:27 PM.  
+  - Tests:  
+    - Vitamin D, 25-Hydroxy 08/03/2011 NORMAL 36  
+  - Last seen by me for LOW VITAMIN D LEVEL on 10/22/2012 05:06 PM.  
+  - Assessment at that time was: LOW VITAMIN D LEVEL (Working Diagnosis), Under Evaluation.  
+  - Note: Check Vitamin D Level.  
+
+=== ASSESSMENT AND PLAN ===
+
+HYPERCHOLESTEROLEMIA (Working Diagnosis)  
+- Onset Date: 04/25/2003  
+- Current Status: Under Evaluation  
+- Assessment: HYPERCHOLESTEROLEMIA (Working Diagnosis), Under Evaluation.  
+- Clinical Notes: Could not get along with Statins. Will have him try Zetia.  
+- Plan:  
+  - Medications: ZETIA 10 MG 1 TABLET PO QD  
+  - Orders: Lipid Panel  
+
+LOW VITAMIN D LEVEL (Working Diagnosis)  
+- Onset Date: 01/21/2011  
+- Current Status: Under Evaluation  
+- Assessment: LOW VITAMIN D LEVEL (Working Diagnosis), Under Evaluation.  
+- Clinical Notes: Will increase Vitamin D3 to 3000 units daily. Should recheck in 4 months.  
+- Plan:  
+  - Medications: VITAMIN D3 1000 int. units 3 TABLET PO QD  
+  - Orders: Vitamin D, 25-Hydroxy  
+
+=== ACTIVE MEDICATIONS ===
+- VITAMIN D3  
+  Prescription: VITAMIN D3 1000 int. units 3 TABLET PO QD. May not Substitute. This drug is also known as CHOLECALCIFEROL. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. Reason: LOW VITAMIN D LEVEL. This medication was started on 10/30/2012.  
+  Start Date: 10/30/2012 15:37  
+
+- ZETIA  
+  Prescription: ZETIA 10 MG 1 TABLET PO QD. May substitute. This drug is also known as EZETIMIBE. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. Reason: HYPERCHOLESTEROLEMIA. This medication was started on 10/30/2012.  
+  Start Date: 10/30/2012 15:37  
+
+=== DISCONTINUED MEDICATIONS ===
+- VITAMIN D3  
+  Prescription: VITAMIN D3 1000 int. units 1 TABLET PO QD (Discontinue). May not Substitute. This drug is also known as CHOLECALCIFEROL. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. This medication was started on 11/23/2011.  
+  Start Date: 11/23/2011 14:22  
+
+=== ORDERS AND PLANS ===
+- Lipid Panel (plan)  
+  Status: Pending  
+  Order Date: 10/22/2012 17:08  
+  Description: Lipid Panel  
+  Instructions: Lipid Panel Pending  
+  Results/Findings: Cholesterol, Total: 231 mg/dL, HDL Cholesterol: 38 mg/dL, LDL Cholesterol Calc: 164 mg/dL  
+  Adjudication Notes: HIGH Cholesterol, Total: 231 mg/dL, HDL Cholesterol: 38 mg/dL, LDL Cholesterol Calc: 164 mg/dL.  
+
+- Vitamin D, 25-Hydroxy (plan)  
+  Status: Pending  
+  Order Date: 10/22/2012 17:08  
+  Description: Vitamin D, 25-Hydroxy  
+  Instructions: Vitamin D, 25-Hydroxy Pending  
+  Results/Findings: 23.1 ng/mL  
+  Adjudication Notes: LOW 23.1 ng/mL.  
+
+=== END OF VISIT NOTE ===

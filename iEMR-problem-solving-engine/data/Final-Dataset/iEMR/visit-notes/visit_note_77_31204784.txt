@@ -1,0 +1,53 @@
+=== VISIT INFORMATION ===
+Visit Date: 03/17/2014 17:32  
+Visit Code: 31204784  
+Visit Type: Refill Request  
+
+=== CHIEF COMPLAINT ===
+Refill Request  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 63-year-old male.  
+
+=== PAST MEDICAL HISTORY ===
+Allergies:  
+PRAVACHOL - Developed myalgias.  
+
+=== ASSESSMENT AND PLAN ===
+
+=== ACTIVE MEDICATIONS ===
+- CRESTOR  
+  Prescription: CRESTOR 5 MG 1 TAB ORAL QD (Refill). May substitute. This drug is also known as ROSUVASTATIN. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. This medication was started on 03/27/2013.  
+  Start Date: 03/27/2013 17:09  
+
+=== DISCONTINUED MEDICATIONS ===
+- PREDNISONE  
+  Prescription: PREDNISONE 10 MG TAB PO As dir (Prednisone instructions: 4 tablets for 4 days, 3 tablets for 4 days, 2 tablets for 4 days, then one a day for a week.). May not Substitute. Quantity: #43 Ref. None. Reason: BACK PAIN.  
+  Start Date: 01/20/2005  
+
+=== ORDERS AND PLANS ===
+- CONSULT LETTER (Consult Letter)  
+  Status: Complete  
+  Order Date: 03/17/2014 17:32  
+  Description: Consult Letter  
+  Results/Findings: Cataract, Monocular functional status (due to trauma and probable amblyopia right eye): The importance of full-time use of protective eyewear and an annual full eye exam were discussed. Epiretinal membrane, Optic nerve cupping. A glaucoma workup today revealed no other signs of active glaucoma.  
+  Adjudication Notes: CONSULT Cataract, Monocular functional status (due to trauma and probable amblyopia right eye): The importance of full-time use of protective eyewear and an annual full eye exam were discussed. Epiretinal membrane, Optic nerve cupping. A glaucoma workup today revealed no other signs of active glaucoma.  
+
+- COLONOSCOPY (COLONOSCOPY)  
+  Status: Complete  
+  Order Date: 03/17/2014 17:32  
+  Description: COLONOSCOPY  
+  Results/Findings: Impressions: - One 5 mm polyp in the ascending colon. Resected and retrieved. - One 4 mm polyp in the transverse colon.  
+  Adjudication Notes: ABNORMAL Impressions: - One 5 mm polyp in the ascending colon. Resected and retrieved. - One 4 mm polyp in the transverse colon.  
+
+- PATHOLOGY REPORT (PATHOLOGY REPORT)  
+  Status: Complete  
+  Order Date: 03/17/2014 17:32  
+  Description: PATHOLOGY REPORT  
+  Results/Findings: Colon, ascending, hot polypectomy: Multiple fragments of tubular adenoma Colon, transverse, cold polypectomy: Tubular adenoma  
+  Adjudication Notes: ABNORMAL Colon, ascending, hot polypectomy: Multiple fragments of tubular adenoma Colon, transverse, cold polypectomy: Tubular adenoma.  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Test History: REVIEWED  
+
+=== END OF VISIT NOTE ===

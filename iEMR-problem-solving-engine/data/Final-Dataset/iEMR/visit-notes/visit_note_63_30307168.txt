@@ -1,0 +1,29 @@
+=== VISIT INFORMATION ===
+Visit Date: 01/17/2013 10:07  
+Visit Code: 30307168  
+Visit Type: Phone Encounter  
+
+=== CHIEF COMPLAINT ===
+Respiratory infection with sore throat  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 62-year-old male who has had a respiratory infection for five days. He is feeling run down and now has a sore throat. There is no fever or chills, and he has no nausea or vomiting. No one else is sick at home. It appears the patient has a bacterial infection clinically, and treatment will be initiated for the usual pathogens. The patient is congested.
+
+=== ASSESSMENT AND PLAN ===
+
+URI #2 (Working Diagnosis)
+- Onset Date: 01/17/2013 10:08
+- Current Status: Starting Treatment.
+- Assessment: URI #2 (Working Diagnosis), Starting Treatment. The patient has had a respiratory infection for five days. He is feeling run down. He now has a sore throat. There is no fever or chills. He has no nausea or vomiting. No one else is sick at home. In this case, it appears the patient has a bacterial infection clinically. Therefore, we will empirically treat for the usual pathogens. Treat with Atrovent Nasal Spray. He is congested.
+- Clinical Notes: The patient has had a respiratory infection for five days. He is feeling run down. He now has a sore throat. There is no fever or chills. He has no nausea or vomiting. No one else is sick at home. In this case, it appears the patient has a bacterial infection clinically. Therefore, we will empirically treat for the usual pathogens. Treat with Atrovent Nasal Spray. He is congested.
+
+=== ACTIVE MEDICATIONS ===
+- ZITHROMAX  
+  Prescription: ZITHROMAX 250 mg 2 now, then one a day for 4 days Tab PO QD. May substitute. This drug is also known as AZITHROMYCIN. Quantity: #6 Ref. Quantity: #6 None. Reason: URI #2. This medication was started on 01/17/2013.  
+  Start Date: 01/17/2013 10:09  
+
+- ATROVENT NASAL  
+  Prescription: ATROVENT NASAL 2 puffs, 0.03% Nasal TID. May substitute. This drug is also known as IPRATROPIUM. Quantity: #1 Ref. Quantity: #1 x1. Reason: URI #2. This medication was started on 01/17/2013.  
+  Start Date: 01/17/2013 10:10  
+
+=== END OF VISIT NOTE ===

@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_20_23023478.txt",
+  "visitDate": "12-20-2004",
+  "problems": [
+    {
+      "problemName": "Upper Respiratory Infection",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Upper respiratory infection with conjunctivitis. Gentamicin drops added. Patient had responded to Biaxin but stopped it; advised to resume.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "23023478",
+        "sourceDate": "2004-12-20",
+        "sourceSnippet": "Assessment: Upper respiratory infection with conjunctivitis. Gentamicin drops added. Patient had responded to Biaxin but stopped it; advised to resume."
+      }
+    },
+    {
+      "problemName": "Conjunctivitis",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Now has conjunctivitis, so gentamicin drops were added.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "23023478",
+        "sourceDate": "2004-12-20",
+        "sourceSnippet": "Now has conjunctivitis, so gentamicin drops were added."
+      }
+    }
+  ]
+}

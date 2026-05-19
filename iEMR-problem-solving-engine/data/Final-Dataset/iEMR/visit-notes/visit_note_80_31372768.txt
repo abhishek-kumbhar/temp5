@@ -1,0 +1,38 @@
+=== VISIT INFORMATION ===
+Visit Date: 06/10/2014 11:55  
+Visit Code: 31372768  
+Visit Type: Laboratory Order  
+
+=== CHIEF COMPLAINT ===
+Elevated PSA  
+
+=== HISTORY OF PRESENT ILLNESS ===
+Presented as BORDERLINE PSA on 03/27/2013.  
+First seen by me for BORDERLINE PSA on 03/27/2013 05:10 PM.  
+BORDERLINE PSA replaced by ELEVATED PSA on 11/24/2013.  
+Problem details:  
+Tests:  
+PROSTATE BX 12/12/2013 CONSULT ALLEN M CHERNOFF, MD  
+PSA 11/23/2013 HIGH 5.8 ng/mL  
+Last seen by me for ELEVATED PSA on 01/05/2014 03:57 PM.  
+ASSESSMENT at that time was:  
+ELEVATED PSA (Working Diagnosis), Biopsy Negative.  
+
+=== ASSESSMENT AND PLAN ===
+
+ELEVATED PSA (Working Diagnosis)  
+- Onset Date: 03/27/2013 19:55  
+- Current Status: ELEVATED PSA (Working Diagnosis), Biopsy Negative.  
+- Assessment: ELEVATED PSA (Working Diagnosis), Biopsy Negative.  
+- Clinical Notes: Check PSA.  
+- Historical Context: Presented as BORDERLINE PSA on 03/27/2013. First seen by me for BORDERLINE PSA on 03/27/2013 05:10 PM. BORDERLINE PSA replaced by ELEVATED PSA on 11/24/2013. Problem details: Tests: PROSTATE BX 12/12/2013 CONSULT ALLEN M CHERNOFF, MD PSA 11/23/2013 HIGH 5.8 ng/mL Last seen by me for ELEVATED PSA on 01/05/2014 03:57 PM. ASSESSMENT at that time was: ELEVATED PSA (Working Diagnosis), Biopsy Negative.  
+- Plan: Linked to PSA test order  
+
+=== ORDERS AND PLANS ===
+- PSA (Tests)  
+  Status: Pending  
+  Order Date: 06/10/2014 11:55  
+  Description: PSA  
+  Instructions: PSA Pending  
+
+=== END OF VISIT NOTE ===

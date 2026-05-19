@@ -1,0 +1,18 @@
+{
+  "filename": "visit_note_68_30837466.txt",
+  "visitDate": "10-03-2013",
+  "problems": [
+    {
+      "problemName": "Colon Polyps",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Personal history of colon polyps with a pending colonoscopy. Needs a Colonoscope.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30837466",
+        "sourceDate": "2013-10-03",
+        "sourceSnippet": "Needs a Colonoscope."
+      }
+    }
+  ]
+}

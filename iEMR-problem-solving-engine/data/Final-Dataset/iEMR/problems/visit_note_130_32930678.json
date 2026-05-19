@@ -1,0 +1,54 @@
+{
+  "filename": "visit_note_130_32930678.txt",
+  "visitDate": "08-16-2024",
+  "problems": [
+    {
+      "problemName": "Elevated PSA",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "PET scan on 05/20/2024 showed abnormal findings with a few punctate foci of radiotracer uptake in the prostate gland and one focus in the left seminal vesicle. Further evaluation is planned with a parametric MRI and an ISO-PSA.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930678",
+        "sourceDate": "2024-08-16",
+        "sourceSnippet": "PET scan on 05/20/2024 showed abnormal findings with a few punctate foci of radiotracer uptake in the prostate gland and one focus in the left seminal vesicle."
+      }
+    },
+    {
+      "problemName": "CAD",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Current Status: CAD (Working Diagnosis).",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930678",
+        "sourceDate": "2024-08-16",
+        "sourceSnippet": "Current Status: CAD (Working Diagnosis)."
+      }
+    },
+    {
+      "problemName": "Allergy to CRESTOR",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Allergies: CRESTOR - Developed myalgias.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930678",
+        "sourceDate": "2024-08-16",
+        "sourceSnippet": "Allergies: CRESTOR - Developed myalgias."
+      }
+    },
+    {
+      "problemName": "Allergy to PRAVACHOL",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Allergies: PRAVACHOL - Developed myalgias.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930678",
+        "sourceDate": "2024-08-16",
+        "sourceSnippet": "Allergies: PRAVACHOL - Developed myalgias."
+      }
+    }
+  ]
+}

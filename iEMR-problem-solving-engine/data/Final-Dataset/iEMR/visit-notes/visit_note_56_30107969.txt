@@ -1,0 +1,79 @@
+=== VISIT INFORMATION ===
+Visit Date: 10/22/2012 17:06  
+Visit Code: 30107969  
+Visit Type: Laboratory Order  
+
+=== CHIEF COMPLAINT ===
+Laboratory Order  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 62-year-old male.  
+
+=== ASSESSMENT AND PLAN ===
+
+HYPERCHOLESTEROLEMIA (Working Diagnosis)
+- Onset Date: 04/25/2003 12:17
+- Current Status: Under Evaluation
+- Assessment: HYPERCHOLESTEROLEMIA (Working Diagnosis), Under Evaluation.
+- Clinical Notes: will reck fasting blood tests. was unable to take Pravastatin as it gave him muscle aches a few weeks into it
+- Historical Context: Onset on 04/25/2003. First seen by me for HYPERCHOLESTEROLEMIA on 04/25/2003 11:46 AM. Last seen by me for HYPERCHOLESTEROLEMIA on 11/23/2011 01:11 PM. ASSESSMENT at that time was: HYPERCHOLESTEROLEMIA (Working Diagnosis), Worse. Note: Will start Pravastatin. Given written information regarding side effects.
+- Plan: Lipid Panel, Comp. Metabolic Panel (14)
+
+CHEST PAIN #2 (Established Diagnosis)
+- Onset Date: 11/22/2011 15:59
+- End Date: 10/22/2012 17:06
+- Current Status: Resolved
+- Assessment: CHEST PAIN #2 (Established Diagnosis) (Status changed to Resolved), Doing Well.
+- Clinical Notes: stress echo was negative. It resolved about a week after the stress test in Dec 2011.
+- Historical Context: Onset on 11/22/2011. First seen by me for CHEST PAIN #2 on 11/22/2011 03:51 PM. Last seen by me for CHEST PAIN #2 on 11/22/2011 03:51 PM. ASSESSMENT at that time was: CHEST PAIN #2 (Working Diagnosis), Under Evaluation. Note: Sounds like indigestion. Will get EST to be safe. This calls for a Stress Test to evaluate the Coronary Circulation.
+
+LOW VITAMIN D LEVEL (Working Diagnosis)
+- Onset Date: 01/21/2011 14:27
+- Current Status: Under Evaluation
+- Assessment: LOW VITAMIN D LEVEL (Working Diagnosis), Under Evaluation.
+- Clinical Notes: Check Vitamin D Level.
+- Historical Context: Onset on 01/21/2011. First seen by me for LOW VITAMIN D LEVEL on 01/21/2011 02:27 PM. Last seen by me for LOW VITAMIN D LEVEL on 11/23/2011 01:11 PM. ASSESSMENT at that time was: LOW VITAMIN D LEVEL (Working Diagnosis), Under Evaluation. Note: has been noncompliant. will get him on Vit D. The Vitamin D level is low. Will start treatment. Patient advised to repeat Vitamin D level in approximately 4 months.
+- Plan: Vitamin D, 25-Hydroxy
+
+PREVENTIVE CARE (Working Diagnosis)
+- Onset Date: 03/17/2003 00:00
+- Current Status: 
+- Assessment: PREVENTIVE CARE (Working Diagnosis).
+- Historical Context: Onset on 03/17/2003. First seen by me for PREVENTIVE CARE on 03/17/2003 12:41 PM. Last seen by me for PREVENTIVE CARE on 11/22/2011 03:51 PM. ASSESSMENT at that time was: PREVENTIVE CARE (Working Diagnosis). Note: Reminded about the importance of getting a Shingles Vaccine.
+
+=== ACTIVE MEDICATIONS ===
+- VITAMIN D3  
+  Prescription: 1000 int. units 1 TABLET PO QD  
+
+=== DISCONTINUED MEDICATIONS ===
+- PRAVASTATIN  
+  Prescription: PRAVASTATIN 20 MG 1 TAB ORAL QHS (Discontinue). May substitute. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. This medication was started on 11/23/2011.  
+  Start Date: 11/23/2011 14:19  
+
+- Rx for Zostrix  
+  Prescription: Rx for Zostrix Dx: Prevention of Shingles. One Dose, administer at Pharmacy (Discontinue). May not Substitute. This medication was started on 11/22/2011.  
+  Start Date: 11/22/2011 15:56  
+
+=== ORDERS AND PLANS ===
+- Lipid Panel (plan)  
+  Status: Pending  
+  Order Date: 10/22/2012 17:08  
+  Description: Lipid Panel  
+  Instructions: Lipid Panel Pending  
+
+- Comp. Metabolic Panel (14) (plan)  
+  Status: Pending  
+  Order Date: 10/22/2012 17:08  
+  Description: Comp. Metabolic Panel (14)  
+  Instructions: Comp. Metabolic Panel (14) Pending  
+
+- Vitamin D, 25-Hydroxy (plan)  
+  Status: Pending  
+  Order Date: 10/22/2012 17:08  
+  Description: Vitamin D, 25-Hydroxy  
+  Instructions: Vitamin D, 25-Hydroxy Pending  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies: PRAVACHOL - Developed myalgias.  
+
+=== END OF VISIT NOTE ===

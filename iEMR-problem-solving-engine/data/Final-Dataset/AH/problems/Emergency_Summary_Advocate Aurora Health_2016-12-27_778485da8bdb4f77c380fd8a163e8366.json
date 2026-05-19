@@ -1,0 +1,18 @@
+{
+  "filename": "Emergency_Summary_Advocate Aurora Health_2016-12-27_778485da8bdb4f77c380fd8a163e8366.txt",
+  "visitDate": "12-27-2016",
+  "problems": [
+    {
+      "problemName": "Oblique nondisplaced fracture of the mid aspect of the proximal phalanx of the right 5th finger",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient presented with pain and swelling after a fall. Imaging confirmed the fracture.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2016-12-27",
+        "sourceSnippet": "IMPRESSION:\n1. Oblique nondisplaced fracture of the mid aspect of the proximal phalanx of the right 5th finger with overlying soft tissue swelling."
+      }
+    }
+  ]
+}

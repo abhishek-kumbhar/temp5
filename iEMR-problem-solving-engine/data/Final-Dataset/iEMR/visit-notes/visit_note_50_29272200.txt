@@ -1,0 +1,33 @@
+=== VISIT INFORMATION ===
+Visit Date: 08/17/2011 13:04  
+Visit Code: 29272200  
+Visit Type: Phone Encounter  
+
+=== CHIEF COMPLAINT ===
+Hematuria  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 60-year-old male. Current visit history for hematuria began with onset on 08/14/2011. The patient was first seen for hematuria on 08/14/2011 at 03:03 PM. The assessment at that time was hematuria (working diagnosis), under evaluation. It was noted to be microscopic, possibly work-related, with a potential stone causing perineal pain. A CT scan of the abdomen was recommended.
+
+=== ASSESSMENT AND PLAN ===
+
+HEMATURIA (Working Diagnosis)
+- Onset Date: 08/14/2011 15:04
+- Current Status: Under Evaluation
+- Assessment: HEMATURIA (Working Diagnosis).
+- Historical Context: Onset on 08/14/2011. First seen by me for HEMATURIA on 08/14/2011 03:03 PM. Last seen by me for HEMATURIA on 08/14/2011 03:03 PM. Assessment at that time was: HEMATURIA (Working Diagnosis), Under Evaluation. Note: Microscopic, hopefully work-related. Could have stone with perineal pain, will get CT. A CT scan of the abdomen needs to be done.
+- Plan: CT SCAN OF ABDOMEN and PELVIS with and without Contrast
+
+=== ORDERS AND PLANS ===
+
+CT ABDOMEN & PELVIS (plan)
+- Status: Pending
+- Order Date: 08/17/2011 13:05
+- Description: CT ABDOMEN & PELVIS
+- Instructions: CT ABDOMEN & PELVIS Pending
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies: No known allergies  
+Test History: Reviewed  
+
+=== END OF VISIT NOTE ===

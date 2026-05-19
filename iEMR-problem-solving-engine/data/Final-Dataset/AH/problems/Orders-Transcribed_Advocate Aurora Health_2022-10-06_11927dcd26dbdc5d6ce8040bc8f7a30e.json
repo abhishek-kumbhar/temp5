@@ -1,0 +1,54 @@
+{
+  "filename": "Orders-Transcribed_Advocate Aurora Health_2022-10-06_11927dcd26dbdc5d6ce8040bc8f7a30e.txt",
+  "visitDate": "10-06-2022",
+  "problems": [
+    {
+      "problemName": "Bradycardia with PVCs",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Bradycardia with PVCs is noted as a chief complaint, indicating an active cardiac issue requiring evaluation.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2022-10-06",
+        "sourceSnippet": "Bradycardia with PVC's, fatigue, persistent left simis pain, and drainage."
+      }
+    },
+    {
+      "problemName": "Fatigue",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Fatigue is listed as a chief complaint, suggesting it is a current issue being evaluated.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2022-10-06",
+        "sourceSnippet": "Bradycardia with PVC's, fatigue, persistent left simis pain, and drainage."
+      }
+    },
+    {
+      "problemName": "Persistent left simis pain",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Persistent left simis pain is mentioned as a chief complaint, indicating ongoing evaluation.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2022-10-06",
+        "sourceSnippet": "Bradycardia with PVC's, fatigue, persistent left simis pain, and drainage."
+      }
+    },
+    {
+      "problemName": "Drainage",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Drainage is noted as a chief complaint, suggesting it is an active issue under evaluation.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2022-10-06",
+        "sourceSnippet": "Bradycardia with PVC's, fatigue, persistent left simis pain, and drainage."
+      }
+    }
+  ]
+}

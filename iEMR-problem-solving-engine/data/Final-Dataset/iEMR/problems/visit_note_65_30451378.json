@@ -1,0 +1,114 @@
+{
+  "filename": "visit_note_65_30451378.txt",
+  "visitDate": "03-26-2013",
+  "problems": [
+    {
+      "problemName": "Sinus Infection",
+      "severity": "Yellow",
+      "status": "Improving",
+      "reasoning": "Patient feels well but has a stuffy and runny nose with cold. Prescribed Nasonex and Allegra D.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30451378",
+        "sourceDate": "2013-03-26",
+        "sourceSnippet": "Assessment: Feels well but stuffy and runny nose with cold. Will go with nasal steroid, and antihistamine."
+      }
+    },
+    {
+      "problemName": "Hypercholesterolemia",
+      "severity": "Yellow",
+      "status": "Under Evaluation",
+      "reasoning": "Coronary Calcium score is very low, so will prescribe Zetia if he can tolerate that.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30451378",
+        "sourceDate": "2013-03-26",
+        "sourceSnippet": "Assessment: Coronary Calcium score is very low, so will prescribe Zetia if he can tolerate that."
+      }
+    },
+    {
+      "problemName": "Low Vitamin D Level",
+      "severity": "Yellow",
+      "status": "Under Evaluation",
+      "reasoning": "Check Vitamin D Level.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30451378",
+        "sourceDate": "2013-03-26",
+        "sourceSnippet": "Assessment: Check Vitamin D Level."
+      }
+    },
+    {
+      "problemName": "Colon Polyps",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Personal history of colon polyps. Needs a colonoscope.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30451378",
+        "sourceDate": "2013-03-26",
+        "sourceSnippet": "Assessment: Personal History of this. Needs a Colonoscope."
+      }
+    },
+    {
+      "problemName": "CAD",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Not at goal. Check labs.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30451378",
+        "sourceDate": "2013-03-26",
+        "sourceSnippet": "Assessment: Not at Goal. Check Labs."
+      }
+    },
+    {
+      "problemName": "Hemorrhoids",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Status changed to Inactive, Doing Well.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30451378",
+        "sourceDate": "2013-03-26",
+        "sourceSnippet": "Assessment: Status changed to Inactive, Doing Well."
+      }
+    },
+    {
+      "problemName": "BPH",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Asymptomatic.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30451378",
+        "sourceDate": "2013-03-26",
+        "sourceSnippet": "Assessment: Asymptomatic."
+      }
+    },
+    {
+      "problemName": "Abnormal LFTs",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Doing Well.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30451378",
+        "sourceDate": "2013-03-26",
+        "sourceSnippet": "Assessment: Doing Well."
+      }
+    },
+    {
+      "problemName": "Hematuria",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "No Recurrence.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30451378",
+        "sourceDate": "2013-03-26",
+        "sourceSnippet": "Assessment: No Recurrence."
+      }
+    }
+  ]
+}

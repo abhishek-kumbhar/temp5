@@ -1,0 +1,18 @@
+{
+  "filename": "visit_note_91_32329727.txt",
+  "visitDate": "09-17-2015",
+  "problems": [
+    {
+      "problemName": "Back Pain",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Recent flare-up over the last weekend, muscular pain in both SI areas, worsens in certain positions, improves with stretching. Prescribed Motrin & Flexeril.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32329727",
+        "sourceDate": "2015-09-17",
+        "sourceSnippet": "Recently had another flare-up over the last weekend, & went to the Condell Hosp ER. They thought that it was constipation, since Frank told them that it gets much better after a BM. However, he clearly describes muscular pain in both SI areas, which is worse in certain positions & gets better with stretching & sometimes by walking."
+      }
+    }
+  ]
+}

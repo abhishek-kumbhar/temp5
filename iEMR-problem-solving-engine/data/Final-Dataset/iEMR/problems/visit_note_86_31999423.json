@@ -1,0 +1,66 @@
+{
+  "filename": "visit_note_86_31999423.txt",
+  "visitDate": "04-01-2015",
+  "problems": [
+    {
+      "problemName": "Lumbar Radiculopathy",
+      "severity": "Red",
+      "status": "Under Evaluation",
+      "reasoning": "Right mid back to low back pain, exacerbated by movements. Pain reproduced with SLR. No evidence of muscle weakness, fever, nocturnal pain, shingles, or lumbar compression fracture.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "31999423",
+        "sourceDate": "2015-04-01",
+        "sourceSnippet": "Right mid back to low back pain, exacerbated by movements. Motrin helps. Pain reproduced with SLR. No evidence of muscle weakness, fever, nocturnal pain, shingles, or lumbar compression fracture."
+      }
+    },
+    {
+      "problemName": "Back Pain",
+      "severity": "Yellow",
+      "status": "Under Evaluation",
+      "reasoning": "The history and physical exam are consistent with musculoskeletal back pain. The patient will need to be seen by a physical therapist for further evaluation and treatment.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "31999423",
+        "sourceDate": "2015-04-01",
+        "sourceSnippet": "The history and physical exam are consistent with musculoskeletal back pain. No evidence of muscle weakness, fever, nocturnal pain, shingles, or lumbar compression fracture. The patient will need to be seen by a physical therapist for further evaluation and treatment of the lower back pain."
+      }
+    },
+    {
+      "problemName": "Low Vitamin D Level",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Current status is doing well on medication. Check Vitamin D Level.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "31999423",
+        "sourceDate": "2015-04-01",
+        "sourceSnippet": "Current Status: Doing Well on Medication. Assessment: Check Vitamin D Level."
+      }
+    },
+    {
+      "problemName": "Elevated PSA",
+      "severity": "Green",
+      "status": "Improving",
+      "reasoning": "Level dropped. Check PSA.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "31999423",
+        "sourceDate": "2015-04-01",
+        "sourceSnippet": "Current Status: Level Dropped. Assessment: Check PSA."
+      }
+    },
+    {
+      "problemName": "Abnormal LFT's",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Current status is doing well.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "31999423",
+        "sourceDate": "2015-04-01",
+        "sourceSnippet": "Current Status: Doing Well."
+      }
+    }
+  ]
+}

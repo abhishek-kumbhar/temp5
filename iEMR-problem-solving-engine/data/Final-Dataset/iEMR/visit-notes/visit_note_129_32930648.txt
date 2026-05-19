@@ -1,0 +1,46 @@
+=== VISIT INFORMATION ===
+Visit Date: 06/16/2024 11:17  
+Visit Code: 32930648  
+Visit Type: Office Visit  
+
+=== CHIEF COMPLAINT ===
+Elevated PSA  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 73-year-old male with a history of elevated PSA. Initially presented as borderline PSA on 03/27/2013, which was later replaced by elevated PSA on 11/24/2013. Historical PSA test results include:  
+- PSA 01/21/2011: NORMAL 3  
+- PSA 08/03/2011: NORMAL 3  
+- PSA 06/12/2014: NORMAL 2.9  
+- PSA 04/02/2015: HIGH 4.5 ng/mL  
+
+Recent PSA readings were 5.0 on 01/24 and 7.08 on 03/24. Due to the rise, a PSMA PET scan was conducted, revealing three punctate lesions, one in the seminal vesicle. The patient is undergoing further evaluation with a parametric MRI and an ISO-PSA. A conference with Dr. Faouk at the Cleveland Clinic determined the need for an MRI plus ultrasound-guided biopsy under sedation via the perineal approach. Dr. Faouk is also aware of the patient's obstructive symptoms, such as incomplete voiding on ultrasound, which will be further assessed with the MRI.
+
+=== PAST MEDICAL HISTORY ===
+Allergies:  
+- CRESTOR: Developed myalgias.  
+- PRAVACHOL: Developed myalgias.  
+
+=== ASSESSMENT AND PLAN ===
+
+ELEVATED PSA (Working Diagnosis)  
+- Onset Date: 03/27/2013 19:55  
+- End Date: 01/30/2024 16:45  
+- Current Status: Under Evaluation  
+- Assessment: Elevated PSA, under evaluation. Recent PSA readings were 5.0 on 01/24 and 7.08 on 03/24. A PSMA PET scan showed three punctate lesions, including one in the seminal vesicle. Further evaluation with a parametric MRI and an ISO-PSA is planned.  
+- Clinical Notes: Frank had some readings in the high 4's a few years back and got another prostate biopsy, which was negative for cancer.  
+- Historical Context: Initially presented as borderline PSA on 03/27/2013, replaced by elevated PSA on 11/24/2013.  
+- Plan: Proceed with MRI plus ultrasound-guided biopsy under sedation via the perineal approach.  
+
+=== ORDERS AND PLANS ===
+
+PET SCAN (PET SCAN)  
+- Status: Complete  
+- Order Date: 06/09/2024 11:24  
+- Description: PET SCAN  
+- Results/Findings: PSMA PET/CT (Vertex to thighs) on 5/20/2024 showed a few punctate foci of radiotracer uptake in the prostate gland, with one focus in the left seminal vesicle. No evidence of pelvic lymphadenopathy, extra-pelvic lymphadenopathy, osseous metastases, or soft tissue metastases.  
+- Adjudication Notes: Adjudicated on 06/16/2024 by Kim Meyers.  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Frank had some readings in the high 4's a few years back and got another prostate biopsy, which was negative for cancer.  
+
+=== END OF VISIT NOTE ===

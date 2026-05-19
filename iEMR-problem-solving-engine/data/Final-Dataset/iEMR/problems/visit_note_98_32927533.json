@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_98_32927533.txt",
+  "visitDate": "01-21-2022",
+  "problems": [
+    {
+      "problemName": "Shoulder Pain",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Shoulder pain is under evaluation with no change in status. D5W injections were administered for pain relief.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32927533",
+        "sourceDate": "2022-01-21",
+        "sourceSnippet": "Assessment: SHOULDER PAIN (Working Diagnosis), Under Evaluation."
+      }
+    },
+    {
+      "problemName": "Allergy to Pravachol",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient developed myalgias from Pravachol, indicating an active allergy.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32927533",
+        "sourceDate": "2022-01-21",
+        "sourceSnippet": "Allergies: PRAVACHOL - Developed myalgias."
+      }
+    }
+  ]
+}

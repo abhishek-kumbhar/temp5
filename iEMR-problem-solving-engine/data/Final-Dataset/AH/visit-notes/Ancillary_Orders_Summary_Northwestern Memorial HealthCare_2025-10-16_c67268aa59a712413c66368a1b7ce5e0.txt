@@ -1,0 +1,37 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 10/16/2025
+Encounter Type: Ancillary Orders
+Organization: Northwestern Memorial HealthCare
+Location: NM Northwestern Memorial Hospital
+Location Type: Central Scheduling
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-847-344-0849
+Email: frankrad@yahoo.com
+Address: 1310 Saint William Dr, Libertyville, IL 60048-1274
+
+=== MEDICAL HISTORY ===
+- Abnormal radiological findings in skin and subcutaneous tissue [R93.89 ICD-10]
+- Elevated PSA [R97.20 ICD-10]
+
+=== SOCIAL HISTORY ===
+Sex : Male (finding) at 05/12/2016; Sex assigned at birth at 08/28/1950; Related person: Theresa Kepic (Spouse, emergency contact) | phone: +1-847-899-4809, phone: +1-847-362-0079; Tobacco smoking status NHIS : Never smoked tobacco; Alcoholic beverage intake : Current drinker of alcohol (finding) at 04/12/2017
+
+=== ORDERS ===
+- Patient referral (status: active)
+
+=== PROVIDERS ===
+Name: Kevin Dominguez
+Date: 10/16/2025
+
+Name: Kim Meyers MD
+Specialty: Internal Medicine
+Address: 1713 CENTRAL ST EVANSTON IL 60201
+Phone: +1-847-869-5050
+Date: 10/16/2025
+
+=== END OF VISIT NOTE ===

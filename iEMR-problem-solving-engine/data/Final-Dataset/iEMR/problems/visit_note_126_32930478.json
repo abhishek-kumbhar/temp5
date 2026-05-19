@@ -1,0 +1,66 @@
+{
+  "filename": "visit_note_126_32930478.txt",
+  "visitDate": "01-31-2024",
+  "problems": [
+    {
+      "problemName": "Hypercholesterolemia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "APO B levels are elevated. Considering LDL lowering agent such as Repatha due to issues with statins. Consulted with Cardiology, Dr. Murdoch.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930478",
+        "sourceDate": "2024-01-31",
+        "sourceSnippet": "He has a small amount of underlying CAD and APO B levels are elevated. No specific Rx for that, but it seems reasonable to treat his LDL cholesterol."
+      }
+    },
+    {
+      "problemName": "Abnormal LFTs",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Has a small elevation in SGGT. Not clinically significant. Relates to his love of wine, and overall he drinks in moderation.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930478",
+        "sourceDate": "2024-01-31",
+        "sourceSnippet": "Has a small elevation in SGGT. Not clinically significant. Relates to his love of wine, and overall he drinks in moderation."
+      }
+    },
+    {
+      "problemName": "Low Vitamin D Level",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Last value in November, slightly below normal. Not taking Vitamin D daily, advised to do so.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930478",
+        "sourceDate": "2024-01-31",
+        "sourceSnippet": "Last value in November, slightly below normal. Not taking Vitamin D daily, advised to do so."
+      }
+    },
+    {
+      "problemName": "Colon Polyps",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Had a small polyp on colonoscopy in November. Will follow up in 3 to 5 years.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930478",
+        "sourceDate": "2024-01-31",
+        "sourceSnippet": "Had a small polyp on colonoscopy in November. Will follow up in 3 to 5 years."
+      }
+    },
+    {
+      "problemName": "Right Shoulder Pain",
+      "severity": "Green",
+      "status": "Improving",
+      "reasoning": "Full thickness rotator cuff tear of the supraspinatus. Pain lessened and doesn't need surgery with personal training twice a week.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32930478",
+        "sourceDate": "2024-01-31",
+        "sourceSnippet": "Full thickness rotator cuff tear of the supraspinatus. Worked with Dr. Glynn (chiropractor). Was considering surgery, but pain lessened and doesn't need it with personal training twice a week."
+      }
+    }
+  ]
+}

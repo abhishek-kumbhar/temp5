@@ -1,0 +1,29 @@
+=== VISIT INFORMATION ===
+Visit Date: 05/06/2009 10:31  
+Visit Code: 27664533  
+Visit Type: Phone Encounter  
+
+=== CHIEF COMPLAINT ===
+Muscle pain  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 58-year-old male experiencing muscle pain. The pain occurs while playing soccer.  
+
+=== ASSESSMENT AND PLAN ===
+
+MUSCLE PAIN (Working Diagnosis)
+- Onset Date: 05/06/2009 10:32
+- Current Status: Under Evaluation
+- Assessment: MUSCLE PAIN (Working Diagnosis), Under Evaluation.
+- Clinical Notes: Gets this playing soccer. Would like some Motrin 800 for this. Will order.
+- Plan: Motrin 800 mg prescribed for muscle pain.
+
+=== ACTIVE MEDICATIONS ===
+- MOTRIN  
+  Prescription: MOTRIN 800 MG 1 TAB ORAL BID PRN Pain.  May substitute.  This drug is also known as IBUPROFEN.  Quantity: #30 Ref. Quantity: #30 x3.  Reason: MUSCLE PAIN.  This medication was started on 05/06/2009.  
+  Start Date: 05/06/2009 10:33  
+
+=== ADDITIONAL CLINICAL NOTES ===
+No known allergies.  
+
+=== END OF VISIT NOTE ===

@@ -1,0 +1,18 @@
+{
+  "filename": "Hospital_Encounter_Summary_Advocate Aurora Health_2023-02-24_f02438a033642b2ce08b88c43ca44b9c.txt",
+  "visitDate": "02-24-2023",
+  "problems": [
+    {
+      "problemName": "Chest pain",
+      "severity": "Yellow",
+      "status": "Under Evaluation",
+      "reasoning": "The patient presented with chest pain but the stress ECG was normal and no scintigraphic finding of a suspicious focal reversible perfusion abnormality was noted.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2023-02-24",
+        "sourceSnippet": "The stress ECG is normal. No scintigraphic finding of a suspicious focal reversible perfusion abnormality."
+      }
+    }
+  ]
+}

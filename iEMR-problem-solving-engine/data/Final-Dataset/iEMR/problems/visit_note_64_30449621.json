@@ -1,0 +1,66 @@
+{
+  "filename": "visit_note_64_30449621.txt",
+  "visitDate": "03-25-2013",
+  "problems": [
+    {
+      "problemName": "Sinus Infection",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient has had sinus infection symptoms for the last 2 weeks. X-ray with dentist showed fluid in the sinus. Perhaps needs steroid spray.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30449621",
+        "sourceDate": "2013-03-25",
+        "sourceSnippet": "SINUS INFECTION (Working Diagnosis), Under Evaluation. Clinical Notes: Has had symptoms last 2 weeks. Had yellow discharge with flying and Dayquil. Responded nicely to Zpack. Now he has a runny nose with cold temp so sleeps at 71 degrees, he got x-ray with dentist who saw fluid in sinus, but he feels well. Perhaps needs steroid spray."
+      }
+    },
+    {
+      "problemName": "CAD",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "CAD is not at goal. Fast coronary CT on 11/24/2012 showed minimal plaque burden with low CVD risk.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30449621",
+        "sourceDate": "2013-03-25",
+        "sourceSnippet": "CAD (Working Diagnosis), Not at Goal. Clinical Notes: Check Labs. Historical Context: Onset on 12/11/2012. First seen by me for CAD on 12/11/2012 02:45 PM. Fast coronary CT on 11/24/2012 showed minimal plaque burden with low CVD risk."
+      }
+    },
+    {
+      "problemName": "Low Vitamin D Level",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Previous tests showed low Vitamin D levels. Vitamin D3 dosage was increased to 3000 units daily.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30449621",
+        "sourceDate": "2013-03-25",
+        "sourceSnippet": "LOW VITAMIN D LEVEL (Working Diagnosis), Under Evaluation. Clinical Notes: Check Vitamin D Level. Historical Context: Onset on 01/21/2011. First seen by me for LOW VITAMIN D LEVEL on 01/21/2011 02:27 PM. Previous tests showed low Vitamin D levels. Vitamin D3 dosage was increased to 3000 units daily."
+      }
+    },
+    {
+      "problemName": "Hematuria",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Will check the patient's labs. Previous tests including urinalysis and urine cytology were normal.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30449621",
+        "sourceDate": "2013-03-25",
+        "sourceSnippet": "HEMATURIA (Working Diagnosis). Clinical Notes: Will check the patient's labs. Historical Context: Onset on 08/14/2011. First seen by me for HEMATURIA on 08/14/2011 03:03 PM. Previous tests including urinalysis and urine cytology were normal."
+      }
+    },
+    {
+      "problemName": "URI",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "URI #2 status changed to Resolved. Empirical treatment was initiated for bacterial infection with Atrovent Nasal Spray and Zithromax.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30449621",
+        "sourceDate": "2013-03-25",
+        "sourceSnippet": "URI #2 (Established Diagnosis) (Status changed to Resolved). Historical Context: Onset on 01/17/2013. First seen by me for URI #2 on 01/17/2013 10:07 AM. The patient had a respiratory infection for five days, feeling run down with a sore throat, no fever or chills, and no nausea or vomiting. Empirical treatment was initiated for bacterial infection with Atrovent Nasal Spray and Zithromax."
+      }
+    }
+  ]
+}

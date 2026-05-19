@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_143_32931603.txt",
+  "visitDate": "03-17-2025",
+  "problems": [
+    {
+      "problemName": "Hematuria",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Hematuria with vague left flank pain and recent urinalysis showing 10-20 RBCs. Differential includes small kidney stone, BPH, bladder cancer, polyp, or other pathology.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931603",
+        "sourceDate": "2025-03-17",
+        "sourceSnippet": "Assessment: HEMATURIA (Working Diagnosis). Clinical Notes: The patient has vague left flank pain, described as tingling, worsening with eating. Ibuprofen initially helped, but the pain persists. CT showed an extra renal pelvis in January 2025. MRI mentioned panniculitis. Differential diagnosis includes small kidney stone, BPH, bladder cancer, polyp, or other pathology. Urine culture was negative, and urinalysis showed 10-20 RBCs."
+      }
+    },
+    {
+      "problemName": "Allergy to Crestor and Pravachol",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Patient developed myalgias with Crestor and Pravachol, indicating a stable allergy status.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931603",
+        "sourceDate": "2025-03-17",
+        "sourceSnippet": "Allergies: CRESTOR - Developed myalgias. PRAVACHOL - Developed myalgias."
+      }
+    }
+  ]
+}

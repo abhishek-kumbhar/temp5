@@ -1,0 +1,42 @@
+{
+  "filename": "visit_note_74_30982424.txt",
+  "visitDate": "12-04-2013",
+  "problems": [
+    {
+      "problemName": "Myalgias from PRAVACHOL",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient developed myalgias from PRAVACHOL. This is a side effect of the medication.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30982424",
+        "sourceDate": "2013-12-04",
+        "sourceSnippet": "Developed myalgias from PRAVACHOL."
+      }
+    },
+    {
+      "problemName": "Coronary Artery Disease (CAD)",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "CAD is stable with stress test negative and lipid panel at goal. Continuing Crestor.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30982424",
+        "sourceDate": "2013-12-04",
+        "sourceSnippet": "Assessment: CAD (Working Diagnosis), Stress Test Negative."
+      }
+    },
+    {
+      "problemName": "Colon Polyps",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient has a history of colon polyps and is due for a colonoscope.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30982424",
+        "sourceDate": "2013-12-04",
+        "sourceSnippet": "Assessment: COLON POLYPS (Working Diagnosis), Due for Colonoscope."
+      }
+    }
+  ]
+}

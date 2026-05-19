@@ -1,0 +1,41 @@
+=== VISIT INFORMATION ===
+Visit Date: 01/21/2005 18:32  
+Visit Code: 23322014  
+Visit Type: Phone Encounter  
+
+=== CHIEF COMPLAINT ===
+Back Pain  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 54-year-old male who first experienced back pain on 01/20/2005. He was first seen for this issue on 01/20/2005 at 11:55 AM. The initial assessment was back pain, suspected to be related to a disc issue. Treatment included a prednisone dose pack, Vicodin, and Valium for pain management. The patient was advised to use ice and report progress.  
+
+=== PAST MEDICAL HISTORY ===
+- Cauterization of hemorrhoids on 01/01/1962 (Hospitalized)
+
+=== SOCIAL HISTORY ===
+- Exercise: Jogs 2 miles/day five days per week since 2000.
+- Alcohol: Consumes wine 2-3 glasses per week for 4 years.
+- Employment: CEO of Intelligent Medical Objects since 1994.
+- Family: Married with children. Daughter Ivana, 21, studying computer science at UCSF. Son Andre, 18, planning to study computer science at Dominican University. Wife Theresa is a gynecologist.
+- Tobacco: Used to smoke tobacco occasionally in the 1970s.
+
+=== FAMILY HISTORY ===
+- Brother (Brad): Alive, healthy.
+- Brother (Frydown): Alive, healthy with peptic ulcer disease.
+- Brother (Shon): Alive, healthy.
+- Father (Mahmood): Deceased due to CVA, had intestinal ulcers, hypertension with low pulse, and colonic fistulas.
+- Mother (Telat): Alive, healthy, with memory problems likely related to head trauma.
+- Sister (Faridh): Alive, healthy.
+
+=== ASSESSMENT AND PLAN ===
+
+BACK PAIN (Working Diagnosis)
+- Onset Date: 01/20/2005 12:02
+- Current Status: The patient is feeling much better today. He took 3 prednisone's, and at this point, he would like to go to just Motrin. As he does well, I told him this is a reasonable approach.
+- Assessment: BACK PAIN (Working Diagnosis). The patient is feeling much better today. He took 3 prednisone's, and at this point, he would like to go to just Motrin. As he does well, I told him this is a reasonable approach.
+- Historical Context: Onset on 01/20/2005. First seen by me for BACK PAIN on 01/20/2005 11:55 AM. Last seen by me for BACK PAIN on 01/20/2005 11:55 AM. Assessment at that time was BACK PAIN (Working Diagnosis). This sounds like he has a disc. For that reason, we will give him a prednisone dose pack, and some Vicodin and Valium for his pain. He's going to use ice and call me with progress.
+
+=== ADDITIONAL CLINICAL NOTES ===
+The patient was initially prescribed PREDNISONE 10 MG TAB PO as directed, VALIUM 5 MG TAB PO PRN, and VICODIN 500;5 MG;MG 1-2 TAB PO QID PRN for back pain. The patient is now considering switching to Motrin as he is feeling better.  
+
+=== END OF VISIT NOTE ===

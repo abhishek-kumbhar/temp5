@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_75_31028893.txt",
+  "visitDate": "12-23-2013",
+  "problems": [
+    {
+      "problemName": "Back pain",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient hurt his back shoveling; pain ranges from low to upper back. Treated with Tramadol as Motrin cannot be used due to upcoming procedure.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "31028893",
+        "sourceDate": "2013-12-23",
+        "sourceSnippet": "Hurt his back shoveling. Low to upper back. Usually resolves with Motrin but he cannot take due to colon polyp on Friday. Treating pain with Tramadol."
+      }
+    },
+    {
+      "problemName": "Allergy to Pravachol",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient developed myalgias from Pravachol, indicating an allergy.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "31028893",
+        "sourceDate": "2013-12-23",
+        "sourceSnippet": "Allergies: PRAVACHOL - Developed myalgias."
+      }
+    }
+  ]
+}

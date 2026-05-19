@@ -1,0 +1,78 @@
+=== VISIT INFORMATION ===
+Visit Date: 10/26/2025 17:59
+Visit Code: 32931819
+Visit Type: Office Visit
+
+=== CHIEF COMPLAINT ===
+Elevated PSA
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 75-year-old male with a history of elevated PSA, lumbar radiculopathy, left flank pain, CAD, hematuria, and right shoulder pain.
+
+- **ELEVATED PSA**: Initially presented as borderline PSA on 03/27/2013. The condition was reclassified as elevated PSA on 11/24/2013. A biopsy at Cleveland Clinic was negative for prostate cancer, but multiparametric MRI showed three nodules on the periphery. Despite pre-planning, the MRI was not received, resulting in a blind biopsy. The patient received a notice for another biopsy due to the lack of MRI integration with the US biopsy in November. PSMA PET scan shows punctate foci of radiotracer uptake in the prostate gland and left seminal vesicle, with no evidence of pelvic lymphadenopathy.
+
+- **LUMBAR RADICULOPATHY**: Presented as left-sided buttocks pain on 09/17/2025, reclassified as lumbar radiculopathy on 10/02/2025. The patient was prescribed Neurontin and Prednisone. The pain has resolved, and the patient is advised to be mindful of body mechanics.
+
+- **LEFT FLANK PAIN**: Onset on 01/07/2025, resolved without diagnosis aside from mesenteric panniculitis.
+
+- **CAD**: Onset on 08/16/2024. The patient is on Repatha, with a CT angiography showing a lower calcium score and no critical stenoses.
+
+- **HEMATURIA**: Onset on 08/14/2011, initially found in one urinalysis. Subsequent tests were negative until March 2025. The patient experienced vague left flank pain, which worsened with eating.
+
+- **RIGHT SHOULDER PAIN**: Onset on 01/21/2022, with a full-thickness rotator cuff tear of the supraspinatus. The patient worked with a chiropractor and considered surgery, but the pain lessened with personal training.
+
+=== ASSESSMENT AND PLAN ===
+
+**ELEVATED PSA (Working Diagnosis)**
+- Onset Date: 03/27/2013
+- End Date: 01/30/2024
+- Current Status: Biopsy Negative
+- Assessment: Elevated PSA with negative biopsy. Received notice for another biopsy due to MRI integration issues. PSMA PET scan shows radiotracer uptake in the prostate gland.
+- Historical Context: Presented as borderline PSA on 03/27/2013, reclassified on 11/24/2013. Multiple negative biopsies.
+
+**ABNORMAL MRI (Working Diagnosis)**
+- Onset Date: 10/26/2025
+- Current Status: Biopsy Negative
+- Assessment: Two PRAD 4 lesions seen on MRI in June 2024. Lesion details provided.
+
+**Abnormal PSMA PET Scan (Working Diagnosis)**
+- Onset Date: 10/26/2025
+- Current Status: Under Evaluation
+- Assessment: Radiotracer uptake in the prostate gland and left seminal vesicle. No pelvic lymphadenopathy.
+
+**LUMBAR RADICULOPATHY (Working Diagnosis)**
+- Onset Date: 09/17/2025
+- Current Status: Doing Well
+- Assessment: Pain resolved with medication. Advised to be mindful of body mechanics.
+
+**Left Flank Pain (Working Diagnosis)**
+- Onset Date: 01/07/2025
+- Current Status: No Recurrence
+- Assessment: Resolved without diagnosis aside from mesenteric panniculitis.
+
+**CAD (Working Diagnosis)**
+- Onset Date: 08/16/2024
+- Current Status: Under Evaluation
+- Assessment: On Repatha, awaiting repeat lipids.
+
+**HEMATURIA (Working Diagnosis)**
+- Onset Date: 08/14/2011
+- Current Status: No Recurrence
+- Assessment: Initially found in one urinalysis, subsequent tests negative until March 2025.
+
+**Right SHOULDER PAIN (Established Diagnosis)**
+- Onset Date: 01/21/2022
+- End Date: 10/26/2025
+- Current Status: Resolved
+- Assessment: Full-thickness rotator cuff tear, pain lessened with personal training.
+
+=== DISCONTINUED MEDICATIONS ===
+- PREDNISONE
+  Prescription: PREDNISONE 10 MG as directed TAB
+  Start Date: 10/02/2025
+  End Date: Not specified
+
+=== ADDITIONAL CLINICAL NOTES ===
+The patient has a history of allergies to Crestor and Pravachol, both causing myalgias. Active medications include Neurontin, Repatha, and Vitamin D3. The patient's test history has been reviewed.
+
+=== END OF VISIT NOTE ===

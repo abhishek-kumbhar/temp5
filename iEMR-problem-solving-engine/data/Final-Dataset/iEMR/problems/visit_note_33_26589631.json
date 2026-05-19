@@ -1,0 +1,78 @@
+{
+  "filename": "visit_note_33_26589631.txt",
+  "visitDate": "01-18-2008",
+  "problems": [
+    {
+      "problemName": "Abnormal LFT's",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Elevated ALT (SGPT) and GGT noted in 2005. The condition has been under evaluation with periodic assessments.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "26589631",
+        "sourceDate": "2008-01-18",
+        "sourceSnippet": "ABNORMAL LFT'S (Working Diagnosis).\n- Historical Context: Elevated ALT (SGPT) and GGT noted in 2005.\n- Plan: Continued evaluation and monitoring."
+      }
+    },
+    {
+      "problemName": "Headache",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "MRI and MRA normal. Appears to be due to lack of sleep.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "26589631",
+        "sourceDate": "2008-01-18",
+        "sourceSnippet": "HEADACHE (Working Diagnosis).\n- Clinical Notes: MRI and MRA normal. Appears to be due to lack of sleep."
+      }
+    },
+    {
+      "problemName": "Visual Loss, One Eye",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "MRI and MRA normal. Likely due to lack of sleep and sleeping on eye.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "26589631",
+        "sourceDate": "2008-01-18",
+        "sourceSnippet": "VISUAL LOSS, ONE EYE (Working Diagnosis).\n- Clinical Notes: MRI and MRA normal. Likely due to lack of sleep and sleeping on eye."
+      }
+    },
+    {
+      "problemName": "Hypercholesterolemia",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Managed with dietary adjustments; recent lipid panel showed high cholesterol.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "26589631",
+        "sourceDate": "2008-01-18",
+        "sourceSnippet": "HYPERCHOLESTEROLMIA (Working Diagnosis).\n- Historical Context: Managed with dietary adjustments; recent lipid panel showed high cholesterol."
+      }
+    },
+    {
+      "problemName": "Colon Polyps",
+      "severity": "Green",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Personal history of colon polyps with a colonoscopy planned for 2008.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "26589631",
+        "sourceDate": "2008-01-18",
+        "sourceSnippet": "COLON POLYPS (Working Diagnosis).\n- Clinical Notes: Colonoscopy planned for 2008."
+      }
+    },
+    {
+      "problemName": "Hemorrhoids",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Initially treated with Nulytely and Anusol; condition stable.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "26589631",
+        "sourceDate": "2008-01-18",
+        "sourceSnippet": "HEMORRHOIDS (Working Diagnosis).\n- Historical Context: Initially treated with Nulytely and Anusol; condition stable."
+      }
+    }
+  ]
+}

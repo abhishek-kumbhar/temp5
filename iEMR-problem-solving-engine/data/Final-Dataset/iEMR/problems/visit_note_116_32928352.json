@@ -1,0 +1,54 @@
+{
+  "filename": "visit_note_116_32928352.txt",
+  "visitDate": "11-02-2022",
+  "problems": [
+    {
+      "problemName": "Elevated PSA",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "PSA test indicated a high level of 5.46 ng/mL. Follow-up with urologist and consider further evaluation for erectile dysfunction.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928352",
+        "sourceDate": "2022-11-02",
+        "sourceSnippet": "Assessment: Lab results with Dr. Mark Chyna on 11/02/2022 indicated elevated cholesterol and PSA levels. The PSA level was 5.46 ng/mL."
+      }
+    },
+    {
+      "problemName": "Hypercholesterolemia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Lipid panel showed total cholesterol at 247 mg/dL, HDL cholesterol at 36 mg/dL, triglycerides at 261 mg/dL, and LDL cholesterol at 168 mg/dL.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928352",
+        "sourceDate": "2022-11-02",
+        "sourceSnippet": "Assessment: Lab results with Dr. Mark Chyna on 11/02/2022 indicated elevated cholesterol and PSA levels. The lipid panel showed total cholesterol at 247 mg/dL, HDL cholesterol at 36 mg/dL, triglycerides at 261 mg/dL, and LDL cholesterol at 168 mg/dL."
+      }
+    },
+    {
+      "problemName": "Prediabetes",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Comprehensive metabolic panel showed glucose at 119 mg/dL, indicating prediabetes.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928352",
+        "sourceDate": "2022-11-02",
+        "sourceSnippet": "The comprehensive metabolic panel showed glucose at 119 mg/dL, indicating prediabetes."
+      }
+    },
+    {
+      "problemName": "Erectile dysfunction",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "The patient has experienced a decline in libido and erectile function following a prostate biopsy.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928352",
+        "sourceDate": "2022-11-02",
+        "sourceSnippet": "The patient has experienced a decline in libido and erectile function following a prostate biopsy."
+      }
+    }
+  ]
+}

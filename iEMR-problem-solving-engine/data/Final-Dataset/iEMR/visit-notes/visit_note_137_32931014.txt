@@ -1,0 +1,31 @@
+=== VISIT INFORMATION ===
+Visit Date: 11/14/2024 12:22  
+Visit Code: 32931014  
+Visit Type: Office Visit  
+
+=== CHIEF COMPLAINT ===
+Painful Wound  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 74-year-old male presenting with a painful wound. The onset of the wound was on 11/14/2024. The patient was first seen for this issue on 11/14/2024 at 12:05 PM.  
+
+=== ASSESSMENT AND PLAN ===
+
+Painful Wound (Established Diagnosis)
+- Onset Date: 11/14/2024 12:14
+- End Date: 11/14/2024 12:22
+- Current Status: Status changed to Resolved
+- Assessment: Painful Wound (Established Diagnosis) (Status changed to Resolved).
+- Historical Context: Onset on 11/14/2024. First seen by me for Painful Wound on 11/14/2024 12:05 PM. Last seen by me for Painful Wound on 11/14/2024 12:05 PM. ASSESSMENT at that time was: Painful Wound (Working Diagnosis).
+
+=== ACTIVE MEDICATIONS ===
+- VITAMIN D3 1000 int. units 3 TABLET PO QD
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies:  
+CRESTOR - Developed myalgias.  
+PRAVACHOL - Developed myalgias.  
+
+Test History: REVIEWED  
+
+=== END OF VISIT NOTE ===

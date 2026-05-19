@@ -1,0 +1,82 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Diagnostic-Cardiology
+Document Date: 10/13/2022
+Encounter Type: 
+Organization: 
+Location: Advocate Condell Medical Center
+Location Type: 
+Reason for Visit: 
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 08/28/1950
+Gender: Male
+Phone: 
+Email: 
+Address: 
+
+=== CHIEF COMPLAINT / REASON FOR VISIT ===
+Bradycardia, unspecified (ICD10: R00.1)
+
+=== HISTORY OF PRESENT ILLNESS ===
+Patient monitored for 1 day 23 hours starting on 10/06/2022 01:11 pm. Primary rhythm was Sinus Rhythm. Average heart rate was 81 bpm, Minimum heart rate was 55 bpm on Day 2 at 10:23:53 am, Max heart rate was 140 bpm on Day 3 at 06:49:19 am. Atrial Fibrillation or Flutter: Burden was 0%, longest event 0 ms. SVE(s): Burden was 0.02%, max count per 24 hours 19. SVT (AT, RT): 1 event, longest event 10 beats on Day 2 at 07:46:51 pm, fastest event 162 bpm on Day 2 at 07:46:51 pm. Pause: 0 events, longest pause 0 ms. AV Block: 0%, most severe block demonstrated. PVC(s): Burden was 26.41%, max count per 24 hours 31,173, 1 disparate morphologies. Ventricular Tachycardia: 0 events, longest event 0 s.
+
+=== REVIEW OF SYSTEMS ===
+No AFib found in the study. 
+
+=== PHYSICAL EXAMINATION ===
+Not applicable.
+
+=== VITAL SIGNS ===
+Max Heart Rate: 140 bpm on 10/08/22 at 06:49:19 am
+Min Heart Rate: 55 bpm on 10/07/22 at 10:23:53 am
+Avg Heart Rate: 81 bpm
+
+=== MEDICAL HISTORY ===
+Diagnosis: Bradycardia, unspecified (ICD10: R00.1)
+
+=== SOCIAL HISTORY ===
+Not applicable.
+
+=== FAMILY HISTORY ===
+Not applicable.
+
+=== ALLERGIES ===
+Not applicable.
+
+=== ASSESSMENT AND PLAN ===
+The patient was monitored for bradycardia and other cardiac events. The primary rhythm was sinus rhythm with an average heart rate of 81 bpm. The patient experienced episodes of tachycardia and PVCs with a burden of 26.41%. No atrial fibrillation was detected. Further evaluation and monitoring may be necessary to assess the significance of these findings.
+
+=== ACTIVE MEDICATIONS ===
+Not applicable.
+
+=== LABORATORY RESULTS ===
+Not applicable.
+
+=== PROCEDURES ===
+Not applicable.
+
+=== IMMUNIZATIONS ===
+Not applicable.
+
+=== ORDERS ===
+Not applicable.
+
+=== PROVIDERS ===
+Ordering Physician: Andrew Kotis, DO
+
+=== DOCUMENT TEXT (FULL) ===
+The document contains detailed heart rate trends, ectopic beats analysis, and ventricular morphology analysis over the monitoring period. The patient experienced symptoms such as dizziness and rapid heartbeat during the monitoring period.
+
+=== ADDITIONAL SECTIONS ===
+Heart Rate Trend: Min HR 55 bpm, Max HR 140 bpm, Avg HR 81 bpm. Bradycardia Episode Count: 0, Tachycardia Episode Count: 76 (1.80%).
+
+PVC Hourly Burden: Count Isolated Count 61,270 (26.41%), Bigeminy 34,069 (14.69%), Trigeminy 14,927 (6.44%).
+
+HR and Ectopic Beats Table: Detailed hourly heart rate and ectopic beats data.
+
+Strip Index: Detailed ECG strip data with time, heart rate, and event type.
+
+Ventricular Trigeminy: Detailed ECG data for ventricular trigeminy events.
+
+=== END OF VISIT NOTE ===

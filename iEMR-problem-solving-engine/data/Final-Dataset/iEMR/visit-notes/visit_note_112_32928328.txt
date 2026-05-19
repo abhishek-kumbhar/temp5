@@ -1,0 +1,73 @@
+=== VISIT INFORMATION ===
+Visit Date: 09/16/2021 14:56
+Visit Code: 32928328
+Visit Type: Office Visit
+
+=== CHIEF COMPLAINT ===
+Preventive care visit
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 72-year-old male presenting for preventive care. The onset of preventive care was on 03/17/2003. The patient has a history of noncompliance with statin therapy, resulting in uncontrolled lipid levels. He has been advised multiple times to start a statin to reduce cardiovascular and cerebrovascular disease risk. The patient also discussed issues related to decreased libido, erectile dysfunction, benign prostatic hyperplasia (BPH), and possible testosterone issues.
+
+=== REVIEW OF SYSTEMS ===
+CONSTITUTIONAL: Negative for chills, fatigue, fever, and weight change.
+EYES: Negative
+E/N/T: Negative
+CARDIOVASCULAR: Negative
+RESPIRATORY: Negative
+GASTROINTESTINAL: Negative
+GENITOURINARY: Positive for impotence, nocturia, and polyuria. Negative for dysuria, hematuria, history of recurrent UTIs, urinary incontinence, or change in urine stream.
+MUSCULOSKELETAL: Negative
+INTEGUMENTARY: Negative
+NEUROLOGICAL: Negative
+HEMATOLOGIC/LYMPHATIC: Negative
+ENDOCRINE: Negative
+ALLERGIC/IMMUNOLOGIC: Negative
+PSYCHIATRIC: Negative
+
+=== PHYSICAL EXAMINATION ===
+GENERAL: Well developed and nourished; appropriately groomed; in no apparent distress.
+RESPIRATORY: Lungs clear to auscultation and percussion; symmetric expansion; no dyspnea.
+CARDIOVASCULAR: Regular rate and rhythm; normal S1, S2; no murmur, rub, or gallop; normal PMI; 2+ carotid, radial, femoral, and pedal pulses; no aortic or femoral bruits.
+SKIN: No significant rashes or lesions; no suspicious moles.
+NEUROLOGICAL: Cranial nerves, motor and sensory function, reflexes, gait, and coordination are all intact.
+PSYCHIATRIC: Appropriate affect and demeanor; normal speech pattern; grossly normal memory.
+
+=== PAST MEDICAL HISTORY ===
+- Hyperlipidemia: Hypercholesterolemia; Hypertriglyceridemia
+- Benign Prostatic Hypertrophy
+- Erectile Dysfunction
+
+=== SOCIAL HISTORY ===
+- Previously a patient of Northwestern Memorial Hospital concierge service with Dr. Chang; also was a patient of Dr. Meyers of North Shore medical system.
+- Owner of Intelligent Medical Objects EHR diagnostics company; was recently purchased and has a new CEO. He is slowly phasing to retirement and engaging in more philanthropy. He has a PhD in computer science from Illinois Institute of Technology.
+- His wife Ivana is an OB/GYN and retired from the VA North Chicago/Rosalind Franklin medical school.
+- Marital Status: Married
+- Children: 2 children
+- Tobacco: He has never smoked.
+- Alcohol: Drinks alcohol on a social basis only.
+
+=== FAMILY HISTORY ===
+- Father: Died age 86. History of intestinal ulcers, peptic ulcers, anal fistula, and stroke.
+- Mother: Died age 86 after a head trauma. Jewish ancestry.
+- Brother Fred: 5 years older, CAD/MI with CABG.
+- Brother Brad: 3 1/2 years older, healthy.
+- Brother Sean: 6 years younger, mild obesity.
+- Sister Farrah: 7 years older with breast cancer.
+- Daughter Ivana: Born in 1981, healthy.
+- Son Andrei: Born in 1985, healthy.
+
+=== ASSESSMENT AND PLAN ===
+
+PREVENTIVE CARE (Working Diagnosis)
+- Onset Date: 03/17/2003
+- Current Status: Unchanged
+- Assessment: Patient came for testing Cleveland clinic labs. He is noncompliant with his statin. His last 3 laboratory draws have shown uncontrolled lipid control and I once again emphasized the importance of starting a statin to reduce his risk of cardiovascular and cerebrovascular disease. He once again talked at length about decreased libido, erectile dysfunction, BPH, and possible testosterone issues.
+- Clinical Notes: Patient came for testing Cleveland clinic labs. He is noncompliant with his statin. His last 3 laboratory draws have shown uncontrolled lipid control and I once again emphasized the importance of starting a statin to reduce his risk of cardiovascular and cerebrovascular disease. He once again talked at length about decreased libido, erectile dysfunction, BPH, and possible testosterone issues.
+- Historical Context: Onset on 03/17/2003. First seen by me for PREVENTIVE CARE on 03/17/2003 12:41 PM. Last seen by me for PREVENTIVE CARE on 06/07/2021 12:47 PM.
+- Plan: The patient was advised to start rosuvastatin 40 mg daily for extremely elevated LDL parameters and abnormally low HDL parameters. He is at high risk of cardiovascular and cerebrovascular disease. Would recommend a baby aspirin on a daily basis. Restart regular exercise. Referred back to his urologist to discuss his issues with libido, erectile function, and Peyronie's plaques.
+
+=== ADDITIONAL CLINICAL NOTES ===
+Patient came for testing Cleveland clinic labs. He is noncompliant with his statin. His last 3 laboratory draws have shown uncontrolled lipid control and I once again emphasized the importance of starting a statin to reduce his risk of cardiovascular and cerebrovascular disease. He once again talked at length about decreased libido, erectile dysfunction, BPH, and possible testosterone issues.
+
+=== END OF VISIT NOTE ===

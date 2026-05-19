@@ -1,0 +1,66 @@
+{
+  "filename": "visit_note_43_28871525.txt",
+  "visitDate": "01-19-2011",
+  "problems": [
+    {
+      "problemName": "Perineal pain",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Developed after snow shoveling with frequent urination. Differential includes prostatitis or musculoskeletal issues. Urinalysis and urine culture pending.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "28871525",
+        "sourceDate": "2011-01-19",
+        "sourceSnippet": "Developed after snow shoveling. He more or less woke up with it the next morning. Does find himself urinating frequently. ? Prostatitis or Musculoskeletal, will see, check urine."
+      }
+    },
+    {
+      "problemName": "Hypercholesterolemia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Will need to draw lipid levels. Previous tests showed high cholesterol levels.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "28871525",
+        "sourceDate": "2011-01-19",
+        "sourceSnippet": "Will need to draw lipid levels."
+      }
+    },
+    {
+      "problemName": "Abnormal LFT's",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Previous tests showed normal results except for elevated ALT and GGT. CMP and CBC pending.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "28871525",
+        "sourceDate": "2011-01-19",
+        "sourceSnippet": "Previous tests showed normal results except for elevated ALT and GGT."
+      }
+    },
+    {
+      "problemName": "Hyperplastic polyp",
+      "severity": "Red",
+      "status": "Under Evaluation",
+      "reasoning": "Large intestine, ascending colon, endoscopic biopsy showed hyperplastic polyp.",
+      "reasoningSource": {
+        "sourceType": "other",
+        "sourceId": "",
+        "sourceDate": "",
+        "sourceSnippet": "Large intestine, ascending colon, endoscopic biopsy: Hyperplastic polyp."
+      }
+    },
+    {
+      "problemName": "Tubular adenoma",
+      "severity": "Red",
+      "status": "Under Evaluation",
+      "reasoning": "Large intestine, sigmoid colon, endoscopic biopsy showed tubular adenoma.",
+      "reasoningSource": {
+        "sourceType": "other",
+        "sourceId": "",
+        "sourceDate": "",
+        "sourceSnippet": "Large intestine, sigmoid colon, endoscopic biopsy: Tubular adenoma."
+      }
+    }
+  ]
+}

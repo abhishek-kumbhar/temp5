@@ -1,0 +1,24 @@
+=== VISIT INFORMATION ===
+Visit Date: 11/04/2024 21:41  
+Visit Code: 32930753  
+Visit Type: Office Visit  
+
+=== CHIEF COMPLAINT ===
+[Not specified in the provided data]
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 74-year-old male.
+
+=== PAST MEDICAL HISTORY ===
+Allergies:  
+- CRESTOR: Developed myalgias.  
+- PRAVACHOL: Developed myalgias.  
+
+=== ACTIVE MEDICATIONS ===
+- VITAMIN D3  
+  Prescription: 1000 int. units 3 TABLET PO QD  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Test History: REVIEWED
+
+=== END OF VISIT NOTE ===

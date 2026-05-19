@@ -1,0 +1,42 @@
+=== VISIT INFORMATION ===
+Visit Date: 10/09/2025 19:16  
+Visit Code: 32931788  
+Visit Type: Phone Encounter  
+
+=== CHIEF COMPLAINT ===
+Lumbar Radiculopathy
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 75-year-old male who presented with left-sided buttocks pain on 09/17/2025. This was later replaced by a diagnosis of lumbar radiculopathy on 10/02/2025. The patient was without pain while on Prednisone 4mg a day, fully active, walking, and moving. With Gabapentin, he has been sleeping through the night. However, on 30mg a day, he is noticing some recurrence of pain, though not as severe. There is consideration to change the dosage from 10mg three times a day to 30mg in the morning and possibly increase Gabapentin.
+
+=== ASSESSMENT AND PLAN ===
+
+LUMBAR RADICULOPATHY (Working Diagnosis)
+- Onset Date: 09/17/2025 15:56
+- Current Status: Better with Treatment
+- Assessment: Was without pain for the time he was on Prednisone 4mg a day. Fully active, walking and moving and with Gabapentin he has been sleeping through the night. However, now on 30mg a day and he is noticing some recurrence of pain. Not as bad, but there. May need to change from 10 three times a day to 30mg in am. May need to increase Gabapentin.
+- Historical Context: Presented as buttocks pain - left sided on 09/17/2025. First seen for buttocks pain - left sided on 09/17/2025 03:43 PM. Buttocks pain - left sided replaced by lumbar radiculopathy on 10/02/2025. Last seen for lumbar radiculopathy on 10/02/2025 05:25 PM. Assessment at that time was lumbar radiculopathy (working diagnosis), worse. Symptoms increased with extension from the buttocks to the groin and thigh suggesting a predominant L5 - S1 radiculopathy. Temporary improvement with Medrol dosepack, but symptoms returned and radiated more. MRI showed diffuse DJD and a few areas of disc foraminal encroachment but no obvious target for epidural save for the distribution. Dr. Chyna suggested possible need for epidural and gave pain MD recommendations. Motrin was not helpful. If not better soon, an intermediate step would be a Prednisone dose pack as Medrol is too short to be very helpful. Since having trouble sleeping, Neurontin was chosen for sedative effect. Trying Neurontin for pain. A short burst of steroids would be worth doing in this situation. Potential benefit outweighs side effect risk.
+
+=== ACTIVE MEDICATIONS ===
+- NEURONTIN 300 MG 1 CAP ORAL QHS
+  Prescription: 1 capsule orally at bedtime
+- PREDNISONE 10 MG as directed TAB
+  Prescription: Take 4 a day for 4 days, 3 a day for 4 days, 2 a day for 4 days, 1 a day for 7 days. Can be taken all together, with or without food.
+- Repatha 140mg Sure Clik subq
+  Prescription: Sure Click
+- VITAMIN D3 1000 int. units 3 TABLET PO QD
+  Prescription: 3 tablets orally daily
+
+=== DISCONTINUED MEDICATIONS ===
+- MEDROL DOSEPAK
+  End Date: 09/25/2025
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies:  
+- CRESTOR - Developed myalgias.  
+- PRAVACHOL - Developed myalgias.  
+
+Side Effects of Prednisone:  
+On short-term use, Prednisone rarely has significant side effects. Longer-term use (generally months) has significant side effects. The most common side effect from short-term use is increased energy and sometimes some difficulty sleeping. Both are generally tolerable and worth risking due to the current problem.
+
+=== END OF VISIT NOTE ===

@@ -1,0 +1,28 @@
+=== VISIT INFORMATION ===
+Visit Date: 01/21/2022 17:09  
+Visit Code: 32927526  
+Visit Type: Office Visit  
+
+=== CHIEF COMPLAINT ===
+Shoulder pain
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 71-year-old male presenting with shoulder pain. The patient was seen by Dr. McDonagh for shoulder pain. He received D5W injections of 1 ml each site for rapid relief of pain and inflammation of his left hip joint capsule and his left Superior Cluneal nerve, with a total of 7 ml injected.
+
+=== PAST MEDICAL HISTORY ===
+- Cauterization of hemorrhoids on 01/01/1962, hospitalized.
+
+=== ASSESSMENT AND PLAN ===
+
+SHOULDER PAIN (Working Diagnosis)
+- Onset Date: 04/03/2022 17:10
+- Current Status: Under Evaluation
+- Assessment: SHOULDER PAIN, Unchanged.
+- Clinical Notes: Patient was seen by Dr. McDonagh for shoulder pain. Patient had D5W injections of 1 ml each site for rapid relief of pain and inflammation of his left hip joint capsule and his left Superior Cluneal nerve, with a total of 7 ml injected.
+
+=== ADDITIONAL CLINICAL NOTES ===
+- Allergies: Pravachol - Developed myalgias.
+- Active Medications: Crestor 5 mg 1 tab oral QD, Vitamin D3 1000 int. units 3 tablet PO QD.
+- Test History: Includes various tests such as Hemoglobin A1C, PSA, Sedimentation Rate, Comprehensive Metabolic Panel, Lipid Panel, Urinalysis, and others with results ranging from normal to high cholesterol levels.
+
+=== END OF VISIT NOTE ===

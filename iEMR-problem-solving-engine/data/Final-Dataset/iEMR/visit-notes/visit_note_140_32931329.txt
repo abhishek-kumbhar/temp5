@@ -1,0 +1,36 @@
+=== VISIT INFORMATION ===
+Visit Date: 02/21/2025 11:02  
+Visit Code: 32931329  
+Visit Type: Office Visit  
+
+=== CHIEF COMPLAINT ===
+Preventive care visit
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 74-year-old male presenting for preventive care. The problem of preventive care was first noted on 03/17/2003. Historical tests include multiple CBCs, CMPs, and lipid panels, with notable findings such as high cholesterol and low vitamin D levels. The patient has a history of elevated PSA and abnormal lipid panels, with the most recent lipid panel showing total cholesterol of 289, triglycerides of 329, and LDL of 198. The LDL particle number is extremely elevated. Fasting glucose, hemoglobin A1c, and average glucose are elevated. Vitamin D is low. CMP is unremarkable, and uric acid and TSH are normal. PSA remains elevated at 4.57. CBC and differential are normal.
+
+=== ASSESSMENT AND PLAN ===
+
+PREVENTIVE CARE (Working Diagnosis)
+- Onset Date: 03/17/2003
+- Current Status: Working Diagnosis
+- Assessment: 
+  - Myeloperoxidase and high-sensitivity CRP are normal.
+  - Basic lipid panel is abnormal with total cholesterol of 289, triglycerides of 329, and LDL of 198. Non-HDL cholesterol is 252.
+  - LDL particle number is extremely elevated at greater than 3283 with a small LDL particle number of greater than 1152. The remainder of the fractionated lipid panel remains completely abnormal with uncontrolled cholesterol.
+  - Fasting glucose, hemoglobin A1c, and average glucose are elevated.
+  - Vitamin D is low.
+  - CMP is unremarkable.
+  - Uric acid and TSH are normal.
+  - PSA remains elevated at 4.57.
+  - CBC and differential are normal.
+  - Would strongly encourage use of Repatha or Praluent for uncontrolled chronic hypercholesterolemia with extremely high risk of vascular disease, heart disease, and stroke.
+  - Would encourage starting metformin for uncontrolled blood sugars.
+- Historical Context: 
+  - Onset on 03/17/2003. First seen for preventive care on 03/17/2003. Last seen for preventive care on 11/14/2024.
+  - Historical tests include CBCs, CMPs, lipid panels, and vitamin D levels, with notable findings of high cholesterol and low vitamin D.
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies: CRESTOR and PRAVACHOL - Developed myalgias.  
+
+=== END OF VISIT NOTE ===

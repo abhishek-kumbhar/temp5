@@ -1,0 +1,37 @@
+=== VISIT INFORMATION ===
+Visit Date: 09/17/2015 14:50  
+Visit Code: 32329727  
+Visit Type: Office Visit  
+
+=== CHIEF COMPLAINT ===
+Back Pain
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 65-year-old male with a history of back pain. The onset of the back pain was on 03/02/2001. Recently, the patient experienced another flare-up over the last weekend and visited the Condell Hospital ER. The ER suspected constipation as the cause, as the patient reported improvement after a bowel movement. However, the patient describes muscular pain in both sacroiliac areas, which worsens in certain positions and improves with stretching and sometimes walking. There are no radicular symptoms. Past evaluations have been negative for serious disease.
+
+=== PHYSICAL EXAMINATION ===
+- Blood Pressure: 130/72 (Sitting, Left Arm, Medium Cuff)
+- Heart Rate: 66 (Regular)
+- Weight: 166 lbs (Clothed Without Shoes)
+- Height: 67 inches
+(taken on 09/17/2015 14:53)
+
+=== ASSESSMENT AND PLAN ===
+
+BACK PAIN (Working Diagnosis)
+- Onset Date: 03/02/2001 13:20
+- End Date: 01/20/2005 11:56
+- Current Status: I think this is muscular.
+- Assessment: Recently had another flare-up over the last weekend, & went to the Condell Hosp ER. They thought that it was constipation, since Frank told them that it gets much better after a BM. However, he clearly describes muscular pain in both SI areas, which is worse in certain positions & gets better with stretching & sometimes by walking. No radicular symptoms. Past evaluation has been negative for serious disease. Tender in both SI joints. Negative leg raise, & no neurological deficits. No spinal tenderness or CVA tenderness. His urinalysis at Condell did have trace heme.
+- Clinical Notes: I think this is muscular. Will prescribe with Motrin & prn Flexeril, especially at bedtime. He can work & travel, & I gave him our back book for precautions & exercises. Warned about lifting a suitcase. I did a sed rate to screen for bony involvement with anything.
+- Historical Context: Onset on 03/02/2001. Encounter Visit Addendum by Kim Meyers on 03/02/2001 01:19 PM. Encounter Office Visit by Kim Meyers on 03/02/2001 02:58 PM. ASSESSMENT at that time was: BACK PAIN (Working Diagnosis). Note: On exam no findings. With trace urine blood and symptoms this is most likely a stone. Will strain urine, get IVP vs fast CT. Give tylenol #3 and strain urine. Stop the heavy calcium, check blood. For one stone, would not recommend 24 hr urines. Encounter Office Visit by Kim Meyers on 03/17/2003 12:41 PM. ASSESSMENT at that time was: BACK PAIN (Working Diagnosis), much improved. Encounter Complete H&P by Kim Meyers on 04/25/2003 11:46 AM. ASSESSMENT at that time was: BACK PAIN (Working Diagnosis). Encounter Phone Encounter by Kim Meyers on 01/20/2005 11:55 AM. ASSESSMENT at that time was: BACK PAIN (Working Diagnosis) (Status changed to Resolved).
+
+=== ACTIVE MEDICATIONS ===
+- CYCLOBENZAPRINE  
+  Prescription: CYCLOBENZAPRINE 5 MG 1 or 2 at bedtime & every 8 hours as needed TAB ORAL. May substitute. Quantity: #30 Ref. Quantity: #30 x3. Reason: BACK PAIN. This medication was started on 09/17/2015.  
+  Start Date: 09/17/2015 15:37
+
+=== ADDITIONAL CLINICAL NOTES ===
+The patient was advised to avoid lifting heavy suitcases and was provided with a back book for precautions and exercises. A sed rate was performed to screen for any bony involvement. 
+
+=== END OF VISIT NOTE ===

@@ -1,0 +1,51 @@
+=== VISIT INFORMATION ===
+Visit Date: 05/16/2003 15:31  
+Visit Code: 14586354  
+Visit Type: Laboratory/Imaging Order  
+
+=== CHIEF COMPLAINT ===
+Laboratory/Imaging Order  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 52-year-old male.  
+
+=== PAST MEDICAL HISTORY ===
+CAUTERIZATION OF HEMORRHOIDS - 01/01/1962 - Hospitalized.  
+
+=== SOCIAL HISTORY ===
+Married with children -- Daughter (Ivana) is 21 and son (Andre) is 18. Ivana is top of her class in computer science at UCSF. Son is going to Dominican University next year, also to study computer science. Wife (Theresa) is a gynecologist.  
+EMPLOYMENT - CEO of Intelligent Medical Objects Since 1994.  
+Alcohol - Wine 2-3 glasses per week for 4 years.  
+Tobacco - Used to smoke tobacco occasionally in 1970's.  
+Exercise - Jogs 2 miles/day five days per week since 2000.  
+
+=== FAMILY HISTORY ===
+Sister (Faridh) - [Alive] - Healthy.  
+Father (Mahmood) - [Deceased] - Cause of Death: CVA. He also had ulcer in his intestines which predisposed him to having stroke. HTN with low pulse. Also had colonic fistulas.  
+Mother (Telat) - [Alive] - Healthy. Memory problems most likely related to head trauma.  
+Brother (Frydown) - [Alive] - Healthy. Peptic ulcer disease.  
+Brother (Shon) - [Alive] - Healthy.  
+Brother (Brad) - [Alive] - Healthy.  
+
+=== ORDERS AND PLANS ===
+- CT ABDOMEN W/CONTRAST (Laboratory)  
+  Status: Pending  
+  Order Date: 05/16/2003 15:31  
+  Adjudication Notes: Postsurgical changes related to the pt's recent hernia repair with what appears to be a small trauma and/or hematoma just external to the surgical site and external to the peritoneal cavity. Added to Test History. Adjudicated on 05/16/2003 by Kim Meyers (code: 37).  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Medications:  
+Ultram 50 mg Tab PO TID PRN.  
+
+Test History:  
+PSA (Pending) - 03/17/2003 - 1.4. Added to Test History. Adjudicated on 03/20/2003 by Kim Meyers (code: 37).  
+LIPID PANEL (Pending) - 03/17/2003 - 6.6. Added to Test History. Adjudicated on 03/20/2003 by Kim Meyers (code: 37).  
+CT ABDOMEN (Pending) - 03/03/2001 - Impression: Punctate calcification in right upper renal pole, which may be cortical in location. No other urinary tract calculi are identified. No hydronephrosis. Added to Test History. Adjudicated on 03/22/2001 by Kim Meyers (code: 37).  
+PSA (Pending) - 03/03/2001 - 1.2. Added to Test History. Adjudicated on 03/06/2001 by Kim Meyers (code: 37).  
+EKG (Pending) - 03/17/2003 - Result: NORMAL. Added to Test History. Adjudicated on 03/17/2003 by Kim Meyers (code: 37).  
+LIPID PANEL (Pending) - 03/17/2003 - Chol. 249 Trigly. 511 HDL 31. Added to Test History. Adjudicated on 03/20/2003 by Kim Meyers (code: 37).  
+URINALYSIS (Pending) - 03/17/2003 - Result: NORMAL. Added to Test History. Adjudicated on 03/20/2003 by Kim Meyers (code: 37).  
+COMPREHENSIVE METABOLIC PANEL (Pending) - 03/17/2003 - Result: NORMAL EXCEPT. SGPT 45. Added to Test History. Adjudicated on 03/20/2003 by Kim Meyers (code: 37).  
+COMPLETE BLOOD COUNT (Pending) - 03/17/2003 - Result: NORMAL. Added to Test History. Adjudicated on 03/20/2003 by Kim Meyers (code: 37).  
+
+=== END OF VISIT NOTE ===

@@ -1,0 +1,42 @@
+{
+  "filename": "visit_note_142_32931342.txt",
+  "visitDate": "03-14-2025",
+  "problems": [
+    {
+      "problemName": "Hematuria",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient presents with hematuria and left flank pain. CT showed an extra renal pelvis; MRI mentioned panniculitis. Differential includes kidney stone, BPH, bladder cancer, polyp.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931342",
+        "sourceDate": "2025-03-14",
+        "sourceSnippet": "He also has a vague flank pain on the LEFT which is more of a tingling that seems to worsen with eating. He tried Ibuprofen which initially told me that it eliminated the pain after a few weeks. However, on 3/14/2025 he said he thinks it is still there. Has had a CT which showed an extra renal pelvis in 1/2025. I believe he had MRI as well and there was a mention of Panniculitis."
+      }
+    },
+    {
+      "problemName": "Left Flank Pain",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Left flank pain persists despite initial relief with Ibuprofen. CT was normal except for extra renal pelvis.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931342",
+        "sourceDate": "2025-03-14",
+        "sourceSnippet": "Assessment: CT was normal save for extra renal pelvis."
+      }
+    },
+    {
+      "problemName": "Colon Polyps",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "History of colon polyps with follow-up up to date. Last seen for colon polyps on 12/04/2013.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931342",
+        "sourceDate": "2025-03-14",
+        "sourceSnippet": "COLON POLYPS (Working Diagnosis) - Onset Date: 09/25/2007 - Current Status: Up to Date on follow up - Historical Context: Onset on 09/25/2007. First seen by me for COLON POLYPS on 09/25/2007 12:10 PM. Last seen by me for COLON POLYPS on 12/04/2013 09:56 AM."
+      }
+    }
+  ]
+}

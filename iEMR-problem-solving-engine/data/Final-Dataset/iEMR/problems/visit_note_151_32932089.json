@@ -1,0 +1,18 @@
+{
+  "filename": "visit_note_151_32932089.txt",
+  "visitDate": "11-28-2025",
+  "problems": [
+    {
+      "problemName": "Abnormal PSMA PET Scan",
+      "severity": "Red",
+      "status": "Resolved",
+      "reasoning": "Impression: Abnormal PSMA PET Scan (Working Diagnosis), Resolved. Prior lesions on PET scan have all regressed and his scan officially read as T0N0M0!!",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32932089",
+        "sourceDate": "2025-11-28",
+        "sourceSnippet": "Assessment: Abnormal PSMA PET Scan (Working Diagnosis), Resolved. Clinical Notes: Prior lesions on PET scan have all regressed and his scan officially read as T0N0M0!!"
+      }
+    }
+  ]
+}

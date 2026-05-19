@@ -1,0 +1,88 @@
+=== VISIT INFORMATION ===
+Visit Date: 11/13/2013 15:05  
+Visit Code: 30932789  
+Visit Type: Visit Addendum  
+
+=== CHIEF COMPLAINT ===
+The patient is a 63-year-old male presenting for follow-up.
+
+=== HISTORY OF PRESENT ILLNESS ===
+- CAD: Onset on 12/11/2012. First seen for CAD on 12/11/2012. Tests include a comprehensive metabolic panel on 03/27/2013 (normal) and a fast coronary CT on 11/24/2012 (normal, total calcium score is 8). Lipid panel on 03/27/2013 showed high cholesterol (191), HDL (38), LDL (116), and triglycerides (183). Last seen for CAD on 03/27/2013.
+- Sinus Infection: Onset on 03/13/2013. First seen for sinus infection on 03/25/2013. Last seen on 03/26/2013. Status changed to resolved on 11/13/2013.
+- Borderline PSA: Onset on 03/27/2013. First and last seen on 03/27/2013. PSA increased from 2.7 to 3.8 over 1.5 years.
+- Low Vitamin D Level: Onset on 01/21/2011. First seen on 01/21/2011. Tests show low vitamin D levels on 03/27/2013 (27.0 ng/mL) and 10/27/2012 (23.1 ng/mL). Last seen on 03/26/2013.
+- Hypercholesterolemia: Onset on 04/25/2003. First seen on 04/25/2003. Tests include abnormal CHOL/HDL/LDL on 02/23/2005 and various lipid panels. Last seen on 03/26/2013.
+
+=== ASSESSMENT AND PLAN ===
+
+CAD (Working Diagnosis)
+- Onset Date: 12/11/2012
+- Current Status: Not at Goal
+- Assessment: CAD (Working Diagnosis), Not at Goal.
+- Clinical Notes: Will do a Stress Echocardiogram.
+- Historical Context: Onset on 12/11/2012. First seen for CAD on 12/11/2012. Tests include a comprehensive metabolic panel on 03/27/2013 (normal) and a fast coronary CT on 11/24/2012 (normal, total calcium score is 8). Lipid panel on 03/27/2013 showed high cholesterol (191), HDL (38), LDL (116), and triglycerides (183). Last seen for CAD on 03/27/2013.
+
+SINUS INFECTION (Established Diagnosis)
+- Onset Date: 03/13/2013
+- End Date: 11/13/2013
+- Current Status: Resolved
+- Assessment: SINUS INFECTION (Status changed to Resolved).
+- Historical Context: Onset on 03/13/2013. First seen for sinus infection on 03/25/2013. Last seen on 03/26/2013.
+
+BORDERLINE PSA (Working Diagnosis)
+- Onset Date: 03/27/2013
+- Current Status: Under Evaluation
+- Assessment: BORDERLINE PSA (Working Diagnosis), Under Evaluation.
+- Historical Context: Onset on 03/27/2013. First and last seen on 03/27/2013. PSA increased from 2.7 to 3.8 over 1.5 years.
+
+LOW VITAMIN D LEVEL (Working Diagnosis)
+- Onset Date: 01/21/2011
+- Current Status: Under Evaluation
+- Assessment: LOW VITAMIN D LEVEL (Working Diagnosis).
+- Historical Context: Onset on 01/21/2011. First seen on 01/21/2011. Tests show low vitamin D levels on 03/27/2013 (27.0 ng/mL) and 10/27/2012 (23.1 ng/mL). Last seen on 03/26/2013.
+
+HYPERCHOLESTEROLEMIA (Working Diagnosis)
+- Onset Date: 04/25/2003
+- Current Status: Under Evaluation
+- Assessment: HYPERCHOLESTEROLEMIA (Working Diagnosis), Under Evaluation.
+- Clinical Notes: Will need to draw lipid levels.
+- Historical Context: Onset on 04/25/2003. First seen on 04/25/2003. Tests include abnormal CHOL/HDL/LDL on 02/23/2005 and various lipid panels. Last seen on 03/26/2013.
+
+=== DISCONTINUED MEDICATIONS ===
+- ALLEGRA D
+  Prescription: ALLEGRA D 60;120 MG;MG 1 TAB FILM COATED ER PO BID PRN (Discontinue). May substitute. This drug is also known as FEXOFENADINE-PSEUDOEPHEDRINE. Quantity: #14 Ref. Quantity: #14 x3. This medication was started on 03/26/2013.
+  Start Date: 03/26/2013 12:25
+
+=== ORDERS AND PLANS ===
+- FAST CORONARY CT
+  Status: Complete
+  Order Date: 12/11/2012 12:52
+  Description: FAST CORONARY CT
+  Results/Findings: Your total calcium score is 8. Diagnosis: Minimal plaque burden Low CVD risk Left Anterior Descending (LAD) 1 Left Circumflex (LCX) 1 Posterior Descending Artery (PDA) 6 Total 8
+  Adjudication Notes: NORMAL Your total calcium score is 8. Diagnosis: Minimal plaque burden Low CVD risk Left Anterior Descending (LAD) 1 Left Circumflex (LCX) 1 Posterior Descending Artery (PDA) 6 Total 8. Adjudicated on 11/13/2013 by Kim Meyers.
+
+- PSA (Tests)
+  Status: Pending
+  Order Date: 11/13/2013 15:10
+  Description: PSA
+  Instructions: PSA Pending
+
+- Vitamin D, 25-Hydroxy (plan)
+  Status: Pending
+  Order Date: 11/13/2013 15:10
+  Description: Vitamin D, 25-Hydroxy
+  Instructions: Vitamin D, 25-Hydroxy Pending
+
+- Lipid Panel (plan)
+  Status: Pending
+  Order Date: 11/13/2013 15:12
+  Description: Lipid Panel
+  Instructions: Lipid Panel Pending
+
+- Comp. Metabolic Panel (14) (plan)
+  Status: Pending
+  Order Date: 11/13/2013 15:12
+  Description: Comp. Metabolic Panel (14)
+  Instructions: Comp. Metabolic Panel (14) Pending
+
+=== END OF VISIT NOTE ===

@@ -1,0 +1,88 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 02/20/2014
+Encounter Type: Office Visit
+Organization: OFFICE PERFORMED LAB
+Location: Wyse Eyecare
+Location Type: Ophthalmology
+Reason for Visit: Spots And/or Floaters
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-847-272-1242
+Address: 1310 ST. WILLIAM DR., LIBERTYVILLE, IL 60048
+
+=== CHIEF COMPLAINT / REASON FOR VISIT ===
+Floaters/spots
+
+=== HISTORY OF PRESENT ILLNESS ===
+Complaint: floaters/spots
+- Duration: 20 years
+- Location: OD (right eye)
+- Severity: Mild
+- Timing: Patient states since 2 years they are much more noticeable -- does not block vision
+- Associated signs/symptoms: No flashes of lights
+
+Vision stable distance and near without halos or glare with night driving. Dry eye is well controlled without use of artificial tears. Patient had an injury in the right eye as a child, resulting in much worse vision in that eye since then.
+
+=== REVIEW OF SYSTEMS ===
+Eyes: Negative for blurred vision, double vision, photophobia, pain, discharge, and redness.
+Constitutional: No fever, weight loss
+ENT: No active sinus infection, dry mouth, deafness
+CV: No active circulatory problems, hypertension, treatment for elevated cholesterol
+Resp: No active bronchitis, asthma, emphysema
+GI: No active acid reflux/GERD
+GU: No active bladder or kidney problems
+Musculoskeletal: No active arthritis
+Integument: No active dermatitis/rash
+Neuro: No CVA, multiple sclerosis
+Endocrine: No thyroid issues, diabetes mellitus
+Heme/lymph: No active infection
+Allergic/immunologic: No active allergies, hayfever
+Psych: No active mental/emotional issues
+
+=== PHYSICAL EXAMINATION ===
+Patient is alert and oriented x 3 with a normal affect unless otherwise noted.
+
+=== MEDICAL HISTORY ===
+- Contusion of eyeball [S05.10XA ICD-10]
+- ERM OD (epiretinal membrane, right eye) [H35.371 ICD-10]
+- Nuclear cataract [IMO0002 ICD-10]
+- Open angle with cupping of optic discs [H40.019 ICD-10]
+
+=== SOCIAL HISTORY ===
+Sex assigned at birth at 08/28/1950; Alcoholic beverage intake: Current drinker of alcohol (finding) at 02/20/2014; Tobacco smoking status NHIS: Never smoked tobacco at 02/20/2014; Related person: Theresa Kepic (Wife, Personal Relationship) | phone: +1-847-362-0079; Tobacco use and exposure: Smokeless tobacco non-user at 02/20/2014
+
+=== ASSESSMENT AND PLAN ===
+- Cataract, moderate: No intervention is indicated at this time. A prescription for a glasses update was given.
+- Monocular functional status (due to trauma and probable amblyopia right eye): The importance of full-time use of protective eyewear and an annual full eye exam were discussed. Patient advised to call/page if any concerns arise with vision/eyes.
+- Epiretinal membrane right eye: Mild, no intervention is indicated.
+- Optic nerve cupping: A glaucoma workup today revealed no other signs of active glaucoma. Importance of early detection of glaucoma and need for follow-up discussed.
+- Old Eye Trauma OD: No significant associated ocular or orbital damage. No angle recession on exam.
+
+=== LABORATORY RESULTS ===
+- Radiology Study observation (narrative) at 02/20/2014
+
+=== PROCEDURES ===
+- OCT OPTIC NERVE (92133)(final)
+- PACHYMETRY UNI/BILAT CORN OPH US(final)
+- VISUAL FIELD EXAM, LIMITED(final)
+
+=== PROVIDERS ===
+- Erika Zzstrzelecki, 02/20/2014
+- Tamara Wyse MD, Ophthalmology, 900 Skokie Blvd. Suite 150 Northbrook IL 60062-4038, +1-847-497-2020, 02/20/2014
+
+=== DOCUMENT TEXT (FULL) ===
+Patient's name and DOB verified with patient prior to Exam.
+
+The visual field test is adequately reliable, within normal limits in each eye, without signs of glaucomatous damage, neurologic field cuts, or other significant deficits.
+
+The OCT is adequately reliable each eye. The NFL is normal in both eyes, but there is cupping of the optic nerves suspect for glaucoma. Follow-up is warranted to monitor for the development of glaucoma.
+
+Inferior NFL thinning right eye. Minor diffuse NFL thinning OS. Pachymetry 520 to 590 microns, AVERAGE; the corneal thickness probably does not have a significant effect on the intraocular pressure readings.
+
+Electronically signed by Wyse, Tamara B., MD at 03/01/2014 5:20 PM CST
+
+=== END OF VISIT NOTE ===

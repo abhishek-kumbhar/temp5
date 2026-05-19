@@ -1,0 +1,14 @@
+=== VISIT INFORMATION ===
+Visit Date: 05/01/1997 17:34  
+Visit Code: 2688437  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Final
+
+Patient: 22877  
+Patient ID: NAEFR1101  
+Date: 02/27/1997 6:48 PM  
+
+Converted from Healthpoint ACS (04/01/2000 1:40 PM)
+
+=== END OF VISIT NOTE ===

@@ -1,0 +1,106 @@
+=== VISIT INFORMATION ===
+Visit Date: 04/02/2015 16:59  
+Visit Code: 32002528  
+Visit Type: Lab Review  
+
+=== CHIEF COMPLAINT ===
+Lab Review  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 64-year-old male.  
+
+HEMATURIA  
+- Onset Date: 08/14/2011 15:04  
+- Historical Context: Onset on 08/14/2011. First seen by me for HEMATURIA on 08/14/2011 03:03 PM. Tests: URINALYSIS 03/27/2013 NORMAL, URINALYSIS 08/24/2011 NORMAL, Urine Cytology 08/24/2011 NEGATIVE. Last seen by me for HEMATURIA on 04/01/2015 08:45 AM. Assessment at that time was: HEMATURIA (Working Diagnosis), No Recurrence. Note: Will check the patient's labs.  
+
+CAD  
+- Onset Date: 12/11/2012 14:46  
+- Historical Context: Onset on 12/11/2012. First seen by me for CAD on 12/11/2012 02:45 PM. Problem details: Low plaque burden of 8. Tests: COMPREHENSIVE METABOLIC PANEL 03/27/2013 NORMAL, FAST CORONARY CT 11/24/2012 NORMAL Your total calcium score is 8. Diagnosis: Minimal plaque burden Low CVD risk. Left Anterior Descending (LAD) 1, Left Circumflex (LCX) 1, Posterior Descending Artery (PDA) 6, Total 8. Lipid Panel 03/27/2013 HIGH Cholesterol - 191, HDL - 38, LDL - 116, Triglycerides 183. Lipid Panel 06/12/2014 CLOSE TO GOAL Cholesterol-180, HDL Cholesterol: 38 mg/dL, LDL Cholesterol -110 mg/dL. Lipid Panel 11/23/2013 AT GOAL Cholesterol - 203, HDL - 39, LDL - 99. Lipid Panel 10/27/2012 HIGH Cholesterol, Total: 231 mg/dL, HDL Cholesterol: 38 mg/dL, LDL Cholesterol Calc: 164 mg/dL. Last seen by me for CAD on 04/01/2015 08:45 AM. Assessment at that time was: CAD (Working Diagnosis), No Recurrence. Note: Check Labs.  
+
+ABNORMAL LFT'S  
+- Onset Date: 02/21/2005 12:28  
+- Historical Context: Onset on 02/21/2005. First seen by me for ABNORMAL LFT'S on 02/21/2005 12:26 PM. Tests: CMP 02/14/2005 NORMAL EXCEPT ALT (SGPT) 41, GGT 67. COMPREHENSIVE METABOLIC PANEL 01/21/2011 NORMAL, COMPREHENSIVE METABOLIC PANEL 09/26/2007 NORMAL. Last seen by me for ABNORMAL LFT'S on 04/01/2015 08:45 AM. Assessment at that time was: ABNORMAL LFT'S (Working Diagnosis), Doing Well.  
+
+ELEVATED PSA  
+- Onset Date: 03/27/2013 19:55  
+- Historical Context: Presented as BORDERLINE PSA on 03/27/2013. First seen by me for BORDERLINE PSA on 03/27/2013 05:10 PM. BORDERLINE PSA replaced by ELEVATED PSA on 11/24/2013. Tests: PROSTATE BX 12/12/2013 CONSULT ALLEN M CHERNOFF, MD. PSA 03/03/2001 NORMAL 0.9, PSA 06/12/2014 NORMAL 2.9, PSA 11/23/2013 HIGH 5.8 ng/mL, PSA 03/27/2013 NORMAL 3.8, PSA 08/03/2011 NORMAL 3, PSA 01/21/2011 NORMAL 3, PSA 12/22/2009 NORMAL 2.2. Last seen by me for ELEVATED PSA on 04/01/2015 08:45 AM. Assessment at that time was: ELEVATED PSA (Working Diagnosis), Level Dropped. Note: Check PSA.  
+
+=== ASSESSMENT AND PLAN ===
+
+HEMATURIA (Working Diagnosis)  
+- Onset Date: 08/14/2011 15:04  
+- Current Status: No Recurrence  
+- Assessment: HEMATURIA (Working Diagnosis).  
+- Historical Context: Onset on 08/14/2011. First seen by me for HEMATURIA on 08/14/2011 03:03 PM. Tests: URINALYSIS 03/27/2013 NORMAL, URINALYSIS 08/24/2011 NORMAL, Urine Cytology 08/24/2011 NEGATIVE. Last seen by me for HEMATURIA on 04/01/2015 08:45 AM.  
+- Plan: URINALYSIS  
+
+CAD (Working Diagnosis)  
+- Onset Date: 12/11/2012 14:46  
+- Current Status: No Recurrence  
+- Assessment: CAD (Working Diagnosis), Low Grade Calcium Score.  
+- Clinical Notes: But his LDL is 156. I would like him to take the crestor at least qod  
+- Historical Context: Onset on 12/11/2012. First seen by me for CAD on 12/11/2012 02:45 PM. Problem details: Low plaque burden of 8. Tests: COMPREHENSIVE METABOLIC PANEL 03/27/2013 NORMAL, FAST CORONARY CT 11/24/2012 NORMAL Your total calcium score is 8. Diagnosis: Minimal plaque burden Low CVD risk. Left Anterior Descending (LAD) 1, Left Circumflex (LCX) 1, Posterior Descending Artery (PDA) 6, Total 8. Lipid Panel 03/27/2013 HIGH Cholesterol - 191, HDL - 38, LDL - 116, Triglycerides 183. Lipid Panel 06/12/2014 CLOSE TO GOAL Cholesterol-180, HDL Cholesterol: 38 mg/dL, LDL Cholesterol -110 mg/dL. Lipid Panel 11/23/2013 AT GOAL Cholesterol - 203, HDL - 39, LDL - 99. Lipid Panel 10/27/2012 HIGH Cholesterol, Total: 231 mg/dL, HDL Cholesterol: 38 mg/dL, LDL Cholesterol Calc: 164 mg/dL. Last seen by me for CAD on 04/01/2015 08:45 AM.  
+- Plan: COMPREHENSIVE METABOLIC PANEL, LIPID PANEL (Pending)  
+
+ABNORMAL LFT'S (Working Diagnosis)  
+- Onset Date: 02/21/2005 12:28  
+- Current Status: Doing Well  
+- Assessment: ABNORMAL LFT'S (Working Diagnosis).  
+- Historical Context: Onset on 02/21/2005. First seen by me for ABNORMAL LFT'S on 02/21/2005 12:26 PM. Tests: CMP 02/14/2005 NORMAL EXCEPT ALT (SGPT) 41, GGT 67. COMPREHENSIVE METABOLIC PANEL 01/21/2011 NORMAL, COMPREHENSIVE METABOLIC PANEL 09/26/2007 NORMAL. Last seen by me for ABNORMAL LFT'S on 04/01/2015 08:45 AM.  
+- Plan: COMPREHENSIVE METABOLIC PANEL  
+
+ELEVATED PSA (Working Diagnosis)  
+- Onset Date: 03/27/2013 19:55  
+- Current Status: Level Dropped  
+- Assessment: ELEVATED PSA (Working Diagnosis), Worse.  
+- Clinical Notes: But not high enough for much concern esp with Bx neg last July  
+- Historical Context: Presented as BORDERLINE PSA on 03/27/2013. First seen by me for BORDERLINE PSA on 03/27/2013 05:10 PM. BORDERLINE PSA replaced by ELEVATED PSA on 11/24/2013. Tests: PROSTATE BX 12/12/2013 CONSULT ALLEN M CHERNOFF, MD. PSA 03/03/2001 NORMAL 0.9, PSA 06/12/2014 NORMAL 2.9, PSA 11/23/2013 HIGH 5.8 ng/mL, PSA 03/27/2013 NORMAL 3.8, PSA 08/03/2011 NORMAL 3, PSA 01/21/2011 NORMAL 3, PSA 12/22/2009 NORMAL 2.2. Last seen by me for ELEVATED PSA on 04/01/2015 08:45 AM.  
+- Plan: PSA  
+
+=== ORDERS AND PLANS ===
+
+- URINALYSIS (Tests)  
+  Status:  
+  Order Date: 04/01/2015 09:09  
+  Description: URINALYSIS  
+  Instructions: URINALYSIS Pending  
+  Results/Findings:  
+  Adjudication Notes: NORMAL  
+
+- COMPREHENSIVE METABOLIC PANEL (Tests)  
+  Status:  
+  Order Date: 04/01/2015 09:09  
+  Description: COMPREHENSIVE METABOLIC PANEL  
+  Instructions: COMPREHENSIVE METABOLIC PANEL Pending  
+  Results/Findings:  
+  Adjudication Notes: NORMAL  
+
+- LIPID PANEL (Tests)  
+  Status:  
+  Order Date: 04/01/2015 09:09  
+  Description: LIPID PANEL  
+  Instructions: LIPID PANEL Pending  
+  Results/Findings: Cholesterol, Total: 230 mg/dL, HDL - 34, LDL Cholesterol - 156 mg/dL  
+  Adjudication Notes: HIGH Cholesterol, Total: 230 mg/dL, HDL - 34, LDL Cholesterol - 156 mg/dL.  
+
+- PSA (Tests)  
+  Status:  
+  Order Date: 04/01/2015 09:09  
+  Description: PSA  
+  Instructions: PSA Pending  
+  Results/Findings: 4.5 ng/mL  
+  Adjudication Notes: HIGH 4.5 ng/mL.  
+
+- Restorative Medicine Consent Form  
+  Status: Complete  
+  Order Date: 04/02/2015 16:59  
+  Description: Restorative Medicine Consent Form  
+  Instructions:  
+  Results/Findings:  
+  Adjudication Notes: OTHER  
+
+=== ADDITIONAL CLINICAL NOTES ===
+But his LDL is 156. I would like him to take the crestor at least qod.  
+But not high enough for much concern esp with Bx neg last July.  
+
+=== END OF VISIT NOTE ===

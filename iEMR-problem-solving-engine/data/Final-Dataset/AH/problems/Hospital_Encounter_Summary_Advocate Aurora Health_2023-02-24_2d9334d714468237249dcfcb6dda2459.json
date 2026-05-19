@@ -1,0 +1,42 @@
+{
+  "filename": "Hospital_Encounter_Summary_Advocate Aurora Health_2023-02-24_2d9334d714468237249dcfcb6dda2459.txt",
+  "visitDate": "02-24-2023",
+  "problems": [
+    {
+      "problemName": "Cardiac evaluation",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "New cardiac evaluation indicated by the administration of technetium Tc 99m tetrofosmin (Myoview), a radiopharmaceutical used for myocardial perfusion imaging, during a hospital cardiology encounter.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2023-02-24",
+        "sourceSnippet": "technetium Tc 99m tetrofosmin (MYOVIEW) injection 32.8 millicurie: 02/24/2023"
+      }
+    },
+    {
+      "problemName": "Fungal infection",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient is prescribed miconazole (Mitrazole) 2% cream, an antifungal medication, on 02/24/2023, indicating an active or suspected fungal skin infection.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2023-02-24",
+        "sourceSnippet": "miconazole (MITRAZOLE) 2 % cream: 02/24/2023"
+      }
+    },
+    {
+      "problemName": "Tobacco use",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Social history identifies the patient as a current smoker; no acute complications or specific tobacco-related management is detailed in this note.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2023-02-24",
+        "sourceSnippet": "History of tobacco use : Current smoker"
+      }
+    }
+  ]
+}

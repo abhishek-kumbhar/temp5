@@ -1,0 +1,18 @@
+{
+  "filename": "visit_note_30_26317637.txt",
+  "visitDate": "09-25-2007",
+  "problems": [
+    {
+      "problemName": "Headache",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Headache with transient visual loss started on 09/20/2007. MRI of Brain and MRA Neck ordered for evaluation.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "26317637",
+        "sourceDate": "2007-09-25",
+        "sourceSnippet": "Problem details: Meds: RX MRI of Brain with Infusion and MRA Neck without infusion, DX: transient visual loss and Headache."
+      }
+    }
+  ]
+}

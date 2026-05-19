@@ -1,0 +1,30 @@
+{
+  "filename": "Study_Attachment_for_Report_Advocate Aurora Health_2022-10-13_678f43cdb1d7e659982461b39f6e0728.txt",
+  "visitDate": "10-13-2022",
+  "problems": [
+    {
+      "problemName": "Ventricular ectopy",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Significant burden of ventricular ectopy at 26.4%, frequently in bigeminy or trigeminy. May warrant further investigation if clinically appropriate.",
+      "reasoningSource": {
+        "sourceType": "other",
+        "sourceId": "",
+        "sourceDate": "2022-10-13",
+        "sourceSnippet": "There was a significant burden of ventricular ectopy at 26.4%--all of these single PVCs but frequently in bigeminy at about the 15% of monitoring interval and another 6% in trigeminy."
+      }
+    },
+    {
+      "problemName": "Pseudobradycardia",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Reports of bradycardia are likely pseudobradycardia due to frequent bigeminy or trigeminy.",
+      "reasoningSource": {
+        "sourceType": "other",
+        "sourceId": "",
+        "sourceDate": "2022-10-13",
+        "sourceSnippet": "Given that he is frequently in bigeminy or trigeminy, it is likely that the reports of bradycardia for this patient are in fact pseudobradycardia--this occurs when PVCs are not captured in a pulse count."
+      }
+    }
+  ]
+}

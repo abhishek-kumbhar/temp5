@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_79_31210465.txt",
+  "visitDate": "03-27-2014",
+  "problems": [
+    {
+      "problemName": "Hypercholesterolemia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "The patient is on active treatment with ZETIA for hypercholesterolemia. Last lipid panel on 11/23/2013 showed cholesterol at goal.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "31210465",
+        "sourceDate": "2014-03-27",
+        "sourceSnippet": "The patient is a 63-year-old male with a history of hypercholesterolemia. The condition was first noted on 04/25/2003."
+      }
+    },
+    {
+      "problemName": "Allergy to Pravachol",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "The patient developed myalgias from Pravachol, indicating an allergy.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "31210465",
+        "sourceDate": "2014-03-27",
+        "sourceSnippet": "Allergies: PRAVACHOL - Developed myalgias."
+      }
+    }
+  ]
+}

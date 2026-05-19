@@ -1,0 +1,102 @@
+{
+  "filename": "visit_note_53_29452502.txt",
+  "visitDate": "11-22-2011",
+  "problems": [
+    {
+      "problemName": "Hematuria",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Hematuria under evaluation. Negative CT and cytology, urinalysis recommended.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "29452502",
+        "sourceDate": "2011-11-22",
+        "sourceSnippet": "Assessment: Hematuria under evaluation. Negative CT and cytology, urinalysis recommended."
+      }
+    },
+    {
+      "problemName": "Chest Pain",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Sounds like indigestion. Stress test recommended to evaluate coronary circulation.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "29452502",
+        "sourceDate": "2011-11-22",
+        "sourceSnippet": "Assessment: Sounds like indigestion. Will get EST to be safe. This calls for a Stress Test to evaluate the Coronary Circulation."
+      }
+    },
+    {
+      "problemName": "Low Vitamin D Level",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Low vitamin D level under evaluation. Noncompliance noted.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "29452502",
+        "sourceDate": "2011-11-22",
+        "sourceSnippet": "Assessment: Low vitamin D level under evaluation. Noncompliance noted."
+      }
+    },
+    {
+      "problemName": "Perineal Pain",
+      "severity": "Green",
+      "status": "Improving",
+      "reasoning": "Perineal pain doing well with OTC medication, uses Motrin occasionally.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "29452502",
+        "sourceDate": "2011-11-22",
+        "sourceSnippet": "Assessment: Perineal pain doing well with OTC medication, uses Motrin occasionally."
+      }
+    },
+    {
+      "problemName": "Colon Polyps",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Personal history of colon polyps, needs a colonoscope.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "29452502",
+        "sourceDate": "2011-11-22",
+        "sourceSnippet": "Assessment: Personal history of colon polyps, needs a colonoscope."
+      }
+    },
+    {
+      "problemName": "BPH",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "BPH asymptomatic.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "29452502",
+        "sourceDate": "2011-11-22",
+        "sourceSnippet": "Assessment: BPH asymptomatic."
+      }
+    },
+    {
+      "problemName": "Hypercholesterolemia",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Diet controlled.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "29452502",
+        "sourceDate": "2011-11-22",
+        "sourceSnippet": "Assessment: Diet controlled."
+      }
+    },
+    {
+      "problemName": "Abnormal LFTs",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Doing well.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "29452502",
+        "sourceDate": "2011-11-22",
+        "sourceSnippet": "Assessment: Doing well."
+      }
+    }
+  ]
+}

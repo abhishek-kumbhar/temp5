@@ -1,0 +1,30 @@
+{
+  "filename": "Orders_Only_Summary_NorthShore University HealthSystem_2012-11-24_c60adb0441f447b21a00378488d250d9.txt",
+  "visitDate": "11-27-2012",
+  "problems": [
+    {
+      "problemName": "Hypercholesteremia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Hypercholesteremia is noted in the medical history and assessment plan. It is a risk factor for coronary artery disease.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2012-11-27",
+        "sourceSnippet": "Hypercholesteremia [E78.00 ICD-10]"
+      }
+    },
+    {
+      "problemName": "Coronary Artery Calcification",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Coronary Artery Calcium Score is 2, indicating minimal plaque burden. This is a risk factor for coronary artery disease.",
+      "reasoningSource": {
+        "sourceType": "labReport",
+        "sourceId": "",
+        "sourceDate": "2012-11-27",
+        "sourceSnippet": "Coronary Artery Calcium Score: Left Main 0, Left Anterior Descending 1, Left Circumflex 1, Right Coronary 0, Posterior Descending Artery 0. YOUR CORONARY ARTERY CALCIUM SCORE IS 2. Plaque Burden Minimal."
+      }
+    }
+  ]
+}

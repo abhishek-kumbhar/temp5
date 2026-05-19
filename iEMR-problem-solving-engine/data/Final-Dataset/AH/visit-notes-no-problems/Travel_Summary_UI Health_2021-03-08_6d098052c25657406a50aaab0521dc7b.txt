@@ -1,0 +1,24 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 03/08/2021
+Encounter Type: Travel
+Organization: UI Health
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-630-347-5653
+Address: 1310 Saint Williams Street, LIBERTYVILLE, IL 60048
+
+=== SOCIAL HISTORY ===
+Related person: Theresa Kepic (Spouse, Personal Relationship) | phone: +1-847-899-4809; Tobacco smoking status NHIS : Tobacco smoking consumption unknown at 01/22/2021; Exposure to SARS-CoV-2 (event) : Not sure; Sex assigned at birth at 08/28/1950
+
+=== PROVIDERS ===
+Name: Shirley Stephenson APRN-FPA
+Specialty: Family Medicine
+Address: 3240 W Division St. Chicago IL 60651
+Phone: +1-312-413-7425
+Date: 03/08/2021
+
+=== END OF VISIT NOTE ===

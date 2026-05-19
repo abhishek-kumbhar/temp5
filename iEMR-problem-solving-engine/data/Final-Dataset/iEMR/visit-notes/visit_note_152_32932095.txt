@@ -1,0 +1,38 @@
+=== VISIT INFORMATION ===
+Visit Date: 11/20/2025 13:06  
+Visit Code: 32932095  
+Visit Type: Office Visit  
+
+=== CHIEF COMPLAINT ===
+Abnormal PSMA PET Scan
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 75-year-old male with a history of an abnormal PSMA PET scan. The onset of the issue was on 10/26/2025. The patient was first seen for this problem on 10/26/2025 at 05:59 PM and last seen on 11/28/2025 at 10:15 AM. The assessment at that time indicated that the abnormal PSMA PET scan was resolved, with prior lesions on the PET scan having regressed and the scan officially read as T0N0M0. No further follow-up is needed.
+
+=== ASSESSMENT AND PLAN ===
+
+Abnormal PSMA PET Scan (Working Diagnosis)
+- Onset Date: 10/26/2025 18:05
+- Current Status: Resolved
+- Assessment: Abnormal PSMA PET Scan (Working Diagnosis), Resolved.
+- Clinical Notes: Prior lesions on PET scan have all regressed and his scan officially read as T0N0M0!! No more need to follow up on this.
+- Historical Context: First seen by me for Abnormal PSMA PET Scan on 10/26/2025 05:59 PM. Last seen by me for Abnormal PSMA PET Scan on 11/28/2025 10:15 AM. ASSESSMENT at that time was: Abnormal PSMA PET Scan (Working Diagnosis), Resolved.
+
+=== ORDERS AND PLANS ===
+
+- PET SCAN (PET SCAN)
+  Status: Complete
+  Order Date: 12/08/2025 13:08
+  Description: PET SCAN
+  Results/Findings: No evidence of pelvic lymphadenopathy. PSMA PET/CT (Vertex to thighs): 11/20/2025 10:30 AM. Comparison: 5/20/2024. Few scattered foci of radiotracer uptake in the prostate, overall decreased from prior, indeterminate for prostate cancer. miTNM stage: T0N0M0. miPSMA expression score of lesion with highest uptake: 1 (Low: equal to or above blood pool and lower than liver).
+  Adjudication Notes: No evidence of pelvic lymphadenopathy. PSMA PET/CT (Vertex to thighs): 11/20/2025 10:30 AM. Comparison: 5/20/2024. Reason for the Study: Characterization. Clinical History: 75 years old Male with elevated PSA. Radiopharmaceutical: This study was performed using the indicated radiopharmaceutical, which targets the prostate specific membrane antigen (PSMA) protein found on most prostate cancers. Contrast Media and Radiopharmaceuticals: piflufolastat (F-18) (PYLARIFY) - 10 millicurie - Intravenous. Technique: Following intravenous administration of the indicated radiopharmaceutical, a low dose, non-contrast, nondiagnostic CT was acquired from the head to the thighs. This was followed by an emission PET scan acquired from vertex to thighs with the static bed positions that followed exactly 50 minutes after PSMA injection. PET images were corrected for attenuation using CT transmission data. Acquired and fused PET/CT images were reviewed alongside the PET images. Radiation Dose Indicators: Exposure Events: 3, CTDIvol Mean: 4.6 mGy, DLP: 493 mGy·cm. Findings: Prostate bed: Few scattered radiotracer avid foci at both peripheral zones. mi-T-stage: T0. Regional lymph nodes: No evidence of pelvic lymphadenopathy. mi-N-stage: N0. Distant sites of disease: Extrapelvic nodes: No evidence of extra-pelvic lymphadenopathy. Bones: No evidence of osseous metastases. Soft tissue metastases: No evidence of soft tissue metastases. mi-M-stage: M0. CT Findings: Head and neck: Physiologic radiotracer uptake is noted in the salivary glands. Chest: Lungs are clear. Abdomen/Pelvis: Normal uptake is noted in the kidneys as expected with prominent urinary excretion of radiotracer. Enlarged prostate. Mild misty mesentery. Musculoskeletal: Unremarkable. Impression: Compared to prior PSMA PET study on 5/20/2024: Few scattered foci of radiotracer uptake in the prostate, overall decreased from prior, indeterminate for prostate cancer. miTNM stage: T0N0M0. miPSMA expression score of lesion with highest uptake: 1 (Low: equal to or above blood pool and lower than liver). miTNM/PROMISE: Eiber et al., JNM 2017. miPSMA expression score: 0 (No: below blood pool), 1 (Low: equal to or above blood pool and lower than liver), 2 (Intermediate: equal to or above liver and lower than parotid), 3 (High: equal to or above parotid). T-stage: T0 (no tumor), T2 (organ confined: u=unifocal, m=multifocal), T3 (non-organ confined: a=ECE, b=SVI), T4 (invades adjacent structures), Tr (recurrence after RP). N-stage: N0 (no nodes), N1a (single node), N1b (2 or more nodes). M-stage: M0 (no mets), M1 (+mets, a=extrapelvic nodes, b=bones, c=other sites). Report dictated by: Moein Moradpour, MD. Adjudicated on 12/08/2025 by Kim Meyers.
+
+=== ACTIVE MEDICATIONS ===
+- NEURONTIN 300 MG 1 CAP ORAL QHS
+- Repatha 140mg Sure Clik subq - Sure Click.
+- VITAMIN D3 1000 int. units 3 TABLET PO QD
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies: CRESTOR - Developed myalgias. PRAVACHOL - Developed myalgias.
+
+=== END OF VISIT NOTE ===

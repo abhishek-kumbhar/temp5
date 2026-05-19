@@ -1,0 +1,161 @@
+=== VISIT INFORMATION ===
+Visit Date: 11/22/2011 15:51  
+Visit Code: 29452502  
+Visit Type: Complete H&P  
+
+=== CHIEF COMPLAINT ===
+Evaluation of multiple ongoing health issues including hematuria, vitamin D deficiency, and preventive care.
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 61-year-old male presenting for a comprehensive evaluation. He has a history of multiple health issues, including hematuria, low vitamin D levels, perineal pain, colon polyps, BPH, hypercholesterolemia, and abnormal liver function tests. The patient is also undergoing preventive care measures.
+
+- **HEMATURIA**: Onset on 08/14/2011. First seen for hematuria on 08/14/2011. Last seen on 11/22/2011. Assessment: Hematuria under evaluation. Negative CT and cytology, urinalysis recommended.
+  
+- **LOW VITAMIN D LEVEL**: Onset on 01/21/2011. First seen for low vitamin D on 01/21/2011. Last seen on 08/14/2011. Assessment: Low vitamin D level under evaluation. Noncompliance noted.
+  
+- **PERINEAL PAIN**: Onset on 01/19/2011. First seen for perineal pain on 01/19/2011. Last seen on 08/14/2011. Assessment: Perineal pain doing well with OTC medication, uses Motrin occasionally.
+  
+- **COLON POLYPS**: Onset on 09/25/2007. First seen for colon polyps on 09/25/2007. Last seen on 01/19/2011. Assessment: Personal history of colon polyps, needs a colonoscope.
+  
+- **BPH**: Onset on 12/21/2009. First seen for BPH on 12/21/2009. Last seen on 01/19/2011. Assessment: BPH asymptomatic.
+  
+- **HYPERCHOLESTEROLEMIA**: Onset on 04/25/2003. First seen for hypercholesterolemia on 04/25/2003. Last seen on 08/14/2011. Assessment: Diet controlled.
+  
+- **ABNORMAL LFT'S**: Onset on 02/21/2005. First seen for abnormal LFT's on 02/21/2005. Last seen on 01/21/2011. Assessment: Doing well.
+  
+- **PREVENTIVE CARE**: Onset on 03/17/2003. First seen for preventive care on 03/17/2003. Last seen on 11/22/2011. Assessment: Reminded about the importance of getting a shingles vaccine.
+  
+- **CHEST PAIN #2**: Onset on 11/22/2011. Assessment: Under evaluation, sounds like indigestion. Stress test recommended to evaluate coronary circulation.
+
+=== REVIEW OF SYSTEMS ===
+GENERAL: Negative for night sweats, weight loss > 5 lbs, fatigue, weight gain >10 lbs, chills, fever.  
+HEAD AND NECK: Negative for headache, neck pain, dizziness.  
+EYES: Negative for double vision, visual changes, blurry vision.  
+ENT: Negative for discharge, vertigo, sore throat, dry mouth, hearing loss, congestion.  
+CARDIOVASCULAR: Negative for shortness of breath, orthopnea, paroxysmal nocturnal dyspnea, chest pain, edema, palpitations.  
+RESPIRATORY: Negative for wheezing, cough, hemoptysis, shortness of breath.  
+GASTROINTESTINAL: Negative for bloody stools, nausea, vomiting, change in bowel habits, constipation, diarrhea, abdominal pain, heartburn, dysphagia, bloating, incontinence.  
+GENITOURINARY: Negative for blood in the urine, nocturia, dysuria, frequency.  
+MUSCULOSKELETAL: Negative for pain, back pain, arthritis, muscle weakness.  
+NEUROLOGICAL: Negative for ataxia, slurred speech, numbness.  
+PSYCHIATRIC: Negative for depression, anxiety, difficulty sleeping.  
+SKIN: Negative for new moles, rash.
+
+=== PHYSICAL EXAMINATION ===
+General: Relaxed and well kempt.  
+Skin: No suspicious moles, not pale.  
+HEENT: Ears clear, TMs normal bilaterally, fundi normal, sclera non-icteric, throat without erythema or exudate.  
+Neck: No carotid bruits, no JVD.  
+Lymph: Normal, nonpalpable.  
+Chest: Clear to auscultation bilaterally.  
+Heart: Normal, regular rate and rhythm, normal S1, S2, no murmurs, rubs, or gallops.  
+Abdomen: Soft and non-tender, no palpable masses, no organomegaly, no palpable aneurysm.  
+Rectal: No masses, prostate 3 plus, heme negative.  
+Extremities: No cyanosis, clubbing, or edema, dorsalis pedis and posterior tibial pulses are 2 plus.  
+Neurological: Alert and oriented x 3, non-focal.
+
+=== PAST MEDICAL HISTORY ===
+Cauterization of hemorrhoids - 01/01/1962 - Hospitalized.
+
+=== SOCIAL HISTORY ===
+Exercise: Starting 1 mile/day last few days.  
+Alcohol: Wine 1 glass a day.  
+Employment: CEO of Intelligent Medical Objects since 1994.  
+Married: Married with children. Son is going to Dominican University next year to study computer science. Wife (Theresa) is a gynecologist.  
+Tobacco: Used to smoke tobacco occasionally in the 1970s.
+
+=== FAMILY HISTORY ===
+Brother (Brad): Alive, healthy.  
+Brother (Frydown): Alive, healthy, peptic ulcer disease.  
+Brother (Shon): Alive, healthy.  
+Daughter (Ivana): Alive, healthy.  
+Father (Mahmood): Deceased, cause of death: CVA, had ulcer in intestines, HTN with low pulse, colonic fistulas.  
+Mother (Telat): Deceased, healthy, memory problems likely related to head trauma.  
+Sister (Faridh): Alive, healthy, breast cancer at age 68.  
+Son (Andrei): Alive, healthy.
+
+=== ASSESSMENT AND PLAN ===
+
+HEMATURIA (Working Diagnosis)
+- Onset Date: 08/14/2011
+- Current Status: Under Evaluation
+- Assessment: Hematuria under evaluation. Negative CT and cytology, urinalysis recommended.
+- Historical Context: Onset on 08/14/2011. First seen on 08/14/2011. Last seen on 11/22/2011.
+
+LOW VITAMIN D LEVEL (Working Diagnosis)
+- Onset Date: 01/21/2011
+- Current Status: Under Evaluation
+- Assessment: Low vitamin D level under evaluation. Noncompliance noted.
+- Historical Context: Onset on 01/21/2011. First seen on 01/21/2011. Last seen on 08/14/2011.
+
+PERINEAL PAIN (Working Diagnosis)
+- Onset Date: 01/19/2011
+- Current Status: Doing well with OTC medication
+- Assessment: Uses Motrin on occasion.
+- Historical Context: Onset on 01/19/2011. First seen on 01/19/2011. Last seen on 08/14/2011.
+
+COLON POLYPS (Working Diagnosis)
+- Onset Date: 09/25/2007
+- Current Status: Personal History
+- Assessment: Needs a Colonoscope.
+- Historical Context: Onset on 09/25/2007. First seen on 09/25/2007. Last seen on 01/19/2011.
+- Plan: Colonoscopy
+
+BPH (Working Diagnosis)
+- Onset Date: 12/21/2009
+- Current Status: Asymptomatic
+- Historical Context: Onset on 12/21/2009. First seen on 12/21/2009. Last seen on 01/19/2011.
+
+HYPERCHOLESTEROLEMIA (Working Diagnosis)
+- Onset Date: 04/25/2003
+- Current Status: Diet Controlled
+- Historical Context: Onset on 04/25/2003. First seen on 04/25/2003. Last seen on 08/14/2011.
+
+ABNORMAL LFT'S (Working Diagnosis)
+- Onset Date: 02/21/2005
+- Current Status: Doing Well
+- Historical Context: Onset on 02/21/2005. First seen on 02/21/2005. Last seen on 01/21/2011.
+
+PREVENTIVE CARE (Working Diagnosis)
+- Onset Date: 03/17/2003
+- Current Status: Ongoing
+- Assessment: Reminded about the importance of getting a Shingles Vaccine.
+- Historical Context: Onset on 03/17/2003. First seen on 03/17/2003. Last seen on 11/22/2011.
+- Plan: CBC, CMP, Glycohemoglobin (GHb), Lipid Panel, PSA, T4, UA, Vitamin D, 25-Hydroxy
+
+CHEST PAIN #2 (Working Diagnosis)
+- Onset Date: 11/22/2011
+- Current Status: Under Evaluation
+- Assessment: Sounds like indigestion. Will get EST to be safe. This calls for a Stress Test to evaluate the Coronary Circulation.
+- Plan: Stress Echo
+
+=== ACTIVE MEDICATIONS ===
+- Rx for Zostrix  
+  Prescription: Prevention of Shingles. One Dose, administer at Pharmacy.  
+  Start Date: 11/22/2011  
+  Reason: PREVENTIVE CARE
+
+=== ORDERS AND PLANS ===
+- PATHOLOGY REPORT  
+  Status: Complete  
+  Order Date: 01/19/2011 09:59  
+  Description: PATHOLOGY REPORT  
+  Results/Findings: Large intestine, ascending colon, endoscopic biopsy: Hyperplastic polyp. Sigmoid colon, endoscopic biopsy: Tubular adenoma.  
+  Adjudication Notes: NORMAL EXCEPT Large intestine, ascending colon, endoscopic biopsy: Hyperplastic polyp. Sigmoid colon, endoscopic biopsy: Tubular adenoma. Adjudicated on 11/22/2011 by Kim Meyers.
+
+- COLONOSCOPY (Tests)  
+  Status: Pending  
+  Order Date: 11/22/2011 15:55  
+  Description: COLONOSCOPY  
+  Instructions: COLONOSCOPY Dr. Manoj Mehta Pending
+
+- STRESS ECHO (Tests)  
+  Status: Pending  
+  Order Date: 11/22/2011 16:00  
+  Description: STRESS ECHO  
+  Instructions: STRESS ECHO Central St. Cardiologists Pending
+
+=== ADDITIONAL CLINICAL NOTES ===
+The patient was reminded about the importance of getting a shingles vaccine. The patient is doing well with OTC medication for perineal pain and uses Motrin on occasion. The patient is under evaluation for chest pain, which sounds like indigestion, and a stress test is recommended to evaluate coronary circulation.
+
+=== END OF VISIT NOTE ===

@@ -1,0 +1,27 @@
+=== VISIT INFORMATION ===
+Visit Date: 12/11/2012 15:13  
+Visit Code: 30240615  
+Visit Type: Transcription  
+
+=== CHIEF COMPLAINT ===
+[Not explicitly stated in the provided data]
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 62-year-old male.
+
+=== PAST MEDICAL HISTORY ===
+Allergies:  
+PRAVACHOL - Developed myalgias.
+
+=== ACTIVE MEDICATIONS ===
+- ANUSOL HC 25 MG  
+  Prescription: 1 SUPP PR QD
+- VITAMIN D3 1000 int. units  
+  Prescription: 3 TABLET PO QD
+- ZETIA 10 MG  
+  Prescription: 1 TABLET PO QD
+
+=== ADDITIONAL CLINICAL NOTES ===
+Test History: REVIEWED
+
+=== END OF VISIT NOTE ===

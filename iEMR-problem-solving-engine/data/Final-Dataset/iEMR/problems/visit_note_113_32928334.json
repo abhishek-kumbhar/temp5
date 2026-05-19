@@ -1,0 +1,54 @@
+{
+  "filename": "visit_note_113_32928334.txt",
+  "visitDate": "12-23-2019",
+  "problems": [
+    {
+      "problemName": "Elevated PSA",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Elevated PSA with a history of a negative prostate biopsy in 2014. Referral to urology for evaluation and possible prostate MRI and biopsy.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928334",
+        "sourceDate": "2019-12-23",
+        "sourceSnippet": "Assessment: Elevated PSA, BPH, Peyronie's plaque. The patient has a history of elevated PSA and a prostate biopsy done in 2014 that was negative."
+      }
+    },
+    {
+      "problemName": "BPH",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Prostate is diffusely enlarged with slight asymmetry, larger on the right. Referral to urology for evaluation.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928334",
+        "sourceDate": "2019-12-23",
+        "sourceSnippet": "Prostate diffusely enlarged with slight asymmetry, larger on the right, no nodularity."
+      }
+    },
+    {
+      "problemName": "Peyronie's plaque",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Patient suspects a small Peyronie's plaque due to some leftward deviation during erections.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928334",
+        "sourceDate": "2019-12-23",
+        "sourceSnippet": "Suspects a small Peyronie's plaque due to some leftward deviation during erections."
+      }
+    },
+    {
+      "problemName": "Microscopic hematuria",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Urinalysis in clinic reveals microscopic hematuria and will be sent for culture.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928334",
+        "sourceDate": "2019-12-23",
+        "sourceSnippet": "Urinalysis in clinic reveals microscopic hematuria and will be sent for culture."
+      }
+    }
+  ]
+}

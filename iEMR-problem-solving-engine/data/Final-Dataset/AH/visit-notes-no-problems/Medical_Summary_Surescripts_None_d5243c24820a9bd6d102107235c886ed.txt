@@ -1,0 +1,23 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Patient Health Record
+Organization: OLE Health PTL Med
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: 847-244-8049
+Email: frankrad@yahoo.com
+Address: 1240 Rockland Dr., St Helena, CA 94574
+
+=== SOCIAL HISTORY ===
+Related person: Kepic Theresa (Other, emergency contact) | phone: 847-899-4809; Related person: Frank Naeymi-rad (Other) | phone: 847-244-8049
+
+=== IMMUNIZATIONS ===
+COVID 19 Pfizer (Non-OLE)  given on 04/01/2022.
+COVID 19 Pfizer (Non-OLE Vaccine) given on 09/27/2021.
+
+=== PROVIDERS ===
+Name: Kyle zzzLeis DDS
+
+=== END OF VISIT NOTE ===

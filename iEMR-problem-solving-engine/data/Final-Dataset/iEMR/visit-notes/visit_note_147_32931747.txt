@@ -1,0 +1,44 @@
+=== VISIT INFORMATION ===
+Visit Date: 10/02/2025 17:25
+Visit Code: 32931747
+Visit Type: Phone Encounter
+
+=== CHIEF COMPLAINT ===
+Buttocks pain - left sided
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 75-year-old male presenting with left-sided buttocks pain, which began on 09/17/2025. The pain has worsened and extended to the groin and thigh, suggesting a predominant L5 - S1 radiculopathy. The patient reports nocturnal symptoms that interfere with lying down and initiating sleep. There is no incontinence or weakness. An MRI showed diffuse degenerative joint disease and disc foraminal encroachment, but no obvious target for an epidural. Previous treatment with a Medrol dose pack provided temporary relief, but symptoms returned and radiated more. Dr. Chyna suggested the possible need for an epidural and provided Pain MD recommendations. Motrin has not been helpful. The patient is currently being treated with Neurontin for its sedative effect and pain management, and a short burst of steroids is considered beneficial.
+
+=== ASSESSMENT AND PLAN ===
+
+BUTTOCKS PAIN - LEFT SIDED (Superceded Diagnosis)
+- Onset Date: 09/17/2025 15:56
+- End Date: 10/02/2025 17:26
+- Current Status: Superceded, Worse
+- Assessment: Replaced by lumbar radiculopathy
+- Historical Context: First seen on 09/17/2025. Last seen on 09/22/2025. Initially noted in the left knee and calf. Imaging indicated due to nocturnal pain. Suspected disc issue, but nocturnal symptoms raise concern for cancer or intrathecal lesion. MRI spine ordered.
+
+LUMBAR RADICULOPATHY (Working Diagnosis)
+- Onset Date: 09/17/2025 15:56
+- Current Status: Worse
+- Assessment: Symptoms increased with extension from buttocks to groin and thigh, suggesting L5 - S1 radiculopathy. Temporary improvement with Medrol dose pack. Nocturnal symptoms interfere with sleep. MRI showed diffuse DJD and disc foraminal encroachment. Possible need for epidural. Neurontin chosen for sedative effect. Short burst of steroids recommended.
+
+=== ACTIVE MEDICATIONS ===
+- NEURONTIN
+  Prescription: NEURONTIN 300 MG 1 CAP ORAL QHS. May substitute. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. Reason: LUMBAR RADICULOPATHY.
+  Start Date: 10/02/2025 17:35
+
+- PREDNISONE
+  Prescription: PREDNISONE 10 MG as directed TAB. Prednisone Dose Pack Instructions: Take 4 a day for 4 Days, Take 3 a day for 4 Days, Take 2 a day for 4 Days, Take 1 a day for 7 days. The Prednisone can be taken all together. It can be taken with or without food. Side Effects: On short term use, Prednisone rarely has significant side effects. Longer term use (generally months) have significant side effects. The most common side effect from short term use is increased energy and sometimes some difficulty sleeping. Both are generally tolerable, and worth risking due to your current problem.
+  Start Date: 10/02/2025 17:37
+
+=== DISCONTINUED MEDICATIONS ===
+- MEDROL DOSEPAK
+  Prescription: MEDROL DOSEPAK (Discontinue). Comment: Per Package Instruction. May substitute. This drug is also known as METHYLPREDNISOLONE. Quantity: #1 Ref. x2.
+  Start Date: 09/20/2025 17:28
+  End Date: 09/25/2025 00:00
+
+=== ADDITIONAL CLINICAL NOTES ===
+The patient has a history of developing myalgias with Crestor and Pravachol. Dr. Chyna has communicated that the condition should resolve eventually but has recommended an epidural if necessary. The patient has been advised that a short burst of steroids is worth the potential side effect risk due to the current problem.
+
+=== END OF VISIT NOTE ===

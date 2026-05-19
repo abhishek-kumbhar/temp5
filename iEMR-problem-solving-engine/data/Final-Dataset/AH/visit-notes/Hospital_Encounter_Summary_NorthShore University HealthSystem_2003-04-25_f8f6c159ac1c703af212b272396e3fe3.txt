@@ -1,0 +1,42 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 04/25/2003
+Encounter Type: Hospital Encounter
+Organization: ENH HOSPITAL RADIOLOGY
+Location: DIAGNOSTIC RADIOLOGY EVANSTON
+Location Type: Diagnostic Radiology
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-847-272-1242
+Address: 1310 ST. WILLIAM DR., LIBERTYVILLE, IL 60048
+
+=== MEDICAL HISTORY ===
+Cough [R05.9 ICD-10]
+
+=== SOCIAL HISTORY ===
+Sex assigned at birth at 08/28/1950; Alcoholic beverage intake at 04/02/2003; Alcoholic beverage intake : Current drinker of alcohol (finding) at 04/02/2003; Related person: Theresa Kepic (Wife, Personal Relationship) | phone: +1-847-362-0079; Tobacco smoking status NHIS : Never smoked tobacco
+
+=== LABORATORY RESULTS ===
+Name: Text
+Value: ICD-9 CODE 786.2  Clinical Indication Cough.  Two views of the chest are normal. The lungs are clear.
+Date: 04/25/2003
+
+Name: Radiology Study observation (narrative) of Lung
+Date: 04/25/2003
+
+=== PROCEDURES ===
+Name: XRAY CHEST FRONTAL & LATERAL(final)
+Date: 04/25/2003
+
+=== PROVIDERS ===
+Name: Kim Zzmeyers MD
+Specialty: Internal Medicine
+Date: 04/25/2003
+
+Name: Room Eh
+Date: 04/25/2003
+
+=== END OF VISIT NOTE ===

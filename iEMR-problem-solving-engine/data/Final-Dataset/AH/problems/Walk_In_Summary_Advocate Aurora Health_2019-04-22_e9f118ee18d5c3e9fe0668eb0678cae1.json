@@ -1,0 +1,18 @@
+{
+  "filename": "Walk_In_Summary_Advocate Aurora Health_2019-04-22_e9f118ee18d5c3e9fe0668eb0678cae1.txt",
+  "visitDate": "04-22-2019",
+  "problems": [
+    {
+      "problemName": "Tinea corporis",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient presents with a red itchy rash on the medial aspect of the right ankle for 7 days, spreading to the foot. Diagnosed as Tinea corporis and prescribed Miconazole cream.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2019-04-22",
+        "sourceSnippet": "Diagnoses: Tinea corporis Orders: Miconazole (MITRAZOLE) 2% cream; Apply topically 2 times daily."
+      }
+    }
+  ]
+}

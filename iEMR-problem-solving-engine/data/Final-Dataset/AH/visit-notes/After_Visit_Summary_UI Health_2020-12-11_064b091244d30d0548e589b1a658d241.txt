@@ -1,0 +1,33 @@
+=== DOCUMENT INFORMATION ===
+Document Title: After_Visit_Summary
+Document Date: 12/11/2020
+Encounter Type: 
+Organization: UI Health
+Location: 
+Location Type: 
+Reason for Visit: Encounter for laboratory testing for COVID-19 virus
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 
+Gender: 
+Phone: 
+Email: 
+Address: 
+
+=== CHIEF COMPLAINT / REASON FOR VISIT ===
+Encounter for laboratory testing for COVID-19 virus.
+
+=== ASSESSMENT AND PLAN ===
+You saw Shirley Stephenson, APRN on Friday December 11, 2020. The following issue was addressed: Encounter for laboratory testing for COVID-19 virus. Done Today: SARS-COV-2 RT PCR for Encounter for laboratory testing for COVID-19 virus. You currently have no upcoming appointments scheduled. Seek Emergency Treatment if needed, seek immediate medical attention at your local emergency department or urgent care. Should you develop worsening chest discomfort, worsening shortness of breath, or other issues that may be immediately life-threatening, call 9-1-1.
+
+=== ACTIVE MEDICATIONS ===
+- Esomeprazole 40 MG DR capsule (Commonly known as: NexIUM)
+- Simvastatin 10 MG tablet (Commonly known as: ZOCOR) - Take 10 mg by mouth every night.
+
+=== DOCUMENT TEXT (FULL) ===
+AFTER VISIT SUMMARY  UI Health UIC  Frank Naeymi-Rad MRN: 200204789  12/11/2020 11:40 AM Mile Square Humboldt Park Family Medicine 312-413-2580  Instructions from Shirley Stephenson, APRN    Read the attached information Additional instructions from Shirley Stephenson, APRN  Today's Visit  You saw Shirley Stephenson, APRN on Friday December 11, 2020. The following issue was addressed: Encounter for laboratory testing for COVID-19 virus.    Done Today SARS-COV-2 RT PCR for Encounter for laboratory testing for COVID-19 virus  What's Next  You currently have no upcoming appointments scheduled.  Seek Emergency Treatment  If needed, seek immediate medical attention at your local emergency department or urgent care. Should you develop worsening chest discomfort, worsening shortness of breath, or other issues that may be immediately life threatening, call 9-1-1.  The National Suicide Prevention Lifeline offers 24-hour phone and online crisis intervention, information and referrals for people contemplating suicide and their loved ones. Call 1-800-273-TALK (8255).  MyChart Sign-Up  Send messages to your doctor, view your test results, renew your prescriptions, schedule appointments, and more.  Go to https://mychart.uillinois.edu/mychart/, click "Sign Up Now", and enter your personal activation code: N988T-3KK5G-QTP38. Activation code expires 1/25/2021.  Frank Naeymi-Rad (MRN: 200204789) • Printed at 12/11/20 12:02 PM  Page 1 of 3 Epic
+
+COVID-19 Viral Test: About This Test  What is it?  A COVID-19 viral test is a way to find out if you have COVID-19. The test looks for the genetic material of the virus in cells from your breathing passages or lungs (respiratory system). This may also be called a nucleic acid or antigen test.  Why is it done?  This test is used to diagnose a current infection with SARS-COV-2, the virus that causes COVID-19. Knowing that you have the virus means that you can take steps to protect others from getting infected. This can help limit the spread of the virus.  Knowing who has COVID-19 is also important for experts who track the virus. It can help them learn more about how the virus spreads.  How do you prepare for the test?  You don't need to do anything to prepare for this test. But be sure to follow any instructions your health care provider gives you.  How is it done?  The test is most often done on a sample from your nose, throat, or lungs. It's sometimes done on a sample of saliva. One way a sample is collected is by putting a long swab into the back of your nose.  What do your results mean?  The result is either positive or negative.  A positive result means that the genetic material of the virus was found in your sample. You have COVID-19 now.  A negative result means that the genetic material was not found. This may mean that you don't have COVID-19. But it's possible to get a "false-negative" result. This means that the test shows that you don't have COVID-19 when in fact you do. This may happen because you were tested too soon after you were infected, before the virus started to spread in your nose and throat. Or it could happen because the swab missed the infection.  Current as of: July 10, 2020 Content Version: 12.6  © 2006-2020 Healthwise, Incorporated. Care instructions adapted under license by your healthcare professional. If you have questions about a medical condition or this instruction, always ask your healthcare professional. Healthwise, Incorporated disclaims any warranty or liability for your use of this information.  Frank Naeymi-Rad (MRN: 200204789) • Printed at 12/11/20 12:02 PM  Page 3 of 3 Epic
+
+=== END OF VISIT NOTE ===

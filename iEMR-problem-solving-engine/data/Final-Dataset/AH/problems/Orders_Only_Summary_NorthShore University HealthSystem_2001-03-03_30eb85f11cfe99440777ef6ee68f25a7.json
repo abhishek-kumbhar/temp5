@@ -1,0 +1,18 @@
+{
+  "filename": "Orders_Only_Summary_NorthShore University HealthSystem_2001-03-03_30eb85f11cfe99440777ef6ee68f25a7.txt",
+  "visitDate": "03-03-2001",
+  "problems": [
+    {
+      "problemName": "Punctate calcification in right upper renal pole",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Impression: Punctate calcification in right upper renal pole, which may be cortical in location. No other urinary tract calculi are identified. No hydronephrosis.",
+      "reasoningSource": {
+        "sourceType": "labReport",
+        "sourceId": "",
+        "sourceDate": "2001-03-03",
+        "sourceSnippet": "IMPRESSION 1. Punctate calcification in right upper renal pole, which may be cortical in location. No other urinary tract calculi are identified. No hydronephrosis."
+      }
+    }
+  ]
+}

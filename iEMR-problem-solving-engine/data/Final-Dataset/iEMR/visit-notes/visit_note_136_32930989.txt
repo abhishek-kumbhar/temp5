@@ -1,0 +1,105 @@
+=== VISIT INFORMATION ===
+Visit Date: 11/14/2024 12:05  
+Visit Code: 32930989  
+Visit Type: Transcription  
+
+=== CHIEF COMPLAINT ===
+Preventive care and elevated PSA  
+
+=== HISTORY OF PRESENT ILLNESS ===
+PREVENTIVE CARE:  
+- Onset on 03/17/2003.  
+- Historical Context: First seen by me for PREVENTIVE CARE on 03/17/2003 12:41 PM.  
+- Tests: CBC (03/27/2013, 11/23/2011, 08/03/2011, 01/21/2011) NORMAL, CBC with diff (09/26/2007) NORMAL, CMP (11/23/2011) NORMAL, FAST CORONARY CT (11/24/2012) NORMAL, Glycohemoglobin (GHb), Total (11/23/2011) NORMAL, LIPID PANEL (09/26/2007, 11/23/2011) HIGH, PSA (02/14/2005) NORMAL, T4 (09/26/2007, 03/27/2013, 11/23/2011) NORMAL, TSH (09/26/2007) NORMAL, UA (11/23/2011) NORMAL, URINALYSIS (09/26/2007) NORMAL, Vitamin D, 25-Hydroxy (11/23/2011, 01/21/2011) LOW.  
+- Discontinued Meds: Rx for Zostrix Dx: Prevention of Shingles. One Dose, administer at Pharmacy (Discontinue).  
+- Last seen by me for PREVENTIVE CARE on 01/21/2024 11:05 AM.  
+
+ELEVATED PSA:  
+- Onset on 03/27/2013.  
+- Historical Context: Presented as BORDERLINE PSA on 03/27/2013. BORDERLINE PSA replaced by ELEVATED PSA on 11/24/2013.  
+- Problem details: Biopsy done at Cleveland Clinic (Dr. Jahid Farouk) was all Negative for Prostate Cancer. Multiparametric MRI showed 3 Nodules on periphery. Despite pre-planning, Cleveland Clinic did NOT receive MRI so Dr. Farouk did a blind bx. At this point, should still be ok, but perhaps it is worth watching PSA and/or PET. No clear guidelines, and this is his 3rd negative bx.  
+- Tests: PET SCAN (05/20/2024) ABNORMAL, PSA (04/02/2015) HIGH, PSA (06/12/2014, 08/03/2011, 01/21/2011) NORMAL.  
+- Last seen by me for ELEVATED PSA on 08/16/2024 05:03 PM.  
+
+TEST:  
+- Onset on 11/04/2024.  
+- Historical Context: First seen by me for TEST on 11/04/2024 09:51 PM.  
+- Last seen by me for TEST on 11/04/2024 09:51 PM.  
+
+CAD:  
+- Onset on 08/16/2024.  
+- Historical Context: First seen by me for CAD on 08/16/2024 05:03 PM.  
+- Problem details: On repatha. Had CT Angiography (2022) and his Calcium score is a bit lower and he has no critical Stenoses.  
+- Last seen by me for CAD on 11/05/2024 07:13 PM.  
+
+COLON POLYPS:  
+- Onset on 09/25/2007.  
+- Historical Context: First seen by me for COLON POLYPS on 09/25/2007 12:10 PM.  
+- Problem details: Small Tubular adenoma in 2013 and 2003.  
+- Tests: COLONOSCOPY (11/30/2023) ABNORMAL, COLONOSCOPY (12/20/2013) ABNORMAL, PATHOLOGY REPORT (12/20/2013) ABNORMAL, PATHOLOGY REPORT (04/03/2003) NORMAL EXCEPT.  
+- Last seen by me for COLON POLYPS on 11/04/2024 09:49 PM.  
+
+HEMATURIA:  
+- Onset on 08/14/2011.  
+- Historical Context: First seen by me for HEMATURIA on 08/14/2011 03:03 PM.  
+- Tests: URINALYSIS (04/02/2015, 03/27/2013, 08/24/2011) NORMAL, Urine Cytology (08/24/2011) NEGATIVE.  
+- Last seen by me for HEMATURIA on 01/30/2024 03:59 PM.  
+
+Right SHOULDER PAIN:  
+- Onset on 01/21/2022.  
+- Historical Context: First seen by me for SHOULDER PAIN on 01/21/2022 05:09 PM.  
+- Problem details: Has a full thickness rotator cuff tear of the Supraspinatus. Worked with Dr. Glynn (chiropractor). Was considering surgery, but pain lessened and he doesn't need it with personal training twice a week.  
+- MRI 1-2022: Arthropathic right acromioclavicular joint (Chronic), Degenerative changes at the right humeral head, Supraspinatus tendon full thickness tear, Superior glenoid labrum degenerative tear.  
+- Last seen by me for SHOULDER PAIN on 11/04/2024 09:50 PM.  
+
+Painful Wound:  
+- Onset on 11/14/2024.  
+- Clinical Notes: Patient came with a wound.  
+
+=== ASSESSMENT AND PLAN ===
+
+PREVENTIVE CARE (Working Diagnosis)  
+- Onset Date: 03/17/2003  
+- Current Status: PREVENTIVE CARE (Working Diagnosis).  
+- Historical Context: First seen by me for PREVENTIVE CARE on 03/17/2003 12:41 PM.  
+
+ELEVATED PSA (Working Diagnosis)  
+- Onset Date: 03/27/2013  
+- End Date: 01/30/2024  
+- Current Status: ELEVATED PSA (Working Diagnosis).  
+- Historical Context: Presented as BORDERLINE PSA on 03/27/2013. BORDERLINE PSA replaced by ELEVATED PSA on 11/24/2013.  
+
+TEST (Working Diagnosis)  
+- Onset Date: 11/04/2024  
+- Current Status: TEST (Working Diagnosis), Under Evaluation.  
+- Historical Context: First seen by me for TEST on 11/04/2024 09:51 PM.  
+
+CAD (Working Diagnosis)  
+- Onset Date: 08/16/2024  
+- Current Status: CAD (Working Diagnosis), Doing Well on Medication.  
+- Historical Context: First seen by me for CAD on 08/16/2024 05:03 PM.  
+
+COLON POLYPS (Working Diagnosis)  
+- Onset Date: 09/25/2007  
+- Current Status: COLON POLYPS (Working Diagnosis).  
+- Historical Context: First seen by me for COLON POLYPS on 09/25/2007 12:10 PM.  
+
+HEMATURIA (Working Diagnosis)  
+- Onset Date: 08/14/2011  
+- Current Status: HEMATURIA (Working Diagnosis), No Recurrence.  
+- Historical Context: First seen by me for HEMATURIA on 08/14/2011 03:03 PM.  
+
+Right SHOULDER PAIN (Working Diagnosis)  
+- Onset Date: 01/21/2022  
+- Current Status: Right SHOULDER PAIN (Working Diagnosis), No Recurrence.  
+- Historical Context: First seen by me for SHOULDER PAIN on 01/21/2022 05:09 PM.  
+
+Painful Wound (Working Diagnosis)  
+- Onset Date: 11/14/2024  
+- Current Status: Painful Wound (Working Diagnosis).  
+- Clinical Notes: Patient came with a wound.  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Patient came with a wound.  
+
+=== END OF VISIT NOTE ===

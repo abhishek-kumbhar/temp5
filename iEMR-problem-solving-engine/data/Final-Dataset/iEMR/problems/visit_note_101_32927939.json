@@ -1,0 +1,42 @@
+{
+  "filename": "visit_note_101_32927939.txt",
+  "visitDate": "06-02-2022",
+  "problems": [
+    {
+      "problemName": "Allergy to Pravachol",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient developed myalgias from Pravachol, indicating an allergy. This affects medication choices.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32927939",
+        "sourceDate": "2022-06-02",
+        "sourceSnippet": "Allergies: - PRAVACHOL - Developed myalgias."
+      }
+    },
+    {
+      "problemName": "Hyperlipidemia",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "Patient on Crestor for hyperlipidemia, with past lipid panel showing high cholesterol.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32927939",
+        "sourceDate": "2022-06-02",
+        "sourceSnippet": "LIPID PANEL - 04/02/2015 06:10 AM - HIGH Cholesterol, Total: 230 mg/dL, HDL - 34, LDL Cholesterol - 156 mg/dL."
+      }
+    },
+    {
+      "problemName": "Vitamin D deficiency",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Patient is on Vitamin D3 supplementation, with past low levels noted.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32927939",
+        "sourceDate": "2022-06-02",
+        "sourceSnippet": "Vitamin D, 25-Hydroxy - 01/21/2011 10:13 AM - LOW 11.2 ng/mL."
+      }
+    }
+  ]
+}

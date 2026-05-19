@@ -1,0 +1,78 @@
+=== VISIT INFORMATION ===
+Visit Date: 01/31/2024 18:22  
+Visit Code: 32930478  
+Visit Type: Lab Review  
+
+=== CHIEF COMPLAINT ===
+Lab Review  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 73-year-old male.  
+
+**ABNORMAL LFT'S**  
+- Onset: 02/21/2005  
+- Historical Context: First seen for ABNORMAL LFT'S on 02/21/2005. Tests include CMP on 02/14/2005 showing normal results except ALT (SGPT) 41, GGT 67. Comprehensive Metabolic Panels on 04/02/2015, 01/21/2011, and 09/26/2007 were normal. Last seen on 01/30/2024.  
+
+**LOW VITAMIN D LEVEL**  
+- Onset: 01/21/2011  
+- Historical Context: First seen for LOW VITAMIN D LEVEL on 01/21/2011. Tests include Vitamin D, 25-Hydroxy on 11/23/2013 (normal 36.3), 03/27/2013 (low 27.0 ng/mL), 10/27/2012 (low 23.1 ng/mL), and 08/03/2011 (normal 36). Last seen on 01/30/2024.  
+
+**COLON POLYPS**  
+- Onset: 09/25/2007  
+- Historical Context: First seen for COLON POLYPS on 09/25/2007. Small Tubular adenoma noted in 2013 and 2003. Tests include colonoscopy on 11/30/2023 showing a small colon polyp, benign on pathology, and on 12/20/2013 showing one 5 mm polyp in the ascending colon and one 4 mm polyp in the transverse colon. Pathology reports from 12/20/2013 and 04/03/2003 noted tubular adenoma. Last seen on 01/30/2024.  
+
+**HYPERCHOLESTEROLEMIA**  
+- Onset: 04/25/2003  
+- Historical Context: First seen for HYPERCHOLESTEROLEMIA on 04/25/2003. Tests include CHOL/HDL/LDL on 02/23/2005 (abnormal 225/43/144), lipid panels on 09/26/2007 (high cholesterol), 01/21/2011 (high cholesterol), 06/12/2014 (close to goal), 08/03/2011 (close to goal), and 11/23/2013 (at goal). Stress echocardiogram on 11/29/2011 was normal. Last seen on 06/12/2014.  
+
+**Right SHOULDER PAIN**  
+- Onset: 01/21/2022  
+- Historical Context: First seen for SHOULDER PAIN on 01/21/2022. MRI in January 2022 showed arthropathic right acromioclavicular joint, degenerative changes at the right humeral head, full thickness tear of the supraspinatus tendon, and degenerative tear of the superior glenoid labrum. Last seen on 01/30/2024.  
+
+=== ASSESSMENT AND PLAN ===
+
+**ABNORMAL LFT'S (Working Diagnosis)**
+- Onset Date: 02/21/2005
+- Current Status: Mild
+- Assessment: Has a small elevation in SGGT. Not clinically significant. Relates to his love of wine, and overall he drinks in moderation.
+- Historical Context: First seen on 02/21/2005. Last seen on 01/30/2024.
+
+**LOW VITAMIN D LEVEL (Working Diagnosis)**
+- Onset Date: 01/21/2011
+- Current Status: Close to Goal
+- Assessment: Last value in November, slightly below normal. Not taking Vitamin D daily, advised to do so.
+- Historical Context: First seen on 01/21/2011. Last seen on 01/30/2024.
+
+**COLON POLYPS (Working Diagnosis)**
+- Onset Date: 09/25/2007
+- Current Status: Observing
+- Assessment: Had a small polyp on colonoscopy in November. Will follow up in 3 to 5 years.
+- Historical Context: First seen on 09/25/2007. Last seen on 01/30/2024.
+
+**HYPERCHOLESTEROLEMIA (Established Diagnosis)**
+- Onset Date: 04/25/2003
+- End Date: 01/31/2024
+- Current Status: Under Evaluation
+- Assessment: He has a small amount of underlying CAD and APO B levels are elevated. No specific Rx for that, but it seems reasonable to treat his LDL cholesterol. Triglycerides elevated in November 2023 but dropped in January 2024. Considering LDL lowering agent such as Repatha due to issues with statins. Consulted with Cardiology, Dr. Murdoch.
+- Historical Context: First seen on 04/25/2003. Last seen on 06/12/2014.
+
+**Right SHOULDER PAIN (Working Diagnosis)**
+- Onset Date: 01/21/2022
+- Current Status: Doing Well
+- Assessment: Full thickness rotator cuff tear of the supraspinatus. Worked with Dr. Glynn (chiropractor). Was considering surgery, but pain lessened and doesn't need it with personal training twice a week.
+- Historical Context: First seen on 01/21/2022. Last seen on 01/30/2024.
+
+=== DISCONTINUED MEDICATIONS ===
+- ASPIRIN 325 MG 1 TAB PO QD
+  Prescription: Discontinue
+- CRESTOR 10 MG 1 TAB ORAL QD
+  Prescription: Discontinue
+- NIASPAN 500 MG 1 TAB ER PO QD
+  Prescription: Discontinue
+- PRAVASTATIN 20 MG 1 TAB ORAL QHS
+  Prescription: Discontinue
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies: CRESTOR - Developed myalgias. PRAVACHOL - Developed myalgias.
+
+=== END OF VISIT NOTE ===

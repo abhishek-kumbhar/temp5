@@ -1,0 +1,42 @@
+{
+  "filename": "visit_note_112_32928328.txt",
+  "visitDate": "09-16-2021",
+  "problems": [
+    {
+      "problemName": "Uncontrolled Hyperlipidemia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient is noncompliant with statin therapy, resulting in uncontrolled lipid levels. Advised to start rosuvastatin 40 mg daily for extremely elevated LDL and abnormally low HDL parameters.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928328",
+        "sourceDate": "2021-09-16",
+        "sourceSnippet": "He is noncompliant with his statin. His last 3 laboratory draws have shown uncontrolled lipid control and I once again emphasized the importance of starting a statin to reduce his risk of cardiovascular and cerebrovascular disease."
+      }
+    },
+    {
+      "problemName": "Erectile Dysfunction",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient discussed issues related to decreased libido and erectile dysfunction. Referred back to his urologist to discuss his issues.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928328",
+        "sourceDate": "2021-09-16",
+        "sourceSnippet": "He once again talked at length about decreased libido, erectile dysfunction, BPH, and possible testosterone issues."
+      }
+    },
+    {
+      "problemName": "Benign Prostatic Hyperplasia (BPH)",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient has BPH and discussed related issues. Referred back to his urologist.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32928328",
+        "sourceDate": "2021-09-16",
+        "sourceSnippet": "He once again talked at length about decreased libido, erectile dysfunction, BPH, and possible testosterone issues."
+      }
+    }
+  ]
+}

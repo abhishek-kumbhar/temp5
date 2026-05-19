@@ -1,0 +1,18 @@
+{
+  "filename": "Hospital_Encounter_Summary_NorthShore University HealthSystem_2003-04-25_f8f6c159ac1c703af212b272396e3fe3.txt",
+  "visitDate": "04-25-2003",
+  "problems": [
+    {
+      "problemName": "Cough",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Chest X-ray on 04/25/2003 shows normal lungs, indicating resolution of cough.",
+      "reasoningSource": {
+        "sourceType": "labReport",
+        "sourceId": "",
+        "sourceDate": "2003-04-25",
+        "sourceSnippet": "Two views of the chest are normal. The lungs are clear."
+      }
+    }
+  ]
+}

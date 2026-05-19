@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_38_28111738.txt",
+  "visitDate": "12-21-2009",
+  "problems": [
+    {
+      "problemName": "Upper Respiratory Infection #2",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "The upper respiratory infection has been resolved as per the assessment. 'Assessment: UPPER RESPIRATORY INFECTION #2 (Established Diagnosis) (Status changed to Resolved).'",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "28111738",
+        "sourceDate": "2009-12-21",
+        "sourceSnippet": "Assessment: UPPER RESPIRATORY INFECTION #2 (Established Diagnosis) (Status changed to Resolved)."
+      }
+    },
+    {
+      "problemName": "Hypercholesterolemia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Hypercholesterolemia is still under evaluation with a pending lipid panel. 'Assessment: HYPERCHOLESTEROLEMIA (Working Diagnosis). Plan: Lipid Panel (Pending)'",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "28111738",
+        "sourceDate": "2009-12-21",
+        "sourceSnippet": "Assessment: HYPERCHOLESTEROLEMIA (Working Diagnosis). Plan: Lipid Panel (Pending)"
+      }
+    }
+  ]
+}

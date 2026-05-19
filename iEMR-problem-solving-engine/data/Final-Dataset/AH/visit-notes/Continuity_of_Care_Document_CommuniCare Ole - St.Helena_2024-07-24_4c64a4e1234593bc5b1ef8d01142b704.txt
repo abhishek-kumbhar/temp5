@@ -1,0 +1,26 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Clinical Summary
+Document Date: 05/18/2022
+Organization: OCHIN
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-847-244-8049
+Email: frankrad@yahoo.com
+Address: 1240 Rockland Dr., St Helena, CA 94574
+
+=== VITAL SIGNS ===
+SBP: 103 mm[Hg] at 05/18/2022
+DBP: 70 mm[Hg] at 05/18/2022
+HR: 45 /min at 05/18/2022
+
+=== SOCIAL HISTORY ===
+Tobacco smoking status NHIS : Tobacco smoking consumption unknown; Sex assigned at birth at 08/28/1950; Gender identity : Identifies as male gender (finding); Sexual orientation : Heterosexual (finding)
+
+=== PROVIDERS ===
+Name: Paul Matthews
+Date: 05/18/2022
+
+=== END OF VISIT NOTE ===

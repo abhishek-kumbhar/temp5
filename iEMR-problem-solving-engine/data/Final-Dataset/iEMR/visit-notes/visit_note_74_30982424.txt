@@ -1,0 +1,76 @@
+=== VISIT INFORMATION ===
+Visit Date: 12/04/2013 09:56  
+Visit Code: 30982424  
+Visit Type: Phone Encounter  
+
+=== CHIEF COMPLAINT ===
+Developed myalgias from PRAVACHOL.
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 63-year-old male.  
+
+CAD:  
+- Onset on 12/11/2012.  
+- First seen for CAD on 12/11/2012.  
+- Tests:  
+  - Comprehensive Metabolic Panel on 03/27/2013: NORMAL  
+  - Fast Coronary CT on 11/24/2012: NORMAL, Total calcium score is 8.  
+  - Lipid Panel on 03/27/2013: HIGH Cholesterol - 191, HDL - 38, LDL - 116, Triglycerides 183  
+  - Lipid Panel on 11/23/2013: AT GOAL Cholesterol - 203, HDL - 39, LDL - 99  
+  - Lipid Panel on 10/27/2012: HIGH Cholesterol, Total: 231 mg/dL, HDL Cholesterol: 38 mg/dL, LDL Cholesterol Calc: 164 mg/dL  
+- Medications:  
+  - CRESTOR 5 MG 1 TAB ORAL QD  
+- Discontinued Medications:  
+  - ZETIA 10 MG 1 TABLET PO QD  
+- Last seen for CAD on 11/24/2013.  
+- Assessment at that time: CAD (Working Diagnosis), Close to Goal.  
+- Note: Tolerating 5 mg of Crestor daily.  
+
+COLON POLYPS:  
+- Onset on 09/25/2007.  
+- First seen for COLON POLYPS on 09/25/2007.  
+- Tests:  
+  - Pathology Report on 04/03/2003: NORMAL EXCEPT Large intestine, ascending colon, endoscopic biopsy: Hyperplastic polyp.  
+  - Large intestine, sigmoid colon, endoscopic biopsy: Tubular adenoma.  
+- Last seen for COLON POLYPS on 10/03/2013.  
+- Assessment at that time: COLON POLYPS (Working Diagnosis), Personal History of this.  
+- Note: Needs a Colonoscope.  
+
+=== ASSESSMENT AND PLAN ===
+
+CAD (Working Diagnosis)  
+- Onset Date: 12/11/2012  
+- Current Status: Stress Test Negative.  
+- Assessment: CAD (Working Diagnosis), Stress Test Negative.  
+- Historical Context: Onset on 12/11/2012. First seen for CAD on 12/11/2012. Last seen on 11/24/2013.  
+- Plan: Continue CRESTOR 5 MG 1 TAB ORAL QD.  
+
+COLON POLYPS (Working Diagnosis)  
+- Onset Date: 09/25/2007  
+- Current Status: Due for Colonoscope.  
+- Assessment: COLON POLYPS (Working Diagnosis), Due for Colonoscope.  
+- Historical Context: Onset on 09/25/2007. First seen for COLON POLYPS on 09/25/2007. Last seen on 10/03/2013.  
+- Plan: Needs a Colonoscope.  
+
+=== ORDERS AND PLANS ===
+
+PROSTATE BX (Complete)  
+- Order Date: 12/16/2013 11:14  
+- Description: PROSTATE BX  
+- Findings: ALLEN M CHERNOFF, MD  
+- Adjudication Notes: CONSULT ALLEN M CHERNOFF, MD.  
+
+CONSULT LETTER (Complete)  
+- Order Date: 12/16/2013 11:14  
+- Description: Consult Letter  
+- Findings: Dr. Chernoff: levofloxacin 500 mg tablet - Take 1 tablet(s) every 24 hours by oral route for 3 days  
+- Adjudication Notes: CONSULT Dr. Chernoff: levofloxacin 500 mg tablet - Take 1 tablet(s) every 24 hours by oral route for 3 days. Discussed fusion MRI guided bx and will plan MRI of prostate and pt scheduled for MRI fusion bx on Thursday.  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Active Medications:  
+- CRESTOR 5 MG 1 TAB ORAL QD  
+- VITAMIN D3 1000 int. units 3 TABLET PO QD  
+
+Electronically signed by Dr. Kim Meyers  
+
+=== END OF VISIT NOTE ===

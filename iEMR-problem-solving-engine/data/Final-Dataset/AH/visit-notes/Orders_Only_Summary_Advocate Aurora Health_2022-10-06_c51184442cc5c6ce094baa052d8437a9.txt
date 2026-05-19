@@ -1,0 +1,69 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 10/06/2022
+Encounter Type: Orders Only
+Organization: AURORA HEALTH CARE RADIOLOGY
+Location: ADMG Central Scheduling
+Location Type: Central Scheduling
+
+=== PATIENT INFORMATION ===
+Name: Frank F Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-847-344-0849
+Email: frankrad@yahoo.com
+Address: 1240 woodfield lane, LIBERTYVILLE, IL 60048-1274
+
+=== HISTORY OF PRESENT ILLNESS ===
+1. Very minimal maxillary sinus mucosal thickening noted with no significant paranasal sinus disease.
+2. Mild rightward nasal septal deviation and spurring with normal patency of the ostiomeatal units.
+
+=== MEDICAL HISTORY ===
+Sinus drainage [J34.89 ICD-10]
+Sinus pain [J34.89 ICD-10]
+
+=== SOCIAL HISTORY ===
+Related person: Theresa Kepic (Spouse, emergency contact) | phone: +1-847-899-4809; Sex assigned at birth at 08/28/1950; History of tobacco use : Current smoker; Tobacco smoking status NHIS : Ex-smoker at 04/22/2019; Sex at 10/03/2018; Tobacco use and exposure : Smokeless tobacco non-user at 04/22/2019
+
+=== ASSESSMENT AND PLAN ===
+Clinical Indication: sinus pain, sinus drainage
+
+=== LABORATORY RESULTS ===
+Radiology Study observation (narrative) of Head on 10/06/2022
+
+=== PROCEDURES ===
+CT SINUSES WO CONTRAST(final) at 10/20/2022
+
+=== ORDERS ===
+Patient referral (status: unknown)
+
+=== PROVIDERS ===
+Name: Advocate (ADMG) Identity
+Date: 10/06/2022
+
+Name: Christine Murphy
+Date: 10/06/2022
+
+Name: Lynne Hembd RN
+Specialty: Registered Nurse
+Date: 10/06/2022
+
+Name: Mark Chyna MD
+Specialty: Internal Medicine
+Address: 890 GARFIELD AVE STE 209 LIBERTYVILLE IL 60048
+Phone: +1-847-367-3843
+Date: 10/06/2022
+
+=== DOCUMENT TEXT (FULL) ===
+EXAM: CT SINUSES WO CONTRAST
+CLINICAL INDICATION: sinus pain, sinus drainage
+COMPARISON: No previous available.
+TECHNIQUE: Helical thin noncontrast cuts of the facial bones with coronal and sagittal reformats. Automated dose reduction techniques utilized.
+FINDINGS: Very minimal mucosal thickening of the maxillary sinuses is noted. The frontal, ethmoid, and sphenoid sinuses show no significant mucosal thickening or fluid. Nasal septum shows mild rightward deviation and spurring. The osteomeatal units show normal patency.
+IMPRESSION:
+1. Very minimal maxillary sinus mucosal thickening noted with no significant paranasal sinus disease.
+2. Mild rightward nasal septal deviation and spurring with normal patency of the ostiomeatal units.
+Electronically Signed by: CHRISTOPHER COURY, M.D.
+Signed on: 10/20/2022 8:03 AM
+
+=== END OF VISIT NOTE ===

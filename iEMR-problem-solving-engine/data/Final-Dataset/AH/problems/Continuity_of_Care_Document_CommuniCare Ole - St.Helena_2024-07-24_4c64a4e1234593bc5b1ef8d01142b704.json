@@ -1,0 +1,18 @@
+{
+  "filename": "Continuity_of_Care_Document_CommuniCare Ole - St.Helena_2024-07-24_4c64a4e1234593bc5b1ef8d01142b704.txt",
+  "visitDate": "05-18-2022",
+  "problems": [
+    {
+      "problemName": "Bradycardia",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Vital signs recorded on 05/18/2022 show a heart rate of 45 /min, which is significantly below the normal resting range of 60–100 /min.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "",
+        "sourceDate": "2022-05-18",
+        "sourceSnippet": "HR: 45 /min at 05/18/2022"
+      }
+    }
+  ]
+}

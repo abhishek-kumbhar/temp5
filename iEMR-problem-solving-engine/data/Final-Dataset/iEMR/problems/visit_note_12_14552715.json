@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_12_14552715.txt",
+  "visitDate": "04-29-2003",
+  "problems": [
+    {
+      "problemName": "Hyperlipidemia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Lipid panel shows elevated cholesterol (Chol 227) and low HDL (HDL 35).",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "14552715",
+        "sourceDate": "2003-04-29",
+        "sourceSnippet": "LIPID PANEL (Laboratory) Status: Pending Order Date: 04/29/2003 11:16 Results/Findings: Chol 227 HDL 35 LDL 145."
+      }
+    },
+    {
+      "problemName": "Punctate calcification in right upper renal pole",
+      "severity": "Red",
+      "status": "Under Evaluation",
+      "reasoning": "Impression: Punctate calcification in rt. upper renal pole, which may be cortical in location.",
+      "reasoningSource": {
+        "sourceType": "other",
+        "sourceId": "",
+        "sourceDate": "2001-03-03",
+        "sourceSnippet": "CT ABDOMEN (Pending) - 03/03/2001 - Impression: Punctate calcification in rt. upper renal pole, which may be cortical in location."
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+=== VISIT INFORMATION ===
+Visit Date: 09/25/2007 09:57  
+Visit Code: 26317637  
+Visit Type: Laboratory Order  
+
+=== CHIEF COMPLAINT ===
+Headache  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 57-year-old male.  
+
+Current Visit History for PREVENTIVE CARE:  
+- Onset on 03/17/2003.  
+
+Current Visit History for HEADACHE:  
+- Onset on 09/20/2007.  
+
+=== ASSESSMENT AND PLAN ===
+
+PREVENTIVE CARE (Working Diagnosis)
+- Onset Date: 03/17/2003 00:00
+- Current Status: PREVENTIVE CARE (Working Diagnosis).
+- Assessment: PREVENTIVE CARE (Working Diagnosis).
+- Historical Context: Onset on 03/17/2003. Encounter Office Visit by Kim Meyers on 03/17/2003 12:41 pm. ASSESSMENT at that time was: PREVENTIVE CARE (Working Diagnosis). Note: Will schedule colonoscopy and get PSA today as well as CMP, Lipid Profile, UA, CBC, and Thyroid test.
+- Plan: 
+  - LIPID PANEL (Pending)
+  - T4 (Pending)
+  - CBC with diff (Pending)
+  - URINALYSIS (Pending)
+  - TSH (Pending)
+  - COMPREHENSIVE METABOLIC PANEL (Pending)
+  - PSA (Pending)
+
+HEADACHE (Working Diagnosis)
+- Onset Date: 09/20/2007 14:32
+- Current Status: HEADACHE (Working Diagnosis).
+- Assessment: HEADACHE (Working Diagnosis).
+- Historical Context: Onset on 09/20/2007. First seen by me for HEADACHE on 09/20/2007 02:21 PM. Problem details: Meds: RX MRI of Brain with Infusion and MRA Neck without infusion, DX: transient visual loss and Headache. Started 09/20/2007. Last seen by me for HEADACHE on 09/20/2007 02:21 PM. ASSESSMENT at that time was: HEADACHE (Working Diagnosis). Plans at that time: Rx: RX MRI of Brain with Infusion and MRA Neck without infusion, DX: transient visual loss and Headache Plans: MRA, NECK; W/O CONTRAST MATL(S) MRI, BRAIN W/O THEN W/ CONTRAST
+- Plan: 
+  - SEDIMENTATION RATE, ERYTHROCYTE (Pending)
+
+=== ORDERS AND PLANS ===
+- LIPID PANEL (Tests)
+  Status: Pending
+  Order Date: 09/25/2007 09:58
+  Description: Please scheduled a LIPID PANEL. The reason for this test is PREVENTIVE CARE.
+  Instructions: LIPID PANEL Pending
+
+- T4
+  Status: Pending
+  Order Date: 09/25/2007 09:58
+  Description: Instructions for T4. The reason for this instruction is PREVENTIVE CARE.
+  Instructions: T4 Pending
+
+- CBC with diff (Tests)
+  Status: Pending
+  Order Date: 09/25/2007 09:58
+  Description: Please scheduled a CBC with diff. The reason for this test is PRE-OPERATIVE EXAMINATION.
+  Instructions: CBC with diff Pending
+
+- URINALYSIS (Tests)
+  Status: Pending
+  Order Date: 09/25/2007 09:58
+  Description: Please scheduled a URINALYSIS. The reason for this test is PNEUMONIA.
+  Instructions: URINALYSIS Pending
+
+- TSH
+  Status: Pending
+  Order Date: 09/25/2007 09:58
+  Description: Instructions for TSH. The reason for this instruction is PREVENTITIVE HEALTH CARE.
+  Instructions: TSH Pending
+
+- COMPREHENSIVE METABOLIC PANEL (Tests)
+  Status: Pending
+  Order Date: 09/25/2007 09:58
+  Description: COMPREHENSIVE METABOLIC PANEL
+  Instructions: COMPREHENSIVE METABOLIC PANEL Pending
+
+- PSA
+  Status: Pending
+  Order Date: 09/25/2007 09:58
+  Description: PSA
+  Instructions: PSA Pending
+
+- SEDIMENTATION RATE, ERYTHROCYTE (Tests)
+  Status: Pending
+  Order Date: 09/25/2007 09:58
+  Description: SEDIMENTATION RATE, ERYTHROCYTE
+  Instructions: SEDIMENTATION RATE, ERYTHROCYTE Pending
+
+=== END OF VISIT NOTE ===

@@ -1,0 +1,99 @@
+=== VISIT INFORMATION ===
+Visit Date: 12/23/2009 17:42  
+Visit Code: 28117745  
+Visit Type: Email  
+
+=== CHIEF COMPLAINT ===
+HYPERCHOLESTEROLEMIA, Under Evaluation.
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 59-year-old male.  
+Onset of hypercholesterolemia on 04/25/2003. First seen for hypercholesterolemia on 04/25/2003 11:46 AM.  
+Problem details:  
+- Tests:  
+  - CHOL/HDL/LDL 02/23/2005 ABNORMAL 225/43/144  
+  - LIPID PANEL 09/26/2007 HIGH Cholesterol, Total: 229 mg/dL, Triglycerides: 327 mg/dL, HDL Cholesterol: 31 mg/dL, LDL Cholesterol Calc: 133 mg/dL  
+Last seen for hypercholesterolemia on 12/21/2009 03:14 PM.  
+Assessment at that time was hypercholesterolemia (Working Diagnosis), under evaluation.
+
+=== ASSESSMENT AND PLAN ===
+
+HYPERCHOLESTEROLEMIA (Working Diagnosis)
+- Onset Date: 04/25/2003 12:17
+- Current Status: Under Evaluation
+- Assessment: HYPERCHOLESTEROLEMIA (Working Diagnosis), Under Evaluation.
+- Clinical Notes: His Hdl is low. The LDL is 137. Will try Aspirin and Niaspan.
+- Historical Context: Onset on 04/25/2003. First seen by me for HYPERCHOLESTEROLEMIA on 04/25/2003 11:46 AM. Last seen by me for HYPERCHOLESTEROLEMIA on 12/21/2009 03:14 PM.
+- Plan: Aspirin and Niaspan prescribed.
+
+=== ACTIVE MEDICATIONS ===
+- NIASPAN  
+  Prescription: NIASPAN 500 MG 1 TAB ER PO QD. May substitute. This drug is also known as NIACIN. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. Reason: HYPERCHOLESTEROLEMIA. This medication was started on 12/23/2009.  
+  Start Date: 12/23/2009 17:46
+
+- ASPIRIN  
+  Prescription: ASPIRIN 325 MG 1 TAB PO QD. May not Substitute. Quantity: #90 Ref. Quantity: #90 PRN x1 Year. Reason: HYPERCHOLESTEROLEMIA. This medication was started on 12/23/2009.  
+  Start Date: 12/23/2009 17:48
+
+=== ORDERS AND PLANS ===
+- T4 (plan)  
+  Status: Pending  
+  Order Date: 12/21/2009 14:43  
+  Description: T4  
+  Instructions: T4 Pending  
+  Results/Findings: 6.4  
+  Adjudication Notes: NORMAL 6.4.
+
+- UA (plan)  
+  Status: Pending  
+  Order Date: 12/21/2009 14:43  
+  Description: UA  
+  Instructions: UA Pending  
+  Adjudication Notes: NORMAL 
+
+- CBC (plan)  
+  Status: Pending  
+  Order Date: 12/21/2009 14:43  
+  Description: CBC  
+  Instructions: CBC Pending  
+  Adjudication Notes: NORMAL 
+
+- CMP (plan)  
+  Status: Pending  
+  Order Date: 12/21/2009 14:43  
+  Description: CMP  
+  Instructions: CMP Pending  
+  Adjudication Notes: NORMAL 
+
+- Lipid Panel (plan)  
+  Status: Pending  
+  Order Date: 12/21/2009 14:43  
+  Description: Lipid Panel  
+  Instructions: Lipid Panel Pending  
+  Results/Findings: Total Cholesterol - 242, HDL - 28, LDL - 137  
+  Adjudication Notes: HIGH Total Cholesterol - 242, HDL - 28, LDL - 137.
+
+- PSA (plan)  
+  Status: Pending  
+  Order Date: 12/21/2009 14:43  
+  Description: PSA  
+  Instructions: PSA Pending  
+  Results/Findings: 2.2  
+  Adjudication Notes: NORMAL 2.2.
+
+- Vitamin D, 25-Hydroxy (plan)  
+  Status: Pending  
+  Order Date: 12/21/2009 14:43  
+  Description: Vitamin D, 25-Hydroxy  
+  Instructions: Vitamin D, 25-Hydroxy Pending  
+  Results/Findings: 16.9 ng/mL  
+  Adjudication Notes: LOW 16.9 ng/mL.
+
+- EKG  
+  Status: Complete  
+  Order Date: 12/23/2009 17:42  
+  Description: EKG  
+  Results/Findings: WNL  
+  Adjudication Notes: NORMAL WNL.
+
+=== END OF VISIT NOTE ===

@@ -1,0 +1,18 @@
+{
+  "filename": "visit_note_138_32931020.txt",
+  "visitDate": "01-07-2025",
+  "problems": [
+    {
+      "problemName": "Left Flank Pain",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Recurrent left upper flank pain for two months, exacerbated by eating and lying on left side. CT scan pending to rule out kidney, pancreas, spleen issues or mass pressing on a nerve.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32931020",
+        "sourceDate": "2025-01-07",
+        "sourceSnippet": "For the last two months, FRANK has noted a recurrent problem in his left upper flank area. It feels a bit like he has to scratch the area, but there is nothing to scratch. It seems to be exacerbated by eating, especially sweets."
+      }
+    }
+  ]
+}

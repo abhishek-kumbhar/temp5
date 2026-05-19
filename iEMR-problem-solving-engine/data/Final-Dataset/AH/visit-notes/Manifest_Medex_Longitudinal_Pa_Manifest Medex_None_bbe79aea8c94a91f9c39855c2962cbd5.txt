@@ -1,0 +1,45 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Clinical Summary Document
+Document Date: 08/03/2021
+Encounter Type: O, O
+Organization: COVID19 Uninsured Program
+Location: Adventist Health St Helena
+
+=== PATIENT INFORMATION ===
+Name: FRANK NAEYMI-RAD
+Date of Birth: 1950-08-28
+Gender: male
+Phone: (847) 344-0849
+Address: 1310 ST WILLIAM DR, LIBERTYVILLE, IL 60048
+
+=== SOCIAL HISTORY ===
+Related person: NIKOLINA LAZIC (Other, Personal Relationship) | phone: 6303475653; Related person: THERESA A KEPIC (Spouse, Personal Relationship) | phone: 8478994809; Smoking Status : Ex-smoker (finding) at 10/16/2024
+
+=== ALLERGIES ===
+No Known Medication Allergies
+
+=== ACTIVE MEDICATIONS ===
+1 ML evolocumab 140 MG/ML Auto-Injector [Repatha]: 08/03/2021
+1 ML evolocumab 140 MG/ML Prefilled Syringe [Repatha]: 08/03/2021
+
+=== PROVIDERS ===
+Name: Brian Freeto
+Date: 08/03/2021
+
+Name: Courtney Miller
+Date: 08/03/2021
+
+Name: Duncan Johnston
+Date: 08/03/2021
+
+Name: MedEx Manifest
+Address: 6001 Shellmound Street, Suite 500 Emeryville CA 94608, (510) 683-1333
+Date: 08/03/2021
+
+Name: Steven Herber
+Date: 08/03/2021
+
+Name: Stewart Allen
+Date: 08/03/2021
+
+=== END OF VISIT NOTE ===

@@ -1,0 +1,78 @@
+{
+  "filename": "visit_note_44_28872612.txt",
+  "visitDate": "01-19-2011",
+  "problems": [
+    {
+      "problemName": "Perineal Pain",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "New onset perineal pain after snow shoveling and prolonged sitting. Urinalysis and urine culture pending.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "28872612",
+        "sourceDate": "2011-01-19",
+        "sourceSnippet": "PERINEAL PAIN (Working Diagnosis)\n- Onset Date: 01/19/2011 10:04\n- Current Status: Under Evaluation\n- Assessment: The patient shoveled snow yesterday. He did feel some discomfort in his low back and he stopped doing it. Later that day after prolonged, stressful business meeting where he was sitting he noticed a discomfort in the perineal area."
+      }
+    },
+    {
+      "problemName": "Hypercholesterolemia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient needs medication for hypercholesterolemia. Crestor started.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "28872612",
+        "sourceDate": "2011-01-19",
+        "sourceSnippet": "HYPERCHOLESTEROLEMIA (Working Diagnosis)\n- Onset Date: 04/25/2003 12:17\n- Current Status: Under Evaluation\n- Assessment: I think he definitely needs meds here. Start Crestor. Given written info regarding Crestor potential side effects."
+      }
+    },
+    {
+      "problemName": "Abnormal LFT's",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Abnormal liver function tests with elevated ALT and GGT. Comprehensive metabolic panel planned.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "28872612",
+        "sourceDate": "2011-01-19",
+        "sourceSnippet": "ABNORMAL LFT'S (Working Diagnosis)\n- Onset Date: 02/21/2005 12:28\n- Current Status: Under Evaluation\n- Assessment: ABNORMAL LFT'S (Working Diagnosis).\n- Historical Context: Onset on 02/21/2005. First seen by me for ABNORMAL LFT'S on 02/21/2005 12:26 PM. Problem details: Tests: CMP 02/14/2005 NORMAL EXCEPT ALT (SGPT) 41, GGT 67"
+      }
+    },
+    {
+      "problemName": "Xerosis",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Patient has dry skin, treated with Vaseline products.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "28872612",
+        "sourceDate": "2011-01-19",
+        "sourceSnippet": "XEROSIS (Working Diagnosis)\n- Onset Date: 12/21/2009 16:08\n- Current Status: Starting Treatment\n- Assessment: XEROSIS (Working Diagnosis).\n- Historical Context: Onset on 12/21/2009. First seen by me for XEROSIS on 12/21/2009 03:14 PM. Last seen by me for XEROSIS on 12/21/2009 03:14 PM."
+      }
+    },
+    {
+      "problemName": "BPH",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Asymptomatic benign prostatic hyperplasia.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "28872612",
+        "sourceDate": "2011-01-19",
+        "sourceSnippet": "BPH (Working Diagnosis)\n- Onset Date: 12/21/2009 16:09\n- Current Status: Asymptomatic\n- Assessment: BPH (Working Diagnosis).\n- Historical Context: Onset on 12/21/2009. First seen by me for BPH on 12/21/2009 03:14 PM. Last seen by me for BPH on 12/21/2009 03:14 PM."
+      }
+    },
+    {
+      "problemName": "Colon Polyps",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Personal history of adenomatous polyps. Colonoscopy planned.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "28872612",
+        "sourceDate": "2011-01-19",
+        "sourceSnippet": "COLON POLYPS (Working Diagnosis)\n- Onset Date: 09/25/2007 12:20\n- Current Status: Personal History of this\n- Assessment: COLON POLYPS (Working Diagnosis), Personal History of this.\n- Historical Context: Onset on 09/25/2007. First seen by me for COLON POLYPS on 09/25/2007 12:10 PM."
+      }
+    }
+  ]
+}

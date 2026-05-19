@@ -1,0 +1,191 @@
+=== VISIT INFORMATION ===
+Visit Date: 01/30/2024 15:59
+Visit Code: 32930416
+Visit Type: Phone Encounter
+
+=== CHIEF COMPLAINT ===
+Erectile pain
+
+=== HISTORY OF PRESENT ILLNESS ===
+Current Visit History for ERECTILE PAIN:
+- Onset on 07/31/2020.
+- PSA test on 06/01/2021 showed a high level of 4.6.
+
+Current Visit History for SINUS PAIN:
+- Onset on 12/20/2022.
+
+Current Visit History for COLON POLYPS:
+- Onset on 09/25/2007.
+- Small Tubular adenoma in 2013 and 2003.
+- Colonoscopy on 12/20/2013 showed abnormal impressions with polyps in the ascending and transverse colon.
+- Pathology reports from 12/20/2013 and 04/03/2003 showed tubular adenoma and hyperplastic polyp.
+
+Current Visit History for Right SHOULDER PAIN:
+- Onset on 01/21/2022.
+
+Current Visit History for HYPOTHYROIDISM:
+- Onset on 08/03/2020.
+
+Current Visit History for ELEVATED PSA #2:
+- Onset on 07/31/2020.
+- Biopsied twice, most recently under MRI guidance in 08/2020, results benign. Also has BPH.
+
+Current Visit History for CAD:
+- Onset on 12/11/2012.
+- Low plaque burden of 8.
+- Various lipid panels and comprehensive metabolic panels conducted between 2012 and 2015.
+
+Current Visit History for BRADYCARDIA:
+- Onset on 12/20/2022.
+
+Current Visit History for LOW VITAMIN D LEVEL:
+- Onset on 01/21/2011.
+- Vitamin D tests conducted between 2011 and 2013 showed varying levels.
+
+Current Visit History for BPH:
+- Onset on 12/21/2009.
+- PSA test on 06/01/2021 showed a high level of 4.6.
+
+Current Visit History for ABNORMAL LFT'S:
+- Onset on 02/21/2005.
+- Various comprehensive metabolic panels conducted between 2005 and 2015.
+
+Current Visit History for HEMATURIA:
+- Onset on 08/14/2011.
+- Urinalysis tests conducted between 2011 and 2015 showed normal results.
+
+Current Visit History for ELEVATED PSA:
+- Presented as BORDERLINE PSA on 03/27/2013, replaced by ELEVATED PSA on 11/24/2013.
+- Various PSA tests conducted between 2001 and 2021.
+
+=== ASSESSMENT AND PLAN ===
+
+ERECTILE PAIN (Working Diagnosis)
+- Onset Date: 07/31/2020 11:54
+- End Date: 01/30/2024 15:59
+- Current Status: Resolved
+- Assessment: ERECTILE PAIN (Established Diagnosis) (Status changed to Resolved).
+- Historical Context: First seen on 07/31/2020. Last seen on 07/09/2021. Improved with Quinalone antibiotics.
+
+SINUS PAIN (Working Diagnosis)
+- Onset Date: 12/20/2022 14:51
+- End Date: 01/30/2024 16:02
+- Current Status: Resolved
+- Assessment: SINUS PAIN (Established Diagnosis) (Status changed to Resolved).
+- Historical Context: First seen on 10/20/0022. Last seen on 12/29/2022.
+
+COLON POLYPS (Working Diagnosis)
+- Onset Date: 09/25/2007 12:20
+- Current Status: Under Evaluation
+- Assessment: COLON POLYPS (Working Diagnosis), Under Evaluation.
+- Clinical Notes: Colonoscope - 2023 Benign small polyps
+- Historical Context: First seen on 09/25/2007. Last seen on 09/30/2023.
+
+SHOULDER PAIN (Working Diagnosis)
+- Onset Date: 01/21/2022 17:10
+- Current Status: Doing Well
+- Assessment: Right SHOULDER PAIN (Working Diagnosis), Doing Well.
+- Clinical Notes: Full thickness rotator cuff tear of the Supraspinatus. Pain lessened with personal training.
+- Historical Context: First seen on 01/21/2022.
+
+HYPOTHYROIDISM (Working Diagnosis)
+- Onset Date: 08/03/2020 10:41
+- End Date: 01/30/2024 16:14
+- Current Status: Resolved
+- Assessment: HYPOTHYROIDISM (Established Diagnosis) (Status changed to Resolved), Doing Well.
+- Clinical Notes: Follow lab good
+- Historical Context: First seen on 08/03/2020. Last seen on 07/09/2021.
+
+ELEVATED PSA #2 (Working Diagnosis)
+- Onset Date: 07/31/2020 11:53
+- Current Status: Stable
+- Assessment: ELEVATED PSA #2 (Working Diagnosis), Stable.
+- Clinical Notes: Present since 2013. Worked up fully in 2020. No further biopsies planned unless major PSA change.
+- Historical Context: First seen on 07/31/2020. Last seen on 07/09/2021.
+
+CAD (Working Diagnosis)
+- Onset Date: 12/11/2012 14:46
+- Current Status: Minimal Disease
+- Assessment: CAD (Working Diagnosis), Minimal Disease.
+- Clinical Notes: Not much on coronary calcium CT. Intolerant of statins. Would consider Repatha.
+- Historical Context: First seen on 12/11/2012. Last seen on 07/09/2021.
+
+BRADYCARDIA (Working Diagnosis)
+- Onset Date: 12/20/2022 14:54
+- End Date: 01/30/2024 16:40
+- Current Status: Resolved
+- Assessment: BRADYCARDIA (Established Diagnosis) (Status changed to Resolved), Under Evaluation.
+- Clinical Notes: Resolved
+- Historical Context: First seen on 10/13/2022. Last seen on 12/29/2022.
+
+LOW VITAMIN D LEVEL (Working Diagnosis)
+- Onset Date: 01/21/2011 14:27
+- Current Status: Doing Well
+- Assessment: LOW VITAMIN D LEVEL (Working Diagnosis), Doing Well.
+- Clinical Notes: Occasionally takes Vitamin D
+- Historical Context: First seen on 01/21/2011. Last seen on 07/09/2021.
+
+BPH (Working Diagnosis)
+- Onset Date: 12/21/2009 16:09
+- Current Status: Asymptomatic
+- Assessment: BPH (Working Diagnosis), Asymptomatic.
+- Historical Context: First seen on 12/21/2009. Last seen on 07/09/2021.
+
+ABNORMAL LFT'S (Working Diagnosis)
+- Onset Date: 02/21/2005 12:28
+- Current Status: Under Evaluation
+- Assessment: ABNORMAL LFT'S (Working Diagnosis), Under Evaluation.
+- Clinical Notes: Up and down.
+- Historical Context: First seen on 02/21/2005. Last seen on 07/09/2021.
+
+HEMATURIA (Working Diagnosis)
+- Onset Date: 08/14/2011 15:04
+- Current Status: No Recurrence
+- Assessment: HEMATURIA (Working Diagnosis), No Recurrence.
+- Historical Context: First seen on 08/14/2011. Last seen on 07/09/2021.
+
+ELEVATED PSA (Established Diagnosis)
+- Onset Date: 03/27/2013 19:55
+- End Date: 01/30/2024 16:45
+- Current Status: Stable
+- Assessment: ELEVATED PSA (Established Diagnosis) (Status changed to Resolved), Stable.
+- Historical Context: First seen on 03/27/2013. Last seen on 07/09/2021.
+
+=== ACTIVE MEDICATIONS ===
+- VITAMIN D3
+  Prescription: VITAMIN D3 1000 int. units 3 TABLET PO QD. May not Substitute. This drug is also known as CHOLECALCIFEROL. Quantity: #30 Ref. Quantity: #30 PRN x1 Year. Reason: LOW VITAMIN D LEVEL.
+  Start Date: 10/30/2012 15:37
+
+=== DISCONTINUED MEDICATIONS ===
+- CRESTOR
+  Prescription: CRESTOR 5 MG 1 TAB ORAL QD (Discontinue). May substitute. This drug is also known as ROSUVASTATIN. Quantity: #30 Ref. Quantity: #30 PRN x1 Year.
+  Start Date: 08/06/2014 17:09
+  End Date: 01/30/2022 00:00
+
+- VITAMIN D3
+  Prescription: VITAMIN D3 1000 int. units 1 TABLET PO QD (Discontinue). May not Substitute. This drug is also known as CHOLECALCIFEROL. Quantity: #30 Ref. Quantity: #30 PRN x1 Year.
+  Start Date: 11/23/2011 14:22
+
+- VITAMIN D3
+  Prescription: VITAMIN D3 1000 int. units 1 TABLET PO QD (Discontinue). May not Substitute. This drug is also known as CHOLECALCIFEROL. Quantity: #30 Ref. Quantity: #30 PRN x1 Year.
+  Start Date: 01/21/2011 14:28
+
+=== ORDERS AND PLANS ===
+- LabCorp (LabCorp)
+  Status: Complete
+  Order Date: 01/21/2024 11:09
+  Description: Naeymi-Rad, Frank F DOB: 08/28/1950 Patient ReportPatient ID: Age: 73 Account Number: 31218700Specimen ID: 005-305-6818-0 Sex: Male Ordering Physician: S AHLUWALIADate Collected: 01/05/2024 Date Received: 01/05/2024 Date Reported: 01/09/2024 Fasting: YesOrdered Items: Hemoglobin A1c; Uric Acid; Triglycerides; Insulin; Apolipoprotein B; VenipunctureDate Collected: 01/05/2024Hemoglobin A1cTest Current Result and Flag Previous Result and Date Units Reference IntervalHemoglobin A1c A, 01 6.1 High % 4.8-5.6Please Note: A, 01Prediabetes: 5.7 - 6.4Diabetes: &gt;6.4Glycemic control for adults with diabetes: &lt;7.0Uric AcidTest Current Result and Flag Previous Result and Date Units Reference IntervalUric Acid A, 01 5.8 mg/dL 3.8-8.4Therapeutic target for gout patients: &lt;6.0TriglyceridesTest Current Result and Flag Previous Result and Date Units Reference IntervalTriglycerides A, 01 138 mg/dL 0-149InsulinTest Current Result and Flag Previous Result and Date Units Reference IntervalInsulin B, 01 8.3 uIU/mL 2.6-24.9Apolipoprotein BTest Current Result and Flag Previous Result and Date Units Reference IntervalApolipoprotein B C, 02 164 High mg/dL &lt;90Desirable &lt; 90Borderline High 90 - 99High 100 - 130Very High &gt;130--------------------------------------------------ASCVD RISK THERAPEUTIC TARGETCATEGORY APO B (mg/dL)Very High Risk &lt;80 (if extreme risk &lt;70)High Risk &lt;90Moderate Risk &lt;90DisclaimerThe Previous Result is listed for the most recent test performed by Labcorp in the past 5 years where there is sufficient patient demographic data tomatch the result to the patient. Results from certain tests are excluded from the Previous Result display.Icon LegendOut of Reference Range Critical or AlertTest Report DateA: 01/06/2024B: 01/07/2024Date Created and Stored 01/09/24 0405 ET Final Report Page 1 of 2&#169;2024 Laboratory Corporation of America&#174; HoldingsAll Rights Reserved - Enterprise Report Version 2.00This document contains private and confidential health information protected by state and federal law.If you have received this document in error please call 800-282-7300Naeymi-Rad, Frank F DOB: 08/28/1950 Patient ReportPatient ID: Age: 73 Account Number: 31218700Specimen ID: 005-305-6818-0 Sex: Male Ordering Physician: S AHLUWALIATest Report Date (Cont.)C: 01/09/2024Performing Labs01: CB - Labcorp Dublin, 6370 Wilcox Road, Dublin, OH 43016-1269 Dir: Vincent Ricchiuti, PhD02: BN - Labcorp Burlington, 1447 York Court, Burlington, NC 27215-3361 Dir: Sanjai Nagendra, MDFor Inquiries, the physician may contact Branch: 800-631-5250 Lab: 800-282-7300Patient DetailsNaeymi-Rad, Frank F1310 SAINT WILLIAM DR, LIBERTYVILLE, IL,60048Phone: 847-344-0849Date of Birth: 08/28/1950Age: 73Sex: MalePatient ID:Alternate Patient ID:Physician DetailsS AHLUWALIALevels Health Inc228 PARK AVE S, New York, NY, 100031502Phone: 408-716-3771Account Number: 31218700Physician ID:NPI: 1023548229Specimen DetailsSpecimen ID: 005-305-6818-0Control ID: 42167061061Alternate Control Number:Date Collected: 01/05/2024 0923 LocalDate Received: 01/05/2024 0000 ETDate Entered: 01/05/2024 1335 ETDate Reported: 01/09/2024 0405 ETDate Created and Stored 01/09/24 0405 ET Final Report Page 2 of 2&#169;2024 Laboratory Corporation of America&#174; HoldingsAll Rights Reserved - Enterprise Report Version 2.00This document contains private and confidential health information protected by state and federal law.If you have received this document in error please call 800-282-7300
+  Results/Findings: Hemoglobin A1c A,  6.1 High; Apolipoprotein B -  164 High
+  Adjudication Notes: NORMAL EXCEPT Hemoglobin A1c A,  6.1 High; Apolipoprotein B -  164 High. Adjudicated on 01/30/2024 by Kim Meyers.
+
+- Multi-cancer early detection test (Multi-cancer early detection test)
+  Status: Complete
+  Order Date: 06/29/2022 15:22
+  Description: Multi-cancer early detection test
+  Results/Findings: Cancer signal not detected.
+  Adjudication Notes: NEGATIVE Cancer signal not detected. Galleri multi-cancer early detection test was ordered by Dr. Candace Westgate in St. Helena, CA. Adjudicated on 01/30/2024 by Kim Meyers.
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies: CRESTOR - Developed myalgias. PRAVACHOL - Developed myalgias.
+
+=== END OF VISIT NOTE ===

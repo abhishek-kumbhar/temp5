@@ -1,0 +1,103 @@
+=== VISIT INFORMATION ===
+Visit Date: 12/21/2009 14:42  
+Visit Code: 28111738  
+Visit Type: Laboratory Order  
+
+=== CHIEF COMPLAINT ===
+Upper Respiratory Infection #2  
+
+=== HISTORY OF PRESENT ILLNESS ===
+UPPER RESPIRATORY INFECTION #2:  
+- Onset on 04/09/2009.  
+- First seen by me for UPPER RESPIRATORY INFECTION #2 on 04/09/2009 02:25 PM.  
+- Last seen by me for UPPER RESPIRATORY INFECTION #2 on 04/09/2009 02:25 PM.  
+- ASSESSMENT at that time was: UPPER RESPIRATORY INFECTION #2 (Working Diagnosis), Under Evaluation.  
+- Note: will give Zpack for what sounds like sinus, yellow discharge.  
+
+PREVENTIVE CARE:  
+- Onset on 03/17/2003.  
+- First seen by me for PREVENTIVE CARE on 03/17/2003 12:41 PM.  
+- Last seen by me for PREVENTIVE CARE on 04/29/2009 11:49 AM.  
+- ASSESSMENT at that time was: PREVENTIVE CARE (Working Diagnosis).  
+- Note: I advised he wear seat belts. Reviewed all preventive tests and vaccinations.  
+
+HYPERCHOLESTEROLEMIA:  
+- Onset on 04/25/2003.  
+- First seen by me for HYPERCHOLESTEROLEMIA on 04/25/2003 11:46 AM.  
+- Last seen by me for HYPERCHOLESTEROLEMIA on 09/26/2007 07:50 PM.  
+- ASSESSMENT at that time was: HYPERCHOLESTEROLEMIA (Working Diagnosis), Worse.  
+- Note: advised to watch diet and reck in 3 mos.  
+
+=== ASSESSMENT AND PLAN ===
+
+UPPER RESPIRATORY INFECTION #2 (Established Diagnosis)  
+- Onset Date: 04/09/2009 14:25  
+- End Date: 12/21/2009 14:42  
+- Current Status: Resolved  
+- Assessment: UPPER RESPIRATORY INFECTION #2 (Established Diagnosis) (Status changed to Resolved).  
+- Historical Context: Onset on 04/09/2009. First seen by me for UPPER RESPIRATORY INFECTION #2 on 04/09/2009 02:25 PM. Last seen by me for UPPER RESPIRATORY INFECTION #2 on 04/09/2009 02:25 PM. ASSESSMENT at that time was: UPPER RESPIRATORY INFECTION #2 (Working Diagnosis), Under Evaluation. Note: will give Zpack for what sounds like sinus, yellow discharge.  
+
+PREVENTIVE CARE (Working Diagnosis)  
+- Onset Date: 03/17/2003 00:00  
+- Current Status: Working Diagnosis  
+- Assessment: PREVENTIVE CARE (Working Diagnosis).  
+- Clinical Notes: I advised he wear seat belts. Reviewed all preventive tests and vaccinations.  
+- Historical Context: Onset on 03/17/2003. First seen by me for PREVENTIVE CARE on 03/17/2003 12:41 PM. Last seen by me for PREVENTIVE CARE on 04/29/2009 11:49 AM. ASSESSMENT at that time was: PREVENTIVE CARE (Working Diagnosis). Note: I advised he wear seat belts. Reviewed all preventive tests and vaccinations.  
+- Plan: CBC (Pending), CMP (Pending), Lipid Panel (Pending), UA (Pending), Vitamin D, 25-Hydroxy (Pending), T4 (Pending), PSA (Pending)  
+
+HYPERCHOLESTEROLEMIA (Working Diagnosis)  
+- Onset Date: 04/25/2003 12:17  
+- Current Status: Working Diagnosis  
+- Assessment: HYPERCHOLESTEROLEMIA (Working Diagnosis).  
+- Historical Context: Onset on 04/25/2003. First seen by me for HYPERCHOLESTEROLEMIA on 04/25/2003 11:46 AM. Last seen by me for HYPERCHOLESTEROLEMIA on 09/26/2007 07:50 PM. ASSESSMENT at that time was: HYPERCHOLESTEROLEMIA (Working Diagnosis), Worse. Note: advised to watch diet and reck in 3 mos.  
+- Plan: Lipid Panel (Pending)  
+
+=== ORDERS AND PLANS ===
+
+- CBC (plan)  
+  Status: Pending  
+  Order Date: 12/21/2009 14:43  
+  Description: CBC  
+  Instructions: CBC Pending  
+
+- CMP (plan)  
+  Status: Pending  
+  Order Date: 12/21/2009 14:43  
+  Description: CMP  
+  Instructions: CMP Pending  
+
+- Lipid Panel (plan)  
+  Status: Pending  
+  Order Date: 12/21/2009 14:43  
+  Description: Lipid Panel  
+  Instructions: Lipid Panel Pending  
+
+- UA (plan)  
+  Status: Pending  
+  Order Date: 12/21/2009 14:43  
+  Description: UA  
+  Instructions: UA Pending  
+
+- Vitamin D, 25-Hydroxy (plan)  
+  Status: Pending  
+  Order Date: 12/21/2009 14:43  
+  Description: Vitamin D, 25-Hydroxy  
+  Instructions: Vitamin D, 25-Hydroxy Pending  
+
+- T4 (plan)  
+  Status: Pending  
+  Order Date: 12/21/2009 14:43  
+  Description: T4  
+  Instructions: T4 Pending  
+
+- PSA (plan)  
+  Status: Pending  
+  Order Date: 12/21/2009 14:43  
+  Description: PSA  
+  Instructions: PSA Pending  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Allergies: No known allergies  
+Active Medications: MOTRIN 800 MG 1 TAB ORAL BID PRN Pain  
+
+=== END OF VISIT NOTE ===

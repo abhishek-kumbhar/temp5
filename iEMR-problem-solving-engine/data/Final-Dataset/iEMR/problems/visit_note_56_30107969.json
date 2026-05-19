@@ -1,0 +1,42 @@
+{
+  "filename": "visit_note_56_30107969.txt",
+  "visitDate": "10-22-2012",
+  "problems": [
+    {
+      "problemName": "Hypercholesterolemia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Patient unable to take Pravastatin due to muscle aches. Lipid Panel and Comp. Metabolic Panel ordered.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30107969",
+        "sourceDate": "2012-10-22",
+        "sourceSnippet": "HYPERCHOLESTEROLEMIA (Working Diagnosis), Under Evaluation. Clinical Notes: will reck fasting blood tests. was unable to take Pravastatin as it gave him muscle aches a few weeks into it"
+      }
+    },
+    {
+      "problemName": "Low Vitamin D Level",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Vitamin D level is low. Patient has been noncompliant with treatment. Vitamin D, 25-Hydroxy test ordered.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30107969",
+        "sourceDate": "2012-10-22",
+        "sourceSnippet": "LOW VITAMIN D LEVEL (Working Diagnosis), Under Evaluation. Clinical Notes: Check Vitamin D Level."
+      }
+    },
+    {
+      "problemName": "Chest Pain #2",
+      "severity": "Green",
+      "status": "Resolved",
+      "reasoning": "Stress echo was negative. Chest pain resolved about a week after the stress test in Dec 2011.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30107969",
+        "sourceDate": "2012-10-22",
+        "sourceSnippet": "CHEST PAIN #2 (Established Diagnosis) (Status changed to Resolved), Doing Well. Clinical Notes: stress echo was negative. It resolved about a week after the stress test in Dec 2011."
+      }
+    }
+  ]
+}

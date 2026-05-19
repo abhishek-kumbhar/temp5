@@ -1,0 +1,18 @@
+{
+  "filename": "visit_note_50_29272200.txt",
+  "visitDate": "08-17-2011",
+  "problems": [
+    {
+      "problemName": "Hematuria",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Hematuria with onset on 08/14/2011, under evaluation with a CT scan of the abdomen recommended. Microscopic, possibly work-related, with potential stone causing perineal pain.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "29272200",
+        "sourceDate": "2011-08-17",
+        "sourceSnippet": "The assessment at that time was hematuria (working diagnosis), under evaluation. It was noted to be microscopic, possibly work-related, with a potential stone causing perineal pain. A CT scan of the abdomen was recommended."
+      }
+    }
+  ]
+}

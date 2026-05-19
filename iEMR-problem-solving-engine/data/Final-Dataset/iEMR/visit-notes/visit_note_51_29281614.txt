@@ -1,0 +1,47 @@
+=== VISIT INFORMATION ===
+Visit Date: 08/23/2011 11:36  
+Visit Code: 29281614  
+Visit Type: Laboratory Order  
+
+=== CHIEF COMPLAINT ===
+Hematuria  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 60-year-old male presenting with hematuria. The onset of hematuria was on 08/14/2011. The patient was first seen for hematuria on 08/14/2011 at 03:03 PM and last seen on 08/17/2011 at 01:04 PM.  
+
+=== PAST MEDICAL HISTORY ===
+Allergies: No known allergies  
+
+=== ASSESSMENT AND PLAN ===
+
+HEMATURIA (Working Diagnosis)
+- Onset Date: 08/14/2011 15:04
+- Current Status: Under Evaluation
+- Assessment: HEMATURIA (Working Diagnosis), Under Evaluation.
+- Clinical Notes: CT neg  
+  Will check the patient's labs.
+- Historical Context: Onset on 08/14/2011. First seen by me for HEMATURIA on 08/14/2011 03:03 PM. Last seen by me for HEMATURIA on 08/17/2011 01:04 PM. ASSESSMENT at that time was: HEMATURIA (Working Diagnosis). Plans at that time: CT ABDOMEN & PELVIS
+- Plan: CT ABDOMEN & PELVIS, Urinalysis, Urine Cytology
+
+=== ORDERS AND PLANS ===
+
+- CT ABDOMEN & PELVIS (Complete)
+  Status: Complete
+  Order Date: 08/23/2011 11:36
+  Description: CT ABDOMEN & PELVIS
+  Results/Findings: There is a tiny low-density focus left kidney posteriorly image 32 series 4 and this is too small for accurate CT density determination or characterization. There is a tiny quantity of fluid in the pelvis image 65 series 4 of uncertain etiology. Degenerative changes in the spine.
+  Adjudication Notes: NORMAL EXCEPT There is a tiny low-density focus left kidney posteriorly image 32 series 4 and this is too small for accurate CT density determination or characterization. There is a tiny quantity of fluid in the pelvis image 65 series 4 of uncertain etiology. Degenerative changes in the spine.
+
+- URINALYSIS (Tests)
+  Status: Pending
+  Order Date: 08/23/2011 11:36
+  Description: URINALYSIS
+  Instructions: URINALYSIS Pending
+
+- Urine Cytology (plan)
+  Status: Pending
+  Order Date: 08/23/2011 11:36
+  Description: Urine Cytology
+  Instructions: Urine Cytology Pending
+
+=== END OF VISIT NOTE ===

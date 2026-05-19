@@ -1,0 +1,49 @@
+=== VISIT INFORMATION ===
+Visit Date: 03/19/2025 12:51  
+Visit Code: 32931609  
+Visit Type: Lab Review  
+
+=== CHIEF COMPLAINT ===
+Lab Review for CAD  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 74-year-old male with a history of CAD. The condition was first noted on 08/16/2024. The patient has been on Repatha, and a CT Angiography in 2022 showed a lower calcium score with no critical stenoses.  
+
+=== PAST MEDICAL HISTORY ===
+Allergies:  
+- CRESTOR - Developed myalgias.  
+- PRAVACHOL - Developed myalgias.  
+
+=== ASSESSMENT AND PLAN ===
+
+CAD (Working Diagnosis)  
+- Onset Date: 08/16/2024 17:06  
+- Current Status: Close to Goal  
+- Assessment: CAD, Close to Goal. Finally took Repatha and even after 1 dose his Lipids were markedly better and close to goal at 136/42/74. Advised to take twice a month and recheck in 3 months.  
+- Historical Context: Onset on 08/16/2024. First seen by me for CAD on 08/16/2024 05:03 PM. Had CT Angiography (2022) and his Calcium score is a bit lower and he has no critical stenoses. Last seen by me for CAD on 11/14/2024 12:05 PM.  
+- Plan: Continue Repatha 140mg Sure Clik subq.  
+
+=== ACTIVE MEDICATIONS ===
+- Repatha  
+  Prescription: Repatha 140mg Sure Clik subq. Comment: Sure Click. May not Substitute. Reason: CAD. This medication was started on 03/19/2025.  
+  Start Date: 03/19/2025 12:53  
+
+=== ORDERS AND PLANS ===
+- LIPID PANEL (Complete)  
+  Status: Complete  
+  Order Date: 03/19/2025 12:54  
+  Description: LIPID PANEL  
+  Results/Findings: 136/42/74  
+  Adjudication Notes: CLOSE TO GOAL 136/42/74. Adjudicated on 03/19/2025 by Kim Meyers.  
+
+- Cardiometabolic Report (Complete)  
+  Status: Complete  
+  Order Date: 02/25/2025 11:13  
+  Description: Cardiometabolic Report  
+  Results/Findings: Cholesterol 289/36/198 LDL. Elevated cardiovascular and metabolic risks.  
+  Adjudication Notes: HIGH Cholesterol 289/36/198 LDL. Elevated cardiovascular and metabolic risks. Adjudicated on 03/19/2025 by Kim Meyers.  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Finally took Repatha and even after 1 dose his Lipids were markedly better and close to goal at 136/42/74. Advised to take twice a month and recheck in 3 months.  
+
+=== END OF VISIT NOTE ===

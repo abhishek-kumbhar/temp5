@@ -1,0 +1,30 @@
+{
+  "filename": "Hospital_Encounter_Summary_Advocate Aurora Health_2022-10-20_4ca5cf4c13408fcedb74b55fca2f19fe.txt",
+  "visitDate": "10-20-2022",
+  "problems": [
+    {
+      "problemName": "Very minimal maxillary sinus mucosal thickening",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Impression: Very minimal maxillary sinus mucosal thickening noted with no significant paranasal sinus disease.",
+      "reasoningSource": {
+        "sourceType": "imagingReport",
+        "sourceId": "",
+        "sourceDate": "2022-10-20",
+        "sourceSnippet": "IMPRESSION: 1. Very minimal maxillary sinus mucosal thickening noted with no significant paranasal sinus disease."
+      }
+    },
+    {
+      "problemName": "Mild rightward nasal septal deviation and spurring",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Impression: Mild rightward nasal septal deviation and spurring with normal patency of the ostiomeatal units.",
+      "reasoningSource": {
+        "sourceType": "imagingReport",
+        "sourceId": "",
+        "sourceDate": "2022-10-20",
+        "sourceSnippet": "IMPRESSION: 2. Mild rightward nasal septal deviation and spurring with normal patency of the ostiomeatal units."
+      }
+    }
+  ]
+}

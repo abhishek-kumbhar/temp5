@@ -1,0 +1,42 @@
+{
+  "filename": "visit_note_15_14586354.txt",
+  "visitDate": "05-16-2003",
+  "problems": [
+    {
+      "problemName": "Postsurgical changes with possible trauma/hematoma",
+      "severity": "Red",
+      "status": "Active/Under Evaluation",
+      "reasoning": "CT abdomen ordered due to postsurgical changes with possible trauma/hematoma. Status pending further evaluation.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "14586354",
+        "sourceDate": "2003-05-16",
+        "sourceSnippet": "CT ABDOMEN W/CONTRAST (Laboratory) Status: Pending Order Date: 05/16/2003 15:31 Adjudication Notes: Postsurgical changes related to the pt's recent hernia repair with what appears to be a small trauma and/or hematoma just external to the surgical site and external to the peritoneal cavity."
+      }
+    },
+    {
+      "problemName": "Hyperlipidemia",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Lipid panel shows elevated cholesterol and triglycerides. Status pending further management.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "14586354",
+        "sourceDate": "2003-03-17",
+        "sourceSnippet": "LIPID PANEL (Pending) - 03/17/2003 - Chol. 249 Trigly. 511 HDL 31. Added to Test History. Adjudicated on 03/20/2003 by Kim Meyers (code: 37)."
+      }
+    },
+    {
+      "problemName": "Punctate calcification in right upper renal pole",
+      "severity": "Green",
+      "status": "Stable",
+      "reasoning": "Previous CT abdomen showed punctate calcification in right upper renal pole. No other urinary tract calculi identified.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "14586354",
+        "sourceDate": "2001-03-03",
+        "sourceSnippet": "CT ABDOMEN (Pending) - 03/03/2001 - Impression: Punctate calcification in right upper renal pole, which may be cortical in location. No other urinary tract calculi are identified. No hydronephrosis."
+      }
+    }
+  ]
+}

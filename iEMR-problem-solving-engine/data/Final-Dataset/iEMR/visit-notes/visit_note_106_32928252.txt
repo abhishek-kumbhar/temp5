@@ -1,0 +1,48 @@
+=== VISIT INFORMATION ===
+Visit Date: 10/13/2022 14:53  
+Visit Code: 32928252  
+Visit Type: Office Visit  
+
+=== CHIEF COMPLAINT ===
+Preventive care and evaluation of bradycardia.
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 72-year-old male with a history of preventive care and bradycardia under evaluation. 
+
+**Preventive Care:**  
+- Onset on 03/17/2003.  
+- First seen for preventive care on 03/17/2003.  
+- Last seen for preventive care on 06/01/2022.  
+- Various tests have been conducted over the years, including CBC, CMP, lipid panels, PSA, T4, TSH, urinalysis, and vitamin D levels. Most results were normal, except for some high cholesterol and low vitamin D levels.
+
+**Bradycardia:**  
+- Under evaluation with a working diagnosis.  
+- Approximately 48 hours of ambulatory rhythm monitoring was performed using an ePatch.  
+- Baseline rhythm is normal sinus with narrow QRS and normal AV conduction.  
+- No pathologic bradycardia was observed; the minimum heart rate was 55 bpm.  
+- No atrial fibrillation or flutter was detected.  
+- There was a low burden of mostly isolated atrial ectopy with one 10-beat run of a regular SVT, probably a PAT, which was asymptomatic.  
+- A significant burden of ventricular ectopy at 26.4% was noted, with frequent bigeminy and trigeminy.  
+- The patient marked two events on the device with concern about bradycardia, but both events captured normal sinus rhythm with single PVCs.  
+- The reports of bradycardia are likely pseudobradycardia due to PVCs not being captured in a pulse count.  
+- Further investigation of the ventricular ectopy may be warranted if clinically appropriate.
+
+=== ASSESSMENT AND PLAN ===
+
+**PREVENTIVE CARE (Working Diagnosis)**
+- Onset Date: 03/17/2003
+- Current Status: Working Diagnosis
+- Assessment: PREVENTIVE CARE (Working Diagnosis).
+- Historical Context: Onset on 03/17/2003. First seen for preventive care on 03/17/2003. Last seen on 06/01/2022. Various tests conducted with mostly normal results.
+
+**BRADYCARDIA (Working Diagnosis)**
+- Onset Date: 12/20/2022
+- Current Status: Under Evaluation
+- Assessment: BRADYCARDIA (Working Diagnosis), Under Evaluation.
+- Clinical Notes: Approximately 48 hours of ambulatory rhythm monitoring performed. Baseline rhythm is normal sinus with narrow QRS and normal AV conduction. No pathologic bradycardia observed. Significant burden of ventricular ectopy noted. Reports of bradycardia likely pseudobradycardia due to PVCs not captured in pulse count. Further investigation may be warranted.
+
+=== ADDITIONAL CLINICAL NOTES ===
+- Allergies: PRAVACHOL - Developed myalgias.
+- Discontinued Medications: Rx for Zostrix for prevention of shingles, discontinued after one dose.
+
+=== END OF VISIT NOTE ===

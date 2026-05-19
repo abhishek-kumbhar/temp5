@@ -1,0 +1,25 @@
+=== VISIT INFORMATION ===
+Visit Date: 12/28/1994 14:12  
+Visit Code: 2688403  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Final
+
+Patient: 6485  
+Patient ID: NAEFR1101  
+Date: 12/28/1994 2:12 PM  
+
+Converted from Healthpoint ACS  
+   (04/01/2000 1:43 PM)  
+
+History & Physical Report from Previous Version  
+   (SYSTEM ADMINISTRATOR; 12/28/1994 2:12 PM)  
+
+Frank Naeymi-Rad, Md  
+01/01/1901  
+1310 ST. WILLIAM DRIVE  
+LIBERTYVILLE IL 60048  
+
+The patient is a 93 year old
+
+=== END OF VISIT NOTE ===

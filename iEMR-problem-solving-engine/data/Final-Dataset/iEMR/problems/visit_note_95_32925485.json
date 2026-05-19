@@ -1,0 +1,54 @@
+{
+  "filename": "visit_note_95_32925485.txt",
+  "visitDate": "08-03-2020",
+  "problems": [
+    {
+      "problemName": "Elevated PSA",
+      "severity": "Red",
+      "status": "Under Evaluation",
+      "reasoning": "PSA levels increased significantly after biopsy, with no cancer found on MRI and biopsy. Prostatitis suspected due to penile pain with erection. Treating with Cipro and monitoring PSA levels.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32925485",
+        "sourceDate": "2020-08-03",
+        "sourceSnippet": "His PSA jumped quite a bit with his recent physical. Had been stable after 2012 by Chrenoff. Had MRI and new biopsy. No cancer. However, repeat PSA after biopsy even higher."
+      }
+    },
+    {
+      "problemName": "Erectile Pain",
+      "severity": "Yellow",
+      "status": "Active/Under Evaluation",
+      "reasoning": "Penile pain with erection noted, possibly linked to prostatitis. Started on Cipro for 2 weeks to assess improvement.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32925485",
+        "sourceDate": "2020-08-03",
+        "sourceSnippet": "He will be getting Brand name Cipro today and take for 2 weeks. Will note whether this helps and recheck PSA 2-4 weeks after finishing."
+      }
+    },
+    {
+      "problemName": "Hypothyroidism",
+      "severity": "Yellow",
+      "status": "Under Evaluation",
+      "reasoning": "Asymptomatic but off thyroxine replacement. Plan to recheck TSH in 4 weeks.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32925485",
+        "sourceDate": "2020-08-03",
+        "sourceSnippet": "Totally asymptomatic. He says urologist started him on thyroid. That would be quite odd. If he was started on that, it would be more likely his internist starting this for a TSH elevation."
+      }
+    },
+    {
+      "problemName": "CAD",
+      "severity": "Yellow",
+      "status": "Under Evaluation",
+      "reasoning": "Low plaque burden but cholesterol levels higher than desired. Rosuvastatin dosage increased; monitoring LDL levels.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "32925485",
+        "sourceDate": "2020-08-03",
+        "sourceSnippet": "Will ask him to verify the Crestor = Rosuvastatin dosage. It is likely higher than what I have on record, as he says it was doubled. Goal is LDL of 70-80."
+      }
+    }
+  ]
+}

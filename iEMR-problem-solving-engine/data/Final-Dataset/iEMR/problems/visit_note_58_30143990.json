@@ -1,0 +1,18 @@
+{
+  "filename": "visit_note_58_30143990.txt",
+  "visitDate": "11-01-2012",
+  "problems": [
+    {
+      "problemName": "Allergy to Pravachol",
+      "severity": "Yellow",
+      "status": "Resolved",
+      "reasoning": "Patient developed myalgias due to Pravachol, indicating an allergy. No current symptoms reported.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30143990",
+        "sourceDate": "2012-11-01",
+        "sourceSnippet": "Allergies: - PRAVACHOL - Developed myalgias."
+      }
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 07/02/2014
+Encounter Type: Office Visit
+Organization: OFFICE PERFORMED LAB
+Location: Urology Highland Park Medical Building
+Location Type: Urology
+Reason for Visit: Abnormal PSA
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-847-272-1242
+Address: 1310 ST. WILLIAM DR., LIBERTYVILLE, IL 60048
+
+=== CHIEF COMPLAINT / REASON FOR VISIT ===
+Frank Naeymi-Rad, a 63-year-old male, was referred by Kim Meyers for consultation due to elevated PSA.
+
+=== HISTORY OF PRESENT ILLNESS ===
+Frank Naeymi-Rad presents for evaluation of abnormal PSA of 5.8, up from about 4's the year earlier (by patient report). DRE was negative. He was seen by Allan Chernoff who did an MRI/US fusion biopsy in April 2014. There were abnormalities on the MRI but his biopsies were negative. He denies any urinary symptoms. Sexual function is intact. Family history negative for genitourinary disorders. He has a history of condyloma, superficial and intraurethral that were burned and follow-up endoscopy was negative. Follow-up PSA has dropped to 2.5-2.8 per patient.
+
+=== REVIEW OF SYSTEMS ===
+Constitutional: - Fevers, - weight loss  
+Eyes: - blindness, - diplopia  
+Cardiovascular: - MI, - Murmurs  
+Musculoskeletal: - bone pain, - fractures  
+Skin: - melanoma, - basal cell  
+Neurological: - focal weakness, - CVA  
+Endocrine: - DM, - breast CA  
+Hematologic: - lymphoma, - bleeding problems  
+Respiratory: - PE, - CHF  
+Gastrointestinal: - colon CA, - rectal bleeding  
+
+=== PHYSICAL EXAMINATION ===
+Height: 5' 9" (1.753 m)  
+General: alert, cooperative, well nourished  
+Mood: Normal, oriented X 3  
+Skin: Normal  
+Neck: normal without thyromegaly  
+Respiratory Effort: Normal  
+Peripheral Vascular: Normal  
+Lymphatic: no neck or groin node enlargement  
+Abdomen: no HSM, bladder not palpable, no flank masses  
+Hernia: absent  
+Back: nontender spine, no CVAT  
+Extremities: normal without edema, deformity  
+Neurological: grossly intact motor and sensory  
+Genitourinary:  
+- Scrotum: Normal without lesion  
+- Epididymis/Vasa/Cords: normal bilaterally  
+- Testes: symmetric, without mass  
+- Urethral Meatus: normal  
+- Urethra: nontender, no discharge  
+- Penis: normal without ulcer, no Peyronie's  
+- Seminal Vesicles: not palpable  
+- Prostate: mildly enlarged, 5.5 x 4 cm, with normal landmarks and finely nodular consistency. No tenderness was noted. Nodules were absent.  
+- DRE: no blood in vault, no rectal mass, stool specimen not indicated  
+- Sphincter Tone: normal  
+- Anus + Perineum: Normal  
+
+=== VITAL SIGNS ===
+Height: 175.3 cm at 07/02/2014
+
+=== MEDICAL HISTORY ===
+- Elevated PSA [R97.20 ICD-10]
+- Other and unspecified hyperlipidemia
+
+=== SOCIAL HISTORY ===
+- Alcoholic beverage intake: Current drinker of alcohol (finding) at 07/02/2014
+- Smoking status: Never smoked tobacco at 02/20/2014
+- Smokeless tobacco: Non-user at 02/20/2014
+- Related person: Theresa Kepic (Wife, Personal Relationship) | phone: +1-847-362-0079
+
+=== FAMILY HISTORY ===
+- Genitourinary (GU) Negative History
+
+=== ALLERGIES ===
+No known allergies.
+
+=== ASSESSMENT AND PLAN ===
+- History of elevated PSA, resolved
+- History of external and urethral Condyloma, resolved
+Plan: Reassured. Follow-up in 6 months. Though I would not have done an MRI/US fusion biopsy as my first evaluation, I see no indication for repeating it unless the PSA rises. Copies of PSA's from Dr. Meyer's office requested.
+
+=== ACTIVE MEDICATIONS ===
+- Rosuvastatin (CRESTOR) 5 MG PO TABS: Take 5 mg by mouth every night at bedtime.
+
+=== PROCEDURES ===
+- Urinalysis (final)
+
+=== PROVIDERS ===
+- Erika Zzstrzelecki, Date: 07/02/2014
+- Kelley Zzkinnucan, Date: 07/02/2014
+- Michael Zzblum MD, Specialty: Urology, Date: 07/02/2014
+
+=== DOCUMENT TEXT (FULL) ===
+Quick Note: Test results discussed with patient at the time of the encounter.  
+Electronically signed by Blum, Michael David, MD at 07/02/2014 6:18 PM CDT  
+Electronically signed by Blum, Michael David, MD at 07/02/2014 11:08 AM CDT  
+Patient's name and DOB verified with patient prior to Exam.  
+
+=== END OF VISIT NOTE ===

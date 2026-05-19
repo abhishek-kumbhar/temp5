@@ -1,0 +1,30 @@
+{
+  "filename": "visit_note_73_30958090.txt",
+  "visitDate": "11-24-2013",
+  "problems": [
+    {
+      "problemName": "Coronary Artery Disease (CAD)",
+      "severity": "Yellow",
+      "status": "Stable",
+      "reasoning": "CAD is close to goal with LDL at 99 and minimal plaque burden. Patient tolerates 5 mg of Crestor daily.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30958090",
+        "sourceDate": "2013-11-24",
+        "sourceSnippet": "Assessment: CAD (Working Diagnosis), Close to Goal. He has not been on Zetia for some time. Tolerating 5 mg of Crestor daily."
+      }
+    },
+    {
+      "problemName": "Allergy to Pravachol",
+      "severity": "Yellow",
+      "status": "Active",
+      "reasoning": "Patient developed myalgias with Pravachol, indicating an allergy.",
+      "reasoningSource": {
+        "sourceType": "visitNote",
+        "sourceId": "30958090",
+        "sourceDate": "2013-11-24",
+        "sourceSnippet": "Allergies: PRAVACHOL - Developed myalgias."
+      }
+    }
+  ]
+}

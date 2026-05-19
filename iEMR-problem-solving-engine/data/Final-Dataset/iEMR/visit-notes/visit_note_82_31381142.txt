@@ -1,0 +1,76 @@
+=== VISIT INFORMATION ===
+Visit Date: 06/12/2014 15:58  
+Visit Code: 31381142  
+Visit Type: Lab Review  
+
+=== CHIEF COMPLAINT ===
+Lab Review  
+
+=== HISTORY OF PRESENT ILLNESS ===
+The patient is a 63-year-old male.  
+
+ELEVATED PSA (Working Diagnosis)  
+- Onset Date: 03/27/2013 19:55  
+- Historical Context: Presented as BORDERLINE PSA on 03/27/2013. First seen for BORDERLINE PSA on 03/27/2013 05:10 PM. BORDERLINE PSA replaced by ELEVATED PSA on 11/24/2013. Last seen for ELEVATED PSA on 06/11/2014 10:40 AM.  
+
+HYPERCHOLESTEROLEMIA (Established Diagnosis)  
+- Onset Date: 04/25/2003 12:17  
+- Historical Context: Onset on 04/25/2003. First seen for HYPERCHOLESTEROLEMIA on 04/25/2003 11:46 AM. Last seen for HYPERCHOLESTEROLEMIA on 06/11/2014 10:40 AM.  
+
+CAD (Working Diagnosis)  
+- Onset Date: 12/11/2012 14:46  
+- Historical Context: Onset on 12/11/2012. First seen for CAD on 12/11/2012 02:45 PM. Last seen for CAD on 01/05/2014 03:57 PM.  
+
+BACK PAIN #3 (Established Diagnosis)  
+- Onset Date: 12/23/2013 12:27  
+- Historical Context: Onset on 12/23/2013. First seen for BACK PAIN #3 on 12/23/2013 12:27 PM. Last seen for BACK PAIN #3 on 12/23/2013 12:27 PM.  
+
+=== ASSESSMENT AND PLAN ===
+
+ELEVATED PSA (Working Diagnosis)  
+- Onset Date: 03/27/2013 19:55  
+- Current Status: Doing Well.  
+- Assessment: ELEVATED PSA (Working Diagnosis), Doing Well.  
+- Plan: PSA  
+
+HYPERCHOLESTEROLEMIA (Established Diagnosis)  
+- Onset Date: 04/25/2003 12:17  
+- End Date: 06/12/2014 15:58  
+- Current Status: Resolved, Under Evaluation.  
+- Assessment: HYPERCHOLESTEROLEMIA (Established Diagnosis) (Status changed to Resolved), Under Evaluation.  
+- Plan: Lipid Panel  
+
+CAD (Working Diagnosis)  
+- Onset Date: 12/11/2012 14:46  
+- Current Status: Close to Goal.  
+- Assessment: CAD (Working Diagnosis), Close to Goal.  
+- Clinical Notes: He cannot do better than this on Zetia.  
+
+BACK PAIN #3 (Established Diagnosis)  
+- Onset Date: 12/23/2013 12:27  
+- End Date: 06/12/2014 16:00  
+- Current Status: Resolved.  
+- Assessment: BACK PAIN #3 (Established Diagnosis) (Status changed to Resolved).  
+
+=== ORDERS AND PLANS ===
+
+PSA (Tests)  
+- Status:  
+- Order Date: 06/11/2014 10:40  
+- Description: PSA  
+- Instructions: PSA Pending  
+- Results/Findings: 2.9  
+- Adjudication Notes: NORMAL 2.9.  
+
+Lipid Panel (plan)  
+- Status:  
+- Order Date: 06/11/2014 10:40  
+- Description: Lipid Panel  
+- Instructions: Lipid Panel Pending  
+- Results/Findings: Cholesterol-180, HDL Cholesterol: 38 mg/dL, LDL Cholesterol -110 mg/dL  
+- Adjudication Notes: CLOSE TO GOAL Cholesterol-180, HDL Cholesterol: 38 mg/dL, LDL Cholesterol -110 mg/dL. Adjudicated on 06/12/2014 by Kim Meyers.  
+
+=== ADDITIONAL CLINICAL NOTES ===
+Electronically signed by Dr. Kim Meyers  
+
+=== END OF VISIT NOTE ===

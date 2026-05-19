@@ -1,0 +1,139 @@
+=== VISIT INFORMATION ===
+Visit Date: 09/25/2007 12:10  
+Visit Code: 26318458  
+Visit Type: Office Visit  
+
+=== CHIEF COMPLAINT ===
+Chest Pain  
+
+=== HISTORY OF PRESENT ILLNESS ===
+- CHEST PAIN: Onset on 10/06/2006. The patient has noticed for the last 2 days a sharp area around his nipple. It occurred after eating a pizza 2 nights ago. This sharp discomfort comes and goes. It does not last very long. It is a very circumscribed area. This sounds like some sort of esophageal irritation or neuralgia. Certainly does not sound cardiac at this point. He's going to try to take Zantac twice a day and call me with his response.
+- HYPERCHOLESTEROLEMIA: Onset on 04/25/2003.
+- ABNORMAL LFT'S: Onset on 02/21/2005.
+- BACK PAIN: Onset on 01/20/2005.
+- HEMORRHOIDS: Onset on 04/28/2005.
+- HEADACHE: Onset on 09/20/2007.
+- VISUAL LOSS, ONE EYE: Onset on 09/20/2007.
+- COLON POLYPS: Personal history of colon polyps. The patient had a colonoscopy in 2005 and was told that he had a couple of polyps found. We will make sure he gets a colonoscopy in 2008.
+
+=== PHYSICAL EXAMINATION ===
+- BP: 122/84 (Sitting, Left Arm, Medium Cuff)
+- HR: 74 (Regular)
+- Wt: 173 (Clothed Without Shoes)
+- General: Relaxed and well kempt.
+- Neck: No carotid bruits.
+- Chest: Clear to Auscultation Bilaterally: CTA-B.
+- Heart: Normal: RRR, Normal S1, S2, No murmurs, rubs or gallops.
+- Abdomen: BS present, Soft and non-tender, No organomegaly.
+- Extremities: No Edema
+
+=== ASSESSMENT AND PLAN ===
+
+CHEST PAIN (Established Diagnosis)
+- Onset Date: 10/06/2006 16:56
+- End Date: 09/25/2007 12:10
+- Current Status: Resolved
+- Assessment: CHEST PAIN (Established Diagnosis) (Status changed to Resolved), No Recurrence.
+- Historical Context: First seen by me for CHEST PAIN on 10/06/2006 04:54 PM. Last seen by me for CHEST PAIN on 10/06/2006 04:54 PM.
+
+HYPERCHOLESTEROLEMIA (Working Diagnosis)
+- Onset Date: 04/25/2003 12:17
+- Current Status: Close to Goal
+- Assessment: HYPERCHOLESTEROLEMIA (Working Diagnosis), Close to Goal.
+- Historical Context: First seen by me for HYPERCHOLESTEROLEMIA on 04/25/2003 11:46 AM. Last seen by me for HYPERCHOLESTEROLEMIA on 10/06/2006 04:54 PM.
+
+ABNORMAL LFT'S (Working Diagnosis)
+- Onset Date: 02/21/2005 12:28
+- Current Status: Under Evaluation
+- Assessment: ABNORMAL LFT'S (Working Diagnosis), Under Evaluation.
+- Historical Context: First seen by me for ABNORMAL LFT'S on 02/21/2005 12:26 PM. Last seen by me for ABNORMAL LFT'S on 10/06/2006 04:54 PM.
+
+BACK PAIN (Established Diagnosis)
+- Onset Date: 01/20/2005 12:02
+- End Date: 09/25/2007 12:11
+- Current Status: Stable
+- Assessment: BACK PAIN (Established Diagnosis) (Status changed to Resolved), Stable.
+- Historical Context: First seen by me for BACK PAIN on 01/20/2005 11:55 AM. Last seen by me for BACK PAIN on 10/06/2006 04:54 PM.
+
+HEMORRHOIDS (Working Diagnosis)
+- Onset Date: 04/28/2005 19:10
+- Current Status: Stable
+- Assessment: HEMORRHOIDS (Working Diagnosis), Stable.
+- Historical Context: First seen by me for HEMORRHOIDS on 04/28/2005 06:57 PM. Last seen by me for HEMORRHOIDS on 10/06/2006 04:54 PM.
+- Plan: NULYTELY As dir (Discontinue)
+
+HEADACHE (Working Diagnosis)
+- Onset Date: 09/20/2007 14:32
+- Current Status: Under Evaluation
+- Assessment: HEADACHE (Working Diagnosis), Under Evaluation.
+- Clinical Notes: MRI and MRA normal. Getting ESR. Appears to be just a lack of sleep.
+- Historical Context: Encounter Imaging Order by Kathy Meyers RN on 09/20/2007 02:21 pm.
+
+VISUAL LOSS, ONE EYE (Working Diagnosis)
+- Onset Date: 09/20/2007 14:32
+- Current Status: Under Evaluation
+- Assessment: VISUAL LOSS, ONE EYE (Working Diagnosis), Under Evaluation.
+- Clinical Notes: MRI and MRA normal. Getting ESR. Appears to be just a lack of sleep and sleeping on eye. He had just a blurriness in his bad eye and was transient upon awakening in the middle of the nite after sleeping directly on the eye socket.
+- Historical Context: Encounter Imaging Order by Kathy Meyers RN on 09/20/2007 02:21 pm.
+
+COLON POLYPS (Working Diagnosis)
+- Onset Date: 09/25/2007 12:20
+- Current Status: Personal History of this
+- Assessment: COLON POLYPS (Working Diagnosis), Personal History of this.
+- Clinical Notes: The patient had a colonoscopy in 05 and was told that he had a couple of polyps found. We will make sure he gets a colonoscopy in 2008.
+- Plan: COLONOSCOPY
+
+=== DISCONTINUED MEDICATIONS ===
+- RX MRI of Brain with Infusion
+  Prescription: RX MRI of Brain with Infusion and MRA Neck without infusion,  DX:  transient  visual loss and  Headache (Discontinue).  May not Substitute.  This medication was started on 09/20/2007.
+  Start Date: 09/20/2007 14:34
+
+- VALIUM
+  Prescription: VALIUM 5 MG TAB PO PRN (Discontinue).  May not Substitute.  Quantity: #10 Ref. Quantity: #10 x1.  This medication was started on 01/20/2005.
+  Start Date: 01/20/2005 12:04
+
+- VICODIN
+  Prescription: VICODIN 500;5 MG;MG 1-2 TAB PO QID PRN (Discontinue).  May not Substitute.  Quantity: #30 Ref. Quantity: #30 x3.  This medication was started on 01/20/2005.
+  Start Date: 01/20/2005 12:04
+
+- IBUPROFEN
+  Prescription: IBUPROFEN 800 MG 1 TAB COATED PO TID (Discontinue).  May not Substitute.  Quantity: #30 Ref. Quantity: #30 PRN x1 Year.  This medication was started on 02/11/2005.
+  Start Date: 02/11/2005 11:06
+
+- NULYTELY
+  Prescription: NULYTELY As dir (Discontinue).  May not Substitute.  This drug is also known as POLYETHYLENE GLYCOL 3350-POTASSIUM-SODIUM BICARBONATE-SODIUM.  Quantity: #1 gallon.  This medication was started on 04/28/2005.
+  Start Date: 04/28/2005 19:17
+
+- PROTONIX
+  Prescription: PROTONIX 40 MG 1 TAB PO QD (Discontinue) (Stomach Ulcer prevention.).  May not Substitute.  This drug is also known as PANTOPRAZOLE.  Quantity: #30 Ref. Quantity: #30 PRN x1 Year.  This medication was started on 02/11/2005.
+  Start Date: 02/11/2005 11:07
+
+=== ORDERS AND PLANS ===
+- CHOL/HDL/LDL
+  Status: Complete
+  Order Date: 04/28/2005 18:57
+  Description: CHOL/HDL/LDL
+  Results/Findings: 225/43/144
+  Adjudication Notes: ABNORMAL 225/43/144. Adjudicated on 09/25/2007 by Kim Meyers.
+
+- CMP
+  Status: Complete
+  Order Date: 02/21/2005 12:26
+  Description: CMP
+  Results/Findings: ALT (SGPT) 41 GGT 67
+  Adjudication Notes: NORMAL EXCEPT ALT (SGPT) 41 GGT 67. Adjudicated on 09/25/2007 by Kim Meyers.
+
+- PSA
+  Status: Complete
+  Order Date: 02/21/2005 12:26
+  Description: PSA
+  Results/Findings: 1.8
+  Adjudication Notes: NORMAL 1.8. Adjudicated on 09/25/2007 by Kim Meyers.
+
+- COLONOSCOPY (Tests)
+  Status: Pending
+  Order Date: 09/25/2007 12:22
+  Description: COLONOSCOPY
+  Instructions: COLONOSCOPY Details Dr Michael Goldberg Pending
+
+=== END OF VISIT NOTE ===

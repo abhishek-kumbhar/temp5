@@ -1,0 +1,96 @@
+=== DOCUMENT INFORMATION ===
+Document Title: Encounter Summary
+Document Date: 01/23/2021
+Encounter Type: Office Visit
+Organization: UI HEALTH PATHOLOGY LABORATORY
+Location: Mile Square-Humboldt Park
+Location Type: Family Medicine
+
+=== PATIENT INFORMATION ===
+Name: Frank Naeymi-Rad
+Date of Birth: 1950-08-28
+Gender: male
+Phone: +1-630-347-5653
+Address: 1310 Saint Williams Street, LIBERTYVILLE, IL 60048
+
+=== CHIEF COMPLAINT / REASON FOR VISIT ===
+Patient is a 70 y.o. male here for COVID testing due to travel.
+
+=== HISTORY OF PRESENT ILLNESS ===
+Patient is asymptomatic and is here for COVID testing due to travel. Symptom onset: na/
+
+=== REVIEW OF SYSTEMS ===
+Denies fever, malaise, headache, shortness of breath, myalgia
+
+=== PHYSICAL EXAMINATION ===
+Patient is well appearing, without respiratory compromise, speaking in full sentences, ambulating w/o difficulty.
+
+=== MEDICAL HISTORY ===
+Encounter for laboratory testing for COVID-19 virus [Z20.822 ICD-10]
+
+=== SOCIAL HISTORY ===
+Tobacco smoking status NHIS: Tobacco smoking consumption unknown at 01/22/2021; Sex: Male (finding) at 12/10/2020; Sex assigned at birth at 08/28/1950; Related person: Theresa Kepic (Spouse, Personal Relationship) | phone: +1-847-899-4809; Exposure to SARS-CoV-2 (event): Not sure
+
+=== ASSESSMENT AND PLAN ===
+Diagnoses and all orders for this visit:
+- Encounter for laboratory testing for COVID-19 virus
+- SARS-CoV-2 RT PCR; Future
+- Instructions provided in DC papers- advised to stay 6 ft away for family member / social isolation until results obtained. Clinic to contact patient with results.
+- Counseled on home care.
+This patient expresses an understanding of the follow-up plan and is in agreement. All questions answered.
+
+=== LABORATORY RESULTS ===
+Coronavirus SARS-CoV-2 RT PCR: Not Detected on 01/23/2021
+Lab Interpretation: Normal on 01/23/2021
+
+=== PROCEDURES ===
+SARS-CoV-2 RT PCR(final) on 01/22/2021
+
+=== ORDERS ===
+Patient referral (status: unknown)
+
+=== PROVIDERS ===
+Name: Michelle Martinez RN
+Specialty: Nursing
+Date: 01/23/2021
+
+Name: Shirley Stephenson APRN-FPA
+Specialty: Family Medicine
+Address: 3240 W Division St. Chicago IL 60651
+Phone: +1-312-413-7425
+Date: 01/23/2021
+
+=== DOCUMENT TEXT (FULL) ===
+Subjective
+Patient ID: Frank Naeymi-Rad is a 70 y.o. male here for COVID testing.
+
+HPI
+Pt is asymptomatic and is here for COVID testing due to travel.
+Symptom onset: na/
+
+Review of Systems
+Denies fever, malaise, headache, shortness of breath, myalgia
+
+Objective
+Physical Exam
+O298%
+
+Patient is well appearing, without respiratory compromise, speaking in full sentences, ambulating w/o difficulty.
+
+Assessment/Plan
+Diagnoses and all orders for this visit:
+Encounter for laboratory testing for COVID-19 virus
+- SARS-CoV-2 RT PCR; Future
+
+- Instructions provided in DC papers- advised to stay 6 ft away for fam member / social isolation until results obtained. Clinic to contact pt with results.
+- Counseled on home care.
+
+This patient expresses an understanding of the follow up plan and is in agreement. All questions answered.
+
+Pt ambulated out of clinic in stable condition.
+
+Shirley Stephenson, APRN
+
+Electronically signed by Stephenson, Shirley, APRN-FPA at 01/22/2021 12:14 PM CST
+
+=== END OF VISIT NOTE ===
